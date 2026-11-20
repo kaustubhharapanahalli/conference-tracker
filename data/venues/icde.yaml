@@ -1,0 +1,17 @@
+id: icde
+name: International Conference on Data Engineering
+acronym: ICDE
+type: conference
+for_codes:
+- '4605'
+core:
+  id: 986
+  flag_yes_no: 'Yes'
+ranks:
+- system: core
+  value: A*
+  kind: tier
+  edition: ICORE2026
+  current: true
+  raw: A*
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

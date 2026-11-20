@@ -1,0 +1,17 @@
+id: iwicss
+name: International Workshop on Incorporating COTS Software into Software Systems, Tools and Techniques
+acronym: IWICSS
+type: conference
+for_codes:
+- 0804
+core:
+  id: 1492
+  flag_yes_no: 'No'
+ranks:
+- system: core
+  value: C
+  kind: tier
+  edition: CORE2018
+  current: false
+  raw: C
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

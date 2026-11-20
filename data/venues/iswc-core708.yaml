@@ -1,0 +1,17 @@
+id: iswc-core708
+name: IEEE International Symposium on Wearable Computers
+acronym: ISWC
+type: conference
+for_codes:
+- '4608'
+core:
+  id: 708
+  flag_yes_no: 'Yes'
+ranks:
+- system: core
+  value: Journal Published
+  kind: journal-published
+  edition: ICORE2026
+  current: true
+  raw: Journal Published
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

@@ -1,0 +1,18 @@
+id: visigrapp
+name: Joint Conference on Computer Vision, Imaging and Computer Graphics Theory and Applications (GRAPP
+  and VISAPP combined from 2008)
+acronym: VISIGRAPP
+type: conference
+for_codes:
+- '4603'
+core:
+  id: 958
+  flag_yes_no: 'Yes'
+ranks:
+- system: core
+  value: Multiconference
+  kind: multiconference
+  edition: ICORE2026
+  current: true
+  raw: Multiconference
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

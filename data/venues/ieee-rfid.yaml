@@ -1,0 +1,17 @@
+id: ieee-rfid
+name: IEEE International Conference on Radio Frequency Identification
+acronym: IEEE RFID
+type: conference
+for_codes:
+- '1006'
+core:
+  id: 670
+  flag_yes_no: 'No'
+ranks:
+- system: core
+  value: B
+  kind: tier
+  edition: CORE2018
+  current: false
+  raw: B
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

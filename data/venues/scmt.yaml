@@ -1,0 +1,17 @@
+id: scmt
+name: International Conference on Sustainable Construction Materials and Technologies
+acronym: SCMT
+type: conference
+for_codes:
+- '1202'
+core:
+  id: 1228
+  flag_yes_no: 'No'
+ranks:
+- system: core
+  value: B
+  kind: tier
+  edition: ERA2010
+  current: false
+  raw: B
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

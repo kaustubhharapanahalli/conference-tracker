@@ -1,0 +1,15 @@
+id: paccs
+name: Post-Graduate ADFA Conference on Computer Science
+acronym: PACCS
+type: conference
+core:
+  id: 2112
+  flag_yes_no: 'No'
+ranks:
+- system: core
+  value: L
+  kind: other
+  edition: CORE2017
+  current: false
+  raw: L
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

@@ -1,0 +1,15 @@
+id: ewlr
+name: European Workshop on Learning Robots
+acronym: EWLR
+type: conference
+core:
+  id: 2025
+  flag_yes_no: 'No'
+ranks:
+- system: core
+  value: B
+  kind: tier
+  edition: CORE2018
+  current: false
+  raw: B
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

@@ -1,0 +1,17 @@
+id: apcom-core173
+name: Asian-Pacific Conference on Computational Mechanics
+acronym: APCOM
+type: conference
+for_codes:
+- 0905
+core:
+  id: 173
+  flag_yes_no: 'No'
+ranks:
+- system: core
+  value: A
+  kind: tier
+  edition: ERA2010
+  current: false
+  raw: A
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

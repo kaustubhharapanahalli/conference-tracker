@@ -1,0 +1,18 @@
+id: icdec
+name: International Conference on Digital Economy
+acronym: ICDEc
+type: conference
+for_codes:
+- 0806
+- '1503'
+core:
+  id: 2200
+  flag_yes_no: 'Yes'
+ranks:
+- system: core
+  value: Unranked
+  kind: unranked
+  edition: CORE2018
+  current: false
+  raw: Unranked
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

@@ -1,0 +1,18 @@
+id: wdas
+name: Workshop on Distributed Data and Structures
+acronym: WDAS
+type: conference
+for_codes:
+- 0802
+- 0804
+core:
+  id: 1899
+  flag_yes_no: 'No'
+ranks:
+- system: core
+  value: C
+  kind: tier
+  edition: CORE2018
+  current: false
+  raw: C
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

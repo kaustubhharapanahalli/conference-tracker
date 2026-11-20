@@ -1,0 +1,17 @@
+id: isgc
+name: International Symposium on Grids and Clouds (was International Symposium on Grid Computing)
+acronym: ISGC
+type: conference
+for_codes:
+- '4606'
+core:
+  id: 1385
+  flag_yes_no: 'No'
+ranks:
+- system: core
+  value: C
+  kind: tier
+  edition: ICORE2026
+  current: true
+  raw: C
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

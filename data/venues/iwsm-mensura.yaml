@@ -1,0 +1,18 @@
+id: iwsm-mensura
+name: Joint Conference of the International Workshop on Software Measurement and the International Conference
+  on Software Process and Product Measurement (IWSM and Mensura combined from 2007)
+acronym: IWSM Mensura
+type: conference
+for_codes:
+- '4612'
+core:
+  id: 1218
+  flag_yes_no: 'No'
+ranks:
+- system: core
+  value: C
+  kind: tier
+  edition: ICORE2026
+  current: true
+  raw: C
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

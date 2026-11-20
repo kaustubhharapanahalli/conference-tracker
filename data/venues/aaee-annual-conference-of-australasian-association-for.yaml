@@ -1,0 +1,17 @@
+id: aaee-annual-conference-of-australasian-association-for
+name: AAEE - Annual Conference of Australasian Association for Engineering Education
+acronym: null
+type: conference
+for_codes:
+- 09
+core:
+  id: 6
+  flag_yes_no: 'No'
+ranks:
+- system: core
+  value: B
+  kind: tier
+  edition: ERA2010
+  current: false
+  raw: B
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

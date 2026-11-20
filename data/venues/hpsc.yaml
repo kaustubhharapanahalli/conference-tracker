@@ -1,0 +1,18 @@
+id: hpsc
+name: International Conference on High Performance Scientific Computing
+acronym: HPSC
+type: conference
+for_codes:
+- '4606'
+core:
+  id: 1050
+  flag_yes_no: 'No'
+ranks:
+- system: core
+  value: National
+  kind: national
+  edition: ICORE2026
+  current: true
+  raw: 'National: Vietnam'
+  country: Vietnam
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

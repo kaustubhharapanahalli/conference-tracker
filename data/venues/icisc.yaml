@@ -1,0 +1,18 @@
+id: icisc
+name: International Conference on Information Security and Cryptology
+acronym: ICISC
+type: conference
+for_codes:
+- '4604'
+core:
+  id: 1077
+  flag_yes_no: 'No'
+ranks:
+- system: core
+  value: National
+  kind: national
+  edition: ICORE2026
+  current: true
+  raw: 'National: Korea'
+  country: Korea
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

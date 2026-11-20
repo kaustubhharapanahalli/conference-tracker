@@ -1,0 +1,19 @@
+id: redundancy
+name: International Symposium 'Problems of Redundancy in Information and Control Systems'
+acronym: Redundancy
+type: conference
+for_codes:
+- '4604'
+- '4613'
+core:
+  id: 2236
+  flag_yes_no: 'Yes'
+ranks:
+- system: core
+  value: National
+  kind: national
+  edition: ICORE2026
+  current: true
+  raw: National Russia
+  country: Russia
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

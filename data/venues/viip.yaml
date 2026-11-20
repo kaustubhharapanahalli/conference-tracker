@@ -1,0 +1,15 @@
+id: viip
+name: IASTED International Conference on Visualization, Imaging, and Image Processing
+acronym: VIIP
+type: conference
+core:
+  id: 2147
+  flag_yes_no: 'Yes'
+ranks:
+- system: core
+  value: C
+  kind: tier
+  edition: CORE2014
+  current: false
+  raw: C
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

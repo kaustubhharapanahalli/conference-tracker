@@ -1,0 +1,19 @@
+id: egve
+name: International Conference on Artificial Reality and Telexistance & Eurographics Symposium on Virtual
+  Environments
+acronym: EGVE
+type: conference
+for_codes:
+- '4607'
+- '4608'
+core:
+  id: 461
+  flag_yes_no: 'Yes'
+ranks:
+- system: core
+  value: C
+  kind: tier
+  edition: ICORE2026
+  current: true
+  raw: C
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

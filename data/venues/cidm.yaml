@@ -1,0 +1,18 @@
+id: cidm
+name: IEEE Symposium on Computational Intelligence and Data Mining
+acronym: CIDM
+type: conference
+for_codes:
+- '4605'
+- '4611'
+core:
+  id: 731
+  flag_yes_no: 'No'
+ranks:
+- system: core
+  value: C
+  kind: tier
+  edition: ICORE2026
+  current: true
+  raw: C
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

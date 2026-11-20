@@ -1,0 +1,155 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/kaustubhharapanahalli/conference-tracker/venue.schema.json",
+  "title": "Venue",
+  "description": "One conference, journal or workshop: its ranks, categories, tracks and per-year editions with deadlines. One YAML file per venue under data/venues/.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "name", "type"],
+  "properties": {
+    "id": {
+      "description": "Stable slug, also the file name. Lower-case letters, digits and single hyphens.",
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+    },
+    "name": { "type": "string", "minLength": 1 },
+    "acronym": { "type": ["string", "null"] },
+    "type": { "enum": ["conference", "journal", "workshop"] },
+    "url": { "type": "string", "pattern": "^https?://" },
+    "categories": {
+      "description": "Two-level taxonomy tags (area, subfield). Filled by the taxonomy mapping, card #5.",
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["area"],
+        "properties": {
+          "area": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" },
+          "subfield": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" }
+        }
+      }
+    },
+    "for_codes": {
+      "description": "ANZSRC Field of Research codes as given by CORE (e.g. 4606, 0803, or the literal CSE).",
+      "type": "array",
+      "items": { "type": "string", "minLength": 1 }
+    },
+    "core": {
+      "description": "Link back to the CORE portal record.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id"],
+      "properties": {
+        "id": { "type": "integer", "minimum": 1 },
+        "flag_yes_no": {
+          "description": "Column 6 of the CORE CSV export. Its meaning is not yet verified against the portal.",
+          "enum": ["Yes", "No"]
+        }
+      }
+    },
+    "ranks": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["system", "value", "source"],
+        "properties": {
+          "system": { "enum": ["core", "ccf", "h5-index", "acceptance-rate"] },
+          "value": { "type": ["string", "number"] },
+          "kind": { "type": "string" },
+          "edition": { "type": "string" },
+          "year": { "type": "integer" },
+          "current": {
+            "description": "For CORE: true when the rank comes from the current edition (ICORE2026).",
+            "type": "boolean"
+          },
+          "raw": { "type": "string" },
+          "country": { "type": "string" },
+          "note": { "type": "string" },
+          "source": { "type": "string", "minLength": 1 },
+          "retrieved": { "type": "string", "format": "date" }
+        }
+      }
+    },
+    "tracks": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["kind"],
+        "properties": {
+          "kind": {
+            "enum": [
+              "main",
+              "tool-demo",
+              "artifact-evaluation",
+              "datasets-benchmarks",
+              "industry",
+              "short-paper",
+              "doctoral",
+              "other"
+            ]
+          },
+          "name": { "type": "string" },
+          "url": { "type": "string", "pattern": "^https?://" },
+          "accepts_software": {
+            "description": "True when software, a tool or a framework can itself be the contribution.",
+            "type": "boolean"
+          }
+        }
+      }
+    },
+    "editions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["year", "source_url", "verified"],
+        "properties": {
+          "year": { "type": "integer", "minimum": 1950 },
+          "url": { "type": "string", "pattern": "^https?://" },
+          "location": { "type": "string" },
+          "start": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+          "end": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+          "page_limit": { "type": "integer", "minimum": 1 },
+          "review_model": { "enum": ["double-blind", "single-blind", "open", "unknown"] },
+          "deadlines": {
+            "description": "In chronological order. Every time carries an explicit UTC offset; AoE is -12:00.",
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["kind", "due"],
+              "properties": {
+                "kind": {
+                  "enum": [
+                    "abstract",
+                    "paper",
+                    "supplementary",
+                    "rebuttal-start",
+                    "rebuttal-end",
+                    "notification",
+                    "camera-ready",
+                    "other"
+                  ]
+                },
+                "label": { "type": "string" },
+                "due": {
+                  "type": "string",
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}(:\\d{2})?([+-]\\d{2}:\\d{2}|Z)$"
+                },
+                "timezone_label": { "type": "string" },
+                "estimated": {
+                  "description": "True when projected from a previous year rather than read from a call for papers.",
+                  "type": "boolean"
+                }
+              }
+            }
+          },
+          "source_url": { "type": "string", "pattern": "^https?://" },
+          "verified": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,18 @@
+id: i3dg
+name: ACM-SIGRAPH Interactive 3D Graphics and Games
+acronym: I3DG
+type: conference
+for_codes:
+- '4607'
+- '4608'
+core:
+  id: 85
+  flag_yes_no: 'Yes'
+ranks:
+- system: core
+  value: B
+  kind: tier
+  edition: ICORE2026
+  current: true
+  raw: B
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

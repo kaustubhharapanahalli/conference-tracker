@@ -1,0 +1,70 @@
+---
+type: ADR
+title: "ADR 0001: Data sources and licensing"
+description: Which upstream datasets may seed the tracker, under what terms, and what stays private until reuse is cleared.
+resource: docs/adr/0001-data-sources-and-licensing.md
+tags: [conference-tracker, licensing, data-sources]
+timestamp: 2026-11-19T22:00:00+00:00
+status: accepted
+---
+
+# ADR 0001: Data sources and licensing
+
+## Context
+
+The tracker seeds its data from upstream ranking and deadline datasets. Card #2
+("Check data licenses and terms before anything goes public") checked each one
+on 2026-11-19. What each source's own pages said:
+
+| Source                                      | License or terms found                                  | Consequence                 |
+| ------------------------------------------- | ------------------------------------------------------- | --------------------------- |
+| CORE / ICORE conference portal              | No license; "unrestricted Excel downloads" (see below)  | Derived ranks, with credit  |
+| ccf-deadlines (GitHub)                      | MIT                                                     | Usable, keep notice         |
+| paperswithcode/ai-deadlines                 | MIT (last push 2024-09-15)                              | Usable, keep notice         |
+| huggingface/ai-deadlines                    | MIT                                                     | Usable, keep notice         |
+| sec-deadlines, sys-deadlines, net-deadlines | No license file                                         | Not usable without asking   |
+| China Computer Federation (CCF) list        | "All rights reserved" footer; no reuse terms            | Private until CCF agrees    |
+| Google Scholar Metrics (h5-index)           | Terms forbid copying; no bulk access; robots.txt limits | Excluded                    |
+| WikiCFP                                     | CC BY-SA 3.0; crawl at most once per 5 seconds          | Usable only with ShareAlike |
+| lixin4ever/Conference-Acceptance-Rate       | MIT                                                     | Usable, keep notice         |
+
+The CORE portal's robots.txt disallows AI agents entirely, so CORE data enters
+this repository only through exports a person downloads by hand.
+
+CORE has no license text. Its April 2022 discussion of the San Francisco
+Declaration on Research Assessment (DORA) answers the principle "Provide the
+data under a licence that allows unrestricted reuse" by saying the rankings
+"are available as unrestricted Excel downloads in full or as subsets". The
+same document, and CORE's reporting guidelines, ask that a reported rank link
+to the rank descriptions and the portal, carry its edition, and apply only to
+main-track full papers.
+
+## Decision
+
+1. Code is MIT licensed. Data is not, until each source is cleared.
+2. CORE (decided by the user, 2026-11-19): the site publishes ranks derived from
+   CORE's exports, credits CORE as the source, and follows CORE's reporting
+   guidelines: links to the portal and rank descriptions, the edition beside
+   every rank, the main-track-only rule, and CORE's warning on ERA 2010 ranks.
+   CORE's own files (the exports and PDFs in `data/sources/core/`) are never
+   committed or served. The Yes/No column is not published, since its meaning
+   is unverified. The site says it is independent and not endorsed by CORE.
+3. CCF rank data stays private until CCF agrees. A courtesy note to CORE
+   before the site goes public (card #20) is recommended, not required.
+4. Deadline seeds come only from MIT-licensed repositories, with each upstream
+   notice kept in a `THIRD_PARTY_LICENSES` file.
+5. Google Scholar h5-index values are not collected. Unlicensed deadline
+   repositories are not copied.
+6. WikiCFP is not used unless we decide to publish the derived data under
+   CC BY-SA.
+
+## Consequences
+
+- Card #13 (more ranking signals) loses the h5-index unless a licensed source
+  appears.
+- Going public (card #20) no longer waits on CORE. It still waits on CCF for
+  CCF ranks only.
+- `data/venues/` (derived from CORE) is committed; `data/sources/core/` is
+  ignored by git. A fresh clone cannot re-import CORE until someone downloads
+  the exports by hand, as described in the README.
+- This is a reading of public terms, not legal advice.

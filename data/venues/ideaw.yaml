@@ -1,0 +1,17 @@
+id: ideaw
+name: Integrated Data Environments Australia Workshop
+acronym: IDEAW
+type: conference
+for_codes:
+- 0804
+core:
+  id: 841
+  flag_yes_no: 'Yes'
+ranks:
+- system: core
+  value: Australasian
+  kind: australasian
+  edition: CORE2018
+  current: false
+  raw: Australasian
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

@@ -1,0 +1,17 @@
+id: hcist
+name: HCist - International Conference on Health and Social Care Information Systems and Technologies
+acronym: HCist
+type: conference
+for_codes:
+- '4601'
+core:
+  id: 2198
+  flag_yes_no: 'Yes'
+ranks:
+- system: core
+  value: Unranked
+  kind: unranked
+  edition: ICORE2026
+  current: true
+  raw: Unranked
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

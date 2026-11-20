@@ -1,0 +1,17 @@
+id: infocom
+name: IEEE International Conference on Computer Communications
+acronym: INFOCOM
+type: conference
+for_codes:
+- '4606'
+core:
+  id: 2074
+  flag_yes_no: 'Yes'
+ranks:
+- system: core
+  value: A*
+  kind: tier
+  edition: ICORE2026
+  current: true
+  raw: A*
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

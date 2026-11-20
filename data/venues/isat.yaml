@@ -1,0 +1,20 @@
+id: isat
+name: International Conference Information Systems Architecture and Technology
+acronym: ISAT
+type: conference
+for_codes:
+- '4606'
+- '4612'
+- '4601'
+core:
+  id: 2256
+  flag_yes_no: 'Yes'
+ranks:
+- system: core
+  value: National
+  kind: national
+  edition: CORE2021
+  current: false
+  raw: National:Poland
+  country: Poland
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

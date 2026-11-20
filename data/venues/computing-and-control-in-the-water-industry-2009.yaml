@@ -1,0 +1,17 @@
+id: computing-and-control-in-the-water-industry-2009
+name: Computing and Control in the Water Industry 2009
+acronym: null
+type: conference
+for_codes:
+- 0905
+core:
+  id: 339
+  flag_yes_no: 'No'
+ranks:
+- system: core
+  value: B
+  kind: tier
+  edition: ERA2010
+  current: false
+  raw: B
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

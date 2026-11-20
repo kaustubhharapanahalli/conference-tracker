@@ -1,0 +1,17 @@
+id: ieee-mcdm
+name: IEEE Symposium on Computational Intelligence in Multi-Criteria Decision-Making
+acronym: IEEE MCDM
+type: conference
+for_codes:
+- 0801
+core:
+  id: 741
+  flag_yes_no: 'No'
+ranks:
+- system: core
+  value: C
+  kind: tier
+  edition: CORE2018
+  current: false
+  raw: C
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

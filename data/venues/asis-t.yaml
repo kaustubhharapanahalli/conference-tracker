@@ -1,0 +1,15 @@
+id: asis-t
+name: Annual conference of American Society for Information Science and Technology
+acronym: ASIS&T
+type: conference
+core:
+  id: 1976
+  flag_yes_no: 'Yes'
+ranks:
+- system: core
+  value: A
+  kind: tier
+  edition: CORE2008
+  current: false
+  raw: A
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

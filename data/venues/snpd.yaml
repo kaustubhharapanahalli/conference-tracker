@@ -1,0 +1,20 @@
+id: snpd
+name: International Conference on Software Engineering, Artificial Intelligence, Networking and Parallel/Distributed
+  Computing
+acronym: SNPD
+type: conference
+for_codes:
+- '4612'
+- '4602'
+- '4606'
+core:
+  id: 1214
+  flag_yes_no: 'No'
+ranks:
+- system: core
+  value: C
+  kind: tier
+  edition: ICORE2026
+  current: true
+  raw: C
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

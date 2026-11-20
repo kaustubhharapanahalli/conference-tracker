@@ -1,0 +1,17 @@
+id: aiaa-aerospace-sciences-meeting
+name: AIAA Aerospace Sciences Meeting
+acronym: null
+type: conference
+for_codes:
+- 0901
+core:
+  id: 102
+  flag_yes_no: 'No'
+ranks:
+- system: core
+  value: B
+  kind: tier
+  edition: ERA2010
+  current: false
+  raw: B
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

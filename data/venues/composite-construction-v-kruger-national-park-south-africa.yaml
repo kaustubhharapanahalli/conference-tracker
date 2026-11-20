@@ -1,0 +1,17 @@
+id: composite-construction-v-kruger-national-park-south-africa
+name: Composite Construction V, Kruger National Park, South Africa, American Society of Civil Engineers
+acronym: null
+type: conference
+for_codes:
+- 0905
+core:
+  id: 325
+  flag_yes_no: 'No'
+ranks:
+- system: core
+  value: A
+  kind: tier
+  edition: ERA2010
+  current: false
+  raw: A
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

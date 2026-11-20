@@ -1,0 +1,17 @@
+id: cme-25
+name: Construction Management and Economics Conference
+acronym: CME 25
+type: conference
+for_codes:
+- '1202'
+core:
+  id: 395
+  flag_yes_no: 'No'
+ranks:
+- system: core
+  value: A
+  kind: tier
+  edition: ERA2010
+  current: false
+  raw: A
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

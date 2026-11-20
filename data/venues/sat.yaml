@@ -1,0 +1,18 @@
+id: sat
+name: International Conference on Theory and Applications of Satisfiability Testing
+acronym: SAT
+type: conference
+for_codes:
+- '4602'
+- '4613'
+core:
+  id: 1250
+  flag_yes_no: 'Yes'
+ranks:
+- system: core
+  value: A
+  kind: tier
+  edition: ICORE2026
+  current: true
+  raw: A
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

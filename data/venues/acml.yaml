@@ -1,0 +1,17 @@
+id: acml
+name: Asian Conference on Machine Learning
+acronym: ACML
+type: conference
+for_codes:
+- '4611'
+core:
+  id: 2174
+  flag_yes_no: 'Yes'
+ranks:
+- system: core
+  value: C
+  kind: tier
+  edition: ICORE2026
+  current: true
+  raw: C
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

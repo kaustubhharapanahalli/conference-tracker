@@ -1,0 +1,17 @@
+id: adc
+name: Australasian Database Conference
+acronym: ADC
+type: conference
+for_codes:
+- '4605'
+core:
+  id: 219
+  flag_yes_no: 'Yes'
+ranks:
+- system: core
+  value: Australasian B
+  kind: australasian
+  edition: ICORE2026
+  current: true
+  raw: Australasian B
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

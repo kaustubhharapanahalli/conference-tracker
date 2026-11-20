@@ -1,0 +1,17 @@
+id: acalci
+name: Australian Conference on Artificial Life and Computational Intelligence
+acronym: ACALCI
+type: conference
+for_codes:
+- '4602'
+core:
+  id: 249
+  flag_yes_no: 'Yes'
+ranks:
+- system: core
+  value: Australasian B
+  kind: australasian
+  edition: CORE2020
+  current: false
+  raw: Australasian B
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

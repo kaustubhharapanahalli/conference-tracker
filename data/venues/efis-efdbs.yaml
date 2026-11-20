@@ -1,0 +1,15 @@
+id: efis-efdbs
+name: Engineering Federated Information (Database) Systems
+acronym: EFIS/EFDBS
+type: conference
+core:
+  id: 2016
+  flag_yes_no: 'Yes'
+ranks:
+- system: core
+  value: C
+  kind: tier
+  edition: CORE2018
+  current: false
+  raw: C
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

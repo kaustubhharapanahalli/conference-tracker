@@ -1,0 +1,17 @@
+id: numge
+name: European Conference on Numerical Methods in Geotechnical Engineering
+acronym: NUMGE
+type: conference
+for_codes:
+- 0905
+core:
+  id: 487
+  flag_yes_no: 'No'
+ranks:
+- system: core
+  value: A
+  kind: tier
+  edition: ERA2010
+  current: false
+  raw: A
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

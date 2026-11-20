@@ -1,0 +1,18 @@
+id: imvip
+name: International Machine Vision and Image Processing Conference
+acronym: IMVIP
+type: conference
+for_codes:
+- '4603'
+core:
+  id: 1321
+  flag_yes_no: 'No'
+ranks:
+- system: core
+  value: National
+  kind: national
+  edition: ICORE2026
+  current: true
+  raw: 'National: ireland'
+  country: Ireland
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

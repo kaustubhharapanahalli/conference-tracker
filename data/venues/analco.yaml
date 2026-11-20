@@ -1,0 +1,17 @@
+id: analco
+name: Workshop on Analytic Algorithmics and Combinatorics
+acronym: ANALCO
+type: conference
+for_codes:
+- '4613'
+core:
+  id: 1876
+  flag_yes_no: 'No'
+ranks:
+- system: core
+  value: B
+  kind: tier
+  edition: CORE2021
+  current: false
+  raw: B
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

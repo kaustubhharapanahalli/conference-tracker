@@ -1,0 +1,19 @@
+id: paams
+name: Practical Applications of Agents and Multiagent Systems
+acronym: PAAMS
+type: conference
+for_codes:
+- '4602'
+- '4601'
+core:
+  id: 2171
+  flag_yes_no: 'Yes'
+ranks:
+- system: core
+  value: National
+  kind: national
+  edition: ICORE2026
+  current: true
+  raw: 'National: Spain'
+  country: Spain
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

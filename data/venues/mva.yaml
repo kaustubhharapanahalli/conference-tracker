@@ -1,0 +1,18 @@
+id: mva
+name: Machine Vision Applications
+acronym: MVA
+type: conference
+for_codes:
+- '4603'
+core:
+  id: 1600
+  flag_yes_no: 'No'
+ranks:
+- system: core
+  value: National
+  kind: national
+  edition: ICORE2026
+  current: true
+  raw: 'National: japan'
+  country: Japan
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

@@ -1,0 +1,18 @@
+id: anzaps
+name: Australian and New Zealand Association of Planning schools
+acronym: ANZAPS
+type: conference
+for_codes:
+- '1202'
+- '1205'
+core:
+  id: 243
+  flag_yes_no: 'No'
+ranks:
+- system: core
+  value: B
+  kind: tier
+  edition: ERA2010
+  current: false
+  raw: B
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

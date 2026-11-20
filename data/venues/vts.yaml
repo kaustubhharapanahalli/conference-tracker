@@ -1,0 +1,17 @@
+id: vts
+name: IEEE VLSI Test Symposium
+acronym: VTS
+type: conference
+for_codes:
+- CSE
+core:
+  id: 2315
+  flag_yes_no: 'Yes'
+ranks:
+- system: core
+  value: Regional
+  kind: regional
+  edition: ICORE2026
+  current: true
+  raw: National/Regional
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

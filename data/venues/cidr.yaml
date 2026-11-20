@@ -1,0 +1,17 @@
+id: cidr
+name: Conference on Innovative Data Systems Research
+acronym: CIDR
+type: conference
+for_codes:
+- '4605'
+core:
+  id: 369
+  flag_yes_no: 'No'
+ranks:
+- system: core
+  value: A
+  kind: tier
+  edition: ICORE2026
+  current: true
+  raw: A
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

@@ -1,0 +1,18 @@
+id: pervasive
+name: International Conference on Pervasive Computing (Joined with UbiComp from 2013)
+acronym: PERVASIVE
+type: conference
+for_codes:
+- 0805
+- '1203'
+core:
+  id: 1171
+  flag_yes_no: 'No'
+ranks:
+- system: core
+  value: A*
+  kind: tier
+  edition: CORE2014
+  current: false
+  raw: A*
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

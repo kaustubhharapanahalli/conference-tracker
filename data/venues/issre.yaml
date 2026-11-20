@@ -1,0 +1,17 @@
+id: issre
+name: International Symposium on Software Reliability Engineering
+acronym: ISSRE
+type: conference
+for_codes:
+- '4612'
+core:
+  id: 1411
+  flag_yes_no: 'Yes'
+ranks:
+- system: core
+  value: A
+  kind: tier
+  edition: ICORE2026
+  current: true
+  raw: A
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

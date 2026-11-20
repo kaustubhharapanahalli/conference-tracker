@@ -1,0 +1,18 @@
+id: icmr-core44
+name: International Conference on Multimedia Retrieval (previously MIR)
+acronym: ICMR
+type: conference
+for_codes:
+- '4603'
+- '4605'
+core:
+  id: 44
+  flag_yes_no: 'Yes'
+ranks:
+- system: core
+  value: B
+  kind: tier
+  edition: ICORE2026
+  current: true
+  raw: B
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

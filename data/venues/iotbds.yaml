@@ -1,0 +1,17 @@
+id: iotbds
+name: International Conference on Internet of Things, Big Data and Security
+acronym: IoTBDS
+type: conference
+for_codes:
+- '4604'
+core:
+  id: 2301
+  flag_yes_no: 'Yes'
+ranks:
+- system: core
+  value: C
+  kind: tier
+  edition: ICORE2026
+  current: true
+  raw: C
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

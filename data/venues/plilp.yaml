@@ -1,0 +1,15 @@
+id: plilp
+name: Symposium on Programming Language Implementation and Logic Programming
+acronym: PLILP
+type: conference
+core:
+  id: 2118
+  flag_yes_no: 'No'
+ranks:
+- system: core
+  value: B
+  kind: tier
+  edition: CORE2018
+  current: false
+  raw: B
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

@@ -1,0 +1,17 @@
+id: vdea
+name: SPIE Conference on Visual Data Exploration and Analysis
+acronym: VDEA
+type: conference
+for_codes:
+- 0804
+core:
+  id: 1755
+  flag_yes_no: 'No'
+ranks:
+- system: core
+  value: C
+  kind: tier
+  edition: CORE2018
+  current: false
+  raw: C
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

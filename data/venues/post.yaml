@@ -1,0 +1,17 @@
+id: post
+name: International Conference on Principles of Security and Trust
+acronym: POST
+type: conference
+for_codes:
+- '4604'
+core:
+  id: 2207
+  flag_yes_no: 'Yes'
+ranks:
+- system: core
+  value: Unranked
+  kind: unranked
+  edition: CORE2021
+  current: false
+  raw: Unranked
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

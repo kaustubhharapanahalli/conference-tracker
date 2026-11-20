@@ -1,0 +1,18 @@
+id: sofa
+name: International Workshop on Soft Computing Applications
+acronym: SOFA
+type: conference
+for_codes:
+- '4601'
+core:
+  id: 1528
+  flag_yes_no: 'No'
+ranks:
+- system: core
+  value: National
+  kind: national
+  edition: ICORE2026
+  current: true
+  raw: 'National: Romania'
+  country: Romania
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

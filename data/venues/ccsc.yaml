@@ -1,0 +1,17 @@
+id: ccsc
+name: Journal of Computing Science in Colleges (Conference proceedings)
+acronym: CCSC
+type: conference
+for_codes:
+- 0899
+core:
+  id: 1577
+  flag_yes_no: 'Yes'
+ranks:
+- system: core
+  value: B
+  kind: tier
+  edition: CORE2018
+  current: false
+  raw: B
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

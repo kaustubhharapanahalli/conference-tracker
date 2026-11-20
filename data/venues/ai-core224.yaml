@@ -1,0 +1,19 @@
+id: ai-core224
+name: Australasian Joint Conference on Artificial Intelligence
+acronym: AI
+type: conference
+for_codes:
+- '4602'
+- '4611'
+- '4603'
+core:
+  id: 224
+  flag_yes_no: 'Yes'
+ranks:
+- system: core
+  value: Australasian B
+  kind: australasian
+  edition: ICORE2026
+  current: true
+  raw: Australasian B
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

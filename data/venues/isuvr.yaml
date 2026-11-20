@@ -1,0 +1,19 @@
+id: isuvr
+name: International Symposium on Ubiquitous Virtual Reality
+acronym: ISUVR
+type: conference
+for_codes:
+- '4607'
+- '4608'
+core:
+  id: 1539
+  flag_yes_no: 'No'
+ranks:
+- system: core
+  value: National
+  kind: national
+  edition: ICORE2026
+  current: true
+  raw: 'National: S. Korea'
+  country: South Korea
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

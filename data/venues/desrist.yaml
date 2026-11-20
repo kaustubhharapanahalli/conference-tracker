@@ -1,0 +1,17 @@
+id: desrist
+name: International Conference on Design Science Research in Information Systems and Technology
+acronym: DESRIST
+type: conference
+for_codes:
+- 0806
+core:
+  id: 993
+  flag_yes_no: 'No'
+ranks:
+- system: core
+  value: A
+  kind: tier
+  edition: CORE2018
+  current: false
+  raw: A
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

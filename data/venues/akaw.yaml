@@ -1,0 +1,17 @@
+id: akaw
+name: Australian Knowledge Acquisition Workshop
+acronym: AKAW
+type: conference
+for_codes:
+- 0801
+core:
+  id: 262
+  flag_yes_no: 'Yes'
+ranks:
+- system: core
+  value: Australasian
+  kind: australasian
+  edition: CORE2018
+  current: false
+  raw: Australasian
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

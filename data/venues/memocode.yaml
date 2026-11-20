@@ -1,0 +1,18 @@
+id: memocode
+name: International Conference on Formal Methods and Models for Co-Design
+acronym: MEMOCODE
+type: conference
+for_codes:
+- '4612'
+- '4613'
+core:
+  id: 2279
+  flag_yes_no: 'Yes'
+ranks:
+- system: core
+  value: C
+  kind: tier
+  edition: ICORE2026
+  current: true
+  raw: C
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

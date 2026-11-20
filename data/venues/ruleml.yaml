@@ -1,0 +1,18 @@
+id: ruleml
+name: 'RuleML: International Web Rule Symposium (pre 2007 was ''International Conference on Rules and
+  Rule Markup Languages for the Semantic Web'')'
+acronym: RuleML
+type: conference
+for_codes:
+- 0806
+core:
+  id: 1196
+  flag_yes_no: 'Yes'
+ranks:
+- system: core
+  value: B
+  kind: tier
+  edition: CORE2018
+  current: false
+  raw: B
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

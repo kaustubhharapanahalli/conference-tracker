@@ -1,0 +1,17 @@
+id: mobispc
+name: International Conference on Mobile Systems and Pervasive Computing
+acronym: MobiSPC
+type: conference
+for_codes:
+- '4606'
+core:
+  id: 2206
+  flag_yes_no: 'Yes'
+ranks:
+- system: core
+  value: Unranked
+  kind: unranked
+  edition: ICORE2026
+  current: true
+  raw: Unranked
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

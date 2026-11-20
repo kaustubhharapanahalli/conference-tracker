@@ -1,0 +1,17 @@
+id: sms
+name: IEEE International Symposium on Software Metrics
+acronym: SMS
+type: conference
+for_codes:
+- 0803
+core:
+  id: 2135
+  flag_yes_no: 'No'
+ranks:
+- system: core
+  value: A
+  kind: tier
+  edition: CORE2018
+  current: false
+  raw: A
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

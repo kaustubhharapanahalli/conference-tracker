@@ -1,0 +1,17 @@
+id: ecrm
+name: European Conference on Research Methodology for Business and Management Studies
+acronym: ECRM
+type: conference
+for_codes:
+- 0806
+core:
+  id: 492
+  flag_yes_no: 'No'
+ranks:
+- system: core
+  value: C
+  kind: tier
+  edition: CORE2018
+  current: false
+  raw: C
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

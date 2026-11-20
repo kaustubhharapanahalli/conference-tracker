@@ -1,0 +1,18 @@
+id: hypertext
+name: ACM Conference on Hypertext and Social Media
+acronym: Hypertext
+type: conference
+for_codes:
+- 0805
+- 0806
+core:
+  id: 17
+  flag_yes_no: 'Yes'
+ranks:
+- system: core
+  value: A
+  kind: tier
+  edition: CORE2018
+  current: false
+  raw: A
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

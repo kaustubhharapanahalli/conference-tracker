@@ -1,0 +1,18 @@
+id: ramics
+name: International Conference on Relational and AlgebraicMethods in Computer Science (was International
+  Conference on Relational Methods in Computer Science RelMiCS)
+acronym: RAMiCS
+type: conference
+for_codes:
+- '4613'
+core:
+  id: 1189
+  flag_yes_no: 'No'
+ranks:
+- system: core
+  value: C
+  kind: tier
+  edition: ICORE2026
+  current: true
+  raw: C
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

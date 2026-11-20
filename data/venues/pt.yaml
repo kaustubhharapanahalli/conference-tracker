@@ -1,0 +1,17 @@
+id: pt
+name: Performance Tools - International Conference on Model Techniques & Tools for CPE
+acronym: PT
+type: conference
+for_codes:
+- 0803
+core:
+  id: 2120
+  flag_yes_no: 'No'
+ranks:
+- system: core
+  value: A
+  kind: tier
+  edition: CORE2018
+  current: false
+  raw: A
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

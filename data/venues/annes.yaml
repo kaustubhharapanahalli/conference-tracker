@@ -1,0 +1,17 @@
+id: annes
+name: Conference on Artificial Neural Networks and Expert systems
+acronym: ANNES
+type: conference
+for_codes:
+- 0801
+core:
+  id: 360
+  flag_yes_no: 'No'
+ranks:
+- system: core
+  value: C
+  kind: tier
+  edition: CORE2018
+  current: false
+  raw: C
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

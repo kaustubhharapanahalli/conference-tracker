@@ -1,0 +1,17 @@
+id: ieee-globecom
+name: IEEE Global Telecommunications Conference
+acronym: IEEE GLOBECOM
+type: conference
+for_codes:
+- '1006'
+core:
+  id: 621
+  flag_yes_no: 'No'
+ranks:
+- system: core
+  value: B
+  kind: tier
+  edition: ERA2010
+  current: false
+  raw: B
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

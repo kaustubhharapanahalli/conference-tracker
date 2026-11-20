@@ -1,0 +1,15 @@
+id: apami
+name: Asia Pacific Association for Medical Informatics Conference
+acronym: APAMI
+type: conference
+core:
+  id: 1969
+  flag_yes_no: 'Yes'
+ranks:
+- system: core
+  value: B
+  kind: tier
+  edition: CORE2008
+  current: false
+  raw: B
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

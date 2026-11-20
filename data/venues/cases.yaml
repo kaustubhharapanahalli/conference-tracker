@@ -1,0 +1,17 @@
+id: cases
+name: International Conference on Compilers, Architecture, and Synthesis for Embedded Systems
+acronym: CASES
+type: conference
+for_codes:
+- '4606'
+core:
+  id: 937
+  flag_yes_no: 'Yes'
+ranks:
+- system: core
+  value: Journal Published
+  kind: journal-published
+  edition: ICORE2026
+  current: true
+  raw: Journal published
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

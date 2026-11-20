@@ -1,0 +1,18 @@
+id: softcom
+name: Conference on Software in Telecommunications and Computer Networks
+acronym: SOFTCOM
+type: conference
+for_codes:
+- '4606'
+core:
+  id: 381
+  flag_yes_no: 'No'
+ranks:
+- system: core
+  value: National
+  kind: national
+  edition: ICORE2026
+  current: true
+  raw: 'National: Croatia'
+  country: Croatia
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

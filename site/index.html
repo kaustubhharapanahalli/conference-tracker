@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Conference Tracker</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Conference Tracker</h1>
+      <p class="sub">
+        Ranked, categorized conferences, journals and workshops. Skeleton build:
+        the full browser, categories and deadlines are in progress.
+      </p>
+    </header>
+    <main>
+      <aside class="about-ranks" aria-labelledby="about-ranks-h">
+        <h2 id="about-ranks-h">About these rankings</h2>
+        <p>
+          Conference ranks come from the
+          <a data-attr="portal" href="#">ICORE Conference Rankings portal</a>, run by Computing Research
+          and Education (CORE). Each rank is shown with the edition it comes from. What A*, A, B and C
+          mean is set out in CORE's <a data-attr="rank_descriptions" href="#">rank descriptions</a>.
+        </p>
+        <ul>
+          <li>
+            A rank applies only to full-length papers in the main track. Short, demo, industry,
+            doctoral and workshop papers do not carry the conference's rank
+            (<a data-attr="reporting_guidelines" href="#">CORE's reporting guidelines</a>).
+          </li>
+          <li>
+            Ranks are one input among many. CORE advises against choosing where to submit, or judging
+            a paper or a person, on venue rank alone (<a data-attr="usage" href="#">usage of CORE rankings</a>).
+          </li>
+          <li>Ranks from the ERA 2010 list are marked: CORE advises that list should not be used.</li>
+        </ul>
+        <p class="small">
+          This site is independent and is not endorsed by CORE. Check the portal for the authoritative
+          rank, and report errors in a rank to CORE, not here.
+        </p>
+      </aside>
+      <div class="controls">
+        <input id="q" type="search" placeholder="Search title or acronym" aria-label="Search" />
+        <label><input id="legacy" type="checkbox" /> Show venues with only a legacy CORE rank</label>
+        <span id="count" aria-live="polite"></span>
+      </div>
+      <table>
+        <thead>
+          <tr><th>Acronym</th><th>Name</th><th>Rank (ICORE/CORE)</th><th>Rank edition</th></tr>
+        </thead>
+        <tbody id="rows"></tbody>
+      </table>
+    </main>
+    <footer>
+      <p>
+        Conference ranks:
+        <a data-attr="portal" href="#">ICORE Conference Rankings portal</a> ·
+        <a data-attr="about" href="#">about the CORE rankings</a> ·
+        <a data-attr="rank_descriptions" href="#">rank descriptions</a> ·
+        <a data-attr="reporting_guidelines" href="#">reporting guidelines</a> ·
+        <a data-attr="usage" href="#">usage of CORE rankings</a> ·
+        <a data-attr="for_codes" href="#">Fields of Research codes</a>.
+        Data built <span id="generated"></span>.
+      </p>
+    </footer>
+    <script type="module" src="app.js"></script>
+  </body>
+</html>

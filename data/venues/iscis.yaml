@@ -1,0 +1,17 @@
+id: iscis
+name: International Symposium on Computer and Information Sciences
+acronym: ISCIS
+type: conference
+for_codes:
+- '46'
+core:
+  id: 1369
+  flag_yes_no: 'No'
+ranks:
+- system: core
+  value: C
+  kind: tier
+  edition: CORE2020
+  current: false
+  raw: C
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

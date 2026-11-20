@@ -1,0 +1,18 @@
+id: wisa
+name: International Workshop on Information Security Applications
+acronym: WISA
+type: conference
+for_codes:
+- '4604'
+core:
+  id: 1494
+  flag_yes_no: 'No'
+ranks:
+- system: core
+  value: National
+  kind: national
+  edition: ICORE2026
+  current: true
+  raw: 'National: korea'
+  country: Korea
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

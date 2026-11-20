@@ -1,0 +1,17 @@
+id: ices-core1020
+name: International Conference on Environmental Systems
+acronym: ICES
+type: conference
+for_codes:
+- '1202'
+core:
+  id: 1020
+  flag_yes_no: 'No'
+ranks:
+- system: core
+  value: A
+  kind: tier
+  edition: ERA2010
+  current: false
+  raw: A
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

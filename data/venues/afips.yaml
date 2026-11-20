@@ -1,0 +1,19 @@
+id: afips
+name: American Federation of Information Processing Societies
+acronym: AFIPS
+type: conference
+for_codes:
+- 0801
+- 0806
+- 0802
+core:
+  id: 112
+  flag_yes_no: 'Yes'
+ranks:
+- system: core
+  value: A
+  kind: tier
+  edition: CORE2018
+  current: false
+  raw: A
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

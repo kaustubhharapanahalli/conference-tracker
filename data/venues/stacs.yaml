@@ -1,0 +1,17 @@
+id: stacs
+name: International Symposium on Theoretical Aspects of Computer Science
+acronym: STACS
+type: conference
+for_codes:
+- '4613'
+core:
+  id: 1426
+  flag_yes_no: 'Yes'
+ranks:
+- system: core
+  value: A
+  kind: tier
+  edition: ICORE2026
+  current: true
+  raw: A
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

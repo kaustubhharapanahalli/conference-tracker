@@ -1,0 +1,17 @@
+id: prosim
+name: International Workshop on Software Process Simulation and Modelling (now ICSP)
+acronym: PROSim
+type: conference
+for_codes:
+- 0803
+core:
+  id: 1531
+  flag_yes_no: 'No'
+ranks:
+- system: core
+  value: B
+  kind: tier
+  edition: CORE2014
+  current: false
+  raw: B
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

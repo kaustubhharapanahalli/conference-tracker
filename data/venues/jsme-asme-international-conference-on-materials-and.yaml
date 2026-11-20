@@ -1,0 +1,18 @@
+id: jsme-asme-international-conference-on-materials-and
+name: JSME/ASME International Conference on Materials and Processing
+acronym: null
+type: conference
+for_codes:
+- 0910
+- 0913
+core:
+  id: 1578
+  flag_yes_no: 'No'
+ranks:
+- system: core
+  value: A
+  kind: tier
+  edition: ERA2010
+  current: false
+  raw: A
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

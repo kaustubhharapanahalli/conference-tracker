@@ -1,0 +1,17 @@
+id: crv
+name: Canadian Conference on Computer and Robot Vision
+acronym: CRV
+type: conference
+for_codes:
+- 0801
+core:
+  id: 302
+  flag_yes_no: 'Yes'
+ranks:
+- system: core
+  value: C
+  kind: tier
+  edition: ERA2010
+  current: false
+  raw: C
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

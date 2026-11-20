@@ -1,0 +1,17 @@
+id: secoval
+name: IEEE International Workshop on the Value of Security through Collaboration
+acronym: SECOVAL
+type: conference
+for_codes:
+- '1005'
+core:
+  id: 719
+  flag_yes_no: 'No'
+ranks:
+- system: core
+  value: C
+  kind: tier
+  edition: ERA2010
+  current: false
+  raw: C
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

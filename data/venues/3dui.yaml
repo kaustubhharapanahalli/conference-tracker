@@ -1,0 +1,17 @@
+id: 3dui
+name: IEEE Symposium on 3D User Interfaces
+acronym: 3DUI
+type: conference
+for_codes:
+- 0801
+core:
+  id: 728
+  flag_yes_no: 'No'
+ranks:
+- system: core
+  value: B
+  kind: tier
+  edition: CORE2017
+  current: false
+  raw: B
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

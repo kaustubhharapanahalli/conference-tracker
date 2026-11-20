@@ -1,0 +1,19 @@
+id: wfcs
+name: International Conference on Factory Communication Systems
+acronym: WFCS
+type: conference
+for_codes:
+- CSE
+- '4606'
+- '4601'
+core:
+  id: 2328
+  flag_yes_no: 'Yes'
+ranks:
+- system: core
+  value: C
+  kind: tier
+  edition: ICORE2026
+  current: true
+  raw: C
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

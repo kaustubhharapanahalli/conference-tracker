@@ -1,0 +1,18 @@
+id: iseat
+name: Integration of Software Engineering and Agent Technology
+acronym: ISEAT
+type: conference
+for_codes:
+- 0801
+- 0803
+core:
+  id: 843
+  flag_yes_no: 'No'
+ranks:
+- system: core
+  value: B
+  kind: tier
+  edition: CORE2018
+  current: false
+  raw: B
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

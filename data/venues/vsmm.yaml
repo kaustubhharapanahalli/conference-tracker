@@ -1,0 +1,17 @@
+id: vsmm
+name: International Conference on Virtual Systems and MultiMedia
+acronym: VSMM
+type: conference
+for_codes:
+- '4607'
+core:
+  id: 1264
+  flag_yes_no: 'Yes'
+ranks:
+- system: core
+  value: B
+  kind: tier
+  edition: CORE2020
+  current: false
+  raw: B
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

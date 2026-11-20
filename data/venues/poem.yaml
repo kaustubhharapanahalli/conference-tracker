@@ -1,0 +1,18 @@
+id: poem
+name: IFIP WG8.1 Working Conference on the Practice of Enterprise Modeling
+acronym: PoEM
+type: conference
+for_codes:
+- '46'
+core:
+  id: 2242
+  flag_yes_no: 'Yes'
+ranks:
+- system: core
+  value: Unranked
+  kind: unranked
+  edition: ICORE2026
+  current: true
+  raw: 'unranked: not primarily CS'
+  note: not primarily CS
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

@@ -1,0 +1,17 @@
+id: case
+name: IEEE International Conference on Automation Science and Engineering
+acronym: CASE
+type: conference
+for_codes:
+- CSE
+core:
+  id: 2324
+  flag_yes_no: 'No'
+ranks:
+- system: core
+  value: TBR
+  kind: other
+  edition: CORE2023
+  current: false
+  raw: TBR
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

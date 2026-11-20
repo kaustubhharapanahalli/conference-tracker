@@ -1,0 +1,17 @@
+id: simtect
+name: Simulation Technology and Training Conference
+acronym: SimTecT
+type: conference
+for_codes:
+- '4602'
+core:
+  id: 1733
+  flag_yes_no: 'No'
+ranks:
+- system: core
+  value: Australasian C
+  kind: australasian
+  edition: ICORE2026
+  current: true
+  raw: Australasian C
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

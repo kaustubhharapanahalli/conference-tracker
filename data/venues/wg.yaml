@@ -1,0 +1,17 @@
+id: wg
+name: International Workshop on Graph-Theoretic Concepts in Computer Science
+acronym: WG
+type: conference
+for_codes:
+- '4613'
+core:
+  id: 1484
+  flag_yes_no: 'Yes'
+ranks:
+- system: core
+  value: B
+  kind: tier
+  edition: ICORE2026
+  current: true
+  raw: B
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

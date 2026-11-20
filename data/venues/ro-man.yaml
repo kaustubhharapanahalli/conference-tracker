@@ -1,0 +1,19 @@
+id: ro-man
+name: IEEE International Conference on Robot and Human Interactive Communication
+acronym: RO-MAN
+type: conference
+for_codes:
+- '4608'
+- '4602'
+- '4601'
+core:
+  id: 2345
+  flag_yes_no: 'Yes'
+ranks:
+- system: core
+  value: B
+  kind: tier
+  edition: ICORE2026
+  current: true
+  raw: B
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

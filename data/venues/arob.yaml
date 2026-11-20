@@ -1,0 +1,17 @@
+id: arob
+name: International Symposium on Artificial Life and Robotics
+acronym: AROB
+type: conference
+for_codes:
+- '4602'
+core:
+  id: 1355
+  flag_yes_no: 'No'
+ranks:
+- system: core
+  value: C
+  kind: tier
+  edition: ICORE2026
+  current: true
+  raw: C
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

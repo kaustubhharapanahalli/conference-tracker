@@ -1,0 +1,17 @@
+id: tldi
+name: ACM SIGPLAN Workshop on Types in Language Design and Implementation (was TIC)
+acronym: TLDI
+type: conference
+for_codes:
+- 0803
+core:
+  id: 51
+  flag_yes_no: 'No'
+ranks:
+- system: core
+  value: C
+  kind: tier
+  edition: CORE2018
+  current: false
+  raw: C
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

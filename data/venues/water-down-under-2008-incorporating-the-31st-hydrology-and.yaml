@@ -1,0 +1,19 @@
+id: water-down-under-2008-incorporating-the-31st-hydrology-and
+name: Water Down Under 2008 (incorporating the 31st Hydrology and Water Resources Symposium and the 4th
+  International Conference on Water Resources and Environment Research)
+acronym: null
+type: conference
+for_codes:
+- 0907
+- 0905
+core:
+  id: 1859
+  flag_yes_no: 'No'
+ranks:
+- system: core
+  value: A
+  kind: tier
+  edition: ERA2010
+  current: false
+  raw: A
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

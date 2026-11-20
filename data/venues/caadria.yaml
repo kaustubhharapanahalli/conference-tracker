@@ -1,0 +1,17 @@
+id: caadria
+name: Association for Computer-Aided Architectural Design Research in Asia (CAADRIA) annual conference
+acronym: CAADRIA
+type: conference
+for_codes:
+- '4601'
+core:
+  id: 193
+  flag_yes_no: 'No'
+ranks:
+- system: core
+  value: C
+  kind: tier
+  edition: ICORE2026
+  current: true
+  raw: C
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

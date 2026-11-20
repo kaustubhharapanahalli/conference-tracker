@@ -1,0 +1,17 @@
+id: australasian-conference-on-the-mechanics-of-structures-and
+name: Australasian Conference on the Mechanics of Structures and Materials
+acronym: null
+type: conference
+for_codes:
+- 0905
+core:
+  id: 217
+  flag_yes_no: 'No'
+ranks:
+- system: core
+  value: B
+  kind: tier
+  edition: ERA2010
+  current: false
+  raw: B
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

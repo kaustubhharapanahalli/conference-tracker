@@ -1,0 +1,17 @@
+id: hlpp
+name: International workshop on High-Level Parallel Programming and Applications
+acronym: HLPP
+type: conference
+for_codes:
+- '4606'
+core:
+  id: 1486
+  flag_yes_no: 'No'
+ranks:
+- system: core
+  value: C
+  kind: tier
+  edition: ICORE2026
+  current: true
+  raw: C
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

@@ -1,0 +1,18 @@
+id: dgci
+name: International Conference on Discrete Geometry for Computer Imagery
+acronym: DGCI
+type: conference
+for_codes:
+- '4607'
+- '4603'
+core:
+  id: 998
+  flag_yes_no: 'No'
+ranks:
+- system: core
+  value: C
+  kind: tier
+  edition: CORE2021
+  current: false
+  raw: C
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

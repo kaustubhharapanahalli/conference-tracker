@@ -1,0 +1,17 @@
+id: widm
+name: ACM Workshop on Web Information and Data Management
+acronym: WIDM
+type: conference
+for_codes:
+- 0806
+core:
+  id: 74
+  flag_yes_no: 'No'
+ranks:
+- system: core
+  value: B
+  kind: tier
+  edition: CORE2018
+  current: false
+  raw: B
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

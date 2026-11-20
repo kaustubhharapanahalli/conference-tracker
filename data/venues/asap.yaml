@@ -1,0 +1,17 @@
+id: asap
+name: International Conference on Application-specific Systems, Architectures and Processors
+acronym: ASAP
+type: conference
+for_codes:
+- 0805
+core:
+  id: 908
+  flag_yes_no: 'No'
+ranks:
+- system: core
+  value: A
+  kind: tier
+  edition: CORE2018
+  current: false
+  raw: A
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

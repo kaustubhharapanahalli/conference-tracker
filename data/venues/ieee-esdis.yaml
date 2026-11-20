@@ -1,0 +1,17 @@
+id: ieee-esdis
+name: IEEE Workshop on Evolving and Self-Developing Intelligent Systems
+acronym: IEEE ESDIS
+type: conference
+for_codes:
+- 0801
+core:
+  id: 770
+  flag_yes_no: 'No'
+ranks:
+- system: core
+  value: C
+  kind: tier
+  edition: CORE2018
+  current: false
+  raw: C
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

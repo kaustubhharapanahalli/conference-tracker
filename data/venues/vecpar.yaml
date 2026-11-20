@@ -1,0 +1,18 @@
+id: vecpar
+name: International Meeting on High Performance Computing for Computational Science (previously International
+  Meeting Vector and Parallel Processing, changed in 2002)
+acronym: VECPAR
+type: conference
+for_codes:
+- 0805
+core:
+  id: 1260
+  flag_yes_no: 'No'
+ranks:
+- system: core
+  value: B
+  kind: tier
+  edition: CORE2018
+  current: false
+  raw: B
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

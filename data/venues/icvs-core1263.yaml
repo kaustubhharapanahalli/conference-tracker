@@ -1,0 +1,17 @@
+id: icvs-core1263
+name: International Conference on Virtual Storytelling (merged into ICIDS in 2008)
+acronym: ICVS
+type: conference
+for_codes:
+- 0899
+core:
+  id: 1263
+  flag_yes_no: 'No'
+ranks:
+- system: core
+  value: C
+  kind: tier
+  edition: ERA2010
+  current: false
+  raw: C
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

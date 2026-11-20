@@ -1,0 +1,17 @@
+id: saint
+name: International Symposium on Applications and the Internet
+acronym: SAINT
+type: conference
+for_codes:
+- 0899
+core:
+  id: 1350
+  flag_yes_no: 'No'
+ranks:
+- system: core
+  value: C
+  kind: tier
+  edition: CORE2018
+  current: false
+  raw: C
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

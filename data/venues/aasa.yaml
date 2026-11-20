@@ -1,0 +1,17 @@
+id: aasa
+name: Association of Architecture Schools of Australasia Annual Conference (AASA)
+acronym: AASA
+type: conference
+for_codes:
+- '1201'
+core:
+  id: 194
+  flag_yes_no: 'No'
+ranks:
+- system: core
+  value: C
+  kind: tier
+  edition: ERA2010
+  current: false
+  raw: C
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

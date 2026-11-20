@@ -1,0 +1,19 @@
+id: cw
+name: International Conference on Cyberworlds (was International Symposium on Cyberworlds)
+acronym: CW
+type: conference
+for_codes:
+- '4607'
+- '4608'
+- '4603'
+core:
+  id: 985
+  flag_yes_no: 'Yes'
+ranks:
+- system: core
+  value: C
+  kind: tier
+  edition: ICORE2026
+  current: true
+  raw: C
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

@@ -1,0 +1,17 @@
+id: projman
+name: ProjMAN - International Conference on Project MANagement
+acronym: ProjMAN
+type: conference
+for_codes:
+- '1503'
+core:
+  id: 2208
+  flag_yes_no: 'Yes'
+ranks:
+- system: core
+  value: Unranked
+  kind: unranked
+  edition: CORE2018
+  current: false
+  raw: Unranked
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

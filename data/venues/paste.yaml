@@ -1,0 +1,17 @@
+id: paste
+name: ACM SIGSOFT Workshop on Program Analysis for Software Tools and Engineering
+acronym: PASTE
+type: conference
+for_codes:
+- 0803
+core:
+  id: 53
+  flag_yes_no: 'No'
+ranks:
+- system: core
+  value: B
+  kind: tier
+  edition: CORE2017
+  current: false
+  raw: B
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

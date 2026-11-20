@@ -1,0 +1,18 @@
+id: indocrypt
+name: International Conference on Cryptology in India
+acronym: INDOCRYPT
+type: conference
+for_codes:
+- '4604'
+core:
+  id: 983
+  flag_yes_no: 'No'
+ranks:
+- system: core
+  value: National
+  kind: national
+  edition: ICORE2026
+  current: true
+  raw: 'National: India'
+  country: India
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

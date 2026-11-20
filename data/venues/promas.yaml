@@ -1,0 +1,17 @@
+id: promas
+name: International Workshop Programming Multi-Agent Systems (merged into EMAS in 2013)
+acronym: PROMAS
+type: conference
+for_codes:
+- 0804
+core:
+  id: 1545
+  flag_yes_no: 'No'
+ranks:
+- system: core
+  value: B
+  kind: tier
+  edition: ERA2010
+  current: false
+  raw: B
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

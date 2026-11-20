@@ -1,0 +1,18 @@
+id: pro-ve
+name: IFIP Working Conferences on Virtual Enterprises
+acronym: PRO-VE
+type: conference
+for_codes:
+- '4606'
+- '4601'
+core:
+  id: 809
+  flag_yes_no: 'No'
+ranks:
+- system: core
+  value: C
+  kind: tier
+  edition: ICORE2026
+  current: true
+  raw: C
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

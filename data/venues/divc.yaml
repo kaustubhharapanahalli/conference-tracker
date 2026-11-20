@@ -1,0 +1,17 @@
+id: divc
+name: Joint Australia and New Zealand Biennial Conference on Digital Image and Vision Computing
+acronym: DIVC
+type: conference
+for_codes:
+- 0801
+core:
+  id: 1567
+  flag_yes_no: 'Yes'
+ranks:
+- system: core
+  value: Australasian
+  kind: australasian
+  edition: CORE2018
+  current: false
+  raw: Australasian
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

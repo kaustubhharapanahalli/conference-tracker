@@ -1,0 +1,15 @@
+id: appia-gulp-prode
+name: Joint Conference on Declarative Programming APPIA-GULP-PRODE
+acronym: APPIA/GULP/PRODE
+type: conference
+core:
+  id: 1970
+  flag_yes_no: 'No'
+ranks:
+- system: core
+  value: C
+  kind: tier
+  edition: CORE2018
+  current: false
+  raw: C
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

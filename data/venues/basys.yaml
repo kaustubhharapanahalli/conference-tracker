@@ -1,0 +1,17 @@
+id: basys
+name: IEEE/IFIP International Conference on Information Technology for Balanced Automation Systems
+acronym: BASYS
+type: conference
+for_codes:
+- 0902
+core:
+  id: 789
+  flag_yes_no: 'No'
+ranks:
+- system: core
+  value: B
+  kind: tier
+  edition: CORE2018
+  current: false
+  raw: B
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

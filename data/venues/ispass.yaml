@@ -1,0 +1,17 @@
+id: ispass
+name: IEEE International Symposium on Performance Analysis of Systems and Software
+acronym: ISPASS
+type: conference
+for_codes:
+- '4612'
+core:
+  id: 705
+  flag_yes_no: 'Yes'
+ranks:
+- system: core
+  value: B
+  kind: tier
+  edition: ICORE2026
+  current: true
+  raw: B
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

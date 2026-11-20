@@ -1,0 +1,17 @@
+id: kes-iimss
+name: 'International Symposium on Intelligent and Interactive Multimedia: Systems and Services'
+acronym: KES IIMSS
+type: conference
+for_codes:
+- '4603'
+core:
+  id: 1392
+  flag_yes_no: 'No'
+ranks:
+- system: core
+  value: C
+  kind: tier
+  edition: CORE2020
+  current: false
+  raw: C
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

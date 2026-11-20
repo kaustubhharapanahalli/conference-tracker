@@ -1,0 +1,17 @@
+id: issnip
+name: International Conference on Intelligent Sensors, Sensor Networks and Information Processing
+acronym: ISSNIP
+type: conference
+for_codes:
+- 0902
+core:
+  id: 1095
+  flag_yes_no: 'No'
+ranks:
+- system: core
+  value: B
+  kind: tier
+  edition: ERA2010
+  current: false
+  raw: B
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

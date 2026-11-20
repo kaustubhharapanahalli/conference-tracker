@@ -1,0 +1,18 @@
+id: new-heritage-beyond-verisimilitude-conference-on-cultural
+name: 'New Heritage: Beyond Verisimilitude. Conference on Cultural Heritage and New Media. Proceedings
+  of the New Heritage Conference'
+acronym: null
+type: conference
+for_codes:
+- '1201'
+core:
+  id: 1641
+  flag_yes_no: 'No'
+ranks:
+- system: core
+  value: Unspecified
+  kind: unspecified
+  edition: ERA2010
+  current: false
+  raw: ''
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

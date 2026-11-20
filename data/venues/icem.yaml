@@ -1,0 +1,17 @@
+id: icem
+name: 1st International Conference on Engineering Management
+acronym: ICEM
+type: conference
+for_codes:
+- 09
+core:
+  id: 2
+  flag_yes_no: 'No'
+ranks:
+- system: core
+  value: Unspecified
+  kind: unspecified
+  edition: ERA2010
+  current: false
+  raw: ''
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

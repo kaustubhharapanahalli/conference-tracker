@@ -1,0 +1,18 @@
+id: buildsys
+name: ACM International Conference on Systems for Energy-Efficient Built Environments
+acronym: BuildSys
+type: conference
+for_codes:
+- 0805
+- '1006'
+core:
+  id: 2175
+  flag_yes_no: 'Yes'
+ranks:
+- system: core
+  value: A
+  kind: tier
+  edition: CORE2018
+  current: false
+  raw: A
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

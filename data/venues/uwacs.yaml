@@ -1,0 +1,15 @@
+id: uwacs
+name: University of Western Australia Computer Science Research Conference
+acronym: UWACS
+type: conference
+core:
+  id: 2145
+  flag_yes_no: 'Yes'
+ranks:
+- system: core
+  value: Australasian
+  kind: australasian
+  edition: CORE2018
+  current: false
+  raw: Australasian
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

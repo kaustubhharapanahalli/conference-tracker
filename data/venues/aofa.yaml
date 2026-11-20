@@ -1,0 +1,18 @@
+id: aofa
+name: International Conference on Probabilistic, Combinatorial, and Asymptotic Methods in the Analysis
+  of Algorithms (was Conference on Analysis of Algorithms)
+acronym: AofA
+type: conference
+for_codes:
+- '4613'
+core:
+  id: 358
+  flag_yes_no: 'Yes'
+ranks:
+- system: core
+  value: C
+  kind: tier
+  edition: ICORE2026
+  current: true
+  raw: C
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

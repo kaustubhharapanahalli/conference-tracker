@@ -1,0 +1,17 @@
+id: rtcsa
+name: International Conference on Embedded and Real Time Computing Systems and Applications
+acronym: RTCSA
+type: conference
+for_codes:
+- '4606'
+core:
+  id: 1186
+  flag_yes_no: 'Yes'
+ranks:
+- system: core
+  value: B
+  kind: tier
+  edition: ICORE2026
+  current: true
+  raw: B
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

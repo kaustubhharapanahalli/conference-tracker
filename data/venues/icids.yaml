@@ -1,0 +1,19 @@
+id: icids
+name: International Conference on Interactive Digital Storytelling (2008 merger of 'ICVS International
+  Conference on Virtual Storytelling' and 'TIDSE Technology for Interactive Digital Storytelling')
+acronym: ICIDS
+type: conference
+for_codes:
+- '4607'
+- '4608'
+core:
+  id: 2161
+  flag_yes_no: 'Yes'
+ranks:
+- system: core
+  value: C
+  kind: tier
+  edition: ICORE2026
+  current: true
+  raw: C
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

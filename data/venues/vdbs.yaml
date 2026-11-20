@@ -1,0 +1,17 @@
+id: vdbs
+name: IFIP Working Conference on Visual Database Systems
+acronym: VDbS
+type: conference
+for_codes:
+- 0804
+core:
+  id: 808
+  flag_yes_no: 'Yes'
+ranks:
+- system: core
+  value: B
+  kind: tier
+  edition: CORE2018
+  current: false
+  raw: B
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

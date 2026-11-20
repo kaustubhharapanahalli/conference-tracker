@@ -1,0 +1,17 @@
+id: fmics
+name: Int. Workshop on Formal Methods for Industrial Critical Systems
+acronym: FMICS
+type: conference
+for_codes:
+- '4612'
+core:
+  id: 839
+  flag_yes_no: 'No'
+ranks:
+- system: core
+  value: C
+  kind: tier
+  edition: ICORE2026
+  current: true
+  raw: C
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

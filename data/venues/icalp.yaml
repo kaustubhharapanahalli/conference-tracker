@@ -1,0 +1,17 @@
+id: icalp
+name: International Colloquium on Automata Languages and Programming
+acronym: ICALP
+type: conference
+for_codes:
+- '4613'
+core:
+  id: 864
+  flag_yes_no: 'Yes'
+ranks:
+- system: core
+  value: A*
+  kind: tier
+  edition: ICORE2026
+  current: true
+  raw: A*
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

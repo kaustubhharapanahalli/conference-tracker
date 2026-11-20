@@ -1,0 +1,17 @@
+id: ocis
+name: AoM Organizational Communication and Information Systems
+acronym: OCIS
+type: conference
+for_codes:
+- 0806
+core:
+  id: 139
+  flag_yes_no: 'No'
+ranks:
+- system: core
+  value: A
+  kind: tier
+  edition: CORE2018
+  current: false
+  raw: A
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

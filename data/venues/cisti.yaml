@@ -1,0 +1,18 @@
+id: cisti
+name: Iberian Conference on Information Systems and Technologies
+acronym: CISTI
+type: conference
+for_codes:
+- 0806
+- 0803
+core:
+  id: 2187
+  flag_yes_no: 'Yes'
+ranks:
+- system: core
+  value: Regional
+  kind: regional
+  edition: CORE2018
+  current: false
+  raw: Regional
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

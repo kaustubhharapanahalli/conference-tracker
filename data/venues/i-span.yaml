@@ -1,0 +1,17 @@
+id: i-span
+name: International Symposium on Parallel Architectures, Algorithms and Networks
+acronym: I-SPAN
+type: conference
+for_codes:
+- '4606'
+core:
+  id: 1406
+  flag_yes_no: 'No'
+ranks:
+- system: core
+  value: B
+  kind: tier
+  edition: CORE2020
+  current: false
+  raw: B
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

@@ -1,0 +1,18 @@
+id: admi
+name: International Workshop on Agents and Data Mining Interaction
+acronym: ADMI
+type: conference
+for_codes:
+- '4602'
+- '4605'
+core:
+  id: 1446
+  flag_yes_no: 'No'
+ranks:
+- system: core
+  value: B
+  kind: tier
+  edition: CORE2020
+  current: false
+  raw: B
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

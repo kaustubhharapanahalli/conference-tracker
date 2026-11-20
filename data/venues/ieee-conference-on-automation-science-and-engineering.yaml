@@ -1,0 +1,18 @@
+id: ieee-conference-on-automation-science-and-engineering
+name: IEEE Conference on Automation Science and Engineering
+acronym: null
+type: conference
+for_codes:
+- 0913
+- 0910
+core:
+  id: 601
+  flag_yes_no: 'No'
+ranks:
+- system: core
+  value: B
+  kind: tier
+  edition: ERA2010
+  current: false
+  raw: B
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

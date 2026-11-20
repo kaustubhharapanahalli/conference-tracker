@@ -1,0 +1,15 @@
+id: arsc
+name: Australasian Remote Sensing Conference
+acronym: ARSC
+type: conference
+core:
+  id: 1973
+  flag_yes_no: 'Yes'
+ranks:
+- system: core
+  value: Australasian
+  kind: australasian
+  edition: CORE2018
+  current: false
+  raw: Australasian
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

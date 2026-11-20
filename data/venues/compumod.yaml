@@ -1,0 +1,17 @@
+id: compumod
+name: Australasian Compumod Users' Conference
+acronym: COMPUMOD
+type: conference
+for_codes:
+- 0803
+core:
+  id: 204
+  flag_yes_no: 'Yes'
+ranks:
+- system: core
+  value: Australasian
+  kind: australasian
+  edition: CORE2018
+  current: false
+  raw: Australasian
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

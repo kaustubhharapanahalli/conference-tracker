@@ -1,0 +1,19 @@
+id: cima
+name: International Workshop on Combinations of Intelligent Methods and Applications
+acronym: CIMA
+type: conference
+for_codes:
+- '4602'
+- '4611'
+- '4603'
+core:
+  id: 1458
+  flag_yes_no: 'No'
+ranks:
+- system: core
+  value: C
+  kind: tier
+  edition: ICORE2026
+  current: true
+  raw: C
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

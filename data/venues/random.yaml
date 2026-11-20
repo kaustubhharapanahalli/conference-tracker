@@ -1,0 +1,17 @@
+id: random
+name: International Workshop on Randomization and Computation
+acronym: RANDOM
+type: conference
+for_codes:
+- '4613'
+core:
+  id: 1518
+  flag_yes_no: 'Yes'
+ranks:
+- system: core
+  value: A
+  kind: tier
+  edition: CORE2021
+  current: false
+  raw: A
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

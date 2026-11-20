@@ -1,0 +1,17 @@
+id: fckaml
+name: French Conference on Knowledge Acquisition and Machine Learning
+acronym: FCKAML
+type: conference
+for_codes:
+- 0801
+core:
+  id: 550
+  flag_yes_no: 'Yes'
+ranks:
+- system: core
+  value: B
+  kind: tier
+  edition: ERA2010
+  current: false
+  raw: B
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

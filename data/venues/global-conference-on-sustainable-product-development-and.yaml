@@ -1,0 +1,19 @@
+id: global-conference-on-sustainable-product-development-and
+name: Global Conference on Sustainable Product Development and Life Cycle Engineering
+acronym: null
+type: conference
+for_codes:
+- 0910
+- 0913
+- 0915
+core:
+  id: 568
+  flag_yes_no: 'No'
+ranks:
+- system: core
+  value: B
+  kind: tier
+  edition: ERA2010
+  current: false
+  raw: B
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

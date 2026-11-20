@@ -1,0 +1,90 @@
+"""Validate venue records against the JSON Schema plus the rules it cannot express.
+
+The schema (``venue.schema.json``) fixes field names and types. The checks here
+cover what JSON Schema cannot: deadlines in chronological order (compared in
+absolute time, since they carry different UTC offsets), an edition ending after
+it starts, at most one *current* CORE rank, and uniqueness of ids across the
+whole collection.
+"""
+
+from __future__ import annotations
+
+import json
+from collections import Counter
+from datetime import date, datetime
+from functools import cache
+from importlib import resources
+from typing import Any, Iterable
+
+from jsonschema import Draft202012Validator
+
+
+class VenueInvalid(ValueError):
+    """Raised when a venue record, or a collection of them, is invalid."""
+
+
+@cache
+def _validator() -> Draft202012Validator:
+    text = resources.files("conftrack").joinpath("venue.schema.json").read_text()
+    schema = json.loads(text)
+    Draft202012Validator.check_schema(schema)
+    return Draft202012Validator(schema)
+
+
+def _parse_due(s: str) -> datetime:
+    return datetime.fromisoformat(s.replace("Z", "+00:00"))
+
+
+def validate_venue(venue: dict[str, Any]) -> None:
+    """Validate one venue record.
+
+    Args:
+        venue: The record, as loaded from its YAML file.
+
+    Raises:
+        VenueInvalid: Naming the venue and every problem found.
+    """
+    vid = venue.get("id", "<no id>")
+    errors = sorted(_validator().iter_errors(venue), key=lambda e: list(e.path))
+    if errors:
+        msgs = [f"{'/'.join(map(str, e.path)) or '<root>'}: {e.message}" for e in errors]
+        raise VenueInvalid(f"{vid}: " + "; ".join(msgs))
+
+    problems: list[str] = []
+
+    current = [r for r in venue.get("ranks", []) if r["system"] == "core" and r.get("current")]
+    if len(current) > 1:
+        problems.append(f"{len(current)} CORE ranks marked current; at most one allowed")
+
+    for ed in venue.get("editions", []):
+        year = ed["year"]
+        if "start" in ed and "end" in ed and date.fromisoformat(ed["end"]) < date.fromisoformat(ed["start"]):
+            problems.append(f"edition {year}: end {ed['end']} is before start {ed['start']}")
+        dues = [(d["kind"], _parse_due(d["due"])) for d in ed.get("deadlines", [])]
+        for (k1, t1), (k2, t2) in zip(dues, dues[1:]):
+            if t2 < t1:
+                problems.append(f"edition {year}: deadlines out of order ({k2} {t2.isoformat()} before {k1} {t1.isoformat()})")
+
+    if problems:
+        raise VenueInvalid(f"{vid}: " + "; ".join(problems))
+
+
+def validate_collection(venues: Iterable[dict[str, Any]]) -> None:
+    """Validate every venue and the collection-wide uniqueness rules.
+
+    Args:
+        venues: All venue records.
+
+    Raises:
+        VenueInvalid: On the first invalid venue, or on duplicate ids or CORE ids.
+    """
+    venues = list(venues)
+    for v in venues:
+        validate_venue(v)
+    dup_ids = [k for k, n in Counter(v["id"] for v in venues).items() if n > 1]
+    if dup_ids:
+        raise VenueInvalid(f"duplicate venue ids: {', '.join(sorted(dup_ids))}")
+    core_ids = Counter(v["core"]["id"] for v in venues if "core" in v)
+    dup_core = [str(k) for k, n in core_ids.items() if n > 1]
+    if dup_core:
+        raise VenueInvalid(f"duplicate core ids: {', '.join(sorted(dup_core))}")

@@ -1,0 +1,19 @@
+id: systor
+name: The ACM International System and Storage Conference
+acronym: SYSTOR
+type: conference
+for_codes:
+- '4606'
+- '4605'
+core:
+  id: 2255
+  flag_yes_no: 'Yes'
+ranks:
+- system: core
+  value: National
+  kind: national
+  edition: ICORE2026
+  current: true
+  raw: National:Israel
+  country: Israel
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

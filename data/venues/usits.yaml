@@ -1,0 +1,17 @@
+id: usits
+name: Unix Symposium on Internet Technologies
+acronym: USITS
+type: conference
+for_codes:
+- '4606'
+core:
+  id: 2144
+  flag_yes_no: 'No'
+ranks:
+- system: core
+  value: A
+  kind: tier
+  edition: CORE2020
+  current: false
+  raw: A
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

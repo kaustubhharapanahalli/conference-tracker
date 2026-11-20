@@ -1,0 +1,17 @@
+id: micc
+name: Malaysia International Conference on Communications
+acronym: MICC
+type: conference
+for_codes:
+- '4606'
+core:
+  id: 2097
+  flag_yes_no: 'No'
+ranks:
+- system: core
+  value: Regional
+  kind: regional
+  edition: ICORE2026
+  current: true
+  raw: Regional
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

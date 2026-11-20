@@ -1,0 +1,18 @@
+id: comad
+name: International Conference on Management of Data
+acronym: COMAD
+type: conference
+for_codes:
+- '4605'
+core:
+  id: 1125
+  flag_yes_no: 'Yes'
+ranks:
+- system: core
+  value: National
+  kind: national
+  edition: ICORE2026
+  current: true
+  raw: 'National: India'
+  country: India
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

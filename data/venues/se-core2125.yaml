@@ -1,0 +1,15 @@
+id: se-core2125
+name: IASTED International Conference on Software Engineering
+acronym: SE
+type: conference
+core:
+  id: 2125
+  flag_yes_no: 'Yes'
+ranks:
+- system: core
+  value: C
+  kind: tier
+  edition: CORE2014
+  current: false
+  raw: C
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

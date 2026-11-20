@@ -1,0 +1,17 @@
+id: ascilite
+name: Annual Conference of the Australasian Society for Computers in Learning in Tertiary Education
+acronym: ASCILITE
+type: conference
+for_codes:
+- 0899
+core:
+  id: 118
+  flag_yes_no: 'Yes'
+ranks:
+- system: core
+  value: Australasian
+  kind: australasian
+  edition: CORE2018
+  current: false
+  raw: Australasian
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

@@ -1,0 +1,17 @@
+id: eswc
+name: Extended Semantic Web Conference (was European Semantic Web Conference)
+acronym: ESWC
+type: conference
+for_codes:
+- '4605'
+core:
+  id: 2021
+  flag_yes_no: 'Yes'
+ranks:
+- system: core
+  value: B
+  kind: tier
+  edition: ICORE2026
+  current: true
+  raw: B
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

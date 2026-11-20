@@ -1,0 +1,18 @@
+id: aista
+name: 'International Conference on Advances in Intelligent Systems: Theory and Applications'
+acronym: AISTA
+type: conference
+for_codes:
+- 0801
+- 0806
+core:
+  id: 897
+  flag_yes_no: 'No'
+ranks:
+- system: core
+  value: B
+  kind: tier
+  edition: CORE2018
+  current: false
+  raw: B
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

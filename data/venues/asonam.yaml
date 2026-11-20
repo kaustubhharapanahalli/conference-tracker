@@ -1,0 +1,19 @@
+id: asonam
+name: IEEE/ACM International Conference on Advances in Social Networks Analysis and Mining
+acronym: ASONAM
+type: conference
+for_codes:
+- '4605'
+- '4608'
+- '4611'
+core:
+  id: 2311
+  flag_yes_no: 'Yes'
+ranks:
+- system: core
+  value: B
+  kind: tier
+  edition: ICORE2026
+  current: true
+  raw: B
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

@@ -1,0 +1,18 @@
+id: aose
+name: Agent-Oriented Software Engineering Workshop (merged into EMAS in 2013)
+acronym: AOSE
+type: conference
+for_codes:
+- 0801
+- 0803
+core:
+  id: 101
+  flag_yes_no: 'No'
+ranks:
+- system: core
+  value: C
+  kind: tier
+  edition: ERA2010
+  current: false
+  raw: C
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

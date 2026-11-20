@@ -1,0 +1,15 @@
+id: sigchi-nz-core2131
+name: International NZ Conference on Computer-Human Interaction
+acronym: SIGCHI-NZ
+type: conference
+core:
+  id: 2131
+  flag_yes_no: 'No'
+ranks:
+- system: core
+  value: Australasian
+  kind: australasian
+  edition: CORE2017
+  current: false
+  raw: Australasian
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

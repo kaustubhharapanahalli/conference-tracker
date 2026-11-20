@@ -1,0 +1,19 @@
+id: e-science
+name: IEEE International Conference on e-Science and Grid Computing
+acronym: e-Science
+type: conference
+for_codes:
+- '4606'
+- '4601'
+- '4612'
+core:
+  id: 648
+  flag_yes_no: 'Yes'
+ranks:
+- system: core
+  value: B
+  kind: tier
+  edition: ICORE2026
+  current: true
+  raw: B
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

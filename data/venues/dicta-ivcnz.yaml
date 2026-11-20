@@ -1,0 +1,15 @@
+id: dicta-ivcnz
+name: Joint DICTA & IVCNZ
+acronym: DICTA/IVCNZ
+type: conference
+core:
+  id: 2000
+  flag_yes_no: 'No'
+ranks:
+- system: core
+  value: Australasian
+  kind: australasian
+  edition: CORE2018
+  current: false
+  raw: Australasian
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

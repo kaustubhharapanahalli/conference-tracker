@@ -1,0 +1,17 @@
+id: ipgrc
+name: International Research Week Conference
+acronym: IPGRC
+type: conference
+for_codes:
+- '1202'
+core:
+  id: 1337
+  flag_yes_no: 'No'
+ranks:
+- system: core
+  value: C
+  kind: tier
+  edition: ERA2010
+  current: false
+  raw: C
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

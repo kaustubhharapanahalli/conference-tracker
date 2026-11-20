@@ -1,0 +1,17 @@
+id: iceimt
+name: International Conference on Enterprise Integration and Modelling Technology
+acronym: ICEIMT
+type: conference
+for_codes:
+- 0806
+core:
+  id: 1018
+  flag_yes_no: 'No'
+ranks:
+- system: core
+  value: C
+  kind: tier
+  edition: CORE2018
+  current: false
+  raw: C
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

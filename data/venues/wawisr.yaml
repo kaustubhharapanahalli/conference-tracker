@@ -1,0 +1,17 @@
+id: wawisr
+name: Western Australian Workshop on Information Systems Research
+acronym: WAWISR
+type: conference
+for_codes:
+- 0806
+core:
+  id: 1861
+  flag_yes_no: 'Yes'
+ranks:
+- system: core
+  value: Australasian
+  kind: australasian
+  edition: CORE2018
+  current: false
+  raw: Australasian
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

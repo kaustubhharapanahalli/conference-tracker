@@ -1,0 +1,18 @@
+id: soups
+name: Symposium On Usable Privacy and Security
+acronym: SOUPS
+type: conference
+for_codes:
+- '4608'
+- '4604'
+core:
+  id: 2167
+  flag_yes_no: 'Yes'
+ranks:
+- system: core
+  value: A
+  kind: tier
+  edition: ICORE2026
+  current: true
+  raw: A
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

@@ -1,0 +1,19 @@
+id: isca
+name: ACM International Symposium on Computer Architecture
+acronym: ISCA
+type: conference
+for_codes:
+- CSE
+- '4606'
+- '4612'
+core:
+  id: 32
+  flag_yes_no: 'Yes'
+ranks:
+- system: core
+  value: A*
+  kind: tier
+  edition: ICORE2026
+  current: true
+  raw: A*
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

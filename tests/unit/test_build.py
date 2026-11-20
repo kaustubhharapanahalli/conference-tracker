@@ -1,0 +1,80 @@
+"""Unit tests for the static-site data build (card #1 skeleton)."""
+
+import json
+
+from conftrack.build import build_site_data
+
+
+V = [
+    {"id": "b", "name": "Beta", "type": "conference"},
+    {"id": "a", "name": "Alpha", "type": "journal"},
+]
+
+
+def test_build_sorts_by_id_and_records_count():
+    out = build_site_data(V, generated="2026-11-19")
+    assert [v["id"] for v in out["venues"]] == ["a", "b"]
+    assert out["count"] == 2 and out["generated"] == "2026-11-19"
+
+
+def test_build_is_deterministic():
+    a = json.dumps(build_site_data(V, generated="x"), sort_keys=True)
+    b = json.dumps(build_site_data(list(reversed(V)), generated="x"), sort_keys=True)
+    assert a == b
+
+
+# --- What the published file may and may not carry (CORE reuse decision) ---
+
+import copy
+
+from conftrack.build import ATTRIBUTION
+
+CORE_VENUE = {
+    "id": "micro",
+    "name": "International Symposium on Microarchitecture",
+    "type": "conference",
+    "core": {"id": 2098, "flag_yes_no": "Yes"},
+    "ranks": [
+        {"system": "core", "value": "A*", "kind": "tier", "edition": "ICORE2026", "current": True,
+         "raw": "A*", "source": "CORE portal export (data/sources/core/exports/core-all.csv)"},
+        {"system": "core", "value": "B", "kind": "tier", "edition": "ERA2010", "current": False,
+         "raw": "B", "source": "CORE portal export (data/sources/core/exports/core-all.csv)"},
+    ],
+}
+
+
+def _published():
+    return build_site_data([copy.deepcopy(CORE_VENUE)], generated="2026-11-19")["venues"][0]
+
+
+def test_unverified_yes_no_flag_is_not_published():
+    """Guard: the Yes/No column's meaning is unknown, so it never reaches the site."""
+    assert _published()["core"] == {"id": 2098}
+
+
+def test_local_source_paths_are_not_published():
+    """Guard: the site cites CORE's pages, never our private copy of the export."""
+    out = json.dumps(build_site_data([copy.deepcopy(CORE_VENUE)], generated="x"))
+    assert "data/sources" not in out and "core-all.csv" not in out
+
+
+def test_era2010_rank_carries_cores_advisory():
+    era = [r for r in _published()["ranks"] if r["edition"] == "ERA2010"][0]
+    assert "should not be used" in era["advisory"].lower()
+    current = [r for r in _published()["ranks"] if r["edition"] == "ICORE2026"][0]
+    assert "advisory" not in current
+
+
+def test_build_does_not_mutate_the_collection():
+    v = copy.deepcopy(CORE_VENUE)
+    build_site_data([v], generated="x")
+    assert v == CORE_VENUE
+
+
+def test_attribution_names_cores_pages():
+    """CORE asks that reported ranks link to its rank descriptions and its portal."""
+    out = build_site_data([], generated="x")
+    assert out["attribution"] == ATTRIBUTION
+    core = ATTRIBUTION["core"]
+    for key in ("portal", "rank_descriptions", "reporting_guidelines", "usage", "about"):
+        assert core[key].startswith("http"), key

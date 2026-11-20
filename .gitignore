@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+site/data/venues.json
+
+# CORE's own files (rank exports and PDFs) are never published; only ranks
+# derived from them are (see docs/adr/0001-data-sources-and-licensing.md)
+data/sources/core/
+site/data/

@@ -1,0 +1,18 @@
+id: national-conference-on-hydraulics-in-water-engineering
+name: National Conference on Hydraulics in Water Engineering
+acronym: null
+type: conference
+for_codes:
+- 0907
+- 0905
+core:
+  id: 1631
+  flag_yes_no: 'No'
+ranks:
+- system: core
+  value: B
+  kind: tier
+  edition: ERA2010
+  current: false
+  raw: B
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

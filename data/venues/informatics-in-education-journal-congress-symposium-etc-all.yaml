@@ -1,0 +1,15 @@
+id: informatics-in-education-journal-congress-symposium-etc-all
+name: Informatics in Education (journal, congress, symposium, etc all under this name - can't rank)
+acronym: null
+type: conference
+core:
+  id: 2158
+  flag_yes_no: 'No'
+ranks:
+- system: core
+  value: C
+  kind: tier
+  edition: CORE2018
+  current: false
+  raw: C
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

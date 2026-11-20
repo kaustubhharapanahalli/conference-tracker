@@ -1,0 +1,17 @@
+id: ekaw
+name: International Conference on Knowledge Engineering and Knowledge Management
+acronym: EKAW
+type: conference
+for_codes:
+- '4605'
+core:
+  id: 1110
+  flag_yes_no: 'Yes'
+ranks:
+- system: core
+  value: B
+  kind: tier
+  edition: ICORE2026
+  current: true
+  raw: B
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

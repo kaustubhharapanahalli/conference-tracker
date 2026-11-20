@@ -1,0 +1,18 @@
+id: inap-core990
+name: International Conference on Declarative Programming and Knowledge Management (no information after
+  2013)
+acronym: INAP
+type: conference
+for_codes:
+- 0802
+core:
+  id: 990
+  flag_yes_no: 'No'
+ranks:
+- system: core
+  value: C
+  kind: tier
+  edition: CORE2014
+  current: false
+  raw: C
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

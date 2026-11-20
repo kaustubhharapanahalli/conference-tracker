@@ -1,0 +1,18 @@
+id: rovisp
+name: International Conference on Robotics, Vision, Signal Processing and Power Applications (was ROVPIA)
+acronym: RoVISP
+type: conference
+for_codes:
+- '4603'
+core:
+  id: 1194
+  flag_yes_no: 'No'
+ranks:
+- system: core
+  value: National
+  kind: national
+  edition: ICORE2026
+  current: true
+  raw: 'National: Malaysia'
+  country: Malaysia
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

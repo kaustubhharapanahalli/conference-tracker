@@ -1,0 +1,17 @@
+id: tidse
+name: Technology for Interactive Digital Storytelling (merged into ICIDS in 2008)
+acronym: TIDSE
+type: conference
+for_codes:
+- 0899
+core:
+  id: 1800
+  flag_yes_no: 'No'
+ranks:
+- system: core
+  value: C
+  kind: tier
+  edition: ERA2010
+  current: false
+  raw: C
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

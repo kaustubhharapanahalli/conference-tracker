@@ -1,0 +1,17 @@
+id: ifip-tm
+name: Joint iTrust and PST Conferences on Privacy, Trust Management and Security
+acronym: IFIP TM
+type: conference
+for_codes:
+- 0803
+core:
+  id: 1573
+  flag_yes_no: 'Yes'
+ranks:
+- system: core
+  value: C
+  kind: tier
+  edition: ERA2010
+  current: false
+  raw: C
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

@@ -1,0 +1,17 @@
+id: vr-sig
+name: United Kingdom Virtual Reality Special Interest Group Conference UK-VRSIG
+acronym: VR-SIG
+type: conference
+for_codes:
+- 0806
+core:
+  id: 1833
+  flag_yes_no: 'Yes'
+ranks:
+- system: core
+  value: C
+  kind: tier
+  edition: ERA2010
+  current: false
+  raw: C
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

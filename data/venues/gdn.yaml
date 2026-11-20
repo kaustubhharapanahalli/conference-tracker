@@ -1,0 +1,17 @@
+id: gdn
+name: International Conference of Society for Group Decision and Negotiation
+acronym: GDN
+type: conference
+for_codes:
+- 0806
+core:
+  id: 880
+  flag_yes_no: 'No'
+ranks:
+- system: core
+  value: B
+  kind: tier
+  edition: CORE2018
+  current: false
+  raw: B
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

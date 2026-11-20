@@ -1,0 +1,18 @@
+id: iwann
+name: International Work-Conference on Artificial and Natural Neural Networks
+acronym: IWANN
+type: conference
+for_codes:
+- '4611'
+core:
+  id: 1440
+  flag_yes_no: 'No'
+ranks:
+- system: core
+  value: National
+  kind: national
+  edition: ICORE2026
+  current: true
+  raw: 'National: Spain'
+  country: Spain
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

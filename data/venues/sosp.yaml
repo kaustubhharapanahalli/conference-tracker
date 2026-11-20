@@ -1,0 +1,17 @@
+id: sosp
+name: ACM SIGOPS Symposium on Operating Systems Principles
+acronym: SOSP
+type: conference
+for_codes:
+- '4606'
+core:
+  id: 48
+  flag_yes_no: 'Yes'
+ranks:
+- system: core
+  value: A*
+  kind: tier
+  edition: ICORE2026
+  current: true
+  raw: A*
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

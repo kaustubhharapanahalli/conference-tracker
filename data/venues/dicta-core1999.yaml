@@ -1,0 +1,15 @@
+id: dicta-core1999
+name: Australian Pattern Recognition Society Conference
+acronym: DICTA
+type: conference
+core:
+  id: 1999
+  flag_yes_no: 'Yes'
+ranks:
+- system: core
+  value: Australasian
+  kind: australasian
+  edition: CORE2017
+  current: false
+  raw: Australasian
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

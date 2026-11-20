@@ -1,0 +1,17 @@
+id: wic
+name: Australasian Women in Computing Workshop
+acronym: WIC
+type: conference
+for_codes:
+- 0899
+core:
+  id: 236
+  flag_yes_no: 'Yes'
+ranks:
+- system: core
+  value: Australasian
+  kind: australasian
+  edition: CORE2018
+  current: false
+  raw: Australasian
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

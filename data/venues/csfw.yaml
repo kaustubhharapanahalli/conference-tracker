@@ -1,0 +1,15 @@
+id: csfw
+name: IEEE Computer Security Foundations Workshop
+acronym: CSFW
+type: conference
+core:
+  id: 1994
+  flag_yes_no: 'No'
+ranks:
+- system: core
+  value: A
+  kind: tier
+  edition: CORE2008
+  current: false
+  raw: A
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

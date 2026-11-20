@@ -1,0 +1,17 @@
+id: wdsi
+name: Western Decision Sciences Institute Conference
+acronym: WDSI
+type: conference
+for_codes:
+- 0806
+core:
+  id: 1863
+  flag_yes_no: 'Yes'
+ranks:
+- system: core
+  value: C
+  kind: tier
+  edition: ERA2010
+  current: false
+  raw: C
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

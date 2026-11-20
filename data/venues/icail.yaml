@@ -1,0 +1,18 @@
+id: icail
+name: International Conference on Artificial Intelligence and Law
+acronym: ICAIL
+type: conference
+for_codes:
+- '4602'
+- '4601'
+core:
+  id: 910
+  flag_yes_no: 'No'
+ranks:
+- system: core
+  value: C
+  kind: tier
+  edition: ICORE2026
+  current: true
+  raw: C
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

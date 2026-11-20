@@ -1,0 +1,17 @@
+id: afaanz
+name: Accounting and Finance Association of Australia and New Zealand Conference
+acronym: AFAANZ
+type: conference
+for_codes:
+- 0806
+core:
+  id: 8
+  flag_yes_no: 'Yes'
+ranks:
+- system: core
+  value: Australasian
+  kind: australasian
+  edition: CORE2018
+  current: false
+  raw: Australasian
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

@@ -1,0 +1,17 @@
+id: psivt
+name: Pacific-Rim Symposium on Image and Video Technology
+acronym: PSIVT
+type: conference
+for_codes:
+- '4603'
+core:
+  id: 1670
+  flag_yes_no: 'Yes'
+ranks:
+- system: core
+  value: C
+  kind: tier
+  edition: ICORE2026
+  current: true
+  raw: C
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

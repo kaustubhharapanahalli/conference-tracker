@@ -1,0 +1,17 @@
+id: dicta-core428
+name: Digital Image Computing Techniques and Applications
+acronym: DICTA
+type: conference
+for_codes:
+- '4603'
+core:
+  id: 428
+  flag_yes_no: 'Yes'
+ranks:
+- system: core
+  value: Australasian C
+  kind: australasian
+  edition: ICORE2026
+  current: true
+  raw: Australasian C
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

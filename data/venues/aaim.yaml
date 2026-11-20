@@ -1,0 +1,17 @@
+id: aaim
+name: Conference on Algorithmic Aspects in Information and Management
+acronym: AAIM
+type: conference
+for_codes:
+- '4613'
+core:
+  id: 356
+  flag_yes_no: 'No'
+ranks:
+- system: core
+  value: C
+  kind: tier
+  edition: ICORE2026
+  current: true
+  raw: C
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

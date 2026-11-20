@@ -1,0 +1,18 @@
+id: csicc
+name: International CSI Computer Conference
+acronym: CSICC
+type: conference
+for_codes:
+- '4613'
+core:
+  id: 1296
+  flag_yes_no: 'No'
+ranks:
+- system: core
+  value: National
+  kind: national
+  edition: ICORE2026
+  current: true
+  raw: 'National: Iran'
+  country: Iran
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

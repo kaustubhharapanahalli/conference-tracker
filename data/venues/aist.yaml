@@ -1,0 +1,20 @@
+id: aist
+name: International Conference on Analysis of Images, Social Networks and Texts
+acronym: AIST
+type: conference
+for_codes:
+- '4602'
+- '4603'
+- '4605'
+core:
+  id: 2228
+  flag_yes_no: 'Yes'
+ranks:
+- system: core
+  value: National
+  kind: national
+  edition: ICORE2026
+  current: true
+  raw: 'National: Russia'
+  country: Russia
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

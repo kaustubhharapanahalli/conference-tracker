@@ -1,0 +1,17 @@
+id: scss
+name: Australian Workshop on Safety Critical Systems and Software
+acronym: SCSS
+type: conference
+for_codes:
+- '1005'
+core:
+  id: 276
+  flag_yes_no: 'Yes'
+ranks:
+- system: core
+  value: Australasian
+  kind: australasian
+  edition: CORE2018
+  current: false
+  raw: Australasian
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

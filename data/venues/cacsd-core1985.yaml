@@ -1,0 +1,15 @@
+id: cacsd-core1985
+name: IEEE/IFAC Joint Symposium on Intelligent Control
+acronym: CACSD
+type: conference
+core:
+  id: 1985
+  flag_yes_no: 'No'
+ranks:
+- system: core
+  value: B
+  kind: tier
+  edition: CORE2018
+  current: false
+  raw: B
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

@@ -1,0 +1,18 @@
+id: ieee-international-symposium-on-electronics-and-the
+name: IEEE International Symposium on Electronics and the Environment
+acronym: null
+type: conference
+for_codes:
+- 0910
+- 0907
+core:
+  id: 697
+  flag_yes_no: 'No'
+ranks:
+- system: core
+  value: B
+  kind: tier
+  edition: ERA2010
+  current: false
+  raw: B
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

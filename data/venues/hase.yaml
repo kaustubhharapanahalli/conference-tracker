@@ -1,0 +1,17 @@
+id: hase
+name: IEEE International Symposium on High Assurance Systems Engineering
+acronym: HASE
+type: conference
+for_codes:
+- '4612'
+core:
+  id: 698
+  flag_yes_no: 'Yes'
+ranks:
+- system: core
+  value: B
+  kind: tier
+  edition: CORE2021
+  current: false
+  raw: B
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

@@ -1,0 +1,19 @@
+id: international-conference-on-ocean-offshore-and-arctic
+name: International Conference on Ocean, Offshore and Arctic Engineering
+acronym: null
+type: conference
+for_codes:
+- 0911
+- 0913
+- 0907
+core:
+  id: 1159
+  flag_yes_no: 'No'
+ranks:
+- system: core
+  value: A
+  kind: tier
+  edition: ERA2010
+  current: false
+  raw: A
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

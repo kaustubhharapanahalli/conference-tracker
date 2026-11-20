@@ -1,0 +1,15 @@
+id: istcs
+name: Israel Symposium on Theory of Computing and Systems
+acronym: ISTCS
+type: conference
+core:
+  id: 2082
+  flag_yes_no: 'Yes'
+ranks:
+- system: core
+  value: A
+  kind: tier
+  edition: CORE2008
+  current: false
+  raw: A
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

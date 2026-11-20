@@ -1,0 +1,19 @@
+id: setta
+name: 'International Symposium on Software Engineering: Theories, Tools, and Applications'
+acronym: SETTA
+type: conference
+for_codes:
+- '4612'
+- '4613'
+core:
+  id: 2284
+  flag_yes_no: 'Yes'
+ranks:
+- system: core
+  value: National
+  kind: national
+  edition: ICORE2026
+  current: true
+  raw: National:China
+  country: China
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

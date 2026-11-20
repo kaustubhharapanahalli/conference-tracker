@@ -1,0 +1,17 @@
+id: interspeech-core123
+name: Annual Conference of the International Speech Communication Association (was Eurospeech)
+acronym: Interspeech
+type: conference
+for_codes:
+- 0801
+core:
+  id: 123
+  flag_yes_no: 'No'
+ranks:
+- system: core
+  value: A
+  kind: tier
+  edition: CORE2014
+  current: false
+  raw: A
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

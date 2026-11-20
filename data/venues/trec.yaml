@@ -1,0 +1,15 @@
+id: trec
+name: Text Retrieval Conference
+acronym: TREC
+type: conference
+core:
+  id: 2143
+  flag_yes_no: 'No'
+ranks:
+- system: core
+  value: A
+  kind: tier
+  edition: CORE2008
+  current: false
+  raw: A
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

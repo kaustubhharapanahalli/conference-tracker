@@ -1,0 +1,17 @@
+id: rff
+name: International Conference on CAD/CAM, Robotics and Factories of the Future
+acronym: RFF
+type: conference
+for_codes:
+- 0910
+core:
+  id: 927
+  flag_yes_no: 'No'
+ranks:
+- system: core
+  value: C
+  kind: tier
+  edition: CORE2018
+  current: false
+  raw: C
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

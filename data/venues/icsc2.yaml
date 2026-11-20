@@ -1,0 +1,15 @@
+id: icsc2
+name: International Computer Symposium Conference
+acronym: ICSC2
+type: conference
+core:
+  id: 2052
+  flag_yes_no: 'No'
+ranks:
+- system: core
+  value: A
+  kind: tier
+  edition: CORE2018
+  current: false
+  raw: A
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

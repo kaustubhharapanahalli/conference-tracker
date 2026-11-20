@@ -1,0 +1,17 @@
+id: ieee-3d-ic
+name: IEEE International Conference on 3D Systems Integration (combines ASET & 3D)
+acronym: IEEE 3D IC
+type: conference
+for_codes:
+- 0905
+core:
+  id: 626
+  flag_yes_no: 'No'
+ranks:
+- system: core
+  value: C
+  kind: tier
+  edition: ERA2010
+  current: false
+  raw: C
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

@@ -1,0 +1,17 @@
+id: aisw
+name: Workshop on Australasian Information Security, Data Mining and Web Intelligence, and Software Internationalisation
+acronym: AISW
+type: conference
+for_codes:
+- 0804
+core:
+  id: 1885
+  flag_yes_no: 'Yes'
+ranks:
+- system: core
+  value: Australasian
+  kind: australasian
+  edition: CORE2018
+  current: false
+  raw: Australasian
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

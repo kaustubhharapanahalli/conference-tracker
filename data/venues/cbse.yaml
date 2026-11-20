@@ -1,0 +1,17 @@
+id: cbse
+name: International Symposium Component-Based Software Engineering
+acronym: CBSE
+type: conference
+for_codes:
+- 0803
+core:
+  id: 1341
+  flag_yes_no: 'Yes'
+ranks:
+- system: core
+  value: B
+  kind: tier
+  edition: CORE2017
+  current: false
+  raw: B
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

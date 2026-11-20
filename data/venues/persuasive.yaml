@@ -1,0 +1,17 @@
+id: persuasive
+name: International Conference on Persuasive Technology
+acronym: Persuasive
+type: conference
+for_codes:
+- 0806
+core:
+  id: 1170
+  flag_yes_no: 'Yes'
+ranks:
+- system: core
+  value: B
+  kind: tier
+  edition: ICORE2026
+  current: true
+  raw: B
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

@@ -1,0 +1,18 @@
+id: webdb
+name: International Workshop on the Web and Databases
+acronym: WebDB
+type: conference
+for_codes:
+- '4605'
+core:
+  id: 1538
+  flag_yes_no: 'No'
+ranks:
+- system: core
+  value: National
+  kind: national
+  edition: CORE2020
+  current: false
+  raw: 'National: USA'
+  country: USA
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

@@ -1,0 +1,17 @@
+id: iciar
+name: International Conference on Image Analysis and Recognition
+acronym: ICIAR
+type: conference
+for_codes:
+- '4603'
+core:
+  id: 2164
+  flag_yes_no: 'Yes'
+ranks:
+- system: core
+  value: C
+  kind: tier
+  edition: CORE2021
+  current: false
+  raw: C
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)

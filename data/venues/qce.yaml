@@ -1,0 +1,17 @@
+id: qce
+name: IEEE International Conference on Quantum Computing and Engineering
+acronym: QCE
+type: conference
+for_codes:
+- CSE
+core:
+  id: 2325
+  flag_yes_no: 'Yes'
+ranks:
+- system: core
+  value: Regional
+  kind: regional
+  edition: ICORE2026
+  current: true
+  raw: National/Regional
+  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)
