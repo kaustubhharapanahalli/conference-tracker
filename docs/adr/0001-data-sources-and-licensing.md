@@ -42,13 +42,13 @@ main-track full papers.
 ## Decision
 
 1. Code is MIT licensed. Data is not, until each source is cleared.
-2. CORE (decided by the user, 2026-11-19): the site publishes ranks derived from
-   CORE's exports, credits CORE as the source, and follows CORE's reporting
-   guidelines: links to the portal and rank descriptions, the edition beside
-   every rank, the main-track-only rule, and CORE's warning on ERA 2010 ranks.
-   CORE's own files (the exports and PDFs in `data/sources/core/`) are never
-   committed or served. The Yes/No column is not published, since its meaning
-   is unverified. The site says it is independent and not endorsed by CORE.
+2. CORE: the site publishes ranks derived from CORE's exports, credits CORE as
+   the source, and follows CORE's reporting guidelines: links to the portal and
+   rank descriptions, the edition beside every rank, the main-track-only rule,
+   and CORE's warning on ERA 2010 ranks. CORE's own files (the exports and PDFs
+   in `data/sources/core/`) are never committed or served. The Yes/No column is
+   not published, since its meaning is unverified. The site says it is
+   independent and not endorsed by CORE.
 3. CCF rank data stays private until CCF agrees. A courtesy note to CORE
    before the site goes public (card #20) is recommended, not required.
 4. Deadline seeds come only from MIT-licensed repositories, with each upstream
@@ -57,6 +57,14 @@ main-track full papers.
    repositories are not copied.
 6. WikiCFP is not used unless we decide to publish the derived data under
    CC BY-SA.
+7. Categories and websites (added 2026-12-10). A venue's categories are read
+   from its own call for papers. Its website is looked up in ccf-deadlines (MIT,
+   covered by decision 4) and Wikidata (CC0, whose licensing page says all
+   structured data is public domain). Only websites that pass the link check and
+   our own category labels are committed, each with a link to the page they came
+   from; the call-for-papers text itself is never copied. The ranks
+   ccf-deadlines records (CCF and others) are not used, per decision 3. See
+   `docs/data-sources/websites.md`.
 
 ## Consequences
 

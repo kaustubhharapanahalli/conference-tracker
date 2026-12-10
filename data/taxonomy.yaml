@@ -1,0 +1,339 @@
+# Category taxonomy (card #5).
+#
+# A tree of any depth. Each node names its parent; top-level areas have none.
+# Venues store their most specific nodes; ancestors are implied. A parent is
+# also stored when the evidence names it directly (see
+# docs/data-sources/categories.md). File order is display order. Checked by conftrack.taxonomy (unique slugs, known
+# parents, no cycles).
+#
+# `keywords` are lower-case phrases that signal a node in a call for papers
+# (conftrack.categories). A phrase belongs to one node only; the longest
+# matching phrase wins, so "graph neural network" counts for graph-learning,
+# not for deep-learning's "neural network".
+#
+# `topic_words` are short words ("privacy", "nlp") that count only inside one
+# bullet of a call's topics list. On a whole page they are too often
+# boilerplate (privacy policies, "language" of submission), so they never
+# count there. A phrase is on one node only, across both lists.
+#
+# Top-level areas follow the card #5 description: Systems, AI/ML, Theory,
+# Software & PL, Security, Data, HCI, Interdisciplinary, Engineering & Non-CS.
+nodes:
+  # --- Systems ---
+  - id: systems
+    name: Systems
+  - id: computer-architecture
+    name: Computer Architecture
+    parent: systems
+    keywords: ["computer architecture", "microarchitecture", "processor design", "instruction set", "cache coherence", "multicore", "many-core", "pipelining"]
+    topic_words: ["processor", "architectures"]
+  - id: hardware-accelerators
+    name: Hardware Accelerators
+    parent: computer-architecture
+    keywords: ["hardware accelerator", "accelerator design", "fpga", "gpu architecture", "domain-specific accelerator", "neural network accelerator", "reconfigurable computing"]
+    topic_words: ["accelerator", "hardware"]
+  - id: memory-and-storage
+    name: Memory and Storage Systems
+    parent: computer-architecture
+    keywords: ["memory system", "non-volatile memory", "storage system", "file system", "flash storage", "persistent memory", "dram"]
+    topic_words: ["memory", "storage"]
+  - id: eda
+    name: Electronic Design Automation
+    parent: systems
+    keywords: ["electronic design automation", "design automation", "logic synthesis", "physical design", "placement and routing", "timing analysis", "high-level synthesis", "vlsi design"]
+  - id: embedded-real-time
+    name: Embedded and Real-Time Systems
+    parent: systems
+    keywords: ["embedded system", "embedded software", "real-time system", "real-time scheduling", "worst-case execution time", "real-time operating system"]
+  - id: cyber-physical-iot
+    name: Cyber-Physical Systems and IoT
+    parent: embedded-real-time
+    keywords: ["cyber-physical", "internet of things", "iot", "sensor network", "edge device"]
+    topic_words: ["sensing"]
+  - id: operating-systems
+    name: Operating Systems
+    parent: systems
+    keywords: ["operating system", "kernel", "virtualization", "hypervisor", "virtual machine"]
+  - id: distributed-systems
+    name: Distributed and Cloud Systems
+    parent: systems
+    keywords: ["distributed system", "cloud computing", "datacenter", "data center", "serverless", "consensus protocol", "fault tolerance", "edge computing", "peer-to-peer", "microservices"]
+    topic_words: ["distributed", "cloud", "decentralized", "parallel"]
+  - id: hpc
+    name: High-Performance and Parallel Computing
+    parent: systems
+    keywords: ["high performance computing", "high-performance computing", "parallel computing", "parallel programming", "supercomputing", "exascale", "parallel algorithm", "message passing"]
+  - id: networking
+    name: Networking
+    parent: systems
+    keywords: ["computer network", "network protocol", "software-defined networking", "network architecture", "routing protocol", "congestion control", "internet architecture", "network measurement", "network management"]
+    topic_words: ["networking", "network", "protocol", "communication", "communications"]
+  - id: wireless-mobile
+    name: Wireless and Mobile Networking
+    parent: networking
+    keywords: ["wireless network", "mobile network", "5g", "6g", "mobile computing", "ad hoc network", "vehicular network", "wireless communication", "mobile system"]
+    topic_words: ["wireless", "mobile"]
+  - id: performance-modeling
+    name: Performance Modeling and Measurement
+    parent: systems
+    keywords: ["performance evaluation", "performance modeling", "queueing", "performance analysis", "benchmarking", "workload characterization"]
+    topic_words: ["measurement", "performance"]
+
+  # --- AI/ML ---
+  - id: ai
+    name: Artificial Intelligence
+    keywords: ["artificial intelligence"]
+  - id: machine-learning
+    name: Machine Learning
+    parent: ai
+    keywords: ["machine learning", "statistical learning", "supervised learning", "unsupervised learning", "probabilistic model", "bayesian inference", "kernel method", "online learning", "transfer learning", "few-shot", "federated learning", "active learning", "meta-learning"]
+    topic_words: ["ml", "probabilistic", "bayesian", "fairness", "interpretability", "explainability", "trustworthy"]
+  - id: deep-learning
+    name: Deep Learning
+    parent: machine-learning
+    keywords: ["deep learning", "neural network", "representation learning", "generative model", "transformer", "large language model", "foundation model", "diffusion model", "self-supervised"]
+    topic_words: ["generative", "llm", "llms"]
+  - id: graph-learning
+    name: Graph Learning
+    parent: machine-learning
+    keywords: ["graph neural network", "graph learning", "graph representation", "network embedding", "graph embedding", "knowledge graph embedding"]
+  - id: spatio-temporal-ml
+    name: Spatio-Temporal Learning and Forecasting
+    parent: machine-learning
+    keywords: ["spatio-temporal", "spatiotemporal", "time series", "forecasting", "trajectory prediction", "sequential data"]
+  - id: reinforcement-learning
+    name: Reinforcement Learning
+    parent: machine-learning
+    keywords: ["reinforcement learning", "multi-armed bandit", "bandit", "markov decision process", "policy optimization"]
+  - id: learning-theory
+    name: Learning Theory
+    parent: machine-learning
+    keywords: ["learning theory", "computational learning theory", "pac learning", "sample complexity", "generalization bound", "statistical learning theory"]
+  - id: computer-vision
+    name: Computer Vision
+    parent: ai
+    keywords: ["computer vision", "image recognition", "object detection", "image segmentation", "visual recognition", "3d reconstruction", "image processing", "video analysis", "pattern recognition", "scene understanding"]
+    topic_words: ["vision", "image", "video", "segmentation", "tracking"]
+  - id: nlp
+    name: Natural Language Processing
+    parent: ai
+    keywords: ["natural language processing", "computational linguistics", "machine translation", "language model", "question answering", "text mining", "sentiment analysis", "dialogue system", "information extraction", "parsing"]
+    topic_words: ["nlp", "nlg", "language", "dialogue", "linguistic", "text"]
+  - id: speech
+    name: Speech and Audio Processing
+    parent: ai
+    keywords: ["speech recognition", "speech processing", "spoken language", "speech synthesis", "audio processing", "speaker recognition", "acoustic"]
+  - id: robotics
+    name: Robotics
+    parent: ai
+    keywords: ["robotics", "robot", "motion planning", "autonomous system", "manipulation", "localization and mapping", "slam", "humanoid", "unmanned aerial"]
+  - id: knowledge-reasoning
+    name: Knowledge Representation and Reasoning
+    parent: ai
+    keywords: ["knowledge representation", "automated reasoning", "commonsense reasoning", "ontology", "description logic", "semantic web", "knowledge graph", "logic programming", "answer set programming", "argumentation"]
+    topic_words: ["reasoning", "knowledge"]
+  - id: planning-search
+    name: Planning, Search and Constraints
+    parent: ai
+    keywords: ["automated planning", "planning and scheduling", "heuristic search", "constraint satisfaction", "constraint programming", "satisfiability", "sat solving", "combinatorial search"]
+  - id: multi-agent
+    name: Multi-Agent Systems
+    parent: ai
+    keywords: ["multi-agent", "multiagent", "agent-based", "autonomous agent", "game theory", "mechanism design", "computational social choice"]
+    topic_words: ["agents", "agentic"]
+  - id: evolutionary-computation
+    name: Evolutionary and Nature-Inspired Computation
+    parent: ai
+    keywords: ["evolutionary computation", "evolutionary algorithm", "genetic algorithm", "genetic programming", "swarm intelligence", "metaheuristic", "nature-inspired", "particle swarm"]
+
+  # --- Theory ---
+  - id: theory
+    name: Theory of Computing
+    keywords: ["theory of computing", "theoretical computer science", "theory of computation"]
+  - id: algorithms
+    name: Algorithms and Data Structures
+    parent: theory
+    keywords: ["algorithm design", "data structure", "approximation algorithm", "randomized algorithm", "graph algorithm", "online algorithm", "combinatorial optimization", "algorithmic game theory", "streaming algorithm", "parameterized algorithm"]
+    topic_words: ["algorithms", "algorithmic"]
+  - id: complexity
+    name: Computational Complexity
+    parent: theory
+    keywords: ["computational complexity", "complexity theory", "lower bound", "circuit complexity", "proof complexity", "hardness of approximation"]
+    topic_words: ["complexity"]
+  - id: logic-semantics
+    name: Logic and Semantics
+    parent: theory
+    keywords: ["logic in computer science", "semantics", "type theory", "automata", "model theory", "lambda calculus", "category theory", "process calculi", "concurrency theory", "rewriting", "proof theory"]
+  - id: cryptography-theory
+    name: Cryptography (Theory)
+    parent: theory
+    keywords: ["cryptography", "zero-knowledge", "secure multiparty computation", "provable security", "cryptographic protocol", "post-quantum", "lattice-based", "homomorphic encryption"]
+  - id: computational-geometry
+    name: Computational Geometry
+    parent: theory
+    keywords: ["computational geometry", "geometric algorithm", "discrete geometry", "computational topology"]
+  - id: quantum-computing
+    name: Quantum Computing
+    parent: theory
+    keywords: ["quantum computing", "quantum algorithm", "quantum information", "quantum computation", "quantum software", "quantum network"]
+    topic_words: ["quantum"]
+
+  # --- Software & PL ---
+  - id: software-pl
+    name: Software Engineering and Programming Languages
+    keywords: ["software engineering and programming languages"]
+  - id: software-engineering
+    name: Software Engineering
+    parent: software-pl
+    keywords: ["software engineering", "requirements engineering", "software architecture", "software maintenance", "software evolution", "mining software repositories", "empirical software engineering", "software process", "model-driven engineering", "devops", "software quality", "program comprehension"]
+    topic_words: ["software"]
+  - id: programming-languages
+    name: Programming Languages
+    parent: software-pl
+    keywords: ["programming language", "type system", "functional programming", "language design", "domain-specific language", "program synthesis", "language implementation", "garbage collection"]
+  - id: compilers
+    name: Compilers
+    parent: programming-languages
+    keywords: ["compiler", "code generation", "program optimization", "just-in-time", "static single assignment", "loop optimization", "intermediate representation"]
+  - id: formal-methods
+    name: Formal Methods and Verification
+    parent: software-pl
+    keywords: ["formal method", "formal verification", "model checking", "theorem proving", "program verification", "formal specification", "refinement", "static analysis", "abstract interpretation", "smt"]
+    topic_words: ["verification"]
+  - id: software-testing
+    name: Software Testing and Analysis
+    parent: software-engineering
+    keywords: ["software testing", "test generation", "fuzzing", "debugging", "program analysis", "regression testing", "mutation testing", "fault localization", "program repair"]
+    topic_words: ["testing"]
+
+  # --- Security ---
+  - id: security
+    name: Security and Privacy
+    keywords: ["security and privacy", "cybersecurity", "computer security", "information security"]
+  - id: systems-security
+    name: Systems and Network Security
+    parent: security
+    keywords: ["network security", "system security", "systems security", "malware", "intrusion detection", "web security", "software security", "vulnerability", "authentication", "access control", "forensics", "usable security", "attacks and defenses", "adversarial attack"]
+    topic_words: ["security", "secure"]
+  - id: applied-cryptography
+    name: Applied Cryptography
+    parent: security
+    keywords: ["applied cryptography", "blockchain", "cryptocurrency", "smart contract", "secure protocol", "encryption"]
+    topic_words: ["cryptographic"]
+  - id: privacy
+    name: Privacy
+    parent: security
+    keywords: ["differential privacy", "data protection", "privacy-preserving", "data privacy", "location privacy", "privacy enhancing", "anonymous communication", "privacy attack"]
+    topic_words: ["privacy", "anonymity"]
+  - id: hardware-security
+    name: Hardware Security
+    parent: security
+    keywords: ["hardware security", "side-channel", "side channel", "fault injection", "trusted execution", "hardware trojan", "physical unclonable"]
+
+  # --- Data ---
+  - id: data
+    name: Data Management and Mining
+    keywords: ["data management", "big data", "data science"]
+  - id: databases
+    name: Databases
+    parent: data
+    keywords: ["database", "query processing", "query optimization", "transaction processing", "data integration", "data warehouse", "sql", "data model", "data cleaning"]
+    topic_words: ["data engineering", "data system", "olap", "indexing"]
+  - id: data-mining
+    name: Data Mining and Knowledge Discovery
+    parent: data
+    keywords: ["data mining", "knowledge discovery", "pattern mining", "clustering", "anomaly detection", "outlier detection", "association rule"]
+    topic_words: ["analytics"]
+  - id: information-retrieval
+    name: Information Retrieval and Recommender Systems
+    parent: data
+    keywords: ["information retrieval", "recommender system", "search engine", "web search", "query understanding", "learning to rank", "recommendation system"]
+  - id: web-social
+    name: Web and Social Computing
+    parent: data
+    keywords: ["social network", "social media", "world wide web", "web mining", "crowdsourcing", "online communities", "computational social science", "web application"]
+    topic_words: ["web", "social"]
+  - id: spatial-data
+    name: Spatial and Spatio-Temporal Data
+    parent: data
+    keywords: ["spatial data", "geographic information", "gis", "location-based", "spatial database", "geospatial", "urban computing", "mobility data"]
+
+  # --- HCI ---
+  - id: hci
+    name: Human-Computer Interaction
+    keywords: ["human-computer interaction", "human computer interaction", "user interface", "user experience", "interaction design", "user study", "usability", "accessibility"]
+    topic_words: ["interaction", "interactive"]
+  - id: ubiquitous-computing
+    name: Ubiquitous and Wearable Computing
+    parent: hci
+    keywords: ["ubiquitous computing", "pervasive computing", "wearable", "context-aware", "smart home", "activity recognition", "mobile sensing"]
+  - id: visualization
+    name: Visualization
+    parent: hci
+    keywords: ["visualization", "visual analytics", "information visualization", "scientific visualization"]
+  - id: graphics
+    name: Computer Graphics
+    parent: hci
+    keywords: ["computer graphics", "rendering", "animation", "geometry processing", "virtual reality", "augmented reality", "mixed reality", "computational photography", "physically based", "modeling and simulation of shapes"]
+  - id: multimedia
+    name: Multimedia
+    parent: hci
+    keywords: ["multimedia", "video coding", "image retrieval", "multimodal", "music information", "video streaming", "image and video"]
+  - id: cscw
+    name: Collaborative and Social Computing
+    parent: hci
+    keywords: ["computer-supported cooperative work", "cscw", "collaborative computing", "social computing", "groupware"]
+    topic_words: ["collaborative"]
+
+  # --- Interdisciplinary ---
+  - id: interdisciplinary
+    name: Interdisciplinary
+  - id: bioinformatics
+    name: Bioinformatics and Computational Biology
+    parent: interdisciplinary
+    keywords: ["bioinformatics", "computational biology", "genomics", "proteomics", "systems biology", "biological sequence", "protein structure"]
+  - id: health-informatics
+    name: Health Informatics
+    parent: interdisciplinary
+    keywords: ["health informatics", "medical informatics", "medical image", "healthcare", "clinical", "biomedical", "electronic health record", "e-health", "digital health"]
+    topic_words: ["health"]
+  - id: computing-education
+    name: Computing Education
+    parent: interdisciplinary
+    keywords: ["computing education", "computer science education", "programming education", "teaching computing", "e-learning", "educational technology", "learning analytics", "intelligent tutoring"]
+    topic_words: ["education"]
+  - id: information-systems
+    name: Information Systems
+    parent: interdisciplinary
+    keywords: ["information system", "enterprise system", "business process", "e-commerce", "e-government", "digital transformation", "decision support", "it management", "electronic commerce"]
+  - id: intelligent-transportation
+    name: Intelligent Transportation Systems
+    parent: interdisciplinary
+    keywords: ["intelligent transportation", "transportation system", "traffic", "autonomous driving", "autonomous vehicle", "connected vehicle", "smart mobility", "vehicle routing"]
+  - id: computational-science
+    name: Computational Science and Engineering
+    parent: interdisciplinary
+    keywords: ["computational science", "scientific computing", "numerical methods", "numerical simulation", "computational fluid", "finite element"]
+    topic_words: ["simulation"]
+
+  # --- Engineering & Non-CS ---
+  - id: engineering-non-cs
+    name: Engineering and Non-CS
+  - id: signal-processing
+    name: Signal Processing
+    parent: engineering-non-cs
+    keywords: ["signal processing", "digital signal", "array processing", "compressed sensing", "estimation theory", "filter design", "radar"]
+  - id: control-systems
+    name: Control Systems
+    parent: engineering-non-cs
+    keywords: ["control system", "control theory", "optimal control", "nonlinear control", "robust control", "model predictive control", "system identification", "hybrid system"]
+    topic_words: ["control"]
+  - id: electronics-circuits
+    name: Electronics and Circuits
+    parent: engineering-non-cs
+    keywords: ["circuit design", "analog circuit", "integrated circuit", "mixed-signal", "power electronics", "rf circuit", "semiconductor", "low-power design"]
+  - id: operations-research
+    name: Operations Research and Optimization
+    parent: engineering-non-cs
+    keywords: ["operations research", "mathematical programming", "integer programming", "stochastic optimization", "convex optimization", "supply chain", "discrete optimization", "mathematical optimization"]
+    topic_words: ["optimization", "scheduling"]

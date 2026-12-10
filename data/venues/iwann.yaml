@@ -6,7 +6,6 @@ for_codes:
 - '4611'
 core:
   id: 1440
-  flag_yes_no: 'No'
 ranks:
 - system: core
   value: National
@@ -15,4 +14,4 @@ ranks:
   current: true
   raw: 'National: Spain'
   country: Spain
-  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)
+  source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks

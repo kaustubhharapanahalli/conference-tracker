@@ -6,7 +6,6 @@ for_codes:
 - 0913
 core:
   id: 1428
-  flag_yes_no: 'No'
 ranks:
 - system: core
   value: A
@@ -14,4 +13,4 @@ ranks:
   edition: ERA2010
   current: false
   raw: A
-  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)
+  source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks

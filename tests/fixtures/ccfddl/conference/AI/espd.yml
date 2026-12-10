@@ -1,0 +1,21 @@
+# Invented entry in the ccf-deadlines layout, for tests only.
+- title: ESPD
+  description: Example Symposium on Processor Design
+  sub: AI
+  rank:
+    ccf: A
+    core: A*
+  dblp: espd
+  confs:
+    - year: 2025
+      id: espd25
+      link: https://espd2025.example.org/
+      timeline:
+        - deadline: '2024-11-15 23:59:59'
+      timezone: AoE
+    - year: 2026
+      id: espd26
+      link: https://espd2026.example.org/
+      timeline:
+        - deadline: '2025-11-14 23:59:59'
+      timezone: AoE

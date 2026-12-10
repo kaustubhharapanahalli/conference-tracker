@@ -2,11 +2,14 @@ id: sensys
 name: ACM Conference on Embedded Networked Sensor Systems
 acronym: SENSYS
 type: conference
+homepage:
+  url: http://sensys.acm.org/
+  source_url: https://www.wikidata.org/entity/Q5159941
+  verified: '2026-12-10'
 for_codes:
 - '4606'
 core:
   id: 15
-  flag_yes_no: 'Yes'
 ranks:
 - system: core
   value: Unranked
@@ -15,4 +18,9 @@ ranks:
   current: true
   raw: 'unranked: merged'
   note: merged
-  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)
+  source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
+editions:
+- year: 2027
+  url: https://sensys.acm.org/2027/
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/sensys.yml
+  verified: '2026-12-10'

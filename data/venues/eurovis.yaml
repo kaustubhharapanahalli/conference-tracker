@@ -2,12 +2,15 @@ id: eurovis
 name: Eurographics/IEEE Symposium on Visualization
 acronym: EuroVis
 type: conference
+homepage:
+  url: https://www.eurovis.org/
+  source_url: https://www.wikidata.org/entity/Q105623480
+  verified: '2026-12-10'
 for_codes:
 - '4607'
 - '4608'
 core:
   id: 462
-  flag_yes_no: 'Yes'
 ranks:
 - system: core
   value: B
@@ -15,4 +18,9 @@ ranks:
   edition: ICORE2026
   current: true
   raw: B
-  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)
+  source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
+editions:
+- year: 2027
+  url: https://eurovis27.github.io/web/
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/eurovis.yml
+  verified: '2026-12-10'

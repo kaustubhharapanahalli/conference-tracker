@@ -2,11 +2,14 @@ id: fqas
 name: Flexible Query-Answering Systems
 acronym: FQAS
 type: conference
+homepage:
+  url: http://fqas-2017.org/
+  source_url: https://www.wikidata.org/entity/Q105694637
+  verified: '2026-12-10'
 for_codes:
 - '4605'
 core:
   id: 537
-  flag_yes_no: 'No'
 ranks:
 - system: core
   value: C
@@ -14,4 +17,4 @@ ranks:
   edition: ICORE2026
   current: true
   raw: C
-  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)
+  source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks

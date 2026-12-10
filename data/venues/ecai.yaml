@@ -2,13 +2,16 @@ id: ecai
 name: European Conference on Artificial Intelligence
 acronym: ECAI
 type: conference
+homepage:
+  url: https://www.eurai.org/activities/ECAI_conferences
+  source_url: https://www.wikidata.org/entity/Q1376472
+  verified: '2026-12-10'
 for_codes:
 - '4602'
 - '4603'
 - '4611'
 core:
   id: 473
-  flag_yes_no: 'Yes'
 ranks:
 - system: core
   value: A
@@ -16,4 +19,9 @@ ranks:
   edition: ICORE2026
   current: true
   raw: A
-  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)
+  source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
+editions:
+- year: 2027
+  url: https://ecai2027.org/
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/ecai.yml
+  verified: '2026-12-10'

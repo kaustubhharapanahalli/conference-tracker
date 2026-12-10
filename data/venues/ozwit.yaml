@@ -6,7 +6,6 @@ for_codes:
 - 0899
 core:
   id: 273
-  flag_yes_no: 'Yes'
 ranks:
 - system: core
   value: Australasian
@@ -14,4 +13,4 @@ ranks:
   edition: CORE2018
   current: false
   raw: Australasian
-  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)
+  source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks

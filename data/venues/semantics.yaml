@@ -2,11 +2,14 @@ id: semantics
 name: Semantics - International Conference on Semantic Systems
 acronym: Semantics
 type: conference
+homepage:
+  url: https://semantics.cc/
+  source_url: https://www.wikidata.org/entity/Q59916981
+  verified: '2026-12-10'
 for_codes:
 - '4605'
 core:
   id: 2210
-  flag_yes_no: 'Yes'
 ranks:
 - system: core
   value: Regional
@@ -15,4 +18,4 @@ ranks:
   current: true
   raw: 'Regional: Austria, Germany, Netherlands'
   country: Austria, Germany, Netherlands
-  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)
+  source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks

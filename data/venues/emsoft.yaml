@@ -2,11 +2,14 @@ id: emsoft
 name: International Conference on Embedded Software
 acronym: EMSOFT
 type: conference
+homepage:
+  url: http://www.emsoft.org/
+  source_url: https://www.wikidata.org/entity/Q105693705
+  verified: '2026-12-10'
 for_codes:
 - '4606'
 core:
   id: 16
-  flag_yes_no: 'Yes'
 ranks:
 - system: core
   value: Journal Published
@@ -14,4 +17,9 @@ ranks:
   edition: ICORE2026
   current: true
   raw: Journal Published
-  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)
+  source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
+editions:
+- year: 2026
+  url: https://esweek.org/emsoft/
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/MX/emsoft.yml
+  verified: '2026-12-10'

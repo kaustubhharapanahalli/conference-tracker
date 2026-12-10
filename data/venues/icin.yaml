@@ -6,7 +6,6 @@ for_codes:
 - '4606'
 core:
   id: 2201
-  flag_yes_no: 'Yes'
 ranks:
 - system: core
   value: National
@@ -15,4 +14,4 @@ ranks:
   current: true
   raw: 'National: France'
   country: France
-  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)
+  source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks

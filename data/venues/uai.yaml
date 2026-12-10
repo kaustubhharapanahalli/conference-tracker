@@ -2,11 +2,14 @@ id: uai
 name: Conference in Uncertainty in Artificial Intelligence
 acronym: UAI
 type: conference
+homepage:
+  url: http://www.auai.org/
+  source_url: https://www.wikidata.org/entity/Q75720733
+  verified: '2026-12-10'
 for_codes:
 - '4602'
 core:
   id: 346
-  flag_yes_no: 'Yes'
 ranks:
 - system: core
   value: A
@@ -14,4 +17,9 @@ ranks:
   edition: ICORE2026
   current: true
   raw: A
-  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)
+  source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
+editions:
+- year: 2026
+  url: https://www.auai.org/uai2026/
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/uai.yml
+  verified: '2026-12-10'

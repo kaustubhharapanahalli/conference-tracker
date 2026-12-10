@@ -2,13 +2,16 @@ id: corl
 name: Conference on Robot Learning
 acronym: CoRL
 type: conference
+homepage:
+  url: http://www.robot-learning.org/
+  source_url: https://www.wikidata.org/entity/Q105698573
+  verified: '2026-12-10'
 for_codes:
 - '4602'
 - '4611'
 - '4603'
 core:
   id: 2308
-  flag_yes_no: 'Yes'
 ranks:
 - system: core
   value: Unranked
@@ -16,4 +19,9 @@ ranks:
   edition: ICORE2026
   current: true
   raw: Unranked
-  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)
+  source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
+editions:
+- year: 2026
+  url: https://www.corl.org/
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/corl.yml
+  verified: '2026-12-10'

@@ -7,7 +7,6 @@ for_codes:
 - '4613'
 core:
   id: 2284
-  flag_yes_no: 'Yes'
 ranks:
 - system: core
   value: National
@@ -16,4 +15,9 @@ ranks:
   current: true
   raw: National:China
   country: China
-  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)
+  source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
+editions:
+- year: 2026
+  url: https://www.setta2026.sg/
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CT/setta.yml
+  verified: '2026-12-10'

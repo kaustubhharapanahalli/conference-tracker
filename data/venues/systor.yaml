@@ -2,12 +2,15 @@ id: systor
 name: The ACM International System and Storage Conference
 acronym: SYSTOR
 type: conference
+homepage:
+  url: https://systor.org
+  source_url: https://www.wikidata.org/entity/Q18351895
+  verified: '2026-12-10'
 for_codes:
 - '4606'
 - '4605'
 core:
   id: 2255
-  flag_yes_no: 'Yes'
 ranks:
 - system: core
   value: National
@@ -16,4 +19,9 @@ ranks:
   current: true
   raw: National:Israel
   country: Israel
-  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)
+  source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
+editions:
+- year: 2026
+  url: https://www.systor.org/2026/
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/systor.yml
+  verified: '2026-12-10'

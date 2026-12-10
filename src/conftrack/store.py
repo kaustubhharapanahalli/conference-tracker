@@ -17,7 +17,7 @@ KEY_ORDER = (
     "name",
     "acronym",
     "type",
-    "url",
+    "homepage",
     "categories",
     "for_codes",
     "core",

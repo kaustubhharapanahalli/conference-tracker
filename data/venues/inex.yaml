@@ -2,11 +2,14 @@ id: inex
 name: International Workshop of the Initiative for the Evaluation of XML Retrieval
 acronym: INEX
 type: conference
+homepage:
+  url: https://inex.mmci.uni-saarland.de/
+  source_url: https://www.wikidata.org/entity/Q105698642
+  verified: '2026-12-10'
 for_codes:
 - 0803
 core:
   id: 1443
-  flag_yes_no: 'No'
 ranks:
 - system: core
   value: C
@@ -14,4 +17,4 @@ ranks:
   edition: CORE2018
   current: false
   raw: C
-  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)
+  source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks

@@ -4,7 +4,6 @@ acronym: DITAM
 type: conference
 core:
   id: 2002
-  flag_yes_no: 'No'
 ranks:
 - system: core
   value: L
@@ -12,4 +11,4 @@ ranks:
   edition: CORE2017
   current: false
   raw: L
-  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)
+  source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks

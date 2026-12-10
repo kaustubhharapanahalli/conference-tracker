@@ -8,3 +8,13 @@ site/data/venues.json
 # derived from them are (see docs/adr/0001-data-sources-and-licensing.md)
 data/sources/core/
 site/data/
+
+# Other sources fetched for website discovery, and the review files built from
+# them (see docs/data-sources/websites.md). Only reviewed results are committed.
+data/sources/ccf-deadlines/
+data/sources/wikidata/
+data/work/
+
+# Local decision and approval ledger: who approved what. Never committed; the
+# public files carry only the decisions (see AGENTS.md).
+local/

@@ -3,12 +3,15 @@ name: European Conference on Machine Learning and Principles and Practice of Kno
   (PKDD and ECML combined from 2008)
 acronym: ECML PKDD
 type: conference
+homepage:
+  url: https://ecmlpkdd.org/
+  source_url: https://www.wikidata.org/entity/Q3060767
+  verified: '2026-12-10'
 for_codes:
 - '4611'
 - '4605'
 core:
   id: 491
-  flag_yes_no: 'Yes'
 ranks:
 - system: core
   value: A
@@ -16,4 +19,9 @@ ranks:
   edition: ICORE2026
   current: true
   raw: A
-  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)
+  source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
+editions:
+- year: 2027
+  url: https://ecmlpkdd.org/2027/
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/pkdd.yml
+  verified: '2026-12-10'

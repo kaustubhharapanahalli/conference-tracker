@@ -2,12 +2,15 @@ id: ics
 name: ACM International Conference on Supercomputing
 acronym: ICS
 type: conference
+homepage:
+  url: http://www.ics-conference.org/
+  source_url: https://www.wikidata.org/entity/Q105693135
+  verified: '2026-12-10'
 for_codes:
 - CSE
 - '4606'
 core:
   id: 30
-  flag_yes_no: 'Yes'
 ranks:
 - system: core
   value: A
@@ -15,4 +18,9 @@ ranks:
   edition: ICORE2026
   current: true
   raw: A
-  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)
+  source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
+editions:
+- year: 2027
+  url: https://klab-ai3.github.io/ics2027/
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/ics.yml
+  verified: '2026-12-10'

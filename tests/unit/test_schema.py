@@ -13,10 +13,10 @@ FULL = {
     "name": "Advances in Neural Information Processing Systems",
     "acronym": "NeurIPS",
     "type": "conference",
-    "url": "https://neurips.cc",
-    "categories": [{"area": "ai-ml", "subfield": "machine-learning"}],
+    "homepage": {"url": "https://neurips.cc", "source_url": "https://www.wikidata.org/entity/Q1127130", "verified": "2026-12-10"},
+    "categories": [{"node": "machine-learning", "source_url": "https://neurips.cc/Conferences/2026/CallForPapers", "verified": "2026-12-10", "basis": "cfp-keywords"}],
     "for_codes": ["4611"],
-    "core": {"id": 98, "flag_yes_no": "Yes"},
+    "core": {"id": 98},
     "ranks": [
         {"system": "core", "value": "A*", "kind": "tier", "edition": "ICORE2026", "current": True,
          "raw": "A*", "source": "CORE portal export"},
@@ -151,3 +151,96 @@ def test_collection_rejects_duplicate_core_ids():
 
 def test_collection_accepts_distinct_venues():
     validate_collection([MINIMAL, FULL])
+
+
+def test_core_yes_no_flag_is_rejected():
+    """Guard: the export's unexplained Yes/No column is not stored in venue files."""
+    v = copy.deepcopy(FULL)
+    v["core"]["flag_yes_no"] = "Yes"
+    with pytest.raises(VenueInvalid, match="flag_yes_no"):
+        validate_venue(v)
+
+
+# --- website links (card #5): every link carries where it came from and when it was checked ---
+
+
+def test_bare_url_string_is_rejected():
+    v = copy.deepcopy(MINIMAL)
+    v["url"] = "https://example.org"
+    with pytest.raises(VenueInvalid, match="url"):
+        validate_venue(v)
+
+
+@pytest.mark.parametrize("missing", ["url", "source_url", "verified"])
+def test_homepage_requires_url_source_and_check_date(missing):
+    v = copy.deepcopy(MINIMAL)
+    v["homepage"] = {"url": "https://example.org", "source_url": "https://www.wikidata.org/entity/Q1", "verified": "2026-12-10"}
+    del v["homepage"][missing]
+    with pytest.raises(VenueInvalid, match=missing):
+        validate_venue(v)
+
+
+def test_homepage_url_must_be_http():
+    v = copy.deepcopy(MINIMAL)
+    v["homepage"] = {"url": "ftp://example.org", "source_url": "https://x.org", "verified": "2026-12-10"}
+    with pytest.raises(VenueInvalid, match="homepage"):
+        validate_venue(v)
+
+
+def test_two_editions_for_the_same_year_are_rejected():
+    v = copy.deepcopy(MINIMAL)
+    ed = {"year": 2026, "url": "https://a.org", "source_url": "https://s.org", "verified": "2026-12-10"}
+    v["editions"] = [ed, dict(ed, url="https://b.org")]
+    with pytest.raises(VenueInvalid, match="2026"):
+        validate_venue(v)
+
+
+# --- categories name taxonomy nodes, with evidence (card #5) ---
+
+CAT = {"node": "graph-learning", "source_url": "https://x.org/cfp", "verified": "2026-12-10", "basis": "cfp-keywords"}
+
+
+def test_old_area_subfield_category_is_rejected():
+    v = copy.deepcopy(MINIMAL)
+    v["categories"] = [{"area": "ai", "subfield": "machine-learning"}]
+    with pytest.raises(VenueInvalid):
+        validate_venue(v)
+
+
+@pytest.mark.parametrize("missing", ["node", "source_url", "verified", "basis"])
+def test_category_requires_node_and_evidence(missing):
+    v = copy.deepcopy(MINIMAL)
+    v["categories"] = [{k: x for k, x in CAT.items() if k != missing}]
+    with pytest.raises(VenueInvalid, match=missing):
+        validate_venue(v)
+
+
+@pytest.mark.parametrize("basis", ["cfp-topics", "cfp-keywords", "hand"])
+def test_category_basis_kinds_are_accepted(basis):
+    validate_venue(dict(MINIMAL, categories=[dict(CAT, basis=basis)]))
+
+
+def test_category_basis_is_a_known_kind():
+    v = copy.deepcopy(MINIMAL)
+    v["categories"] = [dict(CAT, basis="guess")]
+    with pytest.raises(VenueInvalid):
+        validate_venue(v)
+
+
+def test_same_node_twice_is_rejected():
+    v = copy.deepcopy(MINIMAL)
+    v["categories"] = [CAT, dict(CAT, basis="hand")]
+    with pytest.raises(VenueInvalid, match="graph-learning"):
+        validate_venue(v)
+
+
+def test_category_node_must_exist_in_the_taxonomy():
+    """Guard: a typo in a node id would silently drop the venue from every filter."""
+    from conftrack.taxonomy import parse_taxonomy
+
+    tax = parse_taxonomy([{"id": "ai", "name": "AI"}, {"id": "graph-learning", "name": "G", "parent": "ai"}])
+    ok = dict(MINIMAL, categories=[CAT])
+    validate_collection([ok], taxonomy=tax)
+    bad = dict(MINIMAL, categories=[dict(CAT, node="graph-lerning")])
+    with pytest.raises(VenueInvalid, match="graph-lerning"):
+        validate_collection([bad], taxonomy=tax)

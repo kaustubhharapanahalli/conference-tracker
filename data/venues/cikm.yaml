@@ -2,12 +2,15 @@ id: cikm
 name: ACM International Conference on Information and Knowledge Management
 acronym: CIKM
 type: conference
+homepage:
+  url: http://www.cikmconference.org/
+  source_url: https://www.wikidata.org/entity/Q5159946
+  verified: '2026-12-10'
 for_codes:
 - '4605'
 - '4602'
 core:
   id: 25
-  flag_yes_no: 'Yes'
 ranks:
 - system: core
   value: A
@@ -15,4 +18,9 @@ ranks:
   edition: ICORE2026
   current: true
   raw: A
-  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)
+  source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
+editions:
+- year: 2026
+  url: https://cikm2026.diag.uniroma1.it/
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/cikm.yml
+  verified: '2026-12-10'

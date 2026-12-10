@@ -2,11 +2,14 @@ id: achi
 name: International Conference on Advances in Computer-Human Interactions
 acronym: ACHI
 type: conference
+homepage:
+  url: https://www.iaria.org/conferences/ACHI.html
+  source_url: https://www.wikidata.org/entity/Q105693345
+  verified: '2026-12-10'
 for_codes:
 - '4608'
 core:
   id: 895
-  flag_yes_no: 'No'
 ranks:
 - system: core
   value: C
@@ -14,4 +17,4 @@ ranks:
   edition: ICORE2026
   current: true
   raw: C
-  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)
+  source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks

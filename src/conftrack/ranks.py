@@ -111,7 +111,7 @@ def normalize_core_rank(raw: str) -> CoreRank:
     if low == "multiconference":
         return CoreRank("Multiconference", "multiconference", raw)
     # "TBR" is "to be ranked": CSE venues added in 2023 for the 2026 round
-    # (data/sources/core/docs/cse-to-be-ranked-2023.pdf). "L" has no
+    # (CORE's "CSE conferences to be ranked next round"; see docs/data-sources/core.md). "L" has no
     # explanation on record. Both kept verbatim.
     if label in ("TBR", "L"):
         return CoreRank(label, "other", raw)

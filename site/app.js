@@ -3,6 +3,11 @@ const TIER_ORDER = { "A*": 0, A: 1, B: 2, C: 3 };
 
 const coreRank = (v) => (v.ranks || []).find((r) => r.system === "core");
 
+function websiteOf(v) {
+  const eds = (v.editions || []).filter((e) => e.url).sort((a, b) => b.year - a.year);
+  return eds.length ? eds[0].url : v.homepage ? v.homepage.url : null;
+}
+
 function sortKey(v) {
   const r = coreRank(v);
   const current = r && r.current ? 0 : 1;
@@ -34,6 +39,16 @@ function render(venues) {
         td.textContent = text;
         if (!r.current) td.className = "legacy";
         tr.append(td);
+      }
+      // Link the name to the newest edition's page, else the series homepage.
+      // The schema only admits http(s) URLs, so href cannot be a script URL.
+      const link = websiteOf(v);
+      if (link) {
+        const a = document.createElement("a");
+        a.href = link;
+        a.rel = "noopener noreferrer";
+        a.textContent = v.name;
+        tr.children[1].replaceChildren(a);
       }
       if (r.advisory) {
         const cell = tr.children[3];

@@ -3,7 +3,7 @@
 The schema (``venue.schema.json``) fixes field names and types. The checks here
 cover what JSON Schema cannot: deadlines in chronological order (compared in
 absolute time, since they carry different UTC offsets), an edition ending after
-it starts, at most one *current* CORE rank, and uniqueness of ids across the
+it starts, at most one *current* CORE rank, one edition per year, and uniqueness of ids across the
 whole collection.
 """
 
@@ -17,6 +17,8 @@ from importlib import resources
 from typing import Any, Iterable
 
 from jsonschema import Draft202012Validator
+
+from conftrack.taxonomy import Taxonomy
 
 
 class VenueInvalid(ValueError):
@@ -56,6 +58,16 @@ def validate_venue(venue: dict[str, Any]) -> None:
     if len(current) > 1:
         problems.append(f"{len(current)} CORE ranks marked current; at most one allowed")
 
+    nodes = Counter(c["node"] for c in venue.get("categories", []))
+    for node, n in sorted(nodes.items()):
+        if n > 1:
+            problems.append(f"category {node} listed {n} times")
+
+    years = Counter(ed["year"] for ed in venue.get("editions", []))
+    for year, n in sorted(years.items()):
+        if n > 1:
+            problems.append(f"{n} editions for year {year}; at most one allowed")
+
     for ed in venue.get("editions", []):
         year = ed["year"]
         if "start" in ed and "end" in ed and date.fromisoformat(ed["end"]) < date.fromisoformat(ed["start"]):
@@ -69,18 +81,24 @@ def validate_venue(venue: dict[str, Any]) -> None:
         raise VenueInvalid(f"{vid}: " + "; ".join(problems))
 
 
-def validate_collection(venues: Iterable[dict[str, Any]]) -> None:
+def validate_collection(venues: Iterable[dict[str, Any]], taxonomy: Taxonomy | None = None) -> None:
     """Validate every venue and the collection-wide uniqueness rules.
 
     Args:
         venues: All venue records.
+        taxonomy: If given, every category must name one of its nodes.
 
     Raises:
-        VenueInvalid: On the first invalid venue, or on duplicate ids or CORE ids.
+        VenueInvalid: On the first invalid venue, on duplicate ids or CORE ids,
+            or on a category node the taxonomy does not have.
     """
     venues = list(venues)
     for v in venues:
         validate_venue(v)
+        if taxonomy is not None:
+            unknown = [c["node"] for c in v.get("categories", []) if c["node"] not in taxonomy]
+            if unknown:
+                raise VenueInvalid(f"{v['id']}: unknown category node(s) {', '.join(unknown)}")
     dup_ids = [k for k, n in Counter(v["id"] for v in venues).items() if n > 1]
     if dup_ids:
         raise VenueInvalid(f"duplicate venue ids: {', '.join(sorted(dup_ids))}")

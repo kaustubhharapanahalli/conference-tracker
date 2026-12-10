@@ -15,17 +15,32 @@
     "name": { "type": "string", "minLength": 1 },
     "acronym": { "type": ["string", "null"] },
     "type": { "enum": ["conference", "journal", "workshop"] },
-    "url": { "type": "string", "pattern": "^https?://" },
+    "homepage": {
+      "description": "The venue's series website, with where the link came from and the date it was last checked to load.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["url", "source_url", "verified"],
+      "properties": {
+        "url": { "type": "string", "pattern": "^https?://" },
+        "source_url": { "type": "string", "pattern": "^https?://" },
+        "verified": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" }
+      }
+    },
     "categories": {
-      "description": "Two-level taxonomy tags (area, subfield). Filled by the taxonomy mapping, card #5.",
+      "description": "Taxonomy nodes (data/taxonomy.yaml) the venue covers, most specific only; ancestors are implied. Each carries the page it was read from. Filled by card #5.",
       "type": "array",
       "items": {
         "type": "object",
         "additionalProperties": false,
-        "required": ["area"],
+        "required": ["node", "source_url", "verified", "basis"],
         "properties": {
-          "area": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" },
-          "subfield": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" }
+          "node": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" },
+          "source_url": { "type": "string", "pattern": "^https?://" },
+          "verified": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+          "basis": {
+            "description": "cfp-topics: a bullet of the call for papers' topics list; cfp-keywords: taxonomy keywords counted in the call for papers; hand: entered by a person.",
+            "enum": ["cfp-topics", "cfp-keywords", "hand"]
+          }
         }
       }
     },
@@ -40,11 +55,7 @@
       "additionalProperties": false,
       "required": ["id"],
       "properties": {
-        "id": { "type": "integer", "minimum": 1 },
-        "flag_yes_no": {
-          "description": "Column 6 of the CORE CSV export. Its meaning is not yet verified against the portal.",
-          "enum": ["Yes", "No"]
-        }
+        "id": { "type": "integer", "minimum": 1 }
       }
     },
     "ranks": {

@@ -2,7 +2,7 @@
 
 import json
 
-from conftrack.build import build_site_data
+from conftrack.build import build_site_data, publish_venue
 
 
 V = [
@@ -78,3 +78,10 @@ def test_attribution_names_cores_pages():
     core = ATTRIBUTION["core"]
     for key in ("portal", "rank_descriptions", "reporting_guidelines", "usage", "about"):
         assert core[key].startswith("http"), key
+
+
+def test_website_links_and_their_provenance_are_published():
+    hp = {"url": "https://espd.example.org/", "source_url": "https://www.wikidata.org/entity/Q900002", "verified": "2026-12-10"}
+    ed = {"year": 2026, "url": "https://espd2026.example.org/", "source_url": "https://github.com/x", "verified": "2026-12-10"}
+    out = publish_venue({"id": "espd", "homepage": hp, "editions": [ed]})
+    assert out["homepage"] == hp and out["editions"] == [ed]

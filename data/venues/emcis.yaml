@@ -2,11 +2,14 @@ id: emcis
 name: European, Mediterranean and Middle Eastern Conference on Information Systems
 acronym: EMCIS
 type: conference
+homepage:
+  url: http://emcis.eu/
+  source_url: https://www.wikidata.org/entity/Q105693385
+  verified: '2026-12-10'
 for_codes:
 - 0806
 core:
   id: 523
-  flag_yes_no: 'No'
 ranks:
 - system: core
   value: B
@@ -14,4 +17,4 @@ ranks:
   edition: CORE2018
   current: false
   raw: B
-  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)
+  source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks

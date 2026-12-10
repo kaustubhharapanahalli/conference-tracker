@@ -2,12 +2,15 @@ id: icdm
 name: IEEE International Conference on Data Mining
 acronym: ICDM
 type: conference
+homepage:
+  url: http://icdm.bigke.org/
+  source_url: https://www.wikidata.org/entity/Q105692820
+  verified: '2026-12-10'
 for_codes:
 - '4605'
 - '4611'
 core:
   id: 642
-  flag_yes_no: 'Yes'
 ranks:
 - system: core
   value: A*
@@ -15,4 +18,9 @@ ranks:
   edition: ICORE2026
   current: true
   raw: A*
-  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)
+  source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
+editions:
+- year: 2027
+  url: https://icdm2027-website.onrender.com/
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/icdm.yml
+  verified: '2026-12-10'

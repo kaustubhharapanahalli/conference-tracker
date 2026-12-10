@@ -1,0 +1,15 @@
+{"head": {"vars": ["item", "label", "short", "site", "dblp", "cfp"]},
+ "results": {"bindings": [
+  {"item": {"type": "uri", "value": "http://www.wikidata.org/entity/Q900001"},
+   "label": {"type": "literal", "value": "Example Conference on Code Optimization"},
+   "short": {"type": "literal", "value": "ECCO"},
+   "site": {"type": "uri", "value": "https://ecco.example.org/"}},
+  {"item": {"type": "uri", "value": "http://www.wikidata.org/entity/Q900002"},
+   "label": {"type": "literal", "value": "Example Symposium on Processor Design"},
+   "short": {"type": "literal", "value": "ESPD"},
+   "dblp": {"type": "literal", "value": "conf/espd"}},
+  {"item": {"type": "uri", "value": "http://www.wikidata.org/entity/Q900002"},
+   "label": {"type": "literal", "value": "Example Symposium on Processor Design"},
+   "short": {"type": "literal", "value": "ESPD"},
+   "site": {"type": "uri", "value": "https://espd.example.org/"}}
+ ]}}

@@ -2,12 +2,15 @@ id: ipmu
 name: International Conference on Information Processing and Management of Uncertainty
 acronym: IPMU
 type: conference
+homepage:
+  url: http://ipmu.lip6.fr/
+  source_url: https://www.wikidata.org/entity/Q105693709
+  verified: '2026-12-10'
 for_codes:
 - '4605'
 - '4602'
 core:
   id: 1073
-  flag_yes_no: 'Yes'
 ranks:
 - system: core
   value: C
@@ -15,4 +18,4 @@ ranks:
   edition: ICORE2026
   current: true
   raw: C
-  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)
+  source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks

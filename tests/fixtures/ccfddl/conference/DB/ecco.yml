@@ -1,0 +1,14 @@
+# Invented. Same acronym as a CORE fixture venue but a different conference:
+# the matcher must not accept it on the acronym alone.
+- title: ECCO
+  description: European Cheese and Charcuterie Olympiad
+  sub: DB
+  rank:
+    ccf: C
+  confs:
+    - year: 2026
+      id: ecco26
+      link: https://ecco-cheese.example.org/
+      timeline:
+        - deadline: '2026-01-10 23:59:59'
+      timezone: UTC+1

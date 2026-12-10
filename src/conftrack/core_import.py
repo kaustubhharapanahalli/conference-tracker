@@ -4,8 +4,8 @@ The export has no header row and nine columns per row::
 
     id, title, acronym, source edition, rank, Yes/No flag, FoR code 1, FoR code 2, FoR code 3
 
-(the meaning of the Yes/No column is not yet verified against the portal, so
-it is carried through under the neutral name ``core.flag_yes_no``).
+The Yes/No column is checked for format but not stored: its meaning is not
+documented anywhere CORE publishes (see ``docs/data-sources/core.md``).
 
 Re-importing is safe. A venue is matched to its existing file by CORE id, not by
 file name, and only the fields CORE owns are rewritten: ``name``, ``acronym``,
@@ -29,7 +29,8 @@ from conftrack.schema import validate_collection
 from conftrack.store import load_venues, write_venue
 
 CURRENT_EDITION = "ICORE2026"
-CORE_SOURCE = "CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)"
+# Names the public page, never our local copy: venue files are committed.
+CORE_SOURCE = "ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks"
 CORE_OWNED = ("name", "acronym", "for_codes", "core")
 
 
@@ -157,7 +158,7 @@ def row_to_venue(row: CoreRow, venue_id: str, current_edition: str = CURRENT_EDI
 
     Returns:
         A venue dict with ``id``, ``name``, ``acronym``, ``type``, optional
-        ``for_codes``, ``core`` and one CORE rank.
+        ``for_codes``, ``core`` (the CORE id) and one CORE rank.
     """
     venue: dict[str, Any] = {
         "id": venue_id,
@@ -167,7 +168,7 @@ def row_to_venue(row: CoreRow, venue_id: str, current_edition: str = CURRENT_EDI
     }
     if row.for_codes:
         venue["for_codes"] = list(row.for_codes)
-    venue["core"] = {"id": row.core_id, "flag_yes_no": row.flag_yes_no}
+    venue["core"] = {"id": row.core_id}
     venue["ranks"] = [_core_rank(row, current_edition)]
     return venue
 

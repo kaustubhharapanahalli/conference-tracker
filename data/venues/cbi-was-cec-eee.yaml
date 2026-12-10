@@ -4,7 +4,6 @@ acronym: CBI (was CEC/EEE)
 type: conference
 core:
   id: 1989
-  flag_yes_no: 'No'
 ranks:
 - system: core
   value: B
@@ -12,4 +11,4 @@ ranks:
   edition: CORE2018
   current: false
   raw: B
-  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)
+  source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks

@@ -7,7 +7,6 @@ for_codes:
 - '1503'
 core:
   id: 2200
-  flag_yes_no: 'Yes'
 ranks:
 - system: core
   value: Unranked
@@ -15,4 +14,4 @@ ranks:
   edition: CORE2018
   current: false
   raw: Unranked
-  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)
+  source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks

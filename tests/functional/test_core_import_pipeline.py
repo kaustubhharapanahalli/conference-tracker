@@ -28,8 +28,8 @@ def test_fixture_imports_to_valid_collection(tmp_path):
     venues = load_venues(tmp_path)
     validate_collection(venues)
     ids = {v["id"] for v in venues}
-    assert {"micro", "cgo", "dac-core1996", "dac-core426", "idc-w", "ieee-infovis"} <= ids
-    assert "international-conference-on-fluid-control-measurements-and" in ids
+    assert {"espd", "ecco", "edam-core90003", "edam-core90004", "edw-r", "ex-visforum"} <= ids
+    assert "example-conference-on-flow-control-measurement-and" in ids
 
 
 def test_import_is_deterministic(tmp_path):
@@ -51,9 +51,9 @@ def test_reimport_is_a_no_op(tmp_path):
 def test_reimport_keeps_hand_added_fields(tmp_path):
     """Deadlines, categories and non-CORE ranks added by hand survive a re-import."""
     import_core(FIXTURE, tmp_path)
-    p = tmp_path / "micro.yaml"
+    p = tmp_path / "espd.yaml"
     v = yaml.safe_load(p.read_text())
-    v["categories"] = [{"area": "systems", "subfield": "computer-architecture"}]
+    v["categories"] = [{"node": "computer-architecture", "source_url": "https://x.org/cfp", "verified": "2026-12-10", "basis": "hand"}]
     v["ranks"].append({"system": "ccf", "value": "A", "source": "test"})
     v["editions"] = [
         {
@@ -74,19 +74,19 @@ def test_reimport_keeps_hand_added_fields(tmp_path):
 def test_reimport_updates_changed_rank_and_keeps_file_id(tmp_path):
     import_core(FIXTURE, tmp_path)
     changed = tmp_path / "changed.csv"
-    changed.write_text(FIXTURE.read_text().replace("CGO,ICORE2026,A,", "CGO,ICORE2026,A*,"))
+    changed.write_text(FIXTURE.read_text().replace("ECCO,ICORE2026,A,", "ECCO,ICORE2026,A*,"))
     report = import_core(changed, tmp_path)
-    assert report.updated == ["cgo"]
-    assert yaml.safe_load((tmp_path / "cgo.yaml").read_text())["ranks"][0]["value"] == "A*"
+    assert report.updated == ["ecco"]
+    assert yaml.safe_load((tmp_path / "ecco.yaml").read_text())["ranks"][0]["value"] == "A*"
 
 
 def test_venue_dropped_from_csv_is_reported_not_deleted(tmp_path):
     import_core(FIXTURE, tmp_path)
     shrunk = tmp_path.parent / "shrunk.csv"
-    shrunk.write_text("".join(l for l in FIXTURE.read_text().splitlines(True) if not l.startswith("1362,")))
+    shrunk.write_text("".join(l for l in FIXTURE.read_text().splitlines(True) if not l.startswith("90002,")))
     report = import_core(shrunk, tmp_path)
-    assert report.orphaned == ["cgo"]
-    assert (tmp_path / "cgo.yaml").exists()
+    assert report.orphaned == ["ecco"]
+    assert (tmp_path / "ecco.yaml").exists()
 
 
 def test_bad_csv_leaves_directory_untouched(tmp_path):
@@ -102,8 +102,8 @@ def test_bad_csv_leaves_directory_untouched(tmp_path):
 
 def test_id_clash_with_non_core_venue_raises(tmp_path):
     """Guard: a hand-added venue that owns an id is never overwritten."""
-    (tmp_path / "micro.yaml").write_text("id: micro\nname: Hand-added\ntype: journal\n")
-    with pytest.raises(CoreImportError, match="micro"):
+    (tmp_path / "espd.yaml").write_text("id: espd\nname: Hand-added\ntype: journal\n")
+    with pytest.raises(CoreImportError, match="espd"):
         import_core(FIXTURE, tmp_path)
 
 

@@ -2,11 +2,14 @@ id: gecco
 name: Genetic and Evolutionary Computations
 acronym: GECCO
 type: conference
+homepage:
+  url: https://sig.sigevo.org/index.html/tiki-index.php?page=GECCOs
+  source_url: https://www.wikidata.org/entity/Q25101551
+  verified: '2026-12-10'
 for_codes:
 - '4602'
 core:
   id: 556
-  flag_yes_no: 'Yes'
 ranks:
 - system: core
   value: A
@@ -14,4 +17,9 @@ ranks:
   edition: ICORE2026
   current: true
   raw: A
-  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)
+  source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
+editions:
+- year: 2027
+  url: https://gecco-2027.sigevo.org/HomePage
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/gecco.yml
+  verified: '2026-12-10'

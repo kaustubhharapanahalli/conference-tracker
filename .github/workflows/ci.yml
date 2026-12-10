@@ -15,4 +15,4 @@ jobs:
       - name: Validate venue data
         run: uv run conftrack validate data/venues
       - name: Build site data
-        run: uv run conftrack build-site data/venues site/data/venues.json
+        run: uv run conftrack build-site data/venues site/data/venues.json --linked-only

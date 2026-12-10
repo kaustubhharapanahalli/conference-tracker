@@ -6,7 +6,6 @@ for_codes:
 - '4611'
 core:
   id: 512
-  flag_yes_no: 'No'
 ranks:
 - system: core
   value: B
@@ -14,4 +13,9 @@ ranks:
   edition: ICORE2026
   current: true
   raw: B
-  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)
+  source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
+editions:
+- year: 2027
+  url: https://www.esann.org/
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/esann.yml
+  verified: '2026-12-10'

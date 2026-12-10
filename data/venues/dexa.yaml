@@ -2,12 +2,15 @@ id: dexa
 name: International Conference on Database and Expert Systems Applications
 acronym: DEXA
 type: conference
+homepage:
+  url: http://www.dexa.org/
+  source_url: https://www.wikidata.org/entity/Q105694635
+  verified: '2026-12-10'
 for_codes:
 - '4605'
 - '4602'
 core:
   id: 987
-  flag_yes_no: 'Yes'
 ranks:
 - system: core
   value: C
@@ -15,4 +18,9 @@ ranks:
   edition: ICORE2026
   current: true
   raw: C
-  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)
+  source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
+editions:
+- year: 2026
+  url: https://www.dexa.org/2026/dexa2026.html
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/dexa.yml
+  verified: '2026-12-10'

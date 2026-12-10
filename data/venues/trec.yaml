@@ -2,9 +2,12 @@ id: trec
 name: Text Retrieval Conference
 acronym: TREC
 type: conference
+homepage:
+  url: http://trec.nist.gov
+  source_url: https://www.wikidata.org/entity/Q745623
+  verified: '2026-12-10'
 core:
   id: 2143
-  flag_yes_no: 'No'
 ranks:
 - system: core
   value: A
@@ -12,4 +15,4 @@ ranks:
   edition: CORE2008
   current: false
   raw: A
-  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)
+  source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks

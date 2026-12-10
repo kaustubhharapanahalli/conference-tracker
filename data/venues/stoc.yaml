@@ -2,11 +2,14 @@ id: stoc
 name: ACM Symposium on Theory of Computing
 acronym: STOC
 type: conference
+homepage:
+  url: http://acm-stoc.org/
+  source_url: https://www.wikidata.org/entity/Q7661893
+  verified: '2026-12-10'
 for_codes:
 - '4613'
 core:
   id: 65
-  flag_yes_no: 'Yes'
 ranks:
 - system: core
   value: A*
@@ -14,4 +17,9 @@ ranks:
   edition: ICORE2026
   current: true
   raw: A*
-  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)
+  source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
+editions:
+- year: 2027
+  url: https://acm-stoc.org/stoc2027/
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CT/stoc.yml
+  verified: '2026-12-10'

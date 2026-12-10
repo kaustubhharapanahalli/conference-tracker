@@ -6,7 +6,6 @@ for_codes:
 - '46'
 core:
   id: 2242
-  flag_yes_no: 'Yes'
 ranks:
 - system: core
   value: Unranked
@@ -15,4 +14,4 @@ ranks:
   current: true
   raw: 'unranked: not primarily CS'
   note: not primarily CS
-  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)
+  source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks

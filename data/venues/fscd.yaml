@@ -2,11 +2,14 @@ id: fscd
 name: International Conference on Formal Structures for Computation and Deduction
 acronym: FSCD
 type: conference
+homepage:
+  url: https://fscd-conference.org/
+  source_url: https://www.wikidata.org/entity/Q30753249
+  verified: '2026-12-10'
 for_codes:
 - '4613'
 core:
   id: 2290
-  flag_yes_no: 'Yes'
 ranks:
 - system: core
   value: B
@@ -14,4 +17,9 @@ ranks:
   edition: ICORE2026
   current: true
   raw: B
-  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)
+  source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
+editions:
+- year: 2027
+  url: https://fscd-cade.science.ru.nl/
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CT/fscd.yml
+  verified: '2026-12-10'

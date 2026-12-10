@@ -8,7 +8,6 @@ for_codes:
 - '4606'
 core:
   id: 77
-  flag_yes_no: 'No'
 ranks:
 - system: core
   value: A
@@ -16,4 +15,9 @@ ranks:
   edition: ICORE2026
   current: true
   raw: A
-  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)
+  source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
+editions:
+- year: 2027
+  url: https://sc27.supercomputing.org/
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/sc.yml
+  verified: '2026-12-10'

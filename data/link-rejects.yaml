@@ -1,0 +1,6 @@
+# Website candidates that pass the automatic link check but are not the
+# venue's site (card #5). `conftrack apply-links --reject` never writes these.
+- url: https://www.aimiconf.org/
+  reason: Redirects to an essay-writing blog, not ICIAR.
+- url: http://www.pacis-net.org/
+  reason: Redirects to a domain-parking page.

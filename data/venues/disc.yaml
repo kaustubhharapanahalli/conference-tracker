@@ -2,11 +2,14 @@ id: disc
 name: International Symposium on Distributed Computing (was WDAG)
 acronym: DISC
 type: conference
+homepage:
+  url: http://www.disc-conference.org/
+  source_url: https://www.wikidata.org/entity/Q6053785
+  verified: '2026-12-10'
 for_codes:
 - '4606'
 core:
   id: 1374
-  flag_yes_no: 'Yes'
 ranks:
 - system: core
   value: A
@@ -14,4 +17,4 @@ ranks:
   edition: ICORE2026
   current: true
   raw: A
-  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)
+  source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks

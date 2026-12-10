@@ -6,7 +6,6 @@ for_codes:
 - '4608'
 core:
   id: 962
-  flag_yes_no: 'Yes'
 ranks:
 - system: core
   value: C
@@ -14,4 +13,9 @@ ranks:
   edition: ICORE2026
   current: true
   raw: C
-  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)
+  source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
+editions:
+- year: 2027
+  url: https://cscwd2027.dailyeliteevents.com.au/
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/HI/cscwd.yml
+  verified: '2026-12-10'

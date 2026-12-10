@@ -2,12 +2,15 @@ id: sat
 name: International Conference on Theory and Applications of Satisfiability Testing
 acronym: SAT
 type: conference
+homepage:
+  url: http://satisfiability.org/
+  source_url: https://www.wikidata.org/entity/Q104594680
+  verified: '2026-12-10'
 for_codes:
 - '4602'
 - '4613'
 core:
   id: 1250
-  flag_yes_no: 'Yes'
 ranks:
 - system: core
   value: A
@@ -15,4 +18,9 @@ ranks:
   edition: ICORE2026
   current: true
   raw: A
-  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)
+  source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
+editions:
+- year: 2027
+  url: https://satisfiability.org/SAT27/
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CT/sat.yml
+  verified: '2026-12-10'

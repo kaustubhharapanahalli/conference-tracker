@@ -2,12 +2,15 @@ id: icebe
 name: IEEE International Conference on e-Business Engineering
 acronym: ICEBE
 type: conference
+homepage:
+  url: https://conferences.computer.org/icebe
+  source_url: https://www.wikidata.org/entity/Q105692948
+  verified: '2026-12-10'
 for_codes:
 - 0804
 - '1203'
 core:
   id: 645
-  flag_yes_no: 'No'
 ranks:
 - system: core
   value: B
@@ -15,4 +18,4 @@ ranks:
   edition: CORE2018
   current: false
   raw: B
-  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)
+  source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks

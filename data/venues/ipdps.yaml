@@ -2,12 +2,15 @@ id: ipdps
 name: IEEE International Parallel and Distributed Processing Symposium (was IPPS and SPDP)
 acronym: IPDPS
 type: conference
+homepage:
+  url: http://www.ipdps.org/
+  source_url: https://www.wikidata.org/entity/Q6052324
+  verified: '2026-12-10'
 for_codes:
 - '4606'
 - CSE
 core:
   id: 688
-  flag_yes_no: 'Yes'
 ranks:
 - system: core
   value: A
@@ -15,4 +18,9 @@ ranks:
   edition: ICORE2026
   current: true
   raw: A
-  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)
+  source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
+editions:
+- year: 2027
+  url: https://www.ipdps.org/
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/ipdps.yml
+  verified: '2026-12-10'

@@ -2,11 +2,14 @@ id: europlop
 name: European Conference on Pattern Languages of Programs
 acronym: EuroPLop
 type: conference
+homepage:
+  url: https://www.europlop.net/
+  source_url: https://www.wikidata.org/entity/Q104839591
+  verified: '2026-12-10'
 for_codes:
 - '4612'
 core:
   id: 490
-  flag_yes_no: 'Yes'
 ranks:
 - system: core
   value: National
@@ -15,4 +18,4 @@ ranks:
   current: true
   raw: 'National: Germany'
   country: Germany
-  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)
+  source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks

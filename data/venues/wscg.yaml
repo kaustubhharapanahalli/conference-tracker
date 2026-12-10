@@ -7,7 +7,6 @@ for_codes:
 - '4603'
 core:
   id: 1280
-  flag_yes_no: 'No'
 ranks:
 - system: core
   value: National
@@ -16,4 +15,4 @@ ranks:
   current: true
   raw: 'National: Czecholslovakia'
   country: Czechoslovakia
-  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)
+  source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks

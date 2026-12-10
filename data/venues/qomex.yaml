@@ -2,13 +2,16 @@ id: qomex
 name: International Conference on Quality of Multimedia Experience
 acronym: QoMEX
 type: conference
+homepage:
+  url: http://qomex.org/
+  source_url: https://www.wikidata.org/entity/Q105693715
+  verified: '2026-12-10'
 for_codes:
 - '4608'
 - '4603'
 - '4607'
 core:
   id: 2312
-  flag_yes_no: 'Yes'
 ranks:
 - system: core
   value: B
@@ -16,4 +19,4 @@ ranks:
   edition: ICORE2026
   current: true
   raw: B
-  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)
+  source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks

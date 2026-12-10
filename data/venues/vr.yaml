@@ -2,12 +2,15 @@ id: vr
 name: IEEE Conference on Virtual Reality and 3D User Interfaces
 acronym: VR
 type: conference
+homepage:
+  url: http://ieeevr.org/
+  source_url: https://www.wikidata.org/entity/Q105455915
+  verified: '2026-12-10'
 for_codes:
 - '4607'
 - '4608'
 core:
   id: 758
-  flag_yes_no: 'Yes'
 ranks:
 - system: core
   value: A*
@@ -15,4 +18,9 @@ ranks:
   edition: ICORE2026
   current: true
   raw: A*
-  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)
+  source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
+editions:
+- year: 2027
+  url: https://ieeevr.org/2027/
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/vr.yml
+  verified: '2026-12-10'

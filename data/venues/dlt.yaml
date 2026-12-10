@@ -2,11 +2,14 @@ id: dlt
 name: Developments in Language Theory
 acronym: DLT
 type: conference
+homepage:
+  url: https://math.utu.fi/dlt/
+  source_url: https://www.wikidata.org/entity/Q6049617
+  verified: '2026-12-10'
 for_codes:
 - '4613'
 core:
   id: 425
-  flag_yes_no: 'Yes'
 ranks:
 - system: core
   value: C
@@ -14,4 +17,4 @@ ranks:
   edition: ICORE2026
   current: true
   raw: C
-  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)
+  source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks

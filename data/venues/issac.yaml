@@ -2,11 +2,14 @@ id: issac
 name: International Symposium on Symbolic and Algebraic Computation
 acronym: ISSAC
 type: conference
+homepage:
+  url: http://issac-conference.org/
+  source_url: https://www.wikidata.org/entity/Q17087987
+  verified: '2026-12-10'
 for_codes:
 - '4613'
 core:
   id: 1420
-  flag_yes_no: 'Yes'
 ranks:
 - system: core
   value: B
@@ -14,4 +17,4 @@ ranks:
   edition: ICORE2026
   current: true
   raw: B
-  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)
+  source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks

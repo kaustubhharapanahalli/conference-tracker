@@ -12,3 +12,6 @@
   repo labelled `project:conference-tracker`. Put the card number in commits.
 - Do not publish data, or make the repo public, until card #2 (data licenses)
   is closed. See `docs/adr/0001-data-sources-and-licensing.md`.
+- Approvals, sign-offs, review notes and "who decided" go in `local/ledger.md`
+  (gitignored), never in committed files. Public files state only the decision
+  or the fact, with its source.

@@ -15,14 +15,21 @@ calendar export and the watchlist are planned, not built.
   YAML file per venue, keeping every rank with the CORE edition it came from
   (`ICORE2026`, `CORE2023`, …).
 - Validates every venue against a JSON Schema plus checks the schema cannot
-  express (one current CORE rank, deadlines in time order, unique ids).
-- Builds `site/data/venues.json` and serves a searchable table. Venues with only
-  a legacy CORE rank are hidden unless you ask for them.
+  express (one current CORE rank, deadlines in time order, unique ids, every
+  category a node of `data/taxonomy.yaml`).
+- Builds `site/data/venues.json` and serves a searchable table. With
+  `--linked-only` (as CI builds it) the site lists only venues that have a
+  website link. Venues with only a legacy CORE rank are hidden unless you ask
+  for them.
+- Records each venue's website and latest edition link where an open source
+  has one and the page passes a check (see `docs/data-sources/websites.md`).
 
 ## What it does not do (yet)
 
 - No deadlines are recorded. Nothing on the site should be read as a deadline.
-- No subject categories beyond the Fields of Research (FoR) codes CORE provides.
+- Categories cover only the 176 linked venues whose call for papers gave a
+  proposal. They are read by a program, not checked by hand, and a venue file
+  says which method found each one (`basis`).
 - No ranks other than CORE.
 
 ## Run it
@@ -33,7 +40,7 @@ Requires [uv](https://docs.astral.sh/uv/).
 uv sync
 uv run pytest -q                                   # unit, functional and doctests
 uv run conftrack validate data/venues
-uv run conftrack build-site data/venues site/data/venues.json
+uv run conftrack build-site data/venues site/data/venues.json --linked-only
 python3 -m http.server 8000 -d site                # open http://localhost:8000
 ```
 
@@ -50,16 +57,52 @@ Re-running `import-core` is safe. It matches venues by CORE id, rewrites only
 the fields CORE owns, and keeps anything added by hand (categories, tracks,
 editions, other ranks). Venues that leave the CSV are reported, never deleted.
 
+Website links are found, checked and written in three steps; the first two
+inputs and the network check are described in `docs/data-sources/websites.md`:
+
+```bash
+uv run conftrack find-sites data/venues --ccfddl data/sources/ccf-deadlines \
+  --wikidata data/sources/wikidata/conference-series.json --out data/work/site-candidates.yaml
+uv run conftrack check-links data/venues data/work/site-candidates.yaml --out data/work/link-checks.yaml
+uv run conftrack apply-links data/venues data/work/site-candidates.yaml data/work/link-checks.yaml \
+  --reject data/link-rejects.yaml
+```
+
+Venues still without a link go into a catalog you can search in any
+spreadsheet. Type a link into a row's `url` column, then import it:
+
+```bash
+uv run conftrack catalog data/venues --out data/work/missing-links.csv \
+  --candidates data/work/site-candidates.yaml --checks data/work/link-checks.yaml
+uv run conftrack add-links data/venues data/work/missing-links.csv
+```
+
+The `hints` column lists links found earlier but not used (weak matches, and
+links that failed the check). Regenerating the catalog keeps anything typed
+into `url` and `note`. `add-links` never replaces a link a venue already has.
+
+Categories are proposed from each linked venue's call for papers, reviewed,
+then written (see `docs/data-sources/categories.md`):
+
+```bash
+uv run conftrack extract-categories data/venues \
+  --out data/work/category-proposals.yaml --review data/work/category-review.csv
+uv run conftrack apply-categories data/venues data/work/category-proposals.yaml
+```
+
 ## Layout
 
-| Path             | What it holds                                       |
-| ---------------- | --------------------------------------------------- |
-| `data/sources/`  | Upstream exports, kept locally, never committed     |
-| `data/venues/`   | One `<id>.yaml` per venue: the source of truth      |
-| `src/conftrack/` | Importer, schema, validator, site-data builder, CLI |
-| `site/`          | Static site (HTML, CSS, JavaScript; no build step)  |
-| `tests/`         | Unit and functional tests, fixtures                 |
-| `docs/adr/`      | Architecture decision records                       |
+| Path                 | What it holds                                       |
+| -------------------- | --------------------------------------------------- |
+| `data/sources/`      | Upstream exports, kept locally, never committed     |
+| `data/taxonomy.yaml` | Category tree venues are tagged with                |
+| `data/work/`         | Review files built from sources, never committed    |
+| `data/venues/`       | One `<id>.yaml` per venue: the source of truth      |
+| `src/conftrack/`     | Importer, schema, validator, site-data builder, CLI |
+| `site/`              | Static site (HTML, CSS, JavaScript; no build step)  |
+| `tests/`             | Unit and functional tests, fixtures                 |
+| `docs/adr/`          | Architecture decision records                       |
+| `docs/data-sources/` | Where each upstream file came from, and its quirks  |
 
 ## Data and licensing
 
@@ -68,7 +111,9 @@ license.** Conference ranks come from the ICORE (formerly CORE) Conference
 Rankings, which CORE offers as unrestricted downloads but under no published
 license. The site credits CORE as the source, links to its portal and its
 rank descriptions, and publishes ranks derived from the exports, never the
-exports themselves. See `docs/adr/0001-data-sources-and-licensing.md`.
+exports themselves. Website links come from ccf-deadlines (MIT) and Wikidata
+(CC0); their notices are in `THIRD_PARTY_LICENSES.md`. See
+`docs/adr/0001-data-sources-and-licensing.md`.
 
 Rankings are shown with their edition, following CORE's reporting guidelines:
 "ICORE2026 A\*", not "A\*". A rank applies only to main-track full papers.

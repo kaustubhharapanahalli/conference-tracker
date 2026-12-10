@@ -2,11 +2,14 @@ id: neurips
 name: Advances in Neural Information Processing Systems (was NIPS)
 acronym: NeurIPS
 type: conference
+homepage:
+  url: https://neurips.cc/
+  source_url: https://www.wikidata.org/entity/Q1961016
+  verified: '2026-12-10'
 for_codes:
 - '4611'
 core:
   id: 98
-  flag_yes_no: 'Yes'
 ranks:
 - system: core
   value: A*
@@ -14,4 +17,9 @@ ranks:
   edition: ICORE2026
   current: true
   raw: A*
-  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)
+  source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
+editions:
+- year: 2026
+  url: https://neurips.cc/Conferences/2026
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/nips.yml
+  verified: '2026-12-10'

@@ -12,6 +12,8 @@ from __future__ import annotations
 import copy
 from typing import Any
 
+from conftrack.catalog import has_link
+
 # Links as CORE itself gives them on its portal and website (read 2026-11-19).
 # CORE's reporting guidelines ask that a reported rank be preceded by a link to
 # the rank descriptions; its DORA discussion document adds a link to the portal.
@@ -31,7 +33,8 @@ ATTRIBUTION: dict[str, dict[str, str]] = {
 # ERA 2010 list "should NOT be used in any form".
 ERA2010_ADVISORY = "CORE advises that the ERA 2010 list should not be used."
 
-# Not published: the Yes/No column's meaning is unverified, and ``source``
+# Not published (the schema also rejects the flag; this is a second guard):
+# the Yes/No column's meaning is unverified, and ``source``
 # names a local file path rather than a page a reader can open.
 _UNPUBLISHED_CORE_KEYS = ("flag_yes_no",)
 _UNPUBLISHED_RANK_KEYS = ("source",)
@@ -63,7 +66,7 @@ def publish_venue(venue: dict[str, Any]) -> dict[str, Any]:
     return out
 
 
-def build_site_data(venues: list[dict[str, Any]], generated: str) -> dict[str, Any]:
+def build_site_data(venues: list[dict[str, Any]], generated: str, linked_only: bool = False) -> dict[str, Any]:
     """Assemble the site's data file.
 
     Venues are sorted by id so the output does not depend on file-system order.
@@ -71,6 +74,8 @@ def build_site_data(venues: list[dict[str, Any]], generated: str) -> dict[str, A
     Args:
         venues: Validated venue records.
         generated: Build date (ISO 8601), shown on the site.
+        linked_only: Keep only venues with a website link. The rest are
+            listed in the catalog instead (see :mod:`conftrack.catalog`).
 
     Returns:
         ``{"generated", "count", "attribution", "venues"}``.
@@ -79,6 +84,8 @@ def build_site_data(venues: list[dict[str, Any]], generated: str) -> dict[str, A
         >>> build_site_data([{"id": "b"}, {"id": "a"}], "2026-11-19")["count"]
         2
     """
+    if linked_only:
+        venues = [v for v in venues if has_link(v)]
     ordered = sorted((publish_venue(v) for v in venues), key=lambda v: v["id"])
     return {
         "generated": generated,

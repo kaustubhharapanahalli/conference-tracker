@@ -2,13 +2,16 @@ id: cd-make
 name: International Cross-Domain Conference for Machine Learning and Knowledge Extraction
 acronym: CD-MAKE
 type: conference
+homepage:
+  url: https://cd-make.net/
+  source_url: https://www.wikidata.org/entity/Q105700062
+  verified: '2026-12-10'
 for_codes:
 - '4602'
 - '4611'
 - '4608'
 core:
   id: 2223
-  flag_yes_no: 'Yes'
 ranks:
 - system: core
   value: C
@@ -16,4 +19,4 @@ ranks:
   edition: ICORE2026
   current: true
   raw: C
-  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)
+  source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks

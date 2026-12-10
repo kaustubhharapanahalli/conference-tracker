@@ -2,13 +2,16 @@ id: ijcar
 name: International Joint Conference on Automated Reasoning
 acronym: IJCAR
 type: conference
+homepage:
+  url: http://ijcar.org/
+  source_url: https://www.wikidata.org/entity/Q6051264
+  verified: '2026-12-10'
 for_codes:
 - '4602'
 - '4612'
 - '4613'
 core:
   id: 1314
-  flag_yes_no: 'Yes'
 ranks:
 - system: core
   value: A
@@ -16,4 +19,4 @@ ranks:
   edition: ICORE2026
   current: true
   raw: A
-  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)
+  source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks

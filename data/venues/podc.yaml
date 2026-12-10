@@ -2,11 +2,14 @@ id: podc
 name: ACM Symposium on Principles of Distributed Computing
 acronym: PODC
 type: conference
+homepage:
+  url: https://www.podc.org/
+  source_url: https://www.wikidata.org/entity/Q7661889
+  verified: '2026-12-10'
 for_codes:
 - '4606'
 core:
   id: 63
-  flag_yes_no: 'Yes'
 ranks:
 - system: core
   value: A*
@@ -14,4 +17,9 @@ ranks:
   edition: ICORE2026
   current: true
   raw: A*
-  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)
+  source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
+editions:
+- year: 2026
+  url: https://www.podc.org/podc2026/
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/podc.yml
+  verified: '2026-12-10'

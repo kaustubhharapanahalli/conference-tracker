@@ -2,11 +2,14 @@ id: jcdl
 name: ACM Conference on Digital Libraries
 acronym: JCDL
 type: conference
+homepage:
+  url: http://www.jcdl.org/
+  source_url: https://www.wikidata.org/entity/Q6269159
+  verified: '2026-12-10'
 for_codes:
 - 0806
 core:
   id: 2085
-  flag_yes_no: 'No'
 ranks:
 - system: core
   value: A*
@@ -14,4 +17,4 @@ ranks:
   edition: CORE2018
   current: false
   raw: A*
-  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)
+  source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks

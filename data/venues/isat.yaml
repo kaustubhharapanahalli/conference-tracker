@@ -8,7 +8,6 @@ for_codes:
 - '4601'
 core:
   id: 2256
-  flag_yes_no: 'Yes'
 ranks:
 - system: core
   value: National
@@ -17,4 +16,4 @@ ranks:
   current: false
   raw: National:Poland
   country: Poland
-  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)
+  source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks

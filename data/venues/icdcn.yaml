@@ -2,11 +2,14 @@ id: icdcn
 name: International Conference on Distributed Computing and Networking
 acronym: ICDCN
 type: conference
+homepage:
+  url: http://www.icdcn.org/
+  source_url: https://www.wikidata.org/entity/Q105692990
+  verified: '2026-12-10'
 for_codes:
 - '4606'
 core:
   id: 1001
-  flag_yes_no: 'Yes'
 ranks:
 - system: core
   value: National
@@ -15,4 +18,4 @@ ranks:
   current: true
   raw: 'National: India'
   country: India
-  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)
+  source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks

@@ -2,11 +2,14 @@ id: ukais
 name: UK Academy of Information Systems Conference
 acronym: UKAIS
 type: conference
+homepage:
+  url: http://aisel.aisnet.org/ukais/
+  source_url: https://www.wikidata.org/entity/Q105698263
+  verified: '2026-12-10'
 for_codes:
 - 0806
 core:
   id: 1826
-  flag_yes_no: 'Yes'
 ranks:
 - system: core
   value: C
@@ -14,4 +17,4 @@ ranks:
   edition: ERA2010
   current: false
   raw: C
-  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)
+  source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks

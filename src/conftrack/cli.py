@@ -9,10 +9,17 @@ from pathlib import Path
 import json
 from datetime import date
 
+import yaml
+
 from conftrack.build import build_site_data
-from conftrack.core_import import CURRENT_EDITION, CoreImportError, import_core
-from conftrack.schema import VenueInvalid, validate_collection
-from conftrack.store import VenueFileError, load_venues
+from conftrack.categories import apply_categories, extract_categories, review_rows, write_review
+from conftrack.catalog import add_links, catalog_rows, read_catalog, write_catalog
+from conftrack.core_import import CURRENT_EDITION, import_core
+from conftrack.linkcheck import apply_links, check_candidates, http_fetcher
+from conftrack.schema import validate_collection
+from conftrack.sites import candidates_document, find_sites, load_ccfddl, load_wikidata
+from conftrack.store import load_venues, write_venue
+from conftrack.taxonomy import load_taxonomy
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -27,13 +34,67 @@ def main(argv: list[str] | None = None) -> int:
 
     val = sub.add_parser("validate", help="validate every venue file in a directory")
     val.add_argument("venues_dir", type=Path)
+    val.add_argument("--taxonomy", type=Path, help="defaults to taxonomy.yaml beside the venues directory, if present")
 
     bld = sub.add_parser("build-site", help="validate venues and write the site's JSON data file")
     bld.add_argument("venues_dir", type=Path)
     bld.add_argument("out", type=Path)
     bld.add_argument("--generated", default=None, help="build date; defaults to today")
+    bld.add_argument("--taxonomy", type=Path, help="defaults to taxonomy.yaml beside the venues directory, if present")
+    bld.add_argument("--linked-only", action="store_true", help="publish only venues with a website link")
+
+    fs = sub.add_parser("find-sites", help="match venues to website candidates from ccf-deadlines and Wikidata")
+    fs.add_argument("venues_dir", type=Path)
+    fs.add_argument("--ccfddl", type=Path, required=True, help="a checkout of github.com/ccfddl/ccf-deadlines")
+    fs.add_argument("--wikidata", type=Path, required=True, help="SPARQL JSON result of the conference-series query")
+    fs.add_argument("--out", type=Path, required=True, help="review file to write (YAML)")
+
+    ck = sub.add_parser("check-links", help="check strong website candidates over the network (respects robots.txt)")
+    ck.add_argument("venues_dir", type=Path)
+    ck.add_argument("candidates", type=Path, help="output of find-sites")
+    ck.add_argument("--out", type=Path, required=True, help="check results to write (YAML)")
+    ck.add_argument("--workers", type=int, default=8, help="hosts checked in parallel")
+    ck.add_argument("--delay", type=float, default=2.0, help="seconds between requests to one host")
+
+    ap = sub.add_parser("apply-links", help="write links that passed the check into venue files")
+    ap.add_argument("venues_dir", type=Path)
+    ap.add_argument("candidates", type=Path, help="output of find-sites")
+    ap.add_argument("checks", type=Path, help="output of check-links")
+    ap.add_argument("--reject", type=Path, help="YAML list of {url, reason} reviewed as wrong")
+
+    cat = sub.add_parser("catalog", help="write a CSV of venues without a link, to search and fill in")
+    cat.add_argument("venues_dir", type=Path)
+    cat.add_argument("--out", type=Path, required=True, help="catalog CSV; links already typed into it are kept")
+    cat.add_argument("--candidates", type=Path, help="find-sites output, for hints")
+    cat.add_argument("--checks", type=Path, help="check-links output, for hints")
+
+    al = sub.add_parser("add-links", help="write links typed into the catalog CSV into venue files")
+    al.add_argument("venues_dir", type=Path)
+    al.add_argument("catalog", type=Path)
+    al.add_argument("--date", default=None, help="date the links were entered; defaults to today")
+
+    ex = sub.add_parser("extract-categories", help="propose categories from each linked venue's call for papers")
+    ex.add_argument("venues_dir", type=Path)
+    ex.add_argument("--taxonomy", type=Path, help="defaults to taxonomy.yaml beside the venues directory")
+    ex.add_argument("--out", type=Path, required=True, help="proposals to write (YAML)")
+    ex.add_argument("--review", type=Path, help="also write a review sheet (CSV)")
+    ex.add_argument("--workers", type=int, default=8, help="hosts read in parallel")
+    ex.add_argument("--delay", type=float, default=2.0, help="seconds between requests to one host")
+
+    ac = sub.add_parser("apply-categories", help="write proposals read from a call for papers into venue files")
+    ac.add_argument("venues_dir", type=Path)
+    ac.add_argument("proposals", type=Path, help="output of extract-categories, after review")
+    ac.add_argument("--taxonomy", type=Path, help="defaults to taxonomy.yaml beside the venues directory")
+    ac.add_argument("--date", default=None, help="date written as verified; defaults to the extraction date")
 
     args = p.parse_args(argv)
+
+    def taxonomy(required: bool = False):
+        path = args.taxonomy or args.venues_dir.parent / "taxonomy.yaml"
+        if args.taxonomy or required or path.exists():
+            return load_taxonomy(path)
+        return None
+
     try:
         if args.command == "import-core":
             r = import_core(args.csv, args.venues_dir, args.current_edition)
@@ -45,16 +106,102 @@ def main(argv: list[str] | None = None) -> int:
                 print(f"  orphaned (no longer in the CSV, kept): {vid}")
         elif args.command == "validate":
             venues = load_venues(args.venues_dir)
-            validate_collection(venues)
+            validate_collection(venues, taxonomy())
             print(f"{len(venues)} venues valid")
         elif args.command == "build-site":
             venues = load_venues(args.venues_dir)
-            validate_collection(venues)
-            data = build_site_data(venues, args.generated or date.today().isoformat())
+            validate_collection(venues, taxonomy())
+            data = build_site_data(venues, args.generated or date.today().isoformat(), args.linked_only)
             args.out.parent.mkdir(parents=True, exist_ok=True)
             args.out.write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
             print(f"wrote {data['count']} venues to {args.out}")
-    except (CoreImportError, VenueInvalid, VenueFileError) as e:
+        elif args.command == "find-sites":
+            venues = load_venues(args.venues_dir)
+            doc = candidates_document(find_sites(venues, load_ccfddl(args.ccfddl), load_wikidata(args.wikidata)))
+            args.out.parent.mkdir(parents=True, exist_ok=True)
+            args.out.write_text(yaml.safe_dump(doc, sort_keys=False, allow_unicode=True, width=120), encoding="utf-8")
+            s = doc["summary"]
+            print(f"{s['venues']} venues with candidates: {s['with_strong']} strong, {s['weak_only']} weak only")
+        elif args.command == "check-links":
+            venues = load_venues(args.venues_dir)
+            cands = yaml.safe_load(args.candidates.read_text(encoding="utf-8"))["venues"]
+            checks = check_candidates(cands, venues, http_fetcher(), args.workers, args.delay)
+            doc = {"checked_on": date.today().isoformat(), "venues": checks}
+            args.out.parent.mkdir(parents=True, exist_ok=True)
+            args.out.write_text(yaml.safe_dump(doc, sort_keys=False, allow_unicode=True, width=120), encoding="utf-8")
+            counts: dict[str, int] = {}
+            for rows in checks.values():
+                for c in rows:
+                    counts[c["status"]] = counts.get(c["status"], 0) + 1
+            print(", ".join(f"{k} {counts[k]}" for k in sorted(counts)))
+        elif args.command == "apply-links":
+            venues = load_venues(args.venues_dir)
+            cands = yaml.safe_load(args.candidates.read_text(encoding="utf-8"))["venues"]
+            checks = yaml.safe_load(args.checks.read_text(encoding="utf-8"))
+            rejected = set()
+            if args.reject:
+                rejected = {r["url"] for r in yaml.safe_load(args.reject.read_text(encoding="utf-8")) or []}
+            updated, report = apply_links(venues, cands, checks["venues"], checks["checked_on"], rejected)
+            validate_collection(updated)
+            for before, after in zip(venues, updated):
+                if before != after:
+                    write_venue(args.venues_dir, after)
+            print(
+                f"homepages added {len(report['homepage_added'])}, editions added {len(report['edition_added'])}, "
+                f"re-verified {len(report['reverified'])}, conflicts {len(report['conflicts'])}, "
+                f"ambiguous {len(report['ambiguous'])}, failed checks {len(report['failed'])}, "
+                f"rejected {len(report['rejected'])}"
+            )
+            for c in report["conflicts"]:
+                print(f"  conflict {c[0]} {c[1]}: kept {c[2]}, found {c[3]}")
+        elif args.command == "catalog":
+            venues = load_venues(args.venues_dir)
+
+            def section(path):
+                return (yaml.safe_load(path.read_text(encoding="utf-8")) or {}).get("venues", {}) if path else {}
+
+            rows = catalog_rows(venues, section(args.candidates), section(args.checks), read_catalog(args.out))
+            write_catalog(args.out, rows)
+            filled = sum(1 for r in rows if r["url"])
+            print(f"wrote {len(rows)} venues without a link to {args.out} ({filled} with a link typed in)")
+        elif args.command == "add-links":
+            venues = load_venues(args.venues_dir)
+            updated, report = add_links(venues, read_catalog(args.catalog), args.date or date.today().isoformat())
+            validate_collection(updated)
+            for before, after in zip(venues, updated):
+                if before != after:
+                    write_venue(args.venues_dir, after)
+            print(
+                f"added {len(report['added'])}, skipped (already linked) {len(report['skipped_has_link'])}, "
+                f"unknown ids {len(report['unknown_id'])}"
+            )
+            for vid in report["unknown_id"]:
+                print(f"  unknown id: {vid}")
+        elif args.command == "extract-categories":
+            venues = load_venues(args.venues_dir)
+            tax = taxonomy(required=True)
+            found = extract_categories(venues, tax, http_fetcher(), args.workers, args.delay)
+            doc = {"extracted_on": date.today().isoformat(), "venues": found}
+            args.out.parent.mkdir(parents=True, exist_ok=True)
+            args.out.write_text(yaml.safe_dump(doc, sort_keys=False, allow_unicode=True, width=120), encoding="utf-8")
+            if args.review:
+                write_review(args.review, review_rows(venues, found))
+            counts: dict[str, int] = {}
+            for r in found.values():
+                counts[r["status"]] = counts.get(r["status"], 0) + 1
+            print(f"{len(found)} venues: " + ", ".join(f"{k} {counts[k]}" for k in sorted(counts)))
+        elif args.command == "apply-categories":
+            venues = load_venues(args.venues_dir)
+            tax = taxonomy(required=True)
+            doc = yaml.safe_load(args.proposals.read_text(encoding="utf-8")) or {}
+            when = args.date or str(doc.get("extracted_on") or date.today().isoformat())
+            updated, report = apply_categories(venues, doc.get("venues") or {}, tax, when)
+            validate_collection(updated, tax)
+            for before, after in zip(venues, updated):
+                if before != after:
+                    write_venue(args.venues_dir, after)
+            print(", ".join(f"{k.replace('_', ' ')} {len(v)}" for k, v in report.items()))
+    except ValueError as e:  # every conftrack error (CoreImportError, VenueInvalid, ...) is a ValueError
         print(f"error: {e}", file=sys.stderr)
         return 1
     return 0

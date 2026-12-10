@@ -2,11 +2,14 @@ id: acns
 name: International Conference on Applied Cryptography and Network Security
 acronym: ACNS
 type: conference
+homepage:
+  url: http://jianying.space/acns/
+  source_url: https://www.wikidata.org/entity/Q4781524
+  verified: '2026-12-10'
 for_codes:
 - '4604'
 core:
   id: 907
-  flag_yes_no: 'Yes'
 ranks:
 - system: core
   value: B
@@ -14,4 +17,9 @@ ranks:
   edition: ICORE2026
   current: true
   raw: B
-  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)
+  source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
+editions:
+- year: 2027
+  url: https://acns2027.isg.rhul.ac.uk/
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/acns.yml
+  verified: '2026-12-10'

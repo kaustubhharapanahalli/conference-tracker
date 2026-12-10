@@ -2,11 +2,14 @@ id: interspeech-core123
 name: Annual Conference of the International Speech Communication Association (was Eurospeech)
 acronym: Interspeech
 type: conference
+homepage:
+  url: https://www.isca-speech.org/Interspeech
+  source_url: https://www.wikidata.org/entity/Q105692771
+  verified: '2026-12-10'
 for_codes:
 - 0801
 core:
   id: 123
-  flag_yes_no: 'No'
 ranks:
 - system: core
   value: A
@@ -14,4 +17,9 @@ ranks:
   edition: CORE2014
   current: false
   raw: A
-  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)
+  source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
+editions:
+- year: 2027
+  url: https://interspeech2027.org/
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/interspeech.yml
+  verified: '2026-12-10'

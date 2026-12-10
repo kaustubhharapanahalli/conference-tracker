@@ -31,16 +31,16 @@ def test_slugify_truncates_on_word_boundary():
 
 
 def test_parse_handles_quoted_commas_and_strips():
-    (r,) = rows('1029,"Fluid Control, Measurements",,ERA2010,B,No,0913,0901,0915\n')
-    assert r.core_id == 1029
-    assert r.title == "Fluid Control, Measurements"
+    (r,) = rows('90005,"Flow Control, Measurement",,ERA2010,B,No,0913,0901,0915\n')
+    assert r.core_id == 90005
+    assert r.title == "Flow Control, Measurement"
     assert r.acronym is None
     assert r.for_codes == ["0913", "0901", "0915"]
 
 
 def test_parse_strips_trailing_space_in_title():
-    (r,) = rows("2085,ACM Conference on Digital Libraries ,JCDL,CORE2018,A*,No,0806,,\n")
-    assert r.title == "ACM Conference on Digital Libraries"
+    (r,) = rows("90006,Example Conference on Digital Archives ,ECDA,CORE2018,A*,No,0806,,\n")
+    assert r.title == "Example Conference on Digital Archives"
 
 
 def test_parse_rejects_wrong_column_count():
@@ -81,8 +81,8 @@ def test_assign_ids_uses_acronym_then_title():
 
 
 def test_assign_ids_disambiguates_every_collision_with_core_id():
-    rs = rows("1996,Design Automation,DAC,ICORE2026,A*,Yes,CSE,,\n426,Digital Arts,DAC,CORE2018,C,No,0806,,\n")
-    assert assign_ids(rs) == {1996: "dac-core1996", 426: "dac-core426"}
+    rs = rows("90003,Example Design Automation,EDAM,ICORE2026,A*,Yes,CSE,,\n90004,Example Digital Arts,EDAM,CORE2018,C,No,0806,,\n")
+    assert assign_ids(rs) == {90003: "edam-core90003", 90004: "edam-core90004"}
 
 
 def test_assign_ids_is_order_independent():
@@ -91,11 +91,11 @@ def test_assign_ids_is_order_independent():
 
 
 def test_row_to_venue_marks_current_edition():
-    (r,) = rows("2098,International Symposium on Microarchitecture,MICRO,ICORE2026,A*,Yes,CSE,,\n")
-    v = row_to_venue(r, "micro", current_edition="ICORE2026")
-    assert v["id"] == "micro"
+    (r,) = rows("90001,Example Symposium on Processor Design,ESPD,ICORE2026,A*,Yes,CSE,,\n")
+    v = row_to_venue(r, "espd", current_edition="ICORE2026")
+    assert v["id"] == "espd"
     assert v["type"] == "conference"
-    assert v["core"] == {"id": 2098, "flag_yes_no": "Yes"}
+    assert v["core"] == {"id": 90001}
     assert v["for_codes"] == ["CSE"]
     (rank,) = v["ranks"]
     assert rank["system"] == "core" and rank["value"] == "A*" and rank["current"] is True
@@ -103,8 +103,8 @@ def test_row_to_venue_marks_current_edition():
 
 
 def test_row_to_venue_marks_legacy_edition():
-    (r,) = rows("426,Digital Arts and Culture,DAC,CORE2018,C,No,0806,,\n")
-    (rank,) = row_to_venue(r, "dac", current_edition="ICORE2026")["ranks"]
+    (r,) = rows("90004,Example Digital Arts Meeting,EDAM,CORE2018,C,No,0806,,\n")
+    (rank,) = row_to_venue(r, "edam", current_edition="ICORE2026")["ranks"]
     assert rank["current"] is False and rank["edition"] == "CORE2018"
 
 
@@ -115,6 +115,14 @@ def test_row_to_venue_carries_country():
 
 
 def test_row_to_venue_omits_empty_fields():
-    (r,) = rows("2002,Doing IT at Melbourne,,CORE2017,L,No,,,\n")
-    v = row_to_venue(r, "doing-it-at-melbourne", current_edition="ICORE2026")
+    (r,) = rows("90008,Example Local IT Day,,CORE2017,L,No,,,\n")
+    v = row_to_venue(r, "example-local-it-day", current_edition="ICORE2026")
     assert "for_codes" not in v and v["acronym"] is None
+
+
+def test_rank_source_cites_the_portal_not_a_local_file():
+    """Guard: venue files are committed, so they must not name our private copy of the export."""
+    (r,) = rows("90001,Example Symposium on Processor Design,ESPD,ICORE2026,A*,Yes,CSE,,\n")
+    (rank,) = row_to_venue(r, "espd")["ranks"]
+    assert "portal.core.edu.au/conf-ranks" in rank["source"]
+    assert "data/sources" not in rank["source"] and ".csv" not in rank["source"]

@@ -2,12 +2,15 @@ id: ismm-core1400
 name: International Symposium on Memory Management
 acronym: ISMM
 type: conference
+homepage:
+  url: http://www.sigplan.org/Conferences/ISMM/
+  source_url: https://www.wikidata.org/entity/Q6053799
+  verified: '2026-12-10'
 for_codes:
 - '4606'
 - '4612'
 core:
   id: 1400
-  flag_yes_no: 'Yes'
 ranks:
 - system: core
   value: C
@@ -15,4 +18,4 @@ ranks:
   edition: ICORE2026
   current: true
   raw: C
-  source: CORE portal export (portal.core.edu.au/conf-ranks, data/sources/core/exports/core-all.csv)
+  source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
