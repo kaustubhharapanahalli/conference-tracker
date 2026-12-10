@@ -74,5 +74,7 @@ not proof of full conformance.
   downloaded and imported, but an app cannot follow it for updates.
 - There is no feed for an arbitrary filter (for example, a rank and an area
   together). The per-area and per-venue feeds cover the common cases;
-  the watchlist (card #10, "Personal watchlist with shareable URL") is where a
-  personal selection belongs.
+  the watchlist (card #10, "Personal watchlist with shareable URL") filters
+  the page by a personal selection but has no feed of its own: feeds are
+  built ahead of time, and a watchlist exists only in a browser. Subscribe
+  to the feeds of the venues and areas it holds instead.

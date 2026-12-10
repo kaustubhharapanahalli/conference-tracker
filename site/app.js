@@ -3,6 +3,7 @@
 // deadlines view (card #8). The logic lives in filters.js and countdown.js,
 // which have their own tests; this file only reads and writes the page.
 import { KINDS, countdown, inZone, stated, upcoming } from "./countdown.js";
+import { encode, has, inWatch, load, merge, parseHash, save, toggle } from "./watchlist.js";
 import { DEFAULT_STATE, NONE, TIERS, buildTree, categoryLabels, coreRank, feedFor, filterOptions, groupByArea, matches, nextDeadline } from "./filters.js";
 
 const $ = (id) => document.getElementById(id);
@@ -46,6 +47,67 @@ function deadlineText(d) {
   return `${KIND_LABEL.get(d.kind) || d.kind}${d.estimated ? " (estimated)" : ""}: ${stated(d.due, d.timezone_label)}`;
 }
 
+// --- watchlist (card #10) ---------------------------------------------------------
+
+// localStorage can be missing or refuse access (some private modes); then the
+// watchlist lasts for this visit only.
+function storage() {
+  try {
+    const s = window.localStorage;
+    s.getItem("conftrack.watchlist");
+    return s;
+  } catch {
+    const m = new Map();
+    return { getItem: (k) => m.get(k) ?? null, setItem: (k, v) => m.set(k, v) };
+  }
+}
+
+function star(v) {
+  const on = has(MINE.watch, "venues", v.id);
+  const b = Object.assign(document.createElement("button"), { type: "button", className: "star", textContent: on ? "★" : "☆" });
+  b.setAttribute("aria-pressed", String(on));
+  b.title = `${on ? "Remove" : "Add"} ${v.acronym || v.name} ${on ? "from" : "to"} my watchlist`;
+  b.addEventListener("click", () => change(toggle(MINE.watch, "venues", v.id)));
+  return b;
+}
+
+function change(watch) {
+  MINE.watch = watch;
+  if (!save(STORE, watch, KNOWN)) $("share-out").textContent = "This browser would not save the watchlist; it lasts for this visit only.";
+  rerender();
+}
+
+// The watchlist in use: a shared one while it is being looked at, else one's own.
+const active = () => SHARED.watch || MINE.watch;
+
+const plural = (n, word) => `${n} ${word}${n === 1 ? "" : "s"}`;
+
+function renderWatch(area, tree) {
+  const w = active();
+  const n = w.venues.length + w.areas.length;
+  $("watched-label").textContent = SHARED.watch ? `Shared watchlist only (${n})` : `My watchlist only (${n})`;
+  const b = $("watch-area");
+  b.hidden = !tree.byId.has(area) || !!SHARED.watch;
+  if (!b.hidden) {
+    const on = has(MINE.watch, "areas", area);
+    b.textContent = `${on ? "★ Watching" : "☆ Watch"} ${tree.byId.get(area).name}`;
+    b.setAttribute("aria-pressed", String(on));
+  }
+  $("share").hidden = !!SHARED.watch;
+  $("shared").hidden = !SHARED.watch;
+  if (SHARED.watch) {
+    const s = SHARED.watch;
+    $("shared-text").textContent = `This link shares a watchlist of ${plural(s.venues.length, "venue")} and ${plural(s.areas.length, "area")}, shown below. Your own watchlist is unchanged.`;
+  }
+}
+
+function shareLink() {
+  const params = encode(MINE.watch);
+  const viewPart = view() === "deadlines" ? "view=deadlines" : "";
+  const hash = [viewPart, params].filter(Boolean).join("&");
+  return `${location.origin}${location.pathname}${hash ? "#" + hash : ""}`;
+}
+
 function row(v, tree, now) {
   const r = coreRank(v) || {};
   const next = nextDeadline(v, now);
@@ -57,6 +119,7 @@ function row(v, tree, now) {
     if (!r.current) td.className = "legacy";
     tr.append(td);
   }
+  tr.children[0].prepend(star(v), " ");
   // Link the name to the newest edition's page, else the series homepage.
   // The schema only admits http(s) URLs, so href cannot be a script URL.
   const link = websiteOf(v);
@@ -153,6 +216,7 @@ function deadlineRow(d, now, zone) {
     a.textContent = tr.children[3].textContent;
     tr.children[3].replaceChildren(a);
   }
+  tr.children[3].prepend(star(d.venue), " ");
   return tr;
 }
 
@@ -184,9 +248,11 @@ function view() {
 
 function render(venues, tree) {
   const state = readState();
-  const shown = venues.filter((v) => matches(v, state, tree));
+  const watched = $("watched").checked;
+  const shown = venues.filter((v) => matches(v, state, tree) && (!watched || inWatch(v, active(), tree)));
   const deadlines = view() === "deadlines";
   renderFeed(state.area, tree);
+  renderWatch(state.area, tree);
   $("groups").hidden = deadlines;
   $("deadlines").hidden = !deadlines;
   $("deadline-controls").hidden = !deadlines;
@@ -227,13 +293,51 @@ $("kinds").append(
 );
 fillSelect("zone", [[LOCAL, `my time zone (${LOCAL})`], ...(LOCAL === "UTC" ? [] : [["UTC", "UTC"]])]);
 
+// The watchlist lives in this browser; a shared one arrives in the address.
+const KNOWN = { venues: new Set(data.venues.map((v) => v.id)), areas: new Set(tree.nodes.map((n) => n.id)) };
+const STORE = storage();
+const MINE = { watch: load(STORE, KNOWN) };
+const SHARED = { watch: null };
+
 // The view is kept in the address (#deadlines), so it can be bookmarked.
-if (location.hash === "#deadlines") document.querySelector("input[value=deadlines]").checked = true;
+const opened = parseHash(location.hash, KNOWN);
+if (opened.view === "deadlines") document.querySelector("input[value=deadlines]").checked = true;
+if (opened.shared) {
+  SHARED.watch = opened.shared;
+  $("watched").checked = true;
+}
 const rerender = () => render(data.venues, tree);
-for (const id of ["q", "area", "rank", "type", "edition", "legacy", "kinds", "estimated", "zone"]) $(id).addEventListener("input", rerender);
+for (const id of ["q", "area", "rank", "type", "edition", "legacy", "kinds", "estimated", "zone", "watched"]) $(id).addEventListener("input", rerender);
+$("watch-area").addEventListener("click", () => change(toggle(MINE.watch, "areas", $("area").value)));
+$("share").addEventListener("click", () => {
+  const out = $("share-out");
+  if (!encode(MINE.watch)) {
+    out.textContent = "Your watchlist is empty; star venues or watch an area first.";
+    return;
+  }
+  // Show the link at once: the clipboard can refuse, or never answer, and the
+  // link must not depend on it.
+  const link = shareLink();
+  out.textContent = `Link: ${link}`;
+  navigator.clipboard?.writeText(link).then(
+    () => out.textContent === `Link: ${link}` && (out.textContent = `Copied: ${link}`),
+    () => {},
+  );
+});
+const leaveShared = () => {
+  SHARED.watch = null;
+  history.replaceState(null, "", view() === "deadlines" ? "#deadlines" : location.pathname);
+  rerender();
+};
+$("shared-add").addEventListener("click", () => {
+  const w = merge(MINE.watch, SHARED.watch);
+  leaveShared();
+  change(w);
+});
+$("shared-close").addEventListener("click", leaveShared);
 for (const r of document.querySelectorAll("input[name=view]"))
   r.addEventListener("input", () => {
-    history.replaceState(null, "", view() === "deadlines" ? "#deadlines" : location.pathname);
+    if (!SHARED.watch) history.replaceState(null, "", view() === "deadlines" ? "#deadlines" : location.pathname);
     rerender();
   });
 setInterval(() => view() === "deadlines" && rerender(), 60_000);

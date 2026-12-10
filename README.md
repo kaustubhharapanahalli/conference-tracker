@@ -7,8 +7,7 @@ diff.
 
 **Status:** early. The data model, the importer for the CORE conference
 rankings, categories for linked venues, deadlines, a venue browser and a
-deadline countdown view and calendar feeds exist. The watchlist is planned,
-not built.
+deadline countdown view, calendar feeds and a personal watchlist exist.
 
 ## What it does today
 
@@ -40,6 +39,11 @@ not built.
 - Builds iCalendar (.ics) feeds with the site: one per venue with all its
   deadlines, and one per area with its venues' abstract and full-paper
   deadlines. The page links to them (see `docs/calendar-feeds.md`).
+- Keeps a personal watchlist in your browser, with no account: star venues
+  and watch areas (a watched area includes its sub-areas), then show only the
+  watchlist in either view. "Copy a link to my watchlist" puts it in the
+  address to share; opening such a link shows that watchlist without changing
+  your own, and offers to add it (see `docs/watchlist.md`).
 
 ## What it does not do (yet)
 
@@ -48,6 +52,8 @@ not built.
   estimated date has not been announced.
 - Calendar feeds can be downloaded, but not subscribed to until the site has a
   public address.
+- A watchlist stays in one browser. It does not sync between devices, except
+  by its link, and has no calendar feed of its own.
 - Categories cover only the 176 linked venues whose call for papers gave a
   proposal. They are read by a program, not checked by hand, and a venue file
   says which method found each one (`basis`).
@@ -135,6 +141,7 @@ uv run conftrack apply-categories data/venues data/work/category-proposals.yaml
 | `docs/adr/`              | Architecture decision records                              |
 | `docs/data-sources/`     | Where each upstream file came from, and its quirks         |
 | `docs/calendar-feeds.md` | What the .ics feeds contain and why                        |
+| `docs/watchlist.md`      | How the watchlist is stored and shared                     |
 
 ## Data and licensing
 

@@ -3,6 +3,8 @@
 - Card #6: import -> categories -> build-site -> ``site/filters.js`` groups and filters.
 - Card #8: import -> seed-deadlines -> build-site -> ``site/countdown.js`` lists,
   counts down and converts deadlines.
+- Card #10: import -> categories -> build-site -> ``site/watchlist.js`` saves a
+  watchlist, shares it in a link, and filters the built venues by it.
 """
 
 import json
@@ -117,3 +119,47 @@ def test_seeded_deadlines_count_down_in_the_browser_code(tmp_path):
             "left": "45 days",
         }
     ]
+
+
+WATCHLIST = """
+import { readFileSync } from "node:fs";
+import { buildTree } from "%s";
+import { encode, inWatch, load, parseHash, save, toggle } from "%s";
+const data = JSON.parse(readFileSync(process.argv[2], "utf8"));
+const tree = buildTree(data.taxonomy);
+const known = { venues: new Set(data.venues.map((v) => v.id)), areas: new Set(tree.nodes.map((n) => n.id)) };
+const m = new Map();
+const store = { getItem: (k) => m.get(k) ?? null, setItem: (k, v) => m.set(k, v) };
+let w = toggle(load(store, known), "venues", "edw-r");
+w = toggle(w, "areas", "systems");
+save(store, w, known);
+const mine = load(store, known);
+const link = `view=deadlines&${encode(mine)}`;
+const opened = parseHash("#" + link + ",nosuch", known);
+const watched = (watch) => data.venues.filter((v) => inWatch(v, watch, tree)).map((v) => v.id).sort();
+console.log(JSON.stringify({ link, view: opened.view, shared: opened.shared, mine: watched(mine), theirs: watched(opened.shared) }));
+"""
+
+
+@pytest.mark.skipif(NODE is None, reason="Node.js is needed to run the page's own code")
+def test_a_watchlist_is_saved_shared_and_filters_the_built_venues(tmp_path):
+    data = tmp_path / "data"
+    venues = data / "venues"
+    venues.mkdir(parents=True)
+    (data / "taxonomy.yaml").write_text(TAXONOMY)
+    assert main(["import-core", str(FIX), str(venues)]) == 0
+    categorise(venues, "espd", "computer-architecture")
+    categorise(venues, "edw-r", "databases")
+    out = tmp_path / "venues.json"
+    assert main(["build-site", str(venues), str(out), "--generated", "2026-12-10"]) == 0
+
+    script = tmp_path / "watch.mjs"
+    script.write_text(WATCHLIST % ((ROOT / "site/filters.js").as_uri(), (ROOT / "site/watchlist.js").as_uri()))
+    runs = [subprocess.run([NODE, str(script), str(out)], capture_output=True, text=True, check=True).stdout for _ in range(2)]
+    assert runs[0] == runs[1]  # same data, same link and same venues
+    got = json.loads(runs[0])
+    assert got["link"] == "view=deadlines&v=edw-r&a=systems"
+    assert got["view"] == "deadlines"
+    assert got["shared"] == {"venues": ["edw-r"], "areas": ["systems"]}  # the unknown id is dropped
+    # espd is watched through its sub-area of Systems; edw-r because it is starred.
+    assert got["mine"] == got["theirs"] == ["edw-r", "espd"]
