@@ -23,3 +23,5 @@ tr.estimated td { font-style: italic; color: #59636e; }
 #deadlines td.near { color: #9a6700; font-weight: 600; }
 #deadlines td { white-space: nowrap; }
 [hidden] { display: none !important; }
+
+a.ics { font-size: 0.85em; }

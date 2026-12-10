@@ -151,3 +151,19 @@ test("the next deadline keeps the zone name the venue gave, for display as state
   const v = { ...ICML, editions: [ed(2027, [{ kind: "paper", due: "2027-01-29T17:00:00-08:00", timezone_label: "PT" }])] };
   assert.equal(nextDeadline(v, NOW).timezone_label, "PT");
 });
+
+import { feedFor } from "../../site/filters.js";
+
+const FEEDS = { venues: ["icml"], areas: ["ai", "ml"] };
+
+test("calendar feeds: an area or venue with a built feed links to it", () => {
+  assert.equal(feedFor("areas", "ml", FEEDS), "data/ics/areas/ml.ics");
+  assert.equal(feedFor("venues", "icml", FEEDS), "data/ics/venues/icml.ics");
+});
+
+test("calendar feeds: no link where no feed was built, or for all areas", () => {
+  assert.equal(feedFor("areas", "systems", FEEDS), null);
+  assert.equal(feedFor("areas", "", FEEDS), null);
+  assert.equal(feedFor("venues", "osdi", FEEDS), null);
+  assert.equal(feedFor("areas", "ml", undefined), null);
+});

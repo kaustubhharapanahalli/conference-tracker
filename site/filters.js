@@ -184,3 +184,15 @@ export function nextDeadline(v, now) {
   const { t, ...out } = best;
   return out;
 }
+
+/**
+ * The calendar feed (card #9) for a venue or an area, or null if the build
+ * made none for it (no deadlines, or no area chosen).
+ *
+ * @param {"venues"|"areas"} kind
+ * @param {string} id
+ * @param {{venues: string[], areas: string[]}} [feeds] As listed in the data file.
+ */
+export function feedFor(kind, id, feeds) {
+  return id && feeds && (feeds[kind] || []).includes(id) ? `data/ics/${kind}/${id}.ics` : null;
+}

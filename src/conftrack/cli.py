@@ -12,6 +12,7 @@ from datetime import date
 import yaml
 
 from conftrack.build import build_site_data
+from conftrack.ics import build_feeds, write_feeds
 from conftrack.categories import apply_categories, extract_categories, review_rows, write_review
 from conftrack.deadlines import apply_checks, check_deadlines, seed_deadlines
 from conftrack.catalog import add_links, catalog_rows, read_catalog, write_catalog
@@ -137,10 +138,16 @@ def main(argv: list[str] | None = None) -> int:
             venues = load_venues(args.venues_dir)
             tax = taxonomy()
             validate_collection(venues, tax)
-            data = build_site_data(venues, args.generated or date.today().isoformat(), args.linked_only, tax)
+            generated = args.generated or date.today().isoformat()
+            data = build_site_data(venues, generated, args.linked_only, tax)
+            feeds = build_feeds(data["venues"], tax, generated)
+            data["feeds"] = {
+                kind: [Path(p).stem for p in feeds if p.startswith(f"{kind}/")] for kind in ("venues", "areas")
+            }
+            write_feeds(args.out.parent / "ics", feeds)
             args.out.parent.mkdir(parents=True, exist_ok=True)
             args.out.write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
-            print(f"wrote {data['count']} venues to {args.out}")
+            print(f"wrote {data['count']} venues to {args.out} and {len(feeds)} calendar feeds to {args.out.parent / 'ics'}")
         elif args.command == "find-sites":
             venues = load_venues(args.venues_dir)
             doc = candidates_document(find_sites(venues, load_ccfddl(args.ccfddl), load_wikidata(args.wikidata)))

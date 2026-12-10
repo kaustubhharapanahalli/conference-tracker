@@ -3,7 +3,7 @@
 // deadlines view (card #8). The logic lives in filters.js and countdown.js,
 // which have their own tests; this file only reads and writes the page.
 import { KINDS, countdown, inZone, stated, upcoming } from "./countdown.js";
-import { DEFAULT_STATE, NONE, TIERS, buildTree, categoryLabels, coreRank, filterOptions, groupByArea, matches, nextDeadline } from "./filters.js";
+import { DEFAULT_STATE, NONE, TIERS, buildTree, categoryLabels, coreRank, feedFor, filterOptions, groupByArea, matches, nextDeadline } from "./filters.js";
 
 const $ = (id) => document.getElementById(id);
 
@@ -72,6 +72,12 @@ function row(v, tree, now) {
     cell.classList.add("advisory");
     cell.title = r.advisory;
     cell.textContent += " ⚠";
+  }
+  const ics = feedFor("venues", v.id, FEEDS);
+  if (ics) {
+    const a = Object.assign(document.createElement("a"), { href: ics, className: "ics", textContent: "calendar" });
+    a.title = `All of ${v.acronym || v.name}'s deadlines as a calendar feed (.ics)`;
+    tr.children[4].append(" ", a);
   }
   if (next) {
     const cell = tr.children[4];
@@ -159,6 +165,19 @@ function renderDeadlines(shown) {
   return rows.length;
 }
 
+// Calendar feeds (card #9): the chosen area's feed, or a pointer to the venue feeds.
+function renderFeed(area, tree) {
+  const p = $("feed");
+  const href = feedFor("areas", area, FEEDS);
+  if (!href) {
+    p.textContent = "Calendar feeds: choose an area for its submission deadlines, or use a venue's own calendar link.";
+    return;
+  }
+  const a = Object.assign(document.createElement("a"), { href, textContent: `${tree.byId.get(area).name} submission deadlines (.ics)` });
+  const url = new URL(href, location.href).href;
+  p.replaceChildren("Calendar feed: ", a, `. To subscribe, add ${url} to your calendar app by URL; it then updates itself.`);
+}
+
 function view() {
   return document.querySelector("input[name=view]:checked").value;
 }
@@ -167,6 +186,7 @@ function render(venues, tree) {
   const state = readState();
   const shown = venues.filter((v) => matches(v, state, tree));
   const deadlines = view() === "deadlines";
+  renderFeed(state.area, tree);
   $("groups").hidden = deadlines;
   $("deadlines").hidden = !deadlines;
   $("deadline-controls").hidden = !deadlines;
@@ -181,6 +201,7 @@ function render(venues, tree) {
 
 const data = await (await fetch("data/venues.json")).json();
 $("generated").textContent = data.generated;
+const FEEDS = data.feeds;
 // Attribution links come from the data file, so CORE's URLs live in one place (build.py).
 for (const a of document.querySelectorAll("a[data-attr]")) {
   const href = data.attribution.core[a.dataset.attr];

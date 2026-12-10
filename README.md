@@ -7,7 +7,7 @@ diff.
 
 **Status:** early. The data model, the importer for the CORE conference
 rankings, categories for linked venues, deadlines, a venue browser and a
-deadline countdown view exist. Calendar export and the watchlist are planned,
+deadline countdown view and calendar feeds exist. The watchlist is planned,
 not built.
 
 ## What it does today
@@ -37,13 +37,17 @@ not built.
   same instant in your own time zone or UTC. Kinds can be chosen (abstract and
   full paper by default; rebuttal, notification and camera-ready on request)
   and estimated dates left out. The list follows the venue filters above.
+- Builds iCalendar (.ics) feeds with the site: one per venue with all its
+  deadlines, and one per area with its venues' abstract and full-paper
+  deadlines. The page links to them (see `docs/calendar-feeds.md`).
 
 ## What it does not do (yet)
 
 - Deadlines are a guide, not the authority. Check the venue's own page before
   you submit; a date without its own source was not found there, and an
   estimated date has not been announced.
-- No calendar export yet.
+- Calendar feeds can be downloaded, but not subscribed to until the site has a
+  public address.
 - Categories cover only the 176 linked venues whose call for papers gave a
   proposal. They are read by a program, not checked by hand, and a venue file
   says which method found each one (`basis`).
@@ -119,17 +123,18 @@ uv run conftrack apply-categories data/venues data/work/category-proposals.yaml
 
 ## Layout
 
-| Path                 | What it holds                                              |
-| -------------------- | ---------------------------------------------------------- |
-| `data/sources/`      | Upstream exports, kept locally, never committed            |
-| `data/taxonomy.yaml` | Category tree venues are tagged with                       |
-| `data/work/`         | Review files built from sources, never committed           |
-| `data/venues/`       | One `<id>.yaml` per venue: the source of truth             |
-| `src/conftrack/`     | Importer, schema, validator, site-data builder, CLI        |
-| `site/`              | Static site (HTML, CSS, JavaScript; no build step)         |
-| `tests/`             | Unit and functional tests, fixtures; `js/` for the browser |
-| `docs/adr/`          | Architecture decision records                              |
-| `docs/data-sources/` | Where each upstream file came from, and its quirks         |
+| Path                     | What it holds                                              |
+| ------------------------ | ---------------------------------------------------------- |
+| `data/sources/`          | Upstream exports, kept locally, never committed            |
+| `data/taxonomy.yaml`     | Category tree venues are tagged with                       |
+| `data/work/`             | Review files built from sources, never committed           |
+| `data/venues/`           | One `<id>.yaml` per venue: the source of truth             |
+| `src/conftrack/`         | Importer, schema, validator, site-data builder, CLI        |
+| `site/`                  | Static site (HTML, CSS, JavaScript; no build step)         |
+| `tests/`                 | Unit and functional tests, fixtures; `js/` for the browser |
+| `docs/adr/`              | Architecture decision records                              |
+| `docs/data-sources/`     | Where each upstream file came from, and its quirks         |
+| `docs/calendar-feeds.md` | What the .ics feeds contain and why                        |
 
 ## Data and licensing
 
