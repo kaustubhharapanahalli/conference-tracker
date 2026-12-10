@@ -39,6 +39,25 @@ same document, and CORE's reporting guidelines, ask that a reported rank link
 to the rank descriptions and the portal, carry its edition, and apply only to
 main-track full papers.
 
+### Where each finding was read
+
+All pages were read on 2026-11-19 (2026-11-20 UTC), unless noted.
+
+| Source                                | Read at                                                                                                                                                    |
+| ------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| CORE / ICORE portal                   | <https://www.core.edu.au/conference-portal>, <https://www.core.edu.au/conference-portal/About-the-db>, and CORE's robots.txt                               |
+| CORE documents                        | `dora-discussion.pdf` and `guidelines-for-reporting-rankings-2021.pdf`, downloaded by hand from CORE (see `docs/data-sources/core.md` for their checksums) |
+| ccf-deadlines                         | <https://github.com/ccfddl/ccf-deadlines> (LICENSE file)                                                                                                   |
+| paperswithcode/ai-deadlines           | <https://github.com/paperswithcode/ai-deadlines>                                                                                                           |
+| huggingface/ai-deadlines              | <https://github.com/huggingface/ai-deadlines/blob/main/LICENSE>                                                                                            |
+| sec-deadlines                         | <https://github.com/sec-deadlines/sec-deadlines.github.io>                                                                                                 |
+| sys-deadlines                         | <https://github.com/khale/sys-deadlines>                                                                                                                   |
+| net-deadlines                         | URL not recorded                                                                                                                                           |
+| CCF list                              | <https://www.ccf.org.cn/Academic_Evaluation/By_category/2024-06-28/825349.shtml> and CCF's robots.txt                                                      |
+| Google Scholar Metrics                | <https://scholar.google.com/intl/en/scholar/metrics.html>, the Scholar about and help pages, and <https://policies.google.com/terms>                       |
+| WikiCFP                               | <http://www.wikicfp.com/cfp/terms.jsp>                                                                                                                     |
+| lixin4ever/Conference-Acceptance-Rate | <https://github.com/lixin4ever/Conference-Acceptance-Rate>                                                                                                 |
+
 ## Decision
 
 1. Code is MIT licensed. Data is not, until each source is cleared.
