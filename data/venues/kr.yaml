@@ -24,3 +24,20 @@ editions:
   url: https://kr.org/KR2027/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/kr.yml
   verified: '2026-12-10'
+  deadlines:
+  - kind: abstract
+    label: 'Main track; author response period: June 15-18, 2027'
+    due: '2027-04-23T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: 'Main track; author response period: June 15-18, 2027'
+    due: '2027-04-28T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: rebuttal-end
+    label: 'Main track; author response period: June 15-18, 2027'
+    due: '2027-06-18T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: notification
+    label: 'Main track; author response period: June 15-18, 2027'
+    due: '2027-06-30T23:59:59-12:00'
+    timezone_label: AoE

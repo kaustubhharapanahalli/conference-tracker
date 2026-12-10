@@ -25,3 +25,28 @@ editions:
   url: https://ecai2027.org/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/ecai.yml
   verified: '2026-12-10'
+  deadlines:
+  - kind: abstract
+    label: Main track; phase 1 notification June 11; author response June 26-30.
+    due: '2027-04-26T23:59:59-12:00'
+    timezone_label: AoE
+    source_url: https://ecai2027.org/
+    verified: '2026-12-10'
+  - kind: paper
+    label: Main track; phase 1 notification June 11; author response June 26-30.
+    due: '2027-04-30T23:59:59-12:00'
+    timezone_label: AoE
+    source_url: https://ecai2027.org/
+    verified: '2026-12-10'
+  - kind: rebuttal-end
+    label: Main track; phase 1 notification June 11; author response June 26-30.
+    due: '2027-06-30T23:59:59-12:00'
+    timezone_label: AoE
+    source_url: https://ecai2027.org/
+    verified: '2026-12-10'
+  - kind: notification
+    label: Main track; phase 1 notification June 11; author response June 26-30.
+    due: '2027-07-16T23:59:59-12:00'
+    timezone_label: AoE
+    source_url: https://ecai2027.org/
+    verified: '2026-12-10'

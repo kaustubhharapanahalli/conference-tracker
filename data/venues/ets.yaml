@@ -19,3 +19,19 @@ editions:
   url: https://www.ets2027.co.uk/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/ets.yml
   verified: '2026-12-10'
+  deadlines:
+  - kind: abstract
+    label: Regular papers; official CFP dates. Clock 23:59:59 and timezone AoE are repository defaults,
+      not published cutoff precision.
+    due: '2026-12-08T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Regular papers; official CFP dates. Clock 23:59:59 and timezone AoE are repository defaults,
+      not published cutoff precision.
+    due: '2026-12-15T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: notification
+    label: Regular papers; official CFP dates. Clock 23:59:59 and timezone AoE are repository defaults,
+      not published cutoff precision.
+    due: '2027-02-19T23:59:59-12:00'
+    timezone_label: AoE

@@ -28,3 +28,32 @@ editions:
   url: https://conferences.sigcomm.org/imc/2027/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/imc.yml
   verified: '2026-12-10'
+  deadlines:
+  - kind: abstract
+    label: Cycle 1; rebuttal period January 26-February 2, 2027
+    due: '2026-11-10T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Cycle 1; rebuttal period January 26-February 2, 2027
+    due: '2026-11-17T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: rebuttal-end
+    label: Cycle 1; rebuttal period January 26-February 2, 2027
+    due: '2027-02-02T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: notification
+    label: Cycle 1; rebuttal period January 26-February 2, 2027
+    due: '2027-02-25T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: abstract
+    label: Cycle 2
+    due: '2027-03-31T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Cycle 2
+    due: '2027-04-07T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: notification
+    label: Cycle 2
+    due: '2027-07-22T23:59:59-12:00'
+    timezone_label: AoE

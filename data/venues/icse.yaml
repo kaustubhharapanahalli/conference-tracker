@@ -28,3 +28,44 @@ editions:
   url: https://conf.researchr.org/home/icse-2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/icse.yml
   verified: '2026-12-10'
+  deadlines:
+  - kind: abstract
+    label: Single Submission Cycle Deadline
+    due: '2026-06-23T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Single Submission Cycle Deadline
+    due: '2026-06-30T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: rebuttal-end
+    label: Single Submission Cycle Deadline
+    due: '2026-09-25T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: notification
+    label: Single Submission Cycle Deadline
+    due: '2026-12-18T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2028
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/icse.yml
+  verified: '2026-12-10'
+  deadlines:
+  - kind: abstract
+    label: Single Submission Cycle Deadline
+    due: '2027-06-23T23:59:59-12:00'
+    timezone_label: AoE
+    estimated: true
+  - kind: paper
+    label: Single Submission Cycle Deadline
+    due: '2027-06-30T23:59:59-12:00'
+    timezone_label: AoE
+    estimated: true
+  - kind: rebuttal-end
+    label: Single Submission Cycle Deadline
+    due: '2027-09-25T23:59:59-12:00'
+    timezone_label: AoE
+    estimated: true
+  - kind: notification
+    label: Single Submission Cycle Deadline
+    due: '2027-12-18T23:59:59-12:00'
+    timezone_label: AoE
+    estimated: true

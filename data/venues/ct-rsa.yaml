@@ -19,3 +19,17 @@ editions:
   url: https://www.esat.kuleuven.be/cosic/events/ct-rsa-2027/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/ct-rsa.yml
   verified: '2026-12-10'
+  deadlines:
+  - kind: paper
+    label: Paper submission deadline
+    due: '2026-10-22T23:59:59-12:00'
+    timezone_label: UTC-12
+- year: 2028
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/ct-rsa.yml
+  verified: '2026-12-10'
+  deadlines:
+  - kind: paper
+    label: Paper submission deadline
+    due: '2027-10-22T23:59:59-12:00'
+    timezone_label: UTC-12
+    estimated: true

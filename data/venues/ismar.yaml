@@ -20,3 +20,12 @@ editions:
   url: https://www.ieeeismar.net/2027/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/ismar.yml
   verified: '2026-12-10'
+  deadlines:
+  - kind: abstract
+    due: '2027-03-09T23:59:59-12:00'
+    timezone_label: AoE
+    estimated: true
+  - kind: paper
+    due: '2027-03-16T23:59:59-12:00'
+    timezone_label: AoE
+    estimated: true

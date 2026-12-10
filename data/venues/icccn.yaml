@@ -19,3 +19,13 @@ editions:
   url: http://www.icccn.org/ICCCN27/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/icccn.yml
   verified: '2026-12-10'
+  deadlines:
+  - kind: abstract
+    due: '2027-02-12T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2027-02-19T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: notification
+    due: '2027-04-16T23:59:59-12:00'
+    timezone_label: AoE

@@ -28,3 +28,40 @@ editions:
   url: https://asiaccs2027.cityu.edu.mo/index.html
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/asiaccs.yml
   verified: '2026-12-10'
+  deadlines:
+  - kind: paper
+    label: 1st round Deadline
+    due: '2026-08-21T23:59:59-12:00'
+    timezone_label: AoE
+    source_url: https://asiaccs2027.cityu.edu.mo/call-for-papers/index.html
+    verified: '2026-12-10'
+  - kind: rebuttal-end
+    label: 1st round Deadline
+    due: '2026-10-30T23:59:59-12:00'
+    timezone_label: AoE
+    source_url: https://asiaccs2027.cityu.edu.mo/call-for-papers/index.html
+    verified: '2026-12-10'
+  - kind: notification
+    label: 1st round Deadline
+    due: '2026-11-13T23:59:59-12:00'
+    timezone_label: AoE
+    source_url: https://asiaccs2027.cityu.edu.mo/call-for-papers/index.html
+    verified: '2026-12-10'
+  - kind: paper
+    label: 2nd round Deadline
+    due: '2026-12-11T23:59:59-12:00'
+    timezone_label: AoE
+    source_url: https://asiaccs2027.cityu.edu.mo/call-for-papers/index.html
+    verified: '2026-12-10'
+  - kind: rebuttal-end
+    label: 2nd round Deadline
+    due: '2027-03-12T23:59:59-12:00'
+    timezone_label: AoE
+    source_url: https://asiaccs2027.cityu.edu.mo/call-for-papers/index.html
+    verified: '2026-12-10'
+  - kind: notification
+    label: 2nd round Deadline
+    due: '2027-03-31T23:59:59-12:00'
+    timezone_label: AoE
+    source_url: https://asiaccs2027.cityu.edu.mo/call-for-papers/index.html
+    verified: '2026-12-10'

@@ -24,3 +24,13 @@ editions:
   url: https://networking.ifip.org/2027/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/networking.yml
   verified: '2026-12-10'
+  deadlines:
+  - kind: abstract
+    due: '2027-01-15T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2027-01-22T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: notification
+    due: '2027-04-09T23:59:59-12:00'
+    timezone_label: AoE

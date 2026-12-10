@@ -25,3 +25,35 @@ editions:
   url: https://www.date-conference.com/call-for-papers
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/date.yml
   verified: '2026-12-10'
+  deadlines:
+  - kind: abstract
+    due: '2026-09-13T23:59:00-12:00'
+    timezone_label: AoE
+    source_url: https://www.date-conference.com/call-for-papers
+    verified: '2026-12-10'
+  - kind: paper
+    due: '2026-09-20T23:59:00-12:00'
+    timezone_label: AoE
+    source_url: https://www.date-conference.com/call-for-papers
+    verified: '2026-12-10'
+  - kind: notification
+    due: '2026-11-23T23:59:59-12:00'
+    timezone_label: AoE
+    source_url: https://www.date-conference.com/call-for-papers
+    verified: '2026-12-10'
+- year: 2028
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/date.yml
+  verified: '2026-12-10'
+  deadlines:
+  - kind: abstract
+    due: '2027-09-13T23:59:00-12:00'
+    timezone_label: AoE
+    estimated: true
+  - kind: paper
+    due: '2027-09-20T23:59:00-12:00'
+    timezone_label: AoE
+    estimated: true
+  - kind: notification
+    due: '2027-11-23T23:59:59-12:00'
+    timezone_label: AoE
+    estimated: true

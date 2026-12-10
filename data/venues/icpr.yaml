@@ -24,3 +24,19 @@ editions:
   url: https://www.icpr2027.com/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/icpr.yml
   verified: '2026-12-10'
+  deadlines:
+  - kind: abstract
+    label: All dates tentative; March 1 is paper registration; author rebuttal May 17 (provisional, cutoff
+      unspecified)
+    due: '2027-03-01T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: All dates tentative; March 1 is paper registration; author rebuttal May 17 (provisional, cutoff
+      unspecified)
+    due: '2027-03-08T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: notification
+    label: All dates tentative; March 1 is paper registration; author rebuttal May 17 (provisional, cutoff
+      unspecified)
+    due: '2027-06-14T23:59:59-12:00'
+    timezone_label: AoE

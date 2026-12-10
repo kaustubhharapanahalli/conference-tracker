@@ -19,3 +19,36 @@ editions:
   url: https://eurosp2027.ieee-security.org/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/eurosp.yml
   verified: '2026-12-10'
+  deadlines:
+  - kind: abstract
+    due: '2026-11-25T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    due: '2026-12-02T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: rebuttal-end
+    due: '2027-03-01T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: notification
+    due: '2027-03-18T23:59:59-12:00'
+    timezone_label: UTC-12
+- year: 2028
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/eurosp.yml
+  verified: '2026-12-10'
+  deadlines:
+  - kind: abstract
+    due: '2027-11-25T23:59:59-12:00'
+    timezone_label: UTC-12
+    estimated: true
+  - kind: paper
+    due: '2027-12-02T23:59:59-12:00'
+    timezone_label: UTC-12
+    estimated: true
+  - kind: rebuttal-end
+    due: '2028-03-01T23:59:59-12:00'
+    timezone_label: UTC-12
+    estimated: true
+  - kind: notification
+    due: '2028-03-18T23:59:59-12:00'
+    timezone_label: UTC-12
+    estimated: true

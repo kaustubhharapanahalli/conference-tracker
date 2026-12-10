@@ -19,3 +19,24 @@ editions:
   url: https://conf.researchr.org/home/issta-2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/issta.yml
   verified: '2026-12-10'
+  deadlines:
+  - kind: abstract
+    due: '2027-01-08T23:59:59-12:00'
+    timezone_label: AoE
+    source_url: https://conf.researchr.org/home/issta-2027
+    verified: '2026-12-10'
+  - kind: paper
+    due: '2027-01-11T23:59:59-12:00'
+    timezone_label: AoE
+    source_url: https://conf.researchr.org/home/issta-2027
+    verified: '2026-12-10'
+  - kind: rebuttal-end
+    due: '2027-03-25T23:59:59-12:00'
+    timezone_label: AoE
+    source_url: https://conf.researchr.org/home/issta-2027
+    verified: '2026-12-10'
+  - kind: notification
+    due: '2027-06-17T23:59:59-12:00'
+    timezone_label: AoE
+    source_url: https://conf.researchr.org/home/issta-2027
+    verified: '2026-12-10'

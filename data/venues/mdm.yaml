@@ -20,3 +20,10 @@ editions:
   url: https://mdm2027.github.io/index.html
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/mdm.yml
   verified: '2026-12-10'
+  deadlines:
+  - kind: paper
+    due: '2027-01-25T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: notification
+    due: '2027-03-25T23:59:59-12:00'
+    timezone_label: AoE

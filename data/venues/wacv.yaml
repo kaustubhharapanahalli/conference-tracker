@@ -36,3 +36,81 @@ editions:
   url: https://wacv.thecvf.com/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/wacv.yml
   verified: '2026-12-10'
+  deadlines:
+  - kind: abstract
+    label: First round
+    due: '2026-06-19T23:59:59-12:00'
+    timezone_label: AoE
+    source_url: https://wacv.thecvf.com/Conferences/2027/CallForPapers
+    verified: '2026-12-10'
+  - kind: paper
+    label: First round
+    due: '2026-06-26T23:59:59-12:00'
+    timezone_label: AoE
+    source_url: https://wacv.thecvf.com/Conferences/2027/CallForPapers
+    verified: '2026-12-10'
+  - kind: abstract
+    label: Second round
+    due: '2026-08-21T23:59:59-12:00'
+    timezone_label: AoE
+    source_url: https://wacv.thecvf.com/Conferences/2027/CallForPapers
+    verified: '2026-12-10'
+  - kind: paper
+    label: Second round
+    due: '2026-08-28T23:59:59-12:00'
+    timezone_label: AoE
+    source_url: https://wacv.thecvf.com/Conferences/2027/CallForPapers
+    verified: '2026-12-10'
+  - kind: rebuttal-end
+    label: First round
+    due: '2026-08-28T23:59:59-12:00'
+    timezone_label: AoE
+    source_url: https://wacv.thecvf.com/Conferences/2027/CallForPapers
+    verified: '2026-12-10'
+  - kind: notification
+    label: First round
+    due: '2026-10-14T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: notification
+    label: Second round
+    due: '2026-10-14T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2028
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/wacv.yml
+  verified: '2026-12-10'
+  deadlines:
+  - kind: abstract
+    label: First round
+    due: '2027-06-19T23:59:59-12:00'
+    timezone_label: AoE
+    estimated: true
+  - kind: paper
+    label: First round
+    due: '2027-06-26T23:59:59-12:00'
+    timezone_label: AoE
+    estimated: true
+  - kind: abstract
+    label: Second round
+    due: '2027-08-21T23:59:59-12:00'
+    timezone_label: AoE
+    estimated: true
+  - kind: paper
+    label: Second round
+    due: '2027-08-28T23:59:59-12:00'
+    timezone_label: AoE
+    estimated: true
+  - kind: rebuttal-end
+    label: First round
+    due: '2027-08-28T23:59:59-12:00'
+    timezone_label: AoE
+    estimated: true
+  - kind: notification
+    label: First round
+    due: '2027-10-14T23:59:59-12:00'
+    timezone_label: AoE
+    estimated: true
+  - kind: notification
+    label: Second round
+    due: '2027-10-14T23:59:59-12:00'
+    timezone_label: AoE
+    estimated: true

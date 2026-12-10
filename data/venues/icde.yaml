@@ -19,3 +19,66 @@ editions:
   url: https://icde2027.github.io/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/icde.yml
   verified: '2026-12-10'
+  deadlines:
+  - kind: paper
+    label: first round; notification date is approximate
+    due: '2026-06-11T17:00:00-07:00'
+    timezone_label: PT
+    source_url: https://icde2027.github.io/
+    verified: '2026-12-10'
+  - kind: rebuttal-end
+    label: first round; notification date is approximate
+    due: '2026-08-15T17:00:00-07:00'
+    timezone_label: PT
+  - kind: notification
+    label: first round; notification date is approximate
+    due: '2026-09-10T17:00:00-07:00'
+    timezone_label: PT
+  - kind: paper
+    label: second round; notification date is approximate
+    due: '2026-11-11T17:00:00-08:00'
+    timezone_label: PT
+    source_url: https://icde2027.github.io/
+    verified: '2026-12-10'
+  - kind: rebuttal-end
+    label: second round; notification date is approximate
+    due: '2027-01-15T17:00:00-08:00'
+    timezone_label: PT
+  - kind: notification
+    label: second round; notification date is approximate
+    due: '2027-02-10T17:00:00-08:00'
+    timezone_label: PT
+- year: 2028
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/icde.yml
+  verified: '2026-12-10'
+  deadlines:
+  - kind: paper
+    label: first round; notification date is approximate
+    due: '2027-06-11T17:00:00-07:00'
+    timezone_label: PT
+    estimated: true
+  - kind: rebuttal-end
+    label: first round; notification date is approximate
+    due: '2027-08-15T17:00:00-07:00'
+    timezone_label: PT
+    estimated: true
+  - kind: notification
+    label: first round; notification date is approximate
+    due: '2027-09-10T17:00:00-07:00'
+    timezone_label: PT
+    estimated: true
+  - kind: paper
+    label: second round; notification date is approximate
+    due: '2027-11-11T17:00:00-08:00'
+    timezone_label: PT
+    estimated: true
+  - kind: rebuttal-end
+    label: second round; notification date is approximate
+    due: '2028-01-15T17:00:00-08:00'
+    timezone_label: PT
+    estimated: true
+  - kind: notification
+    label: second round; notification date is approximate
+    due: '2028-02-10T17:00:00-08:00'
+    timezone_label: PT
+    estimated: true

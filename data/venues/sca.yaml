@@ -29,3 +29,22 @@ editions:
   url: https://computeranimation.org/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/sca.yml
   verified: '2026-12-10'
+  deadlines:
+  - kind: abstract
+    due: '2026-04-10T23:59:59+00:00'
+    timezone_label: UTC+0
+  - kind: paper
+    due: '2026-04-17T23:59:59+00:00'
+    timezone_label: UTC+0
+- year: 2027
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/sca.yml
+  verified: '2026-12-10'
+  deadlines:
+  - kind: abstract
+    due: '2027-04-10T23:59:59+00:00'
+    timezone_label: UTC+0
+    estimated: true
+  - kind: paper
+    due: '2027-04-17T23:59:59+00:00'
+    timezone_label: UTC+0
+    estimated: true

@@ -23,3 +23,35 @@ editions:
   url: https://popl27.sigplan.org/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/popl.yml
   verified: '2026-12-10'
+  deadlines:
+  - kind: paper
+    label: Submission Deadline
+    due: '2026-07-09T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: rebuttal-end
+    label: Submission Deadline
+    due: '2026-09-10T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: notification
+    label: Submission Deadline
+    due: '2026-11-09T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2028
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/popl.yml
+  verified: '2026-12-10'
+  deadlines:
+  - kind: paper
+    label: Submission Deadline
+    due: '2027-07-09T23:59:59-12:00'
+    timezone_label: AoE
+    estimated: true
+  - kind: rebuttal-end
+    label: Submission Deadline
+    due: '2027-09-10T23:59:59-12:00'
+    timezone_label: AoE
+    estimated: true
+  - kind: notification
+    label: Submission Deadline
+    due: '2027-11-09T23:59:59-12:00'
+    timezone_label: AoE
+    estimated: true

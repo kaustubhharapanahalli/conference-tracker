@@ -28,3 +28,19 @@ editions:
   url: https://wcnc2027.ieee-wcnc.org/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/wcnc.yml
   verified: '2026-12-10'
+  deadlines:
+  - kind: paper
+    label: Technical papers; official IEEE ComSoc calendar date. Clock 23:59:59 and timezone AoE are repository
+      defaults, not published cutoff precision.
+    due: '2026-09-15T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2028
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/wcnc.yml
+  verified: '2026-12-10'
+  deadlines:
+  - kind: paper
+    label: Technical papers; official IEEE ComSoc calendar date. Clock 23:59:59 and timezone AoE are repository
+      defaults, not published cutoff precision.
+    due: '2027-09-15T23:59:59-12:00'
+    timezone_label: AoE
+    estimated: true

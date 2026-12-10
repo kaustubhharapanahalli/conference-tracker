@@ -24,3 +24,35 @@ editions:
   url: https://deal.us.es/caise27/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/caise.yml
   verified: '2026-12-10'
+  deadlines:
+  - kind: abstract
+    due: '2026-11-04T23:59:59-12:00'
+    timezone_label: AoE
+    source_url: https://deal.us.es/caise27/calls/papers/
+    verified: '2026-12-10'
+  - kind: paper
+    due: '2026-11-15T23:59:59-12:00'
+    timezone_label: AoE
+    source_url: https://deal.us.es/caise27/calls/papers/
+    verified: '2026-12-10'
+  - kind: notification
+    due: '2027-02-10T23:59:59-12:00'
+    timezone_label: AoE
+    source_url: https://deal.us.es/caise27/calls/papers/
+    verified: '2026-12-10'
+- year: 2028
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/caise.yml
+  verified: '2026-12-10'
+  deadlines:
+  - kind: abstract
+    due: '2027-11-04T23:59:59-12:00'
+    timezone_label: AoE
+    estimated: true
+  - kind: paper
+    due: '2027-11-15T23:59:59-12:00'
+    timezone_label: AoE
+    estimated: true
+  - kind: notification
+    due: '2028-02-10T23:59:59-12:00'
+    timezone_label: AoE
+    estimated: true

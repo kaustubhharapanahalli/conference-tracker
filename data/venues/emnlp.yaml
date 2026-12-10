@@ -24,3 +24,30 @@ editions:
   url: https://2026.emnlp.org/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/emnlp.yml
   verified: '2026-12-10'
+  deadlines:
+  - kind: paper
+    label: ARR Submission
+    due: '2026-05-25T23:59:59-12:00'
+    timezone_label: UTC-12
+    source_url: https://2026.emnlp.org/calls/main_conference_papers/
+    verified: '2026-12-10'
+  - kind: paper
+    label: Commitment deadline for papers with ARR reviews and meta-reviews
+    due: '2026-08-02T23:59:59-12:00'
+    timezone_label: UTC-12
+    source_url: https://2026.emnlp.org/calls/main_conference_papers/
+    verified: '2026-12-10'
+- year: 2027
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/emnlp.yml
+  verified: '2026-12-10'
+  deadlines:
+  - kind: paper
+    label: ARR Submission
+    due: '2027-05-25T23:59:59-12:00'
+    timezone_label: UTC-12
+    estimated: true
+  - kind: paper
+    label: Commitment deadline for papers with ARR reviews and meta-reviews
+    due: '2027-08-02T23:59:59-12:00'
+    timezone_label: UTC-12
+    estimated: true

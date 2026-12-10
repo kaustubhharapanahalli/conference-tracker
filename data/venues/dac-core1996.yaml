@@ -23,3 +23,29 @@ editions:
   url: https://dac.com/2027/authors/call-for-contributions
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/dac.yml
   verified: '2026-12-10'
+  deadlines:
+  - kind: abstract
+    due: '2026-11-11T17:00:00-08:00'
+    timezone_label: UTC-8
+  - kind: paper
+    due: '2026-11-18T17:00:00-08:00'
+    timezone_label: UTC-8
+  - kind: notification
+    due: '2027-03-09T03:59:59-08:00'
+    timezone_label: UTC-8
+- year: 2028
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/dac.yml
+  verified: '2026-12-10'
+  deadlines:
+  - kind: abstract
+    due: '2027-11-11T17:00:00-08:00'
+    timezone_label: UTC-8
+    estimated: true
+  - kind: paper
+    due: '2027-11-18T17:00:00-08:00'
+    timezone_label: UTC-8
+    estimated: true
+  - kind: notification
+    due: '2028-03-09T03:59:59-08:00'
+    timezone_label: UTC-8
+    estimated: true

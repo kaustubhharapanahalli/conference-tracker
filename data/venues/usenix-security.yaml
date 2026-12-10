@@ -24,3 +24,48 @@ editions:
   url: https://www.usenix.org/conference/usenixsecurity27
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/uss.yml
   verified: '2026-12-10'
+  deadlines:
+  - kind: abstract
+    label: Cycle 1 Deadline
+    due: '2026-08-18T23:59:59-12:00'
+    timezone_label: UTC-12
+    source_url: https://www.usenix.org/conference/usenixsecurity27/call-for-papers
+    verified: '2026-12-10'
+  - kind: paper
+    label: Cycle 1 Deadline
+    due: '2026-08-25T23:59:59-12:00'
+    timezone_label: UTC-12
+    source_url: https://www.usenix.org/conference/usenixsecurity27/call-for-papers
+    verified: '2026-12-10'
+  - kind: rebuttal-end
+    label: Cycle 1 Deadline
+    due: '2026-11-12T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: notification
+    label: Cycle 1 Deadline
+    due: '2026-12-03T23:59:59-12:00'
+    timezone_label: UTC-12
+    source_url: https://www.usenix.org/conference/usenixsecurity27/call-for-papers
+    verified: '2026-12-10'
+  - kind: abstract
+    label: Cycle 2 Deadline
+    due: '2027-01-19T23:59:59-12:00'
+    timezone_label: UTC-12
+    source_url: https://www.usenix.org/conference/usenixsecurity27/call-for-papers
+    verified: '2026-12-10'
+  - kind: paper
+    label: Cycle 2 Deadline
+    due: '2027-01-26T23:59:59-12:00'
+    timezone_label: UTC-12
+    source_url: https://www.usenix.org/conference/usenixsecurity27/call-for-papers
+    verified: '2026-12-10'
+  - kind: rebuttal-end
+    label: Cycle 2 Deadline
+    due: '2027-04-15T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: notification
+    label: Cycle 2 Deadline
+    due: '2027-05-06T23:59:59-12:00'
+    timezone_label: UTC-12
+    source_url: https://www.usenix.org/conference/usenixsecurity27/call-for-papers
+    verified: '2026-12-10'

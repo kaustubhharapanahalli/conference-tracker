@@ -24,3 +24,17 @@ editions:
   url: https://2027.ieeeicme.org/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/icme.yml
   verified: '2026-12-10'
+  deadlines:
+  - kind: paper
+    due: '2026-12-30T23:59:59-12:00'
+    timezone_label: AoE
+    source_url: https://2027.ieeeicme.org/authors/call-for-papers
+    verified: '2026-12-10'
+  - kind: rebuttal-end
+    due: '2027-03-04T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: notification
+    due: '2027-03-24T23:59:59-12:00'
+    timezone_label: AoE
+    source_url: https://2027.ieeeicme.org/authors/call-for-papers
+    verified: '2026-12-10'

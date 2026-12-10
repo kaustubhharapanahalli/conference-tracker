@@ -24,3 +24,28 @@ editions:
   url: https://ches.iacr.org/2027/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/ches.yml
   verified: '2026-12-10'
+  deadlines:
+  - kind: paper
+    label: Schedule for TCHES Volume 2027/1
+    due: '2026-07-15T23:59:59-12:00'
+    timezone_label: AoE
+    source_url: https://ches.iacr.org/2027/
+    verified: '2026-12-10'
+  - kind: paper
+    label: Schedule for TCHES Volume 2027/2
+    due: '2026-10-15T23:59:59-12:00'
+    timezone_label: AoE
+    source_url: https://ches.iacr.org/2027/
+    verified: '2026-12-10'
+  - kind: paper
+    label: Schedule for TCHES Volume 2027/3
+    due: '2027-01-15T23:59:59-12:00'
+    timezone_label: AoE
+    source_url: https://ches.iacr.org/2027/
+    verified: '2026-12-10'
+  - kind: paper
+    label: Schedule for TCHES Volume 2027/4
+    due: '2027-04-15T23:59:59-12:00'
+    timezone_label: AoE
+    source_url: https://ches.iacr.org/2027/
+    verified: '2026-12-10'

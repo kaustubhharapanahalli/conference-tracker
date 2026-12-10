@@ -28,3 +28,29 @@ editions:
   url: https://fg2027.ieee-biometrics.org/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/fg.yml
   verified: '2026-12-10'
+  deadlines:
+  - kind: abstract
+    due: '2026-10-23T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2026-10-30T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: notification
+    due: '2026-12-20T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2028
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/fg.yml
+  verified: '2026-12-10'
+  deadlines:
+  - kind: abstract
+    due: '2027-10-23T23:59:59-12:00'
+    timezone_label: AoE
+    estimated: true
+  - kind: paper
+    due: '2027-10-30T23:59:59-12:00'
+    timezone_label: AoE
+    estimated: true
+  - kind: notification
+    due: '2027-12-20T23:59:59-12:00'
+    timezone_label: AoE
+    estimated: true

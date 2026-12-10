@@ -23,3 +23,17 @@ editions:
   url: https://conf.researchr.org/home/ase-2026
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/ase.yml
   verified: '2026-12-10'
+  deadlines:
+  - kind: paper
+    label: March 30 updates only
+    due: '2026-03-26T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2027
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/ase.yml
+  verified: '2026-12-10'
+  deadlines:
+  - kind: paper
+    label: March 30 updates only
+    due: '2027-03-26T23:59:59-12:00'
+    timezone_label: AoE
+    estimated: true

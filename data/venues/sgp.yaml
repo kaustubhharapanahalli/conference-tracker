@@ -25,3 +25,24 @@ editions:
   url: https://sgp2027.github.io/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/sgp.yml
   verified: '2026-12-10'
+  deadlines:
+  - kind: abstract
+    label: 'First round: recommended abstract / full paper'
+    due: '2027-02-02T23:59:59+00:00'
+    timezone_label: UTC+0
+    estimated: true
+  - kind: paper
+    label: 'First round: recommended abstract / full paper'
+    due: '2027-02-04T23:59:59+00:00'
+    timezone_label: UTC+0
+    estimated: true
+  - kind: abstract
+    label: 'Second round: recommended abstract / full paper'
+    due: '2027-04-13T23:59:59+00:00'
+    timezone_label: UTC+0
+    estimated: true
+  - kind: paper
+    label: 'Second round: recommended abstract / full paper'
+    due: '2027-04-15T23:59:59+00:00'
+    timezone_label: UTC+0
+    estimated: true

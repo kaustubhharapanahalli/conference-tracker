@@ -28,3 +28,33 @@ editions:
   url: https://www.usenix.org/conference/osdi27
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/osdi.yml
   verified: '2026-12-10'
+  deadlines:
+  - kind: abstract
+    due: '2026-12-01T22:59:59+00:00'
+    timezone_label: UTC
+    source_url: https://www.usenix.org/conference/osdi27/call-for-papers
+    verified: '2026-12-10'
+  - kind: paper
+    due: '2026-12-08T22:59:59+00:00'
+    timezone_label: UTC
+    source_url: https://www.usenix.org/conference/osdi27/call-for-papers
+    verified: '2026-12-10'
+  - kind: notification
+    due: '2027-03-17T11:59:59+00:00'
+    timezone_label: UTC
+- year: 2028
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/osdi.yml
+  verified: '2026-12-10'
+  deadlines:
+  - kind: abstract
+    due: '2027-12-01T22:59:59+00:00'
+    timezone_label: UTC
+    estimated: true
+  - kind: paper
+    due: '2027-12-08T22:59:59+00:00'
+    timezone_label: UTC
+    estimated: true
+  - kind: notification
+    due: '2028-03-17T11:59:59+00:00'
+    timezone_label: UTC
+    estimated: true

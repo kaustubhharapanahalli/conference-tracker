@@ -45,3 +45,44 @@ editions:
   url: https://www.ipdps.org/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/ipdps.yml
   verified: '2026-12-10'
+  deadlines:
+  - kind: abstract
+    due: '2026-10-01T23:59:59-12:00'
+    timezone_label: AoE
+    source_url: https://www.ipdps.org/ipdps2027/2027-call-for-papers.html
+    verified: '2026-12-10'
+  - kind: paper
+    due: '2026-10-08T23:59:59-12:00'
+    timezone_label: AoE
+    source_url: https://www.ipdps.org/ipdps2027/2027-call-for-papers.html
+    verified: '2026-12-10'
+  - kind: rebuttal-end
+    due: '2026-12-03T23:59:59-12:00'
+    timezone_label: AoE
+    source_url: https://www.ipdps.org/ipdps2027/2027-call-for-papers.html
+    verified: '2026-12-10'
+  - kind: notification
+    due: '2027-02-02T23:59:59-12:00'
+    timezone_label: AoE
+    source_url: https://www.ipdps.org/ipdps2027/2027-call-for-papers.html
+    verified: '2026-12-10'
+- year: 2028
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/ipdps.yml
+  verified: '2026-12-10'
+  deadlines:
+  - kind: abstract
+    due: '2027-10-01T23:59:59-12:00'
+    timezone_label: AoE
+    estimated: true
+  - kind: paper
+    due: '2027-10-08T23:59:59-12:00'
+    timezone_label: AoE
+    estimated: true
+  - kind: rebuttal-end
+    due: '2027-12-03T23:59:59-12:00'
+    timezone_label: AoE
+    estimated: true
+  - kind: notification
+    due: '2028-02-02T23:59:59-12:00'
+    timezone_label: AoE
+    estimated: true

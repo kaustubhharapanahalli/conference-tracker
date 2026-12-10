@@ -28,3 +28,38 @@ editions:
   url: https://2027.sigmod.org/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/pods.yml
   verified: '2026-12-10'
+  deadlines:
+  - kind: abstract
+    label: First Submission Cycle
+    due: '2026-05-23T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: First Submission Cycle
+    due: '2026-05-30T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: rebuttal-end
+    label: First Submission Cycle
+    due: '2026-08-01T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: notification
+    label: First Submission Cycle
+    due: '2026-09-01T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: abstract
+    label: Second Submission Cycle
+    due: '2026-12-03T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Second Submission Cycle
+    due: '2026-12-10T23:59:59-12:00'
+    timezone_label: AoE
+    source_url: https://2027.sigmod.org/calls_papers_sigmod_research.shtml
+    verified: '2026-12-10'
+  - kind: rebuttal-end
+    label: Second Submission Cycle
+    due: '2027-01-29T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: notification
+    label: Second Submission Cycle
+    due: '2027-03-01T23:59:59-12:00'
+    timezone_label: AoE

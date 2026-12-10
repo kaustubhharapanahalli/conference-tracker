@@ -32,3 +32,24 @@ editions:
   url: https://lics.siglog.org/lics27/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CT/lics.yml
   verified: '2026-12-10'
+  deadlines:
+  - kind: abstract
+    due: '2027-01-14T23:59:59-12:00'
+    timezone_label: AoE
+    source_url: https://lics.siglog.org/lics27/cfp.php
+    verified: '2026-12-10'
+  - kind: paper
+    due: '2027-01-21T23:59:59-12:00'
+    timezone_label: AoE
+    source_url: https://lics.siglog.org/lics27/cfp.php
+    verified: '2026-12-10'
+  - kind: rebuttal-end
+    due: '2027-03-28T23:59:59-12:00'
+    timezone_label: AoE
+    source_url: https://lics.siglog.org/lics27/cfp.php
+    verified: '2026-12-10'
+  - kind: notification
+    due: '2027-04-15T23:59:59-12:00'
+    timezone_label: AoE
+    source_url: https://lics.siglog.org/lics27/cfp.php
+    verified: '2026-12-10'

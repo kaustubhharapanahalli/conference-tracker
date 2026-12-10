@@ -29,3 +29,16 @@ editions:
   url: https://icdm2027-website.onrender.com/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/icdm.yml
   verified: '2026-12-10'
+  deadlines:
+  - kind: paper
+    label: Full papers; dates are tentative and subject to change
+    due: '2027-06-06T23:59:59-12:00'
+    timezone_label: AoE
+    source_url: https://icdm2027-website.onrender.com/
+    verified: '2026-12-10'
+  - kind: notification
+    label: Full papers; dates are tentative and subject to change
+    due: '2027-08-16T23:59:59-12:00'
+    timezone_label: AoE
+    source_url: https://icdm2027-website.onrender.com/
+    verified: '2026-12-10'

@@ -19,3 +19,15 @@ editions:
   url: https://sites.google.com/view/cccg-2026/home
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/cccg.yml
   verified: '2026-12-10'
+  deadlines:
+  - kind: paper
+    due: '2026-05-12T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2027
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/cccg.yml
+  verified: '2026-12-10'
+  deadlines:
+  - kind: paper
+    due: '2027-05-12T23:59:59-12:00'
+    timezone_label: AoE
+    estimated: true

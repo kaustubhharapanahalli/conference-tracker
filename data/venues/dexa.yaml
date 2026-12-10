@@ -24,3 +24,26 @@ editions:
   url: https://www.dexa.org/2026/dexa2026.html
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/dexa.yml
   verified: '2026-12-10'
+  deadlines:
+  - kind: paper
+    label: Final and firm main conference deadline
+    due: '2026-04-10T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: notification
+    label: Final and firm main conference deadline
+    due: '2026-05-17T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2027
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/dexa.yml
+  verified: '2026-12-10'
+  deadlines:
+  - kind: paper
+    label: Final and firm main conference deadline
+    due: '2027-04-10T23:59:59-12:00'
+    timezone_label: AoE
+    estimated: true
+  - kind: notification
+    label: Final and firm main conference deadline
+    due: '2027-05-17T23:59:59-12:00'
+    timezone_label: AoE
+    estimated: true

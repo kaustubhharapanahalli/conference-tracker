@@ -19,3 +19,35 @@ editions:
   url: https://conf.researchr.org/home/cgo-2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/cgo.yml
   verified: '2026-12-10'
+  deadlines:
+  - kind: paper
+    label: First Submission
+    due: '2026-06-11T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: rebuttal-end
+    label: First Submission
+    due: '2026-07-23T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Second Submission
+    due: '2026-09-10T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2028
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/cgo.yml
+  verified: '2026-12-10'
+  deadlines:
+  - kind: paper
+    label: First Submission
+    due: '2027-06-11T23:59:59-12:00'
+    timezone_label: AoE
+    estimated: true
+  - kind: rebuttal-end
+    label: First Submission
+    due: '2027-07-23T23:59:59-12:00'
+    timezone_label: AoE
+    estimated: true
+  - kind: paper
+    label: Second Submission
+    due: '2027-09-10T23:59:59-12:00'
+    timezone_label: AoE
+    estimated: true

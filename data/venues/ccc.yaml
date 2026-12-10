@@ -23,3 +23,14 @@ editions:
   url: https://computationalcomplexity.org/Archive/2027/cfp.html
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CT/ccc.yml
   verified: '2026-12-10'
+  deadlines:
+  - kind: paper
+    due: '2027-02-05T23:59:59-12:00'
+    timezone_label: AoE
+    source_url: https://computationalcomplexity.org/Archive/2027/cfp.html
+    verified: '2026-12-10'
+  - kind: notification
+    due: '2027-04-30T23:59:59-12:00'
+    timezone_label: AoE
+    source_url: https://computationalcomplexity.org/Archive/2027/cfp.html
+    verified: '2026-12-10'

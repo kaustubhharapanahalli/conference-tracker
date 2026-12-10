@@ -23,3 +23,35 @@ editions:
   url: https://icalp.uj.edu.pl/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CT/icalp.yml
   verified: '2026-12-10'
+  deadlines:
+  - kind: paper
+    label: Track B first round; Track A and Track B second round TBA
+    due: '2026-09-15T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: rebuttal-end
+    label: Track B first round; Track A and Track B second round TBA
+    due: '2026-11-09T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: notification
+    label: Track B first round; Track A and Track B second round TBA
+    due: '2026-12-08T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2028
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CT/icalp.yml
+  verified: '2026-12-10'
+  deadlines:
+  - kind: paper
+    label: Track B first round; Track A and Track B second round TBA
+    due: '2027-09-15T23:59:59-12:00'
+    timezone_label: AoE
+    estimated: true
+  - kind: rebuttal-end
+    label: Track B first round; Track A and Track B second round TBA
+    due: '2027-11-09T23:59:59-12:00'
+    timezone_label: AoE
+    estimated: true
+  - kind: notification
+    label: Track B first round; Track A and Track B second round TBA
+    due: '2027-12-08T23:59:59-12:00'
+    timezone_label: AoE
+    estimated: true

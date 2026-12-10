@@ -32,3 +32,14 @@ editions:
   url: https://www.iscb.org/ismbeccb2027/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/MX/ismb.yml
   verified: '2026-12-10'
+  deadlines:
+  - kind: paper
+    label: 'Proceedings; conditional acceptance: March 2, 2027; revised papers due: March 18, 2027, 23:59
+      AoE; no extensions to submission or revision deadlines'
+    due: '2027-01-14T23:59:00-12:00'
+    timezone_label: AoE
+  - kind: notification
+    label: 'Proceedings; conditional acceptance: March 2, 2027; revised papers due: March 18, 2027, 23:59
+      AoE; no extensions to submission or revision deadlines'
+    due: '2027-03-30T23:59:59-12:00'
+    timezone_label: AoE

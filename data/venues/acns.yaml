@@ -32,3 +32,20 @@ editions:
   url: https://acns2027.isg.rhul.ac.uk/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/acns.yml
   verified: '2026-12-10'
+  deadlines:
+  - kind: paper
+    label: Cycle 1 Submission deadline
+    due: '2026-09-24T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: notification
+    label: Cycle 1 Submission deadline
+    due: '2026-11-26T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Cycle 2 Submission deadline
+    due: '2027-01-21T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: notification
+    label: Cycle 2 Submission deadline
+    due: '2027-03-25T23:59:59-12:00'
+    timezone_label: AoE

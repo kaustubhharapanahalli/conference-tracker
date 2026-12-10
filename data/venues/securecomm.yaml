@@ -36,3 +36,20 @@ editions:
   url: https://securecomm.eai-conferences.org/2027/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/securecomm.yml
   verified: '2026-12-10'
+  deadlines:
+  - kind: paper
+    label: Full Paper Submission deadline (Cycle 1)
+    due: '2027-02-01T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: notification
+    label: Full Paper Submission deadline (Cycle 1)
+    due: '2027-03-15T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Full Paper Submission deadline (Cycle 2)
+    due: '2027-04-15T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: notification
+    label: Full Paper Submission deadline (Cycle 2)
+    due: '2027-06-01T23:59:59-12:00'
+    timezone_label: AoE

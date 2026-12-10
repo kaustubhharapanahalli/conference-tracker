@@ -24,3 +24,9 @@ editions:
   url: https://conferences.sigcomm.org/sigcomm/2027/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/sigcomm.yml
   verified: '2026-12-10'
+  deadlines:
+  - kind: paper
+    due: '2027-02-02T23:59:59-12:00'
+    timezone_label: AoE
+    source_url: https://conferences.sigcomm.org/sigcomm/2027/
+    verified: '2026-12-10'

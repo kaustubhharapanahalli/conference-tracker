@@ -24,3 +24,17 @@ editions:
   url: https://crypto.iacr.org/2026/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/crypto.yml
   verified: '2026-12-10'
+  deadlines:
+  - kind: paper
+    due: '2026-02-12T23:59:59-08:00'
+    timezone_label: PT
+    source_url: https://crypto.iacr.org/2026/callforpapers.php
+    verified: '2026-12-10'
+- year: 2027
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/crypto.yml
+  verified: '2026-12-10'
+  deadlines:
+  - kind: paper
+    due: '2027-02-12T23:59:59-08:00'
+    timezone_label: PT
+    estimated: true

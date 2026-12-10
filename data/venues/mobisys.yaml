@@ -24,3 +24,58 @@ editions:
   url: https://www.sigmobile.org/mobisys/2027/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/mobisys.yml
   verified: '2026-12-10'
+  deadlines:
+  - kind: abstract
+    label: Acceptance is conditional on shepherding. March 6 is date-only; clock and time zone are repository
+      defaults.
+    due: '2026-11-27T23:59:59-12:00'
+    timezone_label: AoE
+    source_url: https://www.sigmobile.org/mobisys/2027/call_for_papers/
+    verified: '2026-12-10'
+  - kind: paper
+    label: Acceptance is conditional on shepherding. March 6 is date-only; clock and time zone are repository
+      defaults.
+    due: '2026-12-04T23:59:59-12:00'
+    timezone_label: AoE
+    source_url: https://www.sigmobile.org/mobisys/2027/call_for_papers/
+    verified: '2026-12-10'
+  - kind: rebuttal-end
+    label: Acceptance is conditional on shepherding. March 6 is date-only; clock and time zone are repository
+      defaults.
+    due: '2027-02-12T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: notification
+    label: Acceptance is conditional on shepherding. March 6 is date-only; clock and time zone are repository
+      defaults.
+    due: '2027-03-06T23:59:59-12:00'
+    timezone_label: AoE
+    source_url: https://www.sigmobile.org/mobisys/2027/call_for_papers/
+    verified: '2026-12-10'
+- year: 2028
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/mobisys.yml
+  verified: '2026-12-10'
+  deadlines:
+  - kind: abstract
+    label: Acceptance is conditional on shepherding. March 6 is date-only; clock and time zone are repository
+      defaults.
+    due: '2027-11-27T23:59:59-12:00'
+    timezone_label: AoE
+    estimated: true
+  - kind: paper
+    label: Acceptance is conditional on shepherding. March 6 is date-only; clock and time zone are repository
+      defaults.
+    due: '2027-12-04T23:59:59-12:00'
+    timezone_label: AoE
+    estimated: true
+  - kind: rebuttal-end
+    label: Acceptance is conditional on shepherding. March 6 is date-only; clock and time zone are repository
+      defaults.
+    due: '2028-02-12T23:59:59-12:00'
+    timezone_label: AoE
+    estimated: true
+  - kind: notification
+    label: Acceptance is conditional on shepherding. March 6 is date-only; clock and time zone are repository
+      defaults.
+    due: '2028-03-06T23:59:59-12:00'
+    timezone_label: AoE
+    estimated: true

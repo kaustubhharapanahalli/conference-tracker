@@ -19,3 +19,62 @@ editions:
   url: https://pacificvis2027.github.io/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/pacificvis.yml
   verified: '2026-12-10'
+  deadlines:
+  - kind: abstract
+    label: Journal track
+    due: '2026-09-01T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Journal track
+    due: '2026-09-08T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: abstract
+    label: Conference track
+    due: '2026-11-02T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Conference track
+    due: '2026-11-09T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: notification
+    label: Journal track
+    due: '2026-12-15T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: notification
+    label: Conference track
+    due: '2027-01-25T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2028
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/pacificvis.yml
+  verified: '2026-12-10'
+  deadlines:
+  - kind: abstract
+    label: Journal track
+    due: '2027-09-01T23:59:59-12:00'
+    timezone_label: AoE
+    estimated: true
+  - kind: paper
+    label: Journal track
+    due: '2027-09-08T23:59:59-12:00'
+    timezone_label: AoE
+    estimated: true
+  - kind: abstract
+    label: Conference track
+    due: '2027-11-02T23:59:59-12:00'
+    timezone_label: AoE
+    estimated: true
+  - kind: paper
+    label: Conference track
+    due: '2027-11-09T23:59:59-12:00'
+    timezone_label: AoE
+    estimated: true
+  - kind: notification
+    label: Journal track
+    due: '2027-12-15T23:59:59-12:00'
+    timezone_label: AoE
+    estimated: true
+  - kind: notification
+    label: Conference track
+    due: '2028-01-25T23:59:59-12:00'
+    timezone_label: AoE
+    estimated: true

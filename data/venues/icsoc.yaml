@@ -32,3 +32,41 @@ editions:
   url: https://icsoc2026.it.p.lodz.pl/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/icsoc.yml
   verified: '2026-12-10'
+  deadlines:
+  - kind: paper
+    label: Early round
+    due: '2026-05-10T23:59:59-12:00'
+    timezone_label: AoE
+    source_url: https://icsoc2026.it.p.lodz.pl/call-research-papers.html
+    verified: '2026-12-10'
+  - kind: abstract
+    label: Regular round
+    due: '2026-07-12T23:59:59-12:00'
+    timezone_label: AoE
+    source_url: https://icsoc2026.it.p.lodz.pl/call-research-papers.html
+    verified: '2026-12-10'
+  - kind: paper
+    label: Regular round
+    due: '2026-07-19T23:59:59-12:00'
+    timezone_label: AoE
+    source_url: https://icsoc2026.it.p.lodz.pl/call-research-papers.html
+    verified: '2026-12-10'
+- year: 2027
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/icsoc.yml
+  verified: '2026-12-10'
+  deadlines:
+  - kind: paper
+    label: Early round
+    due: '2027-05-10T23:59:59-12:00'
+    timezone_label: AoE
+    estimated: true
+  - kind: abstract
+    label: Regular round
+    due: '2027-07-12T23:59:59-12:00'
+    timezone_label: AoE
+    estimated: true
+  - kind: paper
+    label: Regular round
+    due: '2027-07-19T23:59:59-12:00'
+    timezone_label: AoE
+    estimated: true

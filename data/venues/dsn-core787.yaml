@@ -41,3 +41,42 @@ editions:
   url: https://dsn2027-berlin.github.io/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/dsn.yml
   verified: '2026-12-10'
+  deadlines:
+  - kind: abstract
+    due: '2026-11-25T23:59:59-12:00'
+    timezone_label: AoE
+    source_url: https://dsn2027-berlin.github.io/call-for-contributions/
+    verified: '2026-12-10'
+  - kind: paper
+    due: '2026-12-02T23:59:59-12:00'
+    timezone_label: AoE
+    source_url: https://dsn2027-berlin.github.io/call-for-contributions/
+    verified: '2026-12-10'
+  - kind: rebuttal-end
+    due: '2027-02-26T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: notification
+    due: '2027-03-18T23:59:59-12:00'
+    timezone_label: AoE
+    source_url: https://dsn2027-berlin.github.io/call-for-contributions/
+    verified: '2026-12-10'
+- year: 2028
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/dsn.yml
+  verified: '2026-12-10'
+  deadlines:
+  - kind: abstract
+    due: '2027-11-25T23:59:59-12:00'
+    timezone_label: AoE
+    estimated: true
+  - kind: paper
+    due: '2027-12-02T23:59:59-12:00'
+    timezone_label: AoE
+    estimated: true
+  - kind: rebuttal-end
+    due: '2028-02-26T23:59:59-12:00'
+    timezone_label: AoE
+    estimated: true
+  - kind: notification
+    due: '2028-03-18T23:59:59-12:00'
+    timezone_label: AoE
+    estimated: true

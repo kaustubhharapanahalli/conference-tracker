@@ -20,3 +20,9 @@ editions:
   url: https://2027.ieee-iros.org/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/iros.yml
   verified: '2026-12-10'
+  deadlines:
+  - kind: paper
+    label: 'Paper submission deadline: March 1, 2027; exact cutoff time and timezone not specified on
+      the official IEEE RAS event page'
+    due: '2027-03-01T23:59:59-12:00'
+    timezone_label: AoE

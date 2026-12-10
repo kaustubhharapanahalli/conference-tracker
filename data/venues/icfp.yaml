@@ -23,3 +23,19 @@ editions:
   url: https://icfp27.sigplan.org/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/icfp.yml
   verified: '2026-12-10'
+  deadlines:
+  - kind: paper
+    due: '2027-02-25T23:59:59-12:00'
+    timezone_label: AoE
+    source_url: https://icfp27.sigplan.org/
+    verified: '2026-12-10'
+  - kind: rebuttal-end
+    due: '2027-04-22T23:59:59-12:00'
+    timezone_label: AoE
+    source_url: https://icfp27.sigplan.org/
+    verified: '2026-12-10'
+  - kind: notification
+    due: '2027-06-11T23:59:59-12:00'
+    timezone_label: AoE
+    source_url: https://icfp27.sigplan.org/
+    verified: '2026-12-10'

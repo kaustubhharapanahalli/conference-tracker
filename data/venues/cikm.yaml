@@ -24,3 +24,35 @@ editions:
   url: https://cikm2026.diag.uniroma1.it/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/cikm.yml
   verified: '2026-12-10'
+  deadlines:
+  - kind: abstract
+    due: '2026-05-16T23:59:59-12:00'
+    timezone_label: AoE
+    source_url: https://cikm2026.diag.uniroma1.it/
+    verified: '2026-12-10'
+  - kind: paper
+    due: '2026-05-23T23:59:59-12:00'
+    timezone_label: AoE
+    source_url: https://cikm2026.diag.uniroma1.it/
+    verified: '2026-12-10'
+  - kind: notification
+    due: '2026-08-07T23:59:59-12:00'
+    timezone_label: AoE
+    source_url: https://cikm2026.diag.uniroma1.it/
+    verified: '2026-12-10'
+- year: 2027
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/cikm.yml
+  verified: '2026-12-10'
+  deadlines:
+  - kind: abstract
+    due: '2027-05-16T23:59:59-12:00'
+    timezone_label: AoE
+    estimated: true
+  - kind: paper
+    due: '2027-05-23T23:59:59-12:00'
+    timezone_label: AoE
+    estimated: true
+  - kind: notification
+    due: '2027-08-07T23:59:59-12:00'
+    timezone_label: AoE
+    estimated: true

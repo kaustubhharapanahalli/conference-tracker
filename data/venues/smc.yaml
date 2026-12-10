@@ -40,3 +40,15 @@ editions:
   url: https://www.ieeesmc2026.org/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/MX/smc.yml
   verified: '2026-12-10'
+  deadlines:
+  - kind: paper
+    due: '2026-05-03T23:59:59-07:00'
+    timezone_label: UTC-7
+- year: 2027
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/MX/smc.yml
+  verified: '2026-12-10'
+  deadlines:
+  - kind: paper
+    due: '2027-05-03T23:59:59-07:00'
+    timezone_label: UTC-7
+    estimated: true

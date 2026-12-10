@@ -28,3 +28,41 @@ editions:
   url: https://www.er2026.org/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/er.yml
   verified: '2026-12-10'
+  deadlines:
+  - kind: abstract
+    label: Main conference full and short papers; extended deadlines; abstract mandatory
+    due: '2026-05-12T23:59:59-12:00'
+    timezone_label: AoE
+    source_url: https://www.er2026.org/cfp.html
+    verified: '2026-12-10'
+  - kind: paper
+    label: Main conference full and short papers; extended deadlines; abstract mandatory
+    due: '2026-05-19T23:59:59-12:00'
+    timezone_label: AoE
+    source_url: https://www.er2026.org/cfp.html
+    verified: '2026-12-10'
+  - kind: notification
+    label: Main conference full and short papers; extended deadlines; abstract mandatory
+    due: '2026-07-14T23:59:59-12:00'
+    timezone_label: AoE
+    source_url: https://www.er2026.org/cfp.html
+    verified: '2026-12-10'
+- year: 2027
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/er.yml
+  verified: '2026-12-10'
+  deadlines:
+  - kind: abstract
+    label: Main conference full and short papers; extended deadlines; abstract mandatory
+    due: '2027-05-12T23:59:59-12:00'
+    timezone_label: AoE
+    estimated: true
+  - kind: paper
+    label: Main conference full and short papers; extended deadlines; abstract mandatory
+    due: '2027-05-19T23:59:59-12:00'
+    timezone_label: AoE
+    estimated: true
+  - kind: notification
+    label: Main conference full and short papers; extended deadlines; abstract mandatory
+    due: '2027-07-14T23:59:59-12:00'
+    timezone_label: AoE
+    estimated: true

@@ -29,3 +29,16 @@ editions:
   url: https://www.fccm.org/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/fccm.yml
   verified: '2026-12-10'
+  deadlines:
+  - kind: abstract
+    due: '2027-01-10T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    due: '2027-01-17T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: rebuttal-end
+    due: '2027-02-27T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: notification
+    due: '2027-03-14T23:59:59-12:00'
+    timezone_label: UTC-12

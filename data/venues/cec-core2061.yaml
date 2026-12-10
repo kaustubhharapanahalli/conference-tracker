@@ -24,3 +24,10 @@ editions:
   url: https://ieeecec.org/2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/cec.yml
   verified: '2026-12-10'
+  deadlines:
+  - kind: paper
+    due: '2027-02-28T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: notification
+    due: '2027-04-07T23:59:59-12:00'
+    timezone_label: UTC-12

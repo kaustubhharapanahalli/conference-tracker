@@ -24,3 +24,15 @@ editions:
   url: https://www.conll.org/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/conll.yml
   verified: '2026-12-10'
+  deadlines:
+  - kind: paper
+    due: '2026-02-19T23:59:59-12:00'
+    timezone_label: UTC-12
+- year: 2027
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/conll.yml
+  verified: '2026-12-10'
+  deadlines:
+  - kind: paper
+    due: '2027-02-19T23:59:59-12:00'
+    timezone_label: UTC-12
+    estimated: true

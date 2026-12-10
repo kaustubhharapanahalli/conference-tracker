@@ -19,3 +19,12 @@ editions:
   url: https://2028.ieeeicassp.org/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/icassp.yml
   verified: '2026-12-10'
+  deadlines:
+  - kind: paper
+    due: '2027-09-23T23:59:59-12:00'
+    timezone_label: UTC-12
+    estimated: true
+  - kind: notification
+    due: '2028-01-13T23:59:59-12:00'
+    timezone_label: UTC-12
+    estimated: true

@@ -26,3 +26,50 @@ editions:
   url: https://iscaconf.org/isca2027/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/isca.yml
   verified: '2026-12-10'
+  deadlines:
+  - kind: abstract
+    label: 'Main Track; rebuttal/revision period: February 16-March 8, 2027'
+    due: '2026-11-09T23:59:59-12:00'
+    timezone_label: AoE
+    source_url: https://iscaconf.org/isca2027/submit/callforpapers.php
+    verified: '2026-12-10'
+  - kind: paper
+    label: 'Main Track; rebuttal/revision period: February 16-March 8, 2027'
+    due: '2026-11-16T23:59:59-12:00'
+    timezone_label: AoE
+    source_url: https://iscaconf.org/isca2027/submit/callforpapers.php
+    verified: '2026-12-10'
+  - kind: abstract
+    label: 'Industry Track; rebuttal period: February 15-26, 2027'
+    due: '2026-12-06T23:59:59-12:00'
+    timezone_label: AoE
+    source_url: https://iscaconf.org/isca2027/submit/callforpapers.php
+    verified: '2026-12-10'
+  - kind: paper
+    label: 'Industry Track; rebuttal period: February 15-26, 2027'
+    due: '2026-12-13T23:59:59-12:00'
+    timezone_label: AoE
+    source_url: https://iscaconf.org/isca2027/submit/callforpapers.php
+    verified: '2026-12-10'
+  - kind: rebuttal-end
+    label: 'Industry Track; rebuttal period: February 15-26, 2027'
+    due: '2027-02-26T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: rebuttal-end
+    label: 'Main Track; rebuttal/revision period: February 16-March 8, 2027'
+    due: '2027-03-08T23:59:59-12:00'
+    timezone_label: AoE
+    source_url: https://iscaconf.org/isca2027/submit/callforpapers.php
+    verified: '2026-12-10'
+  - kind: notification
+    label: 'Main Track; rebuttal/revision period: February 16-March 8, 2027'
+    due: '2027-03-26T23:59:59-12:00'
+    timezone_label: AoE
+    source_url: https://iscaconf.org/isca2027/submit/callforpapers.php
+    verified: '2026-12-10'
+  - kind: notification
+    label: 'Industry Track; rebuttal period: February 15-26, 2027'
+    due: '2027-03-26T23:59:59-12:00'
+    timezone_label: AoE
+    source_url: https://iscaconf.org/isca2027/submit/callforpapers.php
+    verified: '2026-12-10'

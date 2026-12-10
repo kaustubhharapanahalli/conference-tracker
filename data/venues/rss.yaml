@@ -24,3 +24,35 @@ editions:
   url: https://roboticsconference.org/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/rss.yml
   verified: '2026-12-10'
+  deadlines:
+  - kind: paper
+    label: 'Stage 1: initial 6-page extended abstract submission'
+    due: '2026-12-04T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: rebuttal-end
+    label: 'Stage 1: initial 6-page extended abstract submission'
+    due: '2027-02-12T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: notification
+    label: 'Stage 1: initial 6-page extended abstract submission'
+    due: '2027-04-30T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2028
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/rss.yml
+  verified: '2026-12-10'
+  deadlines:
+  - kind: paper
+    label: 'Stage 1: initial 6-page extended abstract submission'
+    due: '2027-12-04T23:59:59-12:00'
+    timezone_label: AoE
+    estimated: true
+  - kind: rebuttal-end
+    label: 'Stage 1: initial 6-page extended abstract submission'
+    due: '2028-02-12T23:59:59-12:00'
+    timezone_label: AoE
+    estimated: true
+  - kind: notification
+    label: 'Stage 1: initial 6-page extended abstract submission'
+    due: '2028-04-30T23:59:59-12:00'
+    timezone_label: AoE
+    estimated: true

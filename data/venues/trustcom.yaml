@@ -19,3 +19,17 @@ editions:
   url: https://ieee-aiplus-2025.org/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/trustcom.yml
   verified: '2026-12-10'
+  deadlines:
+  - kind: paper
+    label: Firm submission deadline
+    due: '2025-08-25T23:59:59+08:00'
+    timezone_label: UTC+8
+- year: 2026
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/trustcom.yml
+  verified: '2026-12-10'
+  deadlines:
+  - kind: paper
+    label: Firm submission deadline
+    due: '2026-08-25T23:59:59+08:00'
+    timezone_label: UTC+8
+    estimated: true

@@ -23,3 +23,13 @@ editions:
   url: https://gecco-2027.sigevo.org/HomePage
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/gecco.yml
   verified: '2026-12-10'
+  deadlines:
+  - kind: abstract
+    due: '2027-01-18T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2027-01-25T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: notification
+    due: '2027-03-19T23:59:59-12:00'
+    timezone_label: AoE

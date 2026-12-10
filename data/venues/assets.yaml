@@ -24,3 +24,17 @@ editions:
   url: https://assets26.sigaccess.org/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/HI/assets.yml
   verified: '2026-12-10'
+  deadlines:
+  - kind: paper
+    due: '2026-04-22T23:59:59-12:00'
+    timezone_label: AoE
+    source_url: https://assets26.sigaccess.org/call_for_papers.html
+    verified: '2026-12-10'
+- year: 2027
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/HI/assets.yml
+  verified: '2026-12-10'
+  deadlines:
+  - kind: paper
+    due: '2027-04-22T23:59:59-12:00'
+    timezone_label: AoE
+    estimated: true

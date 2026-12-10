@@ -30,3 +30,36 @@ editions:
   url: https://www.corl.org/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/corl.yml
   verified: '2026-12-10'
+  deadlines:
+  - kind: abstract
+    due: '2026-05-25T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2026-05-28T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: rebuttal-end
+    due: '2026-08-11T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: notification
+    due: '2026-09-04T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2027
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/corl.yml
+  verified: '2026-12-10'
+  deadlines:
+  - kind: abstract
+    due: '2027-05-25T23:59:59-12:00'
+    timezone_label: AoE
+    estimated: true
+  - kind: paper
+    due: '2027-05-28T23:59:59-12:00'
+    timezone_label: AoE
+    estimated: true
+  - kind: rebuttal-end
+    due: '2027-08-11T23:59:59-12:00'
+    timezone_label: AoE
+    estimated: true
+  - kind: notification
+    due: '2027-09-04T23:59:59-12:00'
+    timezone_label: AoE
+    estimated: true

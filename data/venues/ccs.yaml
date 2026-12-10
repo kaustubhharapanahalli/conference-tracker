@@ -19,3 +19,20 @@ editions:
   url: https://www.sigsac.org/ccs/CCS2027/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/ccs.yml
   verified: '2026-12-10'
+  deadlines:
+  - kind: abstract
+    label: Cycle 1
+    due: '2027-01-11T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Cycle 1
+    due: '2027-01-15T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: abstract
+    label: Cycle 2
+    due: '2027-04-12T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Cycle 2
+    due: '2027-04-19T23:59:59-12:00'
+    timezone_label: AoE

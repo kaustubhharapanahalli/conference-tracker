@@ -20,3 +20,13 @@ editions:
   url: https://gmp-conference-2027.github.io/gmp2027/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/gmp.yml
   verified: '2026-12-10'
+  deadlines:
+  - kind: abstract
+    due: '2026-12-14T23:59:59+00:00'
+    timezone_label: UTC
+  - kind: paper
+    due: '2026-12-21T23:59:59+00:00'
+    timezone_label: UTC
+  - kind: notification
+    due: '2027-04-27T11:59:59+00:00'
+    timezone_label: UTC

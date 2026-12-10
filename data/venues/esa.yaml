@@ -23,3 +23,26 @@ editions:
   url: https://algo-conference.org/2026/esa/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CT/esa.yml
   verified: '2026-12-10'
+  deadlines:
+  - kind: abstract
+    due: '2026-04-21T23:59:59-12:00'
+    timezone_label: AoE
+    source_url: https://algo-conference.org/2026/esa/
+    verified: '2026-12-10'
+  - kind: paper
+    due: '2026-04-23T23:59:59-12:00'
+    timezone_label: AoE
+    source_url: https://algo-conference.org/2026/esa/
+    verified: '2026-12-10'
+- year: 2027
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CT/esa.yml
+  verified: '2026-12-10'
+  deadlines:
+  - kind: abstract
+    due: '2027-04-21T23:59:59-12:00'
+    timezone_label: AoE
+    estimated: true
+  - kind: paper
+    due: '2027-04-23T23:59:59-12:00'
+    timezone_label: AoE
+    estimated: true

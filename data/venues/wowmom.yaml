@@ -32,3 +32,22 @@ editions:
   url: https://wowmom2027.dii.unipi.it/index.html
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/wowmom.yml
   verified: '2026-12-10'
+  deadlines:
+  - kind: paper
+    due: '2026-12-01T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: notification
+    due: '2027-02-10T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2028
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/wowmom.yml
+  verified: '2026-12-10'
+  deadlines:
+  - kind: paper
+    due: '2027-12-01T23:59:59-12:00'
+    timezone_label: AoE
+    estimated: true
+  - kind: notification
+    due: '2028-02-10T23:59:59-12:00'
+    timezone_label: AoE
+    estimated: true

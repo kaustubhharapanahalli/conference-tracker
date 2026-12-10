@@ -19,3 +19,38 @@ editions:
   url: https://edbticdt2027.github.io/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/edbt.yml
   verified: '2026-12-10'
+  deadlines:
+  - kind: paper
+    label: Official February cutoff is 17:00 PST (UTC-8), represented as the equivalent 13:00 AoE.
+    due: '2026-02-04T13:00:00-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2026-06-10T12:00:00-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2026-10-07T12:00:00-12:00'
+    timezone_label: AoE
+  - kind: notification
+    due: '2027-01-27T13:00:00-12:00'
+    timezone_label: AoE
+- year: 2028
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/edbt.yml
+  verified: '2026-12-10'
+  deadlines:
+  - kind: paper
+    label: Official February cutoff is 17:00 PST (UTC-8), represented as the equivalent 13:00 AoE.
+    due: '2027-02-04T13:00:00-12:00'
+    timezone_label: AoE
+    estimated: true
+  - kind: paper
+    due: '2027-06-10T12:00:00-12:00'
+    timezone_label: AoE
+    estimated: true
+  - kind: paper
+    due: '2027-10-07T12:00:00-12:00'
+    timezone_label: AoE
+    estimated: true
+  - kind: notification
+    due: '2028-01-27T13:00:00-12:00'
+    timezone_label: AoE
+    estimated: true

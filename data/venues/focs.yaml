@@ -23,3 +23,24 @@ editions:
   url: https://sanjeevkhanna.org/FOCS2026_CFP.html
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CT/focs.yml
   verified: '2026-12-10'
+  deadlines:
+  - kind: paper
+    due: '2026-04-01T21:00:00+00:00'
+    timezone_label: UTC
+    source_url: https://sanjeevkhanna.org/FOCS2026_CFP.html
+    verified: '2026-12-10'
+  - kind: notification
+    due: '2026-07-04T11:59:59+00:00'
+    timezone_label: UTC
+- year: 2027
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CT/focs.yml
+  verified: '2026-12-10'
+  deadlines:
+  - kind: paper
+    due: '2027-04-01T21:00:00+00:00'
+    timezone_label: UTC
+    estimated: true
+  - kind: notification
+    due: '2027-07-04T11:59:59+00:00'
+    timezone_label: UTC
+    estimated: true

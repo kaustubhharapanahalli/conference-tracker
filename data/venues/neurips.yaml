@@ -28,3 +28,36 @@ editions:
   url: https://neurips.cc/Conferences/2026
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/nips.yml
   verified: '2026-12-10'
+  deadlines:
+  - kind: abstract
+    due: '2026-05-05T11:59:59+00:00'
+    timezone_label: UTC+0
+  - kind: paper
+    due: '2026-05-07T11:59:59+00:00'
+    timezone_label: UTC+0
+  - kind: rebuttal-end
+    due: '2026-08-04T11:59:59+00:00'
+    timezone_label: UTC+0
+  - kind: notification
+    due: '2026-09-25T11:59:59+00:00'
+    timezone_label: UTC+0
+- year: 2027
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/nips.yml
+  verified: '2026-12-10'
+  deadlines:
+  - kind: abstract
+    due: '2027-05-05T11:59:59+00:00'
+    timezone_label: UTC+0
+    estimated: true
+  - kind: paper
+    due: '2027-05-07T11:59:59+00:00'
+    timezone_label: UTC+0
+    estimated: true
+  - kind: rebuttal-end
+    due: '2027-08-04T11:59:59+00:00'
+    timezone_label: UTC+0
+    estimated: true
+  - kind: notification
+    due: '2027-09-25T11:59:59+00:00'
+    timezone_label: UTC+0
+    estimated: true

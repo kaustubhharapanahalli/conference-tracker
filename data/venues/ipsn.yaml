@@ -32,3 +32,22 @@ editions:
   url: https://ipsn.acm.org/2024/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/ipsn.yml
   verified: '2026-12-10'
+  deadlines:
+  - kind: abstract
+    due: '2023-10-24T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    due: '2023-10-31T23:59:59-12:00'
+    timezone_label: UTC-12
+- year: 2025
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/ipsn.yml
+  verified: '2026-12-10'
+  deadlines:
+  - kind: abstract
+    due: '2024-10-24T23:59:59-12:00'
+    timezone_label: UTC-12
+    estimated: true
+  - kind: paper
+    due: '2024-10-31T23:59:59-12:00'
+    timezone_label: UTC-12
+    estimated: true

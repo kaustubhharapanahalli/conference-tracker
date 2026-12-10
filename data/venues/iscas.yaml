@@ -28,3 +28,15 @@ editions:
   url: https://2027.ieee-iscas.org/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/iscas.yml
   verified: '2026-12-10'
+  deadlines:
+  - kind: paper
+    due: '2026-10-26T23:59:59-05:00'
+    timezone_label: UTC-5
+- year: 2028
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/iscas.yml
+  verified: '2026-12-10'
+  deadlines:
+  - kind: paper
+    due: '2027-10-26T23:59:59-05:00'
+    timezone_label: UTC-5
+    estimated: true

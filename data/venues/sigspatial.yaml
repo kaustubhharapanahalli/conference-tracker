@@ -30,3 +30,26 @@ editions:
   url: https://sigspatial2026.sigspatial.org/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/MX/sigspatial.yml
   verified: '2026-12-10'
+  deadlines:
+  - kind: abstract
+    due: '2026-05-29T23:59:59-07:00'
+    timezone_label: UTC-7
+    source_url: https://sigspatial2026.sigspatial.org/research-submission.html
+    verified: '2026-12-10'
+  - kind: paper
+    due: '2026-06-05T23:59:59-07:00'
+    timezone_label: UTC-7
+    source_url: https://sigspatial2026.sigspatial.org/research-submission.html
+    verified: '2026-12-10'
+- year: 2027
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/MX/sigspatial.yml
+  verified: '2026-12-10'
+  deadlines:
+  - kind: abstract
+    due: '2027-05-29T23:59:59-07:00'
+    timezone_label: UTC-7
+    estimated: true
+  - kind: paper
+    due: '2027-06-05T23:59:59-07:00'
+    timezone_label: UTC-7
+    estimated: true

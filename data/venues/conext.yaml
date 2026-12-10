@@ -19,3 +19,20 @@ editions:
   url: https://conferences.sigcomm.org/co-next/2027/#!/home
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/conext.yml
   verified: '2026-12-10'
+  deadlines:
+  - kind: abstract
+    label: December Cycle
+    due: '2026-11-27T23:59:00-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: December Cycle
+    due: '2026-12-04T23:59:00-12:00'
+    timezone_label: AoE
+  - kind: abstract
+    label: June Cycle
+    due: '2027-05-28T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: June Cycle
+    due: '2027-06-04T23:59:59-12:00'
+    timezone_label: AoE

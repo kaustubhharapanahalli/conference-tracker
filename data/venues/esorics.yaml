@@ -28,3 +28,30 @@ editions:
   url: https://sites.google.com/di.uniroma1.it/esorics2026/home
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/esorics.yml
   verified: '2026-12-10'
+  deadlines:
+  - kind: paper
+    label: Winter
+    due: '2026-01-09T23:59:59-12:00'
+    timezone_label: AoE
+    source_url: https://sites.google.com/di.uniroma1.it/esorics2026/call-for/papers
+    verified: '2026-12-10'
+  - kind: paper
+    label: Spring
+    due: '2026-04-21T23:59:59-12:00'
+    timezone_label: AoE
+    source_url: https://sites.google.com/di.uniroma1.it/esorics2026/call-for/papers
+    verified: '2026-12-10'
+- year: 2027
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/esorics.yml
+  verified: '2026-12-10'
+  deadlines:
+  - kind: paper
+    label: Winter
+    due: '2027-01-09T23:59:59-12:00'
+    timezone_label: AoE
+    estimated: true
+  - kind: paper
+    label: Spring
+    due: '2027-04-21T23:59:59-12:00'
+    timezone_label: AoE
+    estimated: true

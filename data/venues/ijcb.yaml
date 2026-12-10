@@ -30,3 +30,13 @@ editions:
   url: https://ijcb2027.ieee-biometrics.org/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/ijcb.yml
   verified: '2026-12-10'
+  deadlines:
+  - kind: paper
+    due: '2027-04-09T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: rebuttal-end
+    due: '2027-06-21T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: notification
+    due: '2027-07-12T23:59:59-12:00'
+    timezone_label: AoE

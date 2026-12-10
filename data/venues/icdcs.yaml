@@ -24,3 +24,19 @@ editions:
   url: https://icdcs2027.icdcs.org/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/icdcs.yml
   verified: '2026-12-10'
+  deadlines:
+  - kind: abstract
+    due: '2027-01-06T23:59:59-12:00'
+    timezone_label: AoE
+    source_url: https://icdcs2027.icdcs.org/calls/call-for-research-papers/
+    verified: '2026-12-10'
+  - kind: paper
+    due: '2027-01-13T23:59:59-12:00'
+    timezone_label: AoE
+    source_url: https://icdcs2027.icdcs.org/calls/call-for-research-papers/
+    verified: '2026-12-10'
+  - kind: notification
+    due: '2027-04-18T23:59:59-12:00'
+    timezone_label: AoE
+    source_url: https://icdcs2027.icdcs.org/calls/call-for-research-papers/
+    verified: '2026-12-10'

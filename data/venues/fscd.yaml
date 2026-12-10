@@ -23,3 +23,16 @@ editions:
   url: https://fscd-cade.science.ru.nl/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CT/fscd.yml
   verified: '2026-12-10'
+  deadlines:
+  - kind: abstract
+    due: '2027-04-19T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2027-04-26T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: rebuttal-end
+    due: '2027-06-12T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: notification
+    due: '2027-06-28T23:59:59-12:00'
+    timezone_label: AoE

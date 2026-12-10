@@ -32,3 +32,22 @@ editions:
   url: https://pact2026.github.io/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/pact.yml
   verified: '2026-12-10'
+  deadlines:
+  - kind: abstract
+    due: '2026-04-23T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2026-04-30T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2027
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/pact.yml
+  verified: '2026-12-10'
+  deadlines:
+  - kind: abstract
+    due: '2027-04-23T23:59:59-12:00'
+    timezone_label: AoE
+    estimated: true
+  - kind: paper
+    due: '2027-04-30T23:59:59-12:00'
+    timezone_label: AoE
+    estimated: true

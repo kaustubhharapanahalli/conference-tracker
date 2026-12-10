@@ -24,3 +24,26 @@ editions:
   url: https://www.cidrdb.org/cidr2027/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/cidr.yml
   verified: '2026-12-10'
+  deadlines:
+  - kind: paper
+    due: '2026-08-04T23:59:59-07:00'
+    timezone_label: UTC-7
+    source_url: https://www.cidrdb.org/cidr2027/cfp.html
+    verified: '2026-12-10'
+  - kind: notification
+    due: '2026-10-06T23:59:59-07:00'
+    timezone_label: UTC-7
+    source_url: https://www.cidrdb.org/cidr2027/cfp.html
+    verified: '2026-12-10'
+- year: 2028
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/cidr.yml
+  verified: '2026-12-10'
+  deadlines:
+  - kind: paper
+    due: '2027-08-04T23:59:59-07:00'
+    timezone_label: UTC-7
+    estimated: true
+  - kind: notification
+    due: '2027-10-06T23:59:59-07:00'
+    timezone_label: UTC-7
+    estimated: true

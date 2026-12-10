@@ -25,3 +25,10 @@ editions:
   url: https://www.icmr2027.org/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/icmr.yml
   verified: '2026-12-10'
+  deadlines:
+  - kind: paper
+    due: '2027-01-31T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: notification
+    due: '2027-04-01T23:59:59-12:00'
+    timezone_label: UTC-12

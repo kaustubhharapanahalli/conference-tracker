@@ -19,3 +19,17 @@ editions:
   url: https://srds-conference.org/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/srds.yml
   verified: '2026-12-10'
+  deadlines:
+  - kind: abstract
+    label: Full-paper dates conflict between CFP and submission system
+    due: '2026-05-01T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2027
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/srds.yml
+  verified: '2026-12-10'
+  deadlines:
+  - kind: abstract
+    label: Full-paper dates conflict between CFP and submission system
+    due: '2027-05-01T23:59:59-12:00'
+    timezone_label: AoE
+    estimated: true

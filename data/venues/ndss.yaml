@@ -19,3 +19,62 @@ editions:
   url: https://www.ndss-symposium.org/ndss2027/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/ndss.yml
   verified: '2026-12-10'
+  deadlines:
+  - kind: paper
+    label: Summer; author rebuttal date tentative; decision is final major-revision notification
+    due: '2026-05-06T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: rebuttal-end
+    label: Summer; author rebuttal date tentative; decision is final major-revision notification
+    due: '2026-07-17T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    label: Fall; decision is final major-revision notification
+    due: '2026-08-19T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: notification
+    label: Summer; author rebuttal date tentative; decision is final major-revision notification
+    due: '2026-09-16T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: rebuttal-end
+    label: Fall; decision is final major-revision notification
+    due: '2026-11-21T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: notification
+    label: Fall; decision is final major-revision notification
+    due: '2027-01-25T23:59:59-12:00'
+    timezone_label: UTC-12
+- year: 2028
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/ndss.yml
+  verified: '2026-12-10'
+  deadlines:
+  - kind: paper
+    label: Summer; author rebuttal date tentative; decision is final major-revision notification
+    due: '2027-05-06T23:59:59-12:00'
+    timezone_label: UTC-12
+    estimated: true
+  - kind: rebuttal-end
+    label: Summer; author rebuttal date tentative; decision is final major-revision notification
+    due: '2027-07-17T23:59:59-12:00'
+    timezone_label: UTC-12
+    estimated: true
+  - kind: paper
+    label: Fall; decision is final major-revision notification
+    due: '2027-08-19T23:59:59-12:00'
+    timezone_label: UTC-12
+    estimated: true
+  - kind: notification
+    label: Summer; author rebuttal date tentative; decision is final major-revision notification
+    due: '2027-09-16T23:59:59-12:00'
+    timezone_label: UTC-12
+    estimated: true
+  - kind: rebuttal-end
+    label: Fall; decision is final major-revision notification
+    due: '2027-11-21T23:59:59-12:00'
+    timezone_label: UTC-12
+    estimated: true
+  - kind: notification
+    label: Fall; decision is final major-revision notification
+    due: '2028-01-25T23:59:59-12:00'
+    timezone_label: UTC-12
+    estimated: true

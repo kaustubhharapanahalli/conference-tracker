@@ -24,3 +24,15 @@ editions:
   url: https://www.apbc2026.com/home
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/MX/apbc.yml
   verified: '2026-12-10'
+  deadlines:
+  - kind: paper
+    due: '2026-07-17T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2027
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/MX/apbc.yml
+  verified: '2026-12-10'
+  deadlines:
+  - kind: paper
+    due: '2027-07-17T23:59:59-12:00'
+    timezone_label: AoE
+    estimated: true

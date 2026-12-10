@@ -25,3 +25,34 @@ editions:
   url: https://ecmlpkdd.org/2027/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/pkdd.yml
   verified: '2026-12-10'
+  deadlines:
+  - kind: abstract
+    label: Journal track, cycle 1; CMT abstract and journal manuscript
+    due: '2026-10-30T23:59:59-12:00'
+    timezone_label: AoE
+    estimated: true
+  - kind: paper
+    label: Journal track, cycle 1; CMT abstract and journal manuscript
+    due: '2026-10-30T23:59:59-12:00'
+    timezone_label: AoE
+    estimated: true
+  - kind: abstract
+    label: Journal track, cycle 2; CMT abstract and journal manuscript
+    due: '2027-01-15T23:59:59-12:00'
+    timezone_label: AoE
+    estimated: true
+  - kind: paper
+    label: Journal track, cycle 2; CMT abstract and journal manuscript
+    due: '2027-01-15T23:59:59-12:00'
+    timezone_label: AoE
+    estimated: true
+  - kind: abstract
+    label: Research track
+    due: '2027-03-05T23:59:59-12:00'
+    timezone_label: AoE
+    estimated: true
+  - kind: paper
+    label: Research track
+    due: '2027-03-12T23:59:59-12:00'
+    timezone_label: AoE
+    estimated: true

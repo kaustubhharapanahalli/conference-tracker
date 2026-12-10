@@ -19,3 +19,29 @@ editions:
   url: https://www.aspdac.com/aspdac2027/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/aspdac.yml
   verified: '2026-12-10'
+  deadlines:
+  - kind: abstract
+    due: '2026-07-11T17:00:00-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2026-07-18T17:00:00-12:00'
+    timezone_label: AoE
+  - kind: notification
+    due: '2026-09-04T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2028
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/aspdac.yml
+  verified: '2026-12-10'
+  deadlines:
+  - kind: abstract
+    due: '2027-07-11T17:00:00-12:00'
+    timezone_label: AoE
+    estimated: true
+  - kind: paper
+    due: '2027-07-18T17:00:00-12:00'
+    timezone_label: AoE
+    estimated: true
+  - kind: notification
+    due: '2027-09-04T23:59:59-12:00'
+    timezone_label: AoE
+    estimated: true

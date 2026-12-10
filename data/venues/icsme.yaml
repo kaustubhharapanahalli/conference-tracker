@@ -20,3 +20,28 @@ editions:
   url: https://conf.researchr.org/home/icsme-2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/icsme.yml
   verified: '2026-12-10'
+  deadlines:
+  - kind: abstract
+    label: Research Papers Track
+    due: '2027-02-19T23:59:59-12:00'
+    timezone_label: AoE
+    source_url: https://conf.researchr.org/home/icsme-2027
+    verified: '2026-12-10'
+  - kind: paper
+    label: Research Papers Track
+    due: '2027-02-26T23:59:59-12:00'
+    timezone_label: AoE
+    source_url: https://conf.researchr.org/home/icsme-2027
+    verified: '2026-12-10'
+  - kind: rebuttal-end
+    label: Research Papers Track
+    due: '2027-04-30T23:59:59-12:00'
+    timezone_label: AoE
+    source_url: https://conf.researchr.org/home/icsme-2027
+    verified: '2026-12-10'
+  - kind: notification
+    label: Research Papers Track
+    due: '2027-05-25T23:59:59-12:00'
+    timezone_label: AoE
+    source_url: https://conf.researchr.org/home/icsme-2027
+    verified: '2026-12-10'

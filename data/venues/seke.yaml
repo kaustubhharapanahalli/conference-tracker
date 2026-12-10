@@ -20,3 +20,17 @@ editions:
   url: https://ksiresearch.org/seke/seke26.html
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/seke.yml
   verified: '2026-12-10'
+  deadlines:
+  - kind: paper
+    label: CFP and proceedings event dates conflict
+    due: '2026-05-10T23:59:59-05:00'
+    timezone_label: UTC-5
+- year: 2027
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/seke.yml
+  verified: '2026-12-10'
+  deadlines:
+  - kind: paper
+    label: CFP and proceedings event dates conflict
+    due: '2027-05-10T23:59:59-05:00'
+    timezone_label: UTC-5
+    estimated: true

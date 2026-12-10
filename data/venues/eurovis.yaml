@@ -24,3 +24,35 @@ editions:
   url: https://eurovis27.github.io/web/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/eurovis.yml
   verified: '2026-12-10'
+  deadlines:
+  - kind: abstract
+    label: Full papers
+    due: '2026-11-23T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Full papers
+    due: '2026-12-02T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: notification
+    label: Full papers
+    due: '2027-03-17T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2028
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/eurovis.yml
+  verified: '2026-12-10'
+  deadlines:
+  - kind: abstract
+    label: Full papers
+    due: '2027-11-23T23:59:59-12:00'
+    timezone_label: AoE
+    estimated: true
+  - kind: paper
+    label: Full papers
+    due: '2027-12-02T23:59:59-12:00'
+    timezone_label: AoE
+    estimated: true
+  - kind: notification
+    label: Full papers
+    due: '2028-03-17T23:59:59-12:00'
+    timezone_label: AoE
+    estimated: true

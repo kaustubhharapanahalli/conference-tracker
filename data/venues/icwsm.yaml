@@ -20,3 +20,16 @@ editions:
   url: https://www.icwsm.org/2027/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/HI/icwsm.yml
   verified: '2026-12-10'
+  deadlines:
+  - kind: paper
+    label: 1st Full-paper Deadline
+    due: '2026-05-15T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: 2nd Full-paper Deadline
+    due: '2026-09-15T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: 3rd Full-paper Deadline
+    due: '2027-01-15T23:59:59-12:00'
+    timezone_label: AoE

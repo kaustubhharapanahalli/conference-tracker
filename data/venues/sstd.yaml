@@ -28,3 +28,22 @@ editions:
   url: https://sstdconf27.github.io/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/sstd.yml
   verified: '2026-12-10'
+  deadlines:
+  - kind: abstract
+    label: Round 1; Regular research papers; extended from November 29 / December 6, 2026; notification
+      January 2027 (TBD)
+    due: '2026-12-13T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Round 1; Regular research papers; extended from November 29 / December 6, 2026; notification
+      January 2027 (TBD)
+    due: '2026-12-19T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: abstract
+    label: Round 2; Regular research papers; notification June 2027 (TBD)
+    due: '2027-04-04T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Round 2; Regular research papers; notification June 2027 (TBD)
+    due: '2027-04-11T23:59:59-12:00'
+    timezone_label: AoE

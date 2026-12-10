@@ -19,3 +19,9 @@ editions:
   url: https://cscw.acm.org/2027/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/HI/cscw.yml
   verified: '2026-12-10'
+  deadlines:
+  - kind: paper
+    label: MAY 2025 SUBMISSION CYCLE (12:00 EDT)
+    due: '2026-05-14T12:00:00-04:00'
+    timezone_label: UTC-4
+    estimated: true

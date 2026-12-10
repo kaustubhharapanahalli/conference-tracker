@@ -28,3 +28,16 @@ editions:
   url: https://2027.aclweb.org/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/acl.yml
   verified: '2026-12-10'
+  deadlines:
+  - kind: paper
+    label: ARR Submission
+    due: '2027-01-04T23:59:59-12:00'
+    timezone_label: UTC-12
+    source_url: https://2027.aclweb.org/calls/main/
+    verified: '2026-12-10'
+  - kind: notification
+    label: ARR Submission
+    due: '2027-05-07T23:59:59-12:00'
+    timezone_label: UTC-12
+    source_url: https://2027.aclweb.org/calls/main/
+    verified: '2026-12-10'

@@ -19,3 +19,35 @@ editions:
   url: https://2027.refsq.org/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/refsq.yml
   verified: '2026-12-10'
+  deadlines:
+  - kind: abstract
+    label: Regular research papers; abstract submission is optional
+    due: '2026-11-05T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Regular research papers; abstract submission is optional
+    due: '2026-11-12T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: notification
+    label: Regular research papers; abstract submission is optional
+    due: '2027-01-14T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2028
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/refsq.yml
+  verified: '2026-12-10'
+  deadlines:
+  - kind: abstract
+    label: Regular research papers; abstract submission is optional
+    due: '2027-11-05T23:59:59-12:00'
+    timezone_label: AoE
+    estimated: true
+  - kind: paper
+    label: Regular research papers; abstract submission is optional
+    due: '2027-11-12T23:59:59-12:00'
+    timezone_label: AoE
+    estimated: true
+  - kind: notification
+    label: Regular research papers; abstract submission is optional
+    due: '2028-01-14T23:59:59-12:00'
+    timezone_label: AoE
+    estimated: true

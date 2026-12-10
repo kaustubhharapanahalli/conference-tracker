@@ -24,3 +24,14 @@ editions:
   url: https://sigops.org/s/conferences/hotos/2027/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/hotos.yml
   verified: '2026-12-10'
+  deadlines:
+  - kind: paper
+    due: '2027-02-01T23:59:59-12:00'
+    timezone_label: AoE
+    source_url: https://sigops.org/s/conferences/hotos/2027/cfp.html
+    verified: '2026-12-10'
+  - kind: notification
+    due: '2027-04-09T23:59:59-12:00'
+    timezone_label: AoE
+    source_url: https://sigops.org/s/conferences/hotos/2027/cfp.html
+    verified: '2026-12-10'

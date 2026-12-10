@@ -24,3 +24,42 @@ editions:
   url: https://virtual.aistats.org/Conferences/2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/aistats.yml
   verified: '2026-12-10'
+  deadlines:
+  - kind: abstract
+    due: '2026-09-29T23:59:59-12:00'
+    timezone_label: UTC-12
+    source_url: https://virtual.aistats.org/Conferences/2027
+    verified: '2026-12-10'
+  - kind: paper
+    due: '2026-10-06T23:59:59-12:00'
+    timezone_label: UTC-12
+    source_url: https://virtual.aistats.org/Conferences/2027
+    verified: '2026-12-10'
+  - kind: rebuttal-end
+    due: '2026-11-24T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: notification
+    due: '2027-01-20T23:59:59-12:00'
+    timezone_label: UTC-12
+    source_url: https://virtual.aistats.org/Conferences/2027
+    verified: '2026-12-10'
+- year: 2028
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/aistats.yml
+  verified: '2026-12-10'
+  deadlines:
+  - kind: abstract
+    due: '2027-09-29T23:59:59-12:00'
+    timezone_label: UTC-12
+    estimated: true
+  - kind: paper
+    due: '2027-10-06T23:59:59-12:00'
+    timezone_label: UTC-12
+    estimated: true
+  - kind: rebuttal-end
+    due: '2027-11-24T23:59:59-12:00'
+    timezone_label: UTC-12
+    estimated: true
+  - kind: notification
+    due: '2028-01-20T23:59:59-12:00'
+    timezone_label: UTC-12
+    estimated: true

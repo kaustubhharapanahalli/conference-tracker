@@ -24,3 +24,22 @@ editions:
   url: https://noms2027.ieee-noms.org/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/noms.yml
   verified: '2026-12-10'
+  deadlines:
+  - kind: paper
+    due: '2026-11-09T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: notification
+    due: '2027-02-15T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2028
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/noms.yml
+  verified: '2026-12-10'
+  deadlines:
+  - kind: paper
+    due: '2027-11-09T23:59:59-12:00'
+    timezone_label: AoE
+    estimated: true
+  - kind: notification
+    due: '2028-02-15T23:59:59-12:00'
+    timezone_label: AoE
+    estimated: true

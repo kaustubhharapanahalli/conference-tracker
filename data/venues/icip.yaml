@@ -28,3 +28,13 @@ editions:
   url: https://2027.ieeeicip.org/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/icip.yml
   verified: '2026-12-10'
+  deadlines:
+  - kind: paper
+    due: '2027-03-31T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: rebuttal-end
+    due: '2027-07-07T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: notification
+    due: '2027-08-06T23:59:59-12:00'
+    timezone_label: AoE

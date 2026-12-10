@@ -21,3 +21,16 @@ editions:
   url: https://sc27.supercomputing.org/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/sc.yml
   verified: '2026-12-10'
+  deadlines:
+  - kind: abstract
+    due: '2027-03-25T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2027-04-01T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: rebuttal-end
+    due: '2027-06-03T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: notification
+    due: '2027-07-01T23:59:59-12:00'
+    timezone_label: AoE

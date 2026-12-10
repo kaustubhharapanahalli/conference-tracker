@@ -23,3 +23,15 @@ editions:
   url: https://www.auai.org/uai2026/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/uai.yml
   verified: '2026-12-10'
+  deadlines:
+  - kind: paper
+    due: '2026-02-25T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2027
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/uai.yml
+  verified: '2026-12-10'
+  deadlines:
+  - kind: paper
+    due: '2027-02-25T23:59:59-12:00'
+    timezone_label: AoE
+    estimated: true

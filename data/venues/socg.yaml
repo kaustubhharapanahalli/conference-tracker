@@ -23,3 +23,26 @@ editions:
   url: https://cgweek27.computational-geometry.org/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CT/socg.yml
   verified: '2026-12-10'
+  deadlines:
+  - kind: paper
+    label: 'Submission registration: November 25, 2026, 23:59 AoE'
+    due: '2026-12-02T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: notification
+    label: 'Submission registration: November 25, 2026, 23:59 AoE'
+    due: '2027-02-05T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2028
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CT/socg.yml
+  verified: '2026-12-10'
+  deadlines:
+  - kind: paper
+    label: 'Submission registration: November 25, 2026, 23:59 AoE'
+    due: '2027-12-02T23:59:59-12:00'
+    timezone_label: AoE
+    estimated: true
+  - kind: notification
+    label: 'Submission registration: November 25, 2026, 23:59 AoE'
+    due: '2028-02-05T23:59:59-12:00'
+    timezone_label: AoE
+    estimated: true

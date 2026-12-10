@@ -33,3 +33,62 @@ editions:
   url: https://sensys.acm.org/2027/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/sensys.yml
   verified: '2026-12-10'
+  deadlines:
+  - kind: abstract
+    label: 1st deadline
+    due: '2026-05-29T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: 1st deadline
+    due: '2026-06-05T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: notification
+    label: 1st deadline
+    due: '2026-08-31T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: abstract
+    label: 2nd deadline
+    due: '2026-10-29T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: 2nd deadline
+    due: '2026-11-05T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: notification
+    label: 2nd deadline
+    due: '2027-01-28T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2028
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/sensys.yml
+  verified: '2026-12-10'
+  deadlines:
+  - kind: abstract
+    label: 1st deadline
+    due: '2027-05-29T23:59:59-12:00'
+    timezone_label: AoE
+    estimated: true
+  - kind: paper
+    label: 1st deadline
+    due: '2027-06-05T23:59:59-12:00'
+    timezone_label: AoE
+    estimated: true
+  - kind: notification
+    label: 1st deadline
+    due: '2027-08-31T23:59:59-12:00'
+    timezone_label: AoE
+    estimated: true
+  - kind: abstract
+    label: 2nd deadline
+    due: '2027-10-29T23:59:59-12:00'
+    timezone_label: AoE
+    estimated: true
+  - kind: paper
+    label: 2nd deadline
+    due: '2027-11-05T23:59:59-12:00'
+    timezone_label: AoE
+    estimated: true
+  - kind: notification
+    label: 2nd deadline
+    due: '2028-01-28T23:59:59-12:00'
+    timezone_label: AoE
+    estimated: true

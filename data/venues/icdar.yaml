@@ -19,3 +19,28 @@ editions:
   url: https://icdar2027.org/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/icdar.yml
   verified: '2026-12-10'
+  deadlines:
+  - kind: paper
+    label: Journal track; initial decision Jan 15, revised submission Apr 1
+    due: '2026-11-15T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: abstract
+    label: Conference track
+    due: '2027-02-26T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Conference track
+    due: '2027-03-05T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: rebuttal-end
+    label: Conference track
+    due: '2027-04-27T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: notification
+    label: Journal track; initial decision Jan 15, revised submission Apr 1
+    due: '2027-05-15T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: notification
+    label: Conference track
+    due: '2027-05-15T23:59:59-12:00'
+    timezone_label: AoE

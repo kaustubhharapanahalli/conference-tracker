@@ -28,3 +28,26 @@ editions:
   url: https://microarch.org/micro59/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/micro.yml
   verified: '2026-12-10'
+  deadlines:
+  - kind: abstract
+    due: '2026-03-31T23:59:59-04:00'
+    timezone_label: UTC-4
+    source_url: https://microarch.org/micro59/submit/papers.php
+    verified: '2026-12-10'
+  - kind: paper
+    due: '2026-04-07T23:59:59-04:00'
+    timezone_label: UTC-4
+    source_url: https://microarch.org/micro59/submit/papers.php
+    verified: '2026-12-10'
+- year: 2027
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/micro.yml
+  verified: '2026-12-10'
+  deadlines:
+  - kind: abstract
+    due: '2027-03-31T23:59:59-04:00'
+    timezone_label: UTC-4
+    estimated: true
+  - kind: paper
+    due: '2027-04-07T23:59:59-04:00'
+    timezone_label: UTC-4
+    estimated: true

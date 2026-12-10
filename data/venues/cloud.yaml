@@ -28,3 +28,15 @@ editions:
   url: https://services.conferences.computer.org/2026/cloud/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/MX/cloud.yml
   verified: '2026-12-10'
+  deadlines:
+  - kind: paper
+    due: '2026-03-22T23:00:00-12:00'
+    timezone_label: AoE
+- year: 2027
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/MX/cloud.yml
+  verified: '2026-12-10'
+  deadlines:
+  - kind: paper
+    due: '2027-03-22T23:00:00-12:00'
+    timezone_label: AoE
+    estimated: true

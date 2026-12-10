@@ -28,3 +28,53 @@ editions:
   url: https://www.acml-conf.org/2026/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/acml.yml
   verified: '2026-12-10'
+  deadlines:
+  - kind: paper
+    label: Journal Track
+    due: '2026-06-20T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Conference Track
+    due: '2026-07-05T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: rebuttal-end
+    label: Conference Track
+    due: '2026-09-05T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: notification
+    label: Conference Track
+    due: '2026-09-22T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: notification
+    label: Journal Track
+    due: '2026-09-30T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2027
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/acml.yml
+  verified: '2026-12-10'
+  deadlines:
+  - kind: paper
+    label: Journal Track
+    due: '2027-06-20T23:59:59-12:00'
+    timezone_label: AoE
+    estimated: true
+  - kind: paper
+    label: Conference Track
+    due: '2027-07-05T23:59:59-12:00'
+    timezone_label: AoE
+    estimated: true
+  - kind: rebuttal-end
+    label: Conference Track
+    due: '2027-09-05T23:59:59-12:00'
+    timezone_label: AoE
+    estimated: true
+  - kind: notification
+    label: Conference Track
+    due: '2027-09-22T23:59:59-12:00'
+    timezone_label: AoE
+    estimated: true
+  - kind: notification
+    label: Journal Track
+    due: '2027-09-30T23:59:59-12:00'
+    timezone_label: AoE
+    estimated: true

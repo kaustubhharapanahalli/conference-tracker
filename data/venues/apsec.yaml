@@ -19,3 +19,26 @@ editions:
   url: https://conf.researchr.org/home/apsec-2026
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/apsec.yml
   verified: '2026-12-10'
+  deadlines:
+  - kind: abstract
+    label: Optional abstract
+    due: '2026-07-13T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Optional abstract
+    due: '2026-07-20T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2027
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/apsec.yml
+  verified: '2026-12-10'
+  deadlines:
+  - kind: abstract
+    label: Optional abstract
+    due: '2027-07-13T23:59:59-12:00'
+    timezone_label: AoE
+    estimated: true
+  - kind: paper
+    label: Optional abstract
+    due: '2027-07-20T23:59:59-12:00'
+    timezone_label: AoE
+    estimated: true

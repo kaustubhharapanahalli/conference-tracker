@@ -29,3 +29,28 @@ editions:
   url: https://2027.ieee-icra.org/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/icra.yml
   verified: '2026-12-10'
+  deadlines:
+  - kind: paper
+    label: Extended submission deadline
+    due: '2026-09-16T23:59:59-08:00'
+    timezone_label: UTC-8
+    source_url: https://2027.ieee-icra.org/contribute/call-for-icra-2027-papers-now-accepting-submissions/
+    verified: '2026-12-10'
+  - kind: notification
+    label: Extended submission deadline
+    due: '2027-02-01T03:59:59-08:00'
+    timezone_label: UTC-8
+- year: 2028
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/icra.yml
+  verified: '2026-12-10'
+  deadlines:
+  - kind: paper
+    label: Extended submission deadline
+    due: '2027-09-16T23:59:59-08:00'
+    timezone_label: UTC-8
+    estimated: true
+  - kind: notification
+    label: Extended submission deadline
+    due: '2028-02-01T03:59:59-08:00'
+    timezone_label: UTC-8
+    estimated: true

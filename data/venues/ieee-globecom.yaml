@@ -23,3 +23,15 @@ editions:
   url: https://globecom2026.ieee-globecom.org/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/globecom.yml
   verified: '2026-12-10'
+  deadlines:
+  - kind: paper
+    due: '2026-05-03T23:59:59-04:00'
+    timezone_label: UTC-4
+- year: 2027
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/globecom.yml
+  verified: '2026-12-10'
+  deadlines:
+  - kind: paper
+    due: '2027-05-03T23:59:59-04:00'
+    timezone_label: UTC-4
+    estimated: true

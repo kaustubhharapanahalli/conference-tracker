@@ -24,3 +24,53 @@ editions:
   url: https://2026.aaclnet.org/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/ijcnlp.yml
   verified: '2026-12-10'
+  deadlines:
+  - kind: paper
+    label: ARR initial submission
+    due: '2026-05-25T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    label: Reviewed-paper commitment, round 1
+    due: '2026-08-07T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    label: Reviewed-paper commitment, round 2
+    due: '2026-08-25T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: notification
+    label: Reviewed-paper commitment, round 1
+    due: '2026-09-07T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: notification
+    label: Reviewed-paper commitment, round 2
+    due: '2026-09-07T23:59:59-12:00'
+    timezone_label: UTC-12
+- year: 2027
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/ijcnlp.yml
+  verified: '2026-12-10'
+  deadlines:
+  - kind: paper
+    label: ARR initial submission
+    due: '2027-05-25T23:59:59-12:00'
+    timezone_label: UTC-12
+    estimated: true
+  - kind: paper
+    label: Reviewed-paper commitment, round 1
+    due: '2027-08-07T23:59:59-12:00'
+    timezone_label: UTC-12
+    estimated: true
+  - kind: paper
+    label: Reviewed-paper commitment, round 2
+    due: '2027-08-25T23:59:59-12:00'
+    timezone_label: UTC-12
+    estimated: true
+  - kind: notification
+    label: Reviewed-paper commitment, round 1
+    due: '2027-09-07T23:59:59-12:00'
+    timezone_label: UTC-12
+    estimated: true
+  - kind: notification
+    label: Reviewed-paper commitment, round 2
+    due: '2027-09-07T23:59:59-12:00'
+    timezone_label: UTC-12
+    estimated: true

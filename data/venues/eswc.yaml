@@ -24,3 +24,20 @@ editions:
   url: https://2027.eswc-conferences.org/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/eswc.yml
   verified: '2026-12-10'
+  deadlines:
+  - kind: abstract
+    label: Research track; rebuttal period January 26-29, 2027
+    due: '2026-12-10T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Research track; rebuttal period January 26-29, 2027
+    due: '2026-12-17T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: rebuttal-end
+    label: Research track; rebuttal period January 26-29, 2027
+    due: '2027-01-29T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: notification
+    label: Research track; rebuttal period January 26-29, 2027
+    due: '2027-02-19T23:59:59-12:00'
+    timezone_label: AoE

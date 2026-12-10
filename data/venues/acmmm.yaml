@@ -19,3 +19,12 @@ editions:
   url: https://2027.acmmm.org/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/mm.yml
   verified: '2026-12-10'
+  deadlines:
+  - kind: abstract
+    due: '2027-03-25T23:59:00-12:00'
+    timezone_label: AoE
+    estimated: true
+  - kind: paper
+    due: '2027-04-01T23:59:59-12:00'
+    timezone_label: AoE
+    estimated: true

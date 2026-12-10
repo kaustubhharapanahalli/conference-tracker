@@ -28,3 +28,15 @@ editions:
   url: https://wicon.eai-conferences.org/2026/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/wicon.yml
   verified: '2026-12-10'
+  deadlines:
+  - kind: paper
+    due: '2026-09-30T23:59:59+00:00'
+    timezone_label: UTC+0
+- year: 2027
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/wicon.yml
+  verified: '2026-12-10'
+  deadlines:
+  - kind: paper
+    due: '2027-09-30T23:59:59+00:00'
+    timezone_label: UTC+0
+    estimated: true

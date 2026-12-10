@@ -32,3 +32,19 @@ editions:
   url: https://interspeech2027.org/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/interspeech.yml
   verified: '2026-12-10'
+  deadlines:
+  - kind: paper
+    label: Regular papers; rebuttal April 13-20. Date-only milestones use AoE end-of-day convention, converted
+      to UTC.
+    due: '2027-02-10T11:59:59+00:00'
+    timezone_label: UTC+0
+  - kind: rebuttal-end
+    label: Regular papers; rebuttal April 13-20. Date-only milestones use AoE end-of-day convention, converted
+      to UTC.
+    due: '2027-04-21T11:59:59+00:00'
+    timezone_label: UTC+0
+  - kind: notification
+    label: Regular papers; rebuttal April 13-20. Date-only milestones use AoE end-of-day convention, converted
+      to UTC.
+    due: '2027-06-03T11:59:59+00:00'
+    timezone_label: UTC+0

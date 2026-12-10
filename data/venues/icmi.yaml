@@ -19,3 +19,26 @@ editions:
   url: https://icmi.acm.org/2026/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/HI/icmi.yml
   verified: '2026-12-10'
+  deadlines:
+  - kind: abstract
+    label: Paper deadline extended to Apr 23, 23:59 AoE; normalized to UTC-7
+    due: '2026-04-13T23:59:59-07:00'
+    timezone_label: UTC-7
+  - kind: paper
+    label: Paper deadline extended to Apr 23, 23:59 AoE; normalized to UTC-7
+    due: '2026-04-24T04:59:59-07:00'
+    timezone_label: UTC-7
+- year: 2027
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/HI/icmi.yml
+  verified: '2026-12-10'
+  deadlines:
+  - kind: abstract
+    label: Paper deadline extended to Apr 23, 23:59 AoE; normalized to UTC-7
+    due: '2027-04-13T23:59:59-07:00'
+    timezone_label: UTC-7
+    estimated: true
+  - kind: paper
+    label: Paper deadline extended to Apr 23, 23:59 AoE; normalized to UTC-7
+    due: '2027-04-24T04:59:59-07:00'
+    timezone_label: UTC-7
+    estimated: true
