@@ -1,7 +1,7 @@
 // Venue browser (card #6): venues grouped by area, ranked within each group,
 // with filters for area, rank, type and rank edition. The logic lives in
 // filters.js, which has its own tests; this file only reads and writes the page.
-import { DEFAULT_STATE, NONE, TIERS, buildTree, categoryLabels, coreRank, filterOptions, groupByArea, matches } from "./filters.js";
+import { DEFAULT_STATE, NONE, TIERS, buildTree, categoryLabels, coreRank, filterOptions, groupByArea, matches, nextDeadline } from "./filters.js";
 
 const $ = (id) => document.getElementById(id);
 
@@ -39,10 +39,17 @@ function readState() {
   };
 }
 
-function row(v, tree) {
+// A date as written in its own time zone, e.g. "2027-01-22 (abstract, AoE)".
+function deadlineText(d) {
+  const zone = d.due.endsWith("-12:00") ? "AoE" : `UTC${d.due.slice(-6)}`;
+  return `${d.due.slice(0, 10)} (${d.kind}, ${zone})${d.estimated ? " estimated" : ""}`;
+}
+
+function row(v, tree, now) {
   const r = coreRank(v) || {};
+  const next = nextDeadline(v, now);
   const tr = document.createElement("tr");
-  const cells = [v.acronym || "", v.name, r.value || "", r.edition || "", categoryLabels(v, tree).join(", ")];
+  const cells = [v.acronym || "", v.name, r.value || "", r.edition || "", next ? deadlineText(next) : "", categoryLabels(v, tree).join(", ")];
   for (const text of cells) {
     const td = document.createElement("td");
     td.textContent = text;
@@ -65,21 +72,31 @@ function row(v, tree) {
     cell.title = r.advisory;
     cell.textContent += " ⚠";
   }
+  if (next) {
+    const cell = tr.children[4];
+    if (next.estimated) cell.classList.add("estimated");
+    const how = next.estimated
+      ? "Estimated from last year's date; not announced yet."
+      : next.checked
+        ? "Found on the venue's own page."
+        : "From ccf-deadlines; not yet found on the venue's own page.";
+    cell.title = `${next.label ? next.label + ". " : ""}${how}\nSource: ${next.source}`;
+  }
   // Each category was read from a call for papers: its source is a tooltip.
   const sources = (v.categories || []).map((c) => `${c.node}: ${c.source_url} (${c.basis}, ${c.verified})`);
-  if (sources.length) tr.children[4].title = sources.join("\n");
+  if (sources.length) tr.children[5].title = sources.join("\n");
   return tr;
 }
 
-function table(group, tree) {
+function table(group, tree, now) {
   const section = document.createElement("section");
   const h = document.createElement("h2");
   h.textContent = `${group.name} (${group.venues.length})`;
   const t = document.createElement("table");
   t.innerHTML =
-    "<thead><tr><th>Acronym</th><th>Name</th><th>Rank (ICORE/CORE)</th><th>Rank edition</th><th>Categories</th></tr></thead>";
+    "<thead><tr><th>Acronym</th><th>Name</th><th>Rank (ICORE/CORE)</th><th>Rank edition</th><th>Next deadline</th><th>Categories</th></tr></thead>";
   const body = document.createElement("tbody");
-  body.append(...group.venues.map((v) => row(v, tree)));
+  body.append(...group.venues.map((v) => row(v, tree, now)));
   t.append(body);
   section.append(h, t);
   return section;
@@ -88,7 +105,7 @@ function table(group, tree) {
 function render(venues, tree) {
   const state = readState();
   const shown = venues.filter((v) => matches(v, state, tree));
-  $("groups").replaceChildren(...groupByArea(shown, tree, state.area).map((g) => table(g, tree)));
+  $("groups").replaceChildren(...groupByArea(shown, tree, state.area).map((g) => table(g, tree, new Date())));
   $("count").textContent = `${shown.length} of ${venues.length} venues`;
 }
 

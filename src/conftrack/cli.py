@@ -13,6 +13,7 @@ import yaml
 
 from conftrack.build import build_site_data
 from conftrack.categories import apply_categories, extract_categories, review_rows, write_review
+from conftrack.deadlines import apply_checks, check_deadlines, seed_deadlines
 from conftrack.catalog import add_links, catalog_rows, read_catalog, write_catalog
 from conftrack.core_import import CURRENT_EDITION, import_core
 from conftrack.linkcheck import apply_links, check_candidates, http_fetcher
@@ -87,11 +88,35 @@ def main(argv: list[str] | None = None) -> int:
     ac.add_argument("--taxonomy", type=Path, help="defaults to taxonomy.yaml beside the venues directory")
     ac.add_argument("--date", default=None, help="date written as verified; defaults to the extraction date")
 
+    sd = sub.add_parser("seed-deadlines", help="copy deadlines from a ccf-deadlines checkout into venues linked from it")
+    sd.add_argument("venues_dir", type=Path)
+    sd.add_argument("ccf_root", type=Path, help="checkout of github.com/ccfddl/ccf-deadlines")
+    sd.add_argument("--today", default=None, help="date written as verified (default: today)")
+
+    cd = sub.add_parser("check-deadlines", help="look for each seeded deadline on the venue's own pages")
+    cd.add_argument("venues_dir", type=Path)
+    cd.add_argument("--out", type=Path, required=True, help="check results to write (YAML), for review")
+    cd.add_argument("--ranks", default="A*,A", help="current CORE ranks to check, comma-separated ('' for all)")
+    cd.add_argument("--workers", type=int, default=8, help="hosts read in parallel")
+    cd.add_argument("--delay", type=float, default=2.0, help="seconds between requests to one host")
+
+    ad = sub.add_parser("apply-deadline-checks", help="give deadlines found on a venue's page that page as their source")
+    ad.add_argument("venues_dir", type=Path)
+    ad.add_argument("checks", type=Path, help="output of check-deadlines, after review")
+    ad.add_argument("--date", default=None, help="date written as verified; defaults to the check date")
+
     args = p.parse_args(argv)
 
+    def write_changed(venues, updated):
+        by_id = {v["id"]: v for v in venues} | {v["id"]: v for v in updated}
+        validate_collection(by_id.values(), taxonomy())
+        for v in updated:
+            write_venue(args.venues_dir, v)
+
     def taxonomy(required: bool = False):
-        path = args.taxonomy or args.venues_dir.parent / "taxonomy.yaml"
-        if args.taxonomy or required or path.exists():
+        given = getattr(args, "taxonomy", None)
+        path = given or args.venues_dir.parent / "taxonomy.yaml"
+        if given or required or path.exists():
             return load_taxonomy(path)
         return None
 
@@ -202,6 +227,38 @@ def main(argv: list[str] | None = None) -> int:
                 if before != after:
                     write_venue(args.venues_dir, after)
             print(", ".join(f"{k.replace('_', ' ')} {len(v)}" for k, v in report.items()))
+        elif args.command == "seed-deadlines":
+            venues = load_venues(args.venues_dir)
+            today = date.fromisoformat(args.today) if args.today else date.today()
+            updated, report = seed_deadlines(venues, args.ccf_root, today)
+            write_changed(venues, updated)
+            print(f"wrote {len(updated)} venues; " + ", ".join(f"{k.replace('_', ' ')} {len(v)}" for k, v in report.items()))
+            for key in ("missing", "no_dates"):
+                for vid in report[key]:
+                    print(f"  {key.replace('_', ' ')}: {vid}")
+        elif args.command == "check-deadlines":
+            venues = load_venues(args.venues_dir)
+            ranks = {r for r in args.ranks.split(",") if r}
+            if ranks:
+                venues = [
+                    v for v in venues
+                    if any(r.get("system") == "core" and r.get("current") and r.get("value") in ranks for r in v.get("ranks") or [])
+                ]
+            found = check_deadlines(venues, http_fetcher(), args.workers, args.delay)
+            doc = {"checked_on": date.today().isoformat(), "venues": found}
+            args.out.parent.mkdir(parents=True, exist_ok=True)
+            args.out.write_text(yaml.safe_dump(doc, sort_keys=False, allow_unicode=True, width=120), encoding="utf-8")
+            counts: dict[str, int] = {}
+            for r in found.values():
+                counts[r["status"]] = counts.get(r["status"], 0) + 1
+            print(f"{len(found)} venues: " + ", ".join(f"{k} {counts[k]}" for k in sorted(counts)))
+        elif args.command == "apply-deadline-checks":
+            venues = load_venues(args.venues_dir)
+            doc = yaml.safe_load(args.checks.read_text(encoding="utf-8")) or {}
+            when = args.date or str(doc.get("checked_on") or date.today().isoformat())
+            updated, report = apply_checks(venues, doc.get("venues") or {}, when)
+            write_changed(venues, updated)
+            print(", ".join(f"{k} {len(v)}" for k, v in report.items()))
     except ValueError as e:  # every conftrack error (CoreImportError, VenueInvalid, ...) is a ValueError
         print(f"error: {e}", file=sys.stderr)
         return 1

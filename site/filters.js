@@ -146,3 +146,40 @@ export function filterOptions(venues) {
   }
   return { types: [...types].sort(), editions: [...editions].sort() };
 }
+
+const SUBMISSION = new Set(["abstract", "paper"]);
+
+/**
+ * A venue's next submission deadline (abstract or paper) after `now`.
+ *
+ * Deadlines carry their own UTC offset, so "after" is compared in absolute
+ * time: 23:59 Anywhere on Earth stays open until 11:59 UTC the next day.
+ *
+ * @returns {{kind: string, due: string, label?: string, year: number,
+ *   estimated: boolean, checked: boolean, source: string}|null} `checked` is
+ *   true when the date was found on the venue's own page; `source` is that
+ *   page, else the edition's source.
+ */
+export function nextDeadline(v, now) {
+  let best = null;
+  for (const ed of v.editions || []) {
+    for (const d of ed.deadlines || []) {
+      if (!SUBMISSION.has(d.kind)) continue;
+      const t = new Date(d.due);
+      if (t <= now || (best && t >= best.t)) continue;
+      best = {
+        t,
+        kind: d.kind,
+        due: d.due,
+        label: d.label,
+        year: ed.year,
+        estimated: !!d.estimated,
+        checked: !!d.source_url,
+        source: d.source_url || ed.source_url,
+      };
+    }
+  }
+  if (!best) return null;
+  const { t, ...out } = best;
+  return out;
+}

@@ -103,3 +103,46 @@ test("filter options list the types and editions present, sorted", () => {
 test("guard: a tree with an unknown parent is refused", () => {
   assert.throws(() => buildTree([{ id: "x", name: "X", parent: "missing" }]), /missing/);
 });
+
+// --- next deadline (card #7) ---------------------------------------------------
+
+import { nextDeadline } from "../../site/filters.js";
+
+const NOW = new Date("2026-12-10T12:00:00Z");
+const ed = (year, deadlines) => ({ year, source_url: "https://x.org", verified: "2026-12-10", deadlines });
+const WITH_DATES = {
+  ...ICML,
+  editions: [
+    ed(2026, [{ kind: "paper", due: "2026-01-28T23:59:59-12:00" }]),
+    ed(2027, [
+      { kind: "abstract", due: "2027-01-22T23:59:59-12:00" },
+      { kind: "paper", due: "2027-01-29T23:59:59-12:00", source_url: "https://icml.cc/cfp", verified: "2026-12-10" },
+      { kind: "notification", due: "2027-05-01T23:59:59-12:00" },
+    ]),
+  ],
+};
+
+test("the next deadline is the soonest abstract or paper date still ahead", () => {
+  const d = nextDeadline(WITH_DATES, NOW);
+  assert.deepEqual([d.kind, d.due, d.year, d.estimated, d.checked], ["abstract", "2027-01-22T23:59:59-12:00", 2027, false, false]);
+});
+
+test("a deadline counts as ahead until its own time zone's end of day has passed", () => {
+  // 23:59 at UTC-12 on 22 January is 11:59 UTC on 23 January.
+  assert.equal(nextDeadline(WITH_DATES, new Date("2027-01-23T11:00:00Z")).kind, "abstract");
+  assert.equal(nextDeadline(WITH_DATES, new Date("2027-01-23T12:00:00Z")).kind, "paper");
+  assert.equal(nextDeadline(WITH_DATES, new Date("2027-01-23T12:00:00Z")).checked, true);
+});
+
+test("notifications and other kinds are not submission deadlines", () => {
+  assert.equal(nextDeadline(WITH_DATES, new Date("2027-02-01T00:00:00Z")), null);
+});
+
+test("estimated dates are flagged", () => {
+  const v = { ...ICML, editions: [ed(2027, [{ kind: "paper", due: "2027-01-29T23:59:59-12:00", estimated: true }])] };
+  assert.equal(nextDeadline(v, NOW).estimated, true);
+});
+
+test("a venue without deadlines has no next deadline", () => {
+  assert.equal(nextDeadline(ICML, NOW), null);
+});

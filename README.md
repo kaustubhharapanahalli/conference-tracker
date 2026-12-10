@@ -6,8 +6,8 @@ built from plain YAML files, one per venue, so every change is a reviewable
 diff.
 
 **Status:** early. The data model, the importer for the CORE conference
-rankings, categories for linked venues and a venue browser exist. Deadlines,
-countdowns, calendar export and the watchlist are planned, not built.
+rankings, categories for linked venues, deadlines and a venue browser exist.
+Countdowns, calendar export and the watchlist are planned, not built.
 
 ## What it does today
 
@@ -25,10 +25,18 @@ countdowns, calendar export and the watchlist are planned, not built.
   CORE rank are hidden unless you ask for them.
 - Records each venue's website and latest edition link where an open source
   has one and the page passes a check (see `docs/data-sources/websites.md`).
+- Records deadlines for the 289 venues ccf-deadlines covers, with explicit UTC
+  offsets, and shows each venue's next abstract or paper deadline. For current
+  A\* and A venues each date is looked for on the venue's own call for papers;
+  a date found there cites that page. Dates not yet announced are estimated
+  from last year and marked so (see `docs/data-sources/deadlines.md`).
 
 ## What it does not do (yet)
 
-- No deadlines are recorded. Nothing on the site should be read as a deadline.
+- Deadlines are a guide, not the authority. Check the venue's own page before
+  you submit; a date without its own source was not found there, and an
+  estimated date has not been announced.
+- No countdowns, local-time display or calendar export yet.
 - Categories cover only the 176 linked venues whose call for papers gave a
   proposal. They are read by a program, not checked by hand, and a venue file
   says which method found each one (`basis`).
@@ -69,6 +77,15 @@ uv run conftrack find-sites data/venues --ccfddl data/sources/ccf-deadlines \
 uv run conftrack check-links data/venues data/work/site-candidates.yaml --out data/work/link-checks.yaml
 uv run conftrack apply-links data/venues data/work/site-candidates.yaml data/work/link-checks.yaml \
   --reject data/link-rejects.yaml
+```
+
+Deadlines are seeded, checked and applied in three steps, described in
+`docs/data-sources/deadlines.md`:
+
+```bash
+uv run conftrack seed-deadlines data/venues data/sources/ccf-deadlines
+uv run conftrack check-deadlines data/venues --out data/work/deadline-checks.yaml
+uv run conftrack apply-deadline-checks data/venues data/work/deadline-checks.yaml
 ```
 
 Venues still without a link go into a catalog you can search in any
@@ -115,7 +132,7 @@ Rankings, which CORE offers as unrestricted downloads but under no published
 license. The site credits CORE as the source, links to its portal and its
 rank descriptions, and publishes ranks derived from the exports, never the
 exports themselves. Website links come from ccf-deadlines (MIT) and Wikidata
-(CC0); their notices are in `THIRD_PARTY_LICENSES.md`. See
+(CC0), and deadlines from ccf-deadlines; their notices are in `THIRD_PARTY_LICENSES.md`. See
 `docs/adr/0001-data-sources-and-licensing.md`.
 
 Rankings are shown with their edition, following CORE's reporting guidelines:

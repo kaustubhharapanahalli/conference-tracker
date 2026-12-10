@@ -7,7 +7,8 @@ licenses. Each notice is reproduced as the license requires.
 
 Source: <https://github.com/ccfddl/ccf-deadlines>. Used for: each venue's
 latest edition link (`editions[].url` whose `source_url` points into this
-repository). Rankings recorded there are not used.
+repository), and the deadlines of those editions (`editions[].deadlines`; see
+`docs/data-sources/deadlines.md`). Rankings recorded there are not used.
 
 ```text
 MIT License
