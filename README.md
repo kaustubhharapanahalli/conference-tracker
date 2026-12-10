@@ -6,8 +6,9 @@ built from plain YAML files, one per venue, so every change is a reviewable
 diff.
 
 **Status:** early. The data model, the importer for the CORE conference
-rankings, categories for linked venues, deadlines and a venue browser exist.
-Countdowns, calendar export and the watchlist are planned, not built.
+rankings, categories for linked venues, deadlines, a venue browser and a
+deadline countdown view exist. Calendar export and the watchlist are planned,
+not built.
 
 ## What it does today
 
@@ -30,13 +31,19 @@ Countdowns, calendar export and the watchlist are planned, not built.
   A\* and A venues each date is looked for on the venue's own call for papers;
   a date found there cites that page. Dates not yet announced are estimated
   from last year and marked so (see `docs/data-sources/deadlines.md`).
+- Lists every upcoming deadline in time order (the "Upcoming deadlines" view,
+  or `#deadlines` in the address), with a countdown, the time as the venue
+  states it (Anywhere on Earth, AoE, unless the venue says otherwise) and the
+  same instant in your own time zone or UTC. Kinds can be chosen (abstract and
+  full paper by default; rebuttal, notification and camera-ready on request)
+  and estimated dates left out. The list follows the venue filters above.
 
 ## What it does not do (yet)
 
 - Deadlines are a guide, not the authority. Check the venue's own page before
   you submit; a date without its own source was not found there, and an
   estimated date has not been announced.
-- No countdowns, local-time display or calendar export yet.
+- No calendar export yet.
 - Categories cover only the 176 linked venues whose call for papers gave a
   proposal. They are read by a program, not checked by hand, and a venue file
   says which method found each one (`basis`).
@@ -49,7 +56,7 @@ Requires [uv](https://docs.astral.sh/uv/).
 ```bash
 uv sync
 uv run pytest -q                                   # unit, functional and doctests
-node --test tests/js/*.test.mjs                    # browser filtering and grouping
+node --test tests/js/*.test.mjs                    # browser filtering, grouping, countdowns and time zones
 uv run conftrack validate data/venues
 uv run conftrack build-site data/venues site/data/venues.json --linked-only
 python3 -m http.server 8000 -d site                # open http://localhost:8000

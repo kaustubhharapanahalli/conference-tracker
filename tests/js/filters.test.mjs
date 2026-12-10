@@ -146,3 +146,8 @@ test("estimated dates are flagged", () => {
 test("a venue without deadlines has no next deadline", () => {
   assert.equal(nextDeadline(ICML, NOW), null);
 });
+
+test("the next deadline keeps the zone name the venue gave, for display as stated", () => {
+  const v = { ...ICML, editions: [ed(2027, [{ kind: "paper", due: "2027-01-29T17:00:00-08:00", timezone_label: "PT" }])] };
+  assert.equal(nextDeadline(v, NOW).timezone_label, "PT");
+});

@@ -15,3 +15,11 @@ td.advisory { color: #9a6700; }
 #groups td:last-child { color: #59636e; font-size: 0.9rem; }
 select { padding: 0.3rem; }
 td.estimated { font-style: italic; color: #59636e; }
+nav.views { margin: 1rem 0 0.5rem; display: flex; gap: 1.5rem; font-weight: 600; }
+#kinds { display: inline-flex; flex-wrap: wrap; gap: 0.75rem; border: none; padding: 0; margin: 0; }
+#kinds legend { float: left; margin-right: 0.5rem; }
+tr.estimated td { font-style: italic; color: #59636e; }
+#deadlines td.soon { color: #b42318; font-weight: 600; }
+#deadlines td.near { color: #9a6700; font-weight: 600; }
+#deadlines td { white-space: nowrap; }
+[hidden] { display: none !important; }

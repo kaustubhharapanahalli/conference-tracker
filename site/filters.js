@@ -171,6 +171,7 @@ export function nextDeadline(v, now) {
         t,
         kind: d.kind,
         due: d.due,
+        timezone_label: d.timezone_label,
         label: d.label,
         year: ed.year,
         estimated: !!d.estimated,

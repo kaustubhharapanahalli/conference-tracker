@@ -1,6 +1,8 @@
 // Venue browser (card #6): venues grouped by area, ranked within each group,
-// with filters for area, rank, type and rank edition. The logic lives in
-// filters.js, which has its own tests; this file only reads and writes the page.
+// with filters for area, rank, type and rank edition; and the upcoming
+// deadlines view (card #8). The logic lives in filters.js and countdown.js,
+// which have their own tests; this file only reads and writes the page.
+import { KINDS, countdown, inZone, stated, upcoming } from "./countdown.js";
 import { DEFAULT_STATE, NONE, TIERS, buildTree, categoryLabels, coreRank, filterOptions, groupByArea, matches, nextDeadline } from "./filters.js";
 
 const $ = (id) => document.getElementById(id);
@@ -39,10 +41,9 @@ function readState() {
   };
 }
 
-// A date as written in its own time zone, e.g. "2027-01-22 (abstract, AoE)".
+// A date as the venue states it, e.g. "Abstract: Fri 22 Jan 2027, 23:59 AoE".
 function deadlineText(d) {
-  const zone = d.due.endsWith("-12:00") ? "AoE" : `UTC${d.due.slice(-6)}`;
-  return `${d.due.slice(0, 10)} (${d.kind}, ${zone})${d.estimated ? " estimated" : ""}`;
+  return `${KIND_LABEL.get(d.kind) || d.kind}${d.estimated ? " (estimated)" : ""}: ${stated(d.due, d.timezone_label)}`;
 }
 
 function row(v, tree, now) {
@@ -102,11 +103,80 @@ function table(group, tree, now) {
   return section;
 }
 
+// --- upcoming deadlines (card #8) ---------------------------------------------
+
+const LOCAL = Intl.DateTimeFormat().resolvedOptions().timeZone || "UTC";
+const KIND_LABEL = new Map(KINDS.map((k) => [k.id, k.label]));
+
+function provenance(d) {
+  const how = d.estimated
+    ? "Estimated from last year's date; not announced yet."
+    : d.checked
+      ? "Found on the venue's own page."
+      : "From ccf-deadlines; not yet found on the venue's own page.";
+  return `${d.label ? d.label + ". " : ""}${how}\nSource: ${d.source}`;
+}
+
+function deadlineRow(d, now, zone) {
+  const r = coreRank(d.venue) || {};
+  const left = countdown(d.ms, now);
+  const tr = document.createElement("tr");
+  if (d.estimated) tr.classList.add("estimated");
+  const cells = [
+    left.text,
+    inZone(d.ms, zone),
+    stated(d.due, d.timezone_label),
+    d.venue.acronym || d.venue.name,
+    r.value ? `${r.value} (${r.edition})` : "",
+    (KIND_LABEL.get(d.kind) || d.kind) + (d.estimated ? " (estimated)" : ""),
+    String(d.year),
+  ];
+  for (const text of cells) {
+    const td = document.createElement("td");
+    td.textContent = text;
+    tr.append(td);
+  }
+  if (left.urgency) tr.children[0].classList.add(left.urgency);
+  tr.children[2].title = provenance(d);
+  tr.children[3].title = d.venue.name;
+  const link = websiteOf(d.venue);
+  if (link) {
+    const a = document.createElement("a");
+    a.href = link;
+    a.rel = "noopener noreferrer";
+    a.textContent = tr.children[3].textContent;
+    tr.children[3].replaceChildren(a);
+  }
+  return tr;
+}
+
+function renderDeadlines(shown) {
+  const now = Date.now();
+  const kinds = new Set([...document.querySelectorAll("#kinds input:checked")].map((i) => i.value));
+  const rows = upcoming(shown, now, { kinds, estimated: $("estimated").checked });
+  const zone = $("zone").value;
+  $("deadlines").querySelector("tbody").replaceChildren(...rows.map((d) => deadlineRow(d, now, zone)));
+  return rows.length;
+}
+
+function view() {
+  return document.querySelector("input[name=view]:checked").value;
+}
+
 function render(venues, tree) {
   const state = readState();
   const shown = venues.filter((v) => matches(v, state, tree));
-  $("groups").replaceChildren(...groupByArea(shown, tree, state.area).map((g) => table(g, tree, new Date())));
-  $("count").textContent = `${shown.length} of ${venues.length} venues`;
+  const deadlines = view() === "deadlines";
+  $("groups").hidden = deadlines;
+  $("deadlines").hidden = !deadlines;
+  $("deadline-controls").hidden = !deadlines;
+  if (deadlines) {
+    const n = renderDeadlines(shown);
+    $("count").textContent = `${n} upcoming deadlines from ${shown.length} of ${venues.length} venues`;
+  } else {
+    $("groups").replaceChildren(...groupByArea(shown, tree, state.area).map((g) => table(g, tree, new Date())));
+    $("count").textContent = `${shown.length} of ${venues.length} venues`;
+  }
 }
 
 const data = await (await fetch("data/venues.json")).json();
@@ -124,5 +194,26 @@ fillSelect("rank", [...TIERS.map((t) => [t, t]), ["other", "Other"]]);
 fillSelect("type", types.map((t) => [t, t]));
 fillSelect("edition", editions.map((e) => [e, e]));
 
-for (const id of ["q", "area", "rank", "type", "edition", "legacy"]) $(id).addEventListener("input", () => render(data.venues, tree));
-render(data.venues, tree);
+// Deadline kinds: submission dates on by default, the rest a click away.
+const DEFAULT_KINDS = new Set(["abstract", "paper"]);
+$("kinds").append(
+  ...KINDS.map((k) => {
+    const label = document.createElement("label");
+    const box = Object.assign(document.createElement("input"), { type: "checkbox", value: k.id, checked: DEFAULT_KINDS.has(k.id) });
+    label.append(box, ` ${k.label}`);
+    return label;
+  }),
+);
+fillSelect("zone", [[LOCAL, `my time zone (${LOCAL})`], ...(LOCAL === "UTC" ? [] : [["UTC", "UTC"]])]);
+
+// The view is kept in the address (#deadlines), so it can be bookmarked.
+if (location.hash === "#deadlines") document.querySelector("input[value=deadlines]").checked = true;
+const rerender = () => render(data.venues, tree);
+for (const id of ["q", "area", "rank", "type", "edition", "legacy", "kinds", "estimated", "zone"]) $(id).addEventListener("input", rerender);
+for (const r of document.querySelectorAll("input[name=view]"))
+  r.addEventListener("input", () => {
+    history.replaceState(null, "", view() === "deadlines" ? "#deadlines" : location.pathname);
+    rerender();
+  });
+setInterval(() => view() === "deadlines" && rerender(), 60_000);
+rerender();

@@ -15,7 +15,8 @@
         not checked by hand; hover over a venue's categories to see where each
         came from. Deadlines come from ccf-deadlines and are checked against
         each venue's own page where possible; hover over a date to see its
-        source. Estimated dates (in italics) are projected from last year.
+        source. Estimated dates (in italics) are projected from last year. The
+        upcoming deadlines view lists them in time order, in your own time zone.
       </p>
     </header>
     <main>
@@ -44,6 +45,10 @@
           rank, and report errors in a rank to CORE, not here.
         </p>
       </aside>
+      <nav class="views" aria-label="View">
+        <label><input type="radio" name="view" value="venues" checked /> Venues by area</label>
+        <label><input type="radio" name="view" value="deadlines" /> Upcoming deadlines</label>
+      </nav>
       <div class="controls">
         <input id="q" type="search" placeholder="Search title or acronym" aria-label="Search" />
         <label>Area <select id="area"><option value="">All areas</option></select></label>
@@ -53,7 +58,27 @@
         <label><input id="legacy" type="checkbox" /> Show venues with only a legacy CORE rank</label>
         <span id="count" aria-live="polite"></span>
       </div>
+      <div class="controls" id="deadline-controls" hidden>
+        <fieldset id="kinds"><legend>Kinds</legend></fieldset>
+        <label><input id="estimated" type="checkbox" checked /> Include estimated dates</label>
+        <label>Show times in <select id="zone"></select></label>
+      </div>
       <div id="groups"></div>
+      <div id="deadlines" hidden>
+        <p class="small">
+          Times are shown twice: as the venue states them (AoE is Anywhere on Earth, UTC−12), and in
+          the zone chosen above. Countdowns update every minute. Always confirm a date on the venue's
+          own page before you rely on it.
+        </p>
+        <table>
+          <thead>
+            <tr>
+              <th>Time left</th><th>Your time</th><th>As stated</th><th>Venue</th><th>Rank</th><th>Kind</th><th>Edition</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
     </main>
     <footer>
       <p>

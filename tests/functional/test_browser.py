@@ -1,7 +1,8 @@
-"""Functional test: import -> categories -> build-site -> the browser's own grouping (card #6).
+"""Functional tests: the site data, built through the CLI, read by the page's own code under Node.
 
-The site data is built through the CLI from the invented CORE fixture, then
-``site/filters.js`` (the code the page runs) groups and filters it under Node.
+- Card #6: import -> categories -> build-site -> ``site/filters.js`` groups and filters.
+- Card #8: import -> seed-deadlines -> build-site -> ``site/countdown.js`` lists,
+  counts down and converts deadlines.
 """
 
 import json
@@ -13,6 +14,7 @@ import pytest
 import yaml
 
 from conftrack.cli import main
+from conftrack.deadlines import CCF_BLOB
 
 pytestmark = pytest.mark.functional
 ROOT = Path(__file__).resolve().parents[2]
@@ -73,3 +75,45 @@ def test_built_site_data_groups_and_filters_in_the_browser_code(tmp_path):
     assert names[:2] == ["Systems", "Data"] and names[-1] == "Uncategorised"
     assert got["all"][0][1] == ["espd"] and got["all"][1][1] == ["edw-r"]
     assert got["arch"] == [["Systems", ["espd"]]]
+
+
+COUNTDOWN = """
+import { readFileSync } from "node:fs";
+import { upcoming, countdown, stated, inZone } from "%s";
+const data = JSON.parse(readFileSync(process.argv[2], "utf8"));
+const now = Date.parse("2025-10-01T00:00:00Z");
+const rows = upcoming(data.venues, now).map((d) => ({
+  venue: d.venue.id, kind: d.kind, stated: stated(d.due, d.timezone_label),
+  utc: inZone(d.ms, "UTC"), kolkata: inZone(d.ms, "Asia/Kolkata"), left: countdown(d.ms, now).text,
+}));
+console.log(JSON.stringify(rows));
+"""
+
+
+@pytest.mark.skipif(NODE is None, reason="Node.js is needed to run the page's own code")
+def test_seeded_deadlines_count_down_in_the_browser_code(tmp_path):
+    venues = tmp_path / "data/venues"
+    venues.mkdir(parents=True)
+    assert main(["import-core", str(FIX), str(venues)]) == 0
+    p = venues / "espd.yaml"
+    v = yaml.safe_load(p.read_text())
+    v["editions"] = [{"year": 2026, "source_url": f"{CCF_BLOB}/conference/AI/espd.yml", "verified": "2025-10-01"}]
+    p.write_text(yaml.safe_dump(v, sort_keys=False))
+    ccf = ROOT / "tests/fixtures/ccfddl"
+    assert main(["seed-deadlines", str(venues), str(ccf), "--today", "2025-10-01"]) == 0
+    out = tmp_path / "venues.json"
+    assert main(["build-site", str(venues), str(out), "--generated", "2025-10-01"]) == 0
+
+    script = tmp_path / "countdown.mjs"
+    script.write_text(COUNTDOWN % (ROOT / "site/countdown.js").as_uri())
+    run = subprocess.run([NODE, str(script), str(out)], capture_output=True, text=True, check=True)
+    assert json.loads(run.stdout) == [
+        {
+            "venue": "espd",
+            "kind": "paper",
+            "stated": "Fri 14 Nov 2025, 23:59 AoE",
+            "utc": "Sat 15 Nov 2025, 11:59 UTC",
+            "kolkata": "Sat 15 Nov 2025, 17:29 UTC+5:30",
+            "left": "45 days",
+        }
+    ]
