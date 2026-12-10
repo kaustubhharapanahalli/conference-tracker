@@ -2,6 +2,15 @@ id: iwqos
 name: IEEE International Workshop on Quality of Service
 acronym: IWQoS
 type: conference
+categories:
+- node: networking
+  source_url: https://iwqos2027.ieee-iwqos.org/call-papers
+  verified: '2026-12-10'
+  basis: cfp-topics
+- node: systems-security
+  source_url: https://iwqos2027.ieee-iwqos.org/call-papers
+  verified: '2026-12-10'
+  basis: cfp-topics
 for_codes:
 - '4606'
 core:

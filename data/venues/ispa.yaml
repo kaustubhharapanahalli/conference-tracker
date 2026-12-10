@@ -2,6 +2,11 @@ id: ispa
 name: IEEE International Symposium on Parallel and Distributed Processing with Applications
 acronym: ISPA
 type: conference
+categories:
+- node: computer-architecture
+  source_url: https://ieee-ai-for-science.org/2026/ispa/cfp.php
+  verified: '2026-12-10'
+  basis: cfp-topics
 for_codes:
 - '4606'
 core:

@@ -2,6 +2,11 @@ id: eswc
 name: Extended Semantic Web Conference (was European Semantic Web Conference)
 acronym: ESWC
 type: conference
+categories:
+- node: knowledge-reasoning
+  source_url: https://2027.eswc-conferences.org/calls/contributions-eswc
+  verified: '2026-12-10'
+  basis: cfp-keywords
 for_codes:
 - '4605'
 core:

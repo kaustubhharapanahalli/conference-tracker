@@ -6,6 +6,11 @@ homepage:
   url: https://www.ijcnn.org/
   source_url: https://www.wikidata.org/entity/Q105693553
   verified: '2026-12-10'
+categories:
+- node: deep-learning
+  source_url: https://ijcnn.org/2027/authors/call-for-papers
+  verified: '2026-12-10'
+  basis: cfp-topics
 for_codes:
 - '4611'
 core:

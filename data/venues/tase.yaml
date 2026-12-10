@@ -2,6 +2,15 @@ id: tase
 name: International Symposium on Theoretical Aspects of Software Engineering
 acronym: TASE
 type: conference
+categories:
+- node: software-engineering
+  source_url: https://tase2026.github.io/c_cfp.html
+  verified: '2026-12-10'
+  basis: cfp-keywords
+- node: formal-methods
+  source_url: https://tase2026.github.io/c_cfp.html
+  verified: '2026-12-10'
+  basis: cfp-keywords
 for_codes:
 - '4612'
 core:

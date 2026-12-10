@@ -2,6 +2,19 @@ id: aaai
 name: National Conference of the American Association for Artificial Intelligence
 acronym: AAAI
 type: conference
+categories:
+- node: ai
+  source_url: https://aaai.org/conference/aaai/aaai-27/journal-track-call-for-papers/
+  verified: '2026-12-10'
+  basis: cfp-topics
+- node: machine-learning
+  source_url: https://aaai.org/conference/aaai/aaai-27/journal-track-call-for-papers/
+  verified: '2026-12-10'
+  basis: cfp-topics
+- node: robotics
+  source_url: https://aaai.org/conference/aaai/aaai-27/journal-track-call-for-papers/
+  verified: '2026-12-10'
+  basis: cfp-topics
 for_codes:
 - '4602'
 - '4603'

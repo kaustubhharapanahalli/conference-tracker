@@ -2,6 +2,19 @@ id: bis
 name: International Conference on Business Information Systems
 acronym: BIS
 type: conference
+categories:
+- node: information-systems
+  source_url: https://bisconf.org/2027/call-for-papers/
+  verified: '2026-12-10'
+  basis: cfp-keywords
+- node: multimedia
+  source_url: https://bisconf.org/2027/call-for-papers/
+  verified: '2026-12-10'
+  basis: cfp-keywords
+- node: knowledge-reasoning
+  source_url: https://bisconf.org/2027/call-for-papers/
+  verified: '2026-12-10'
+  basis: cfp-keywords
 for_codes:
 - 0806
 core:

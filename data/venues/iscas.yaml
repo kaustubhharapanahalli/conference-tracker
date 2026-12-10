@@ -2,6 +2,15 @@ id: iscas
 name: IEEE International Symposium on Circuits and Systems
 acronym: ISCAS
 type: conference
+categories:
+- node: electronics-circuits
+  source_url: https://2027.ieee-iscas.org/call-for-papers
+  verified: '2026-12-10'
+  basis: cfp-topics
+- node: hpc
+  source_url: https://2027.ieee-iscas.org/call-for-papers
+  verified: '2026-12-10'
+  basis: cfp-topics
 for_codes:
 - CSE
 core:

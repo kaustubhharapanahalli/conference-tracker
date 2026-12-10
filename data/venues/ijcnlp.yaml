@@ -2,6 +2,11 @@ id: ijcnlp
 name: International Joint Conference on Natural Language Processing
 acronym: IJCNLP
 type: conference
+categories:
+- node: nlp
+  source_url: https://2026.aaclnet.org/calls/main_conference_papers/
+  verified: '2026-12-10'
+  basis: cfp-topics
 for_codes:
 - '4602'
 core:

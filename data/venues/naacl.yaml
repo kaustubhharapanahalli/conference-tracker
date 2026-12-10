@@ -2,6 +2,23 @@ id: naacl
 name: North American Association for Computational Linguistics
 acronym: NAACL
 type: conference
+categories:
+- node: nlp
+  source_url: https://2027.naacl.org/calls/main_conference_papers/
+  verified: '2026-12-10'
+  basis: cfp-topics
+- node: machine-learning
+  source_url: https://2027.naacl.org/calls/main_conference_papers/
+  verified: '2026-12-10'
+  basis: cfp-topics
+- node: networking
+  source_url: https://2027.naacl.org/calls/main_conference_papers/
+  verified: '2026-12-10'
+  basis: cfp-topics
+- node: deep-learning
+  source_url: https://2027.naacl.org/calls/main_conference_papers/
+  verified: '2026-12-10'
+  basis: cfp-topics
 for_codes:
 - '4602'
 core:

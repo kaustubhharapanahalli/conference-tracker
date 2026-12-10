@@ -2,6 +2,19 @@ id: setta
 name: 'International Symposium on Software Engineering: Theories, Tools, and Applications'
 acronym: SETTA
 type: conference
+categories:
+- node: software-engineering
+  source_url: https://www.setta2026.sg/home/call-for-papers
+  verified: '2026-12-10'
+  basis: cfp-topics
+- node: formal-methods
+  source_url: https://www.setta2026.sg/home/call-for-papers
+  verified: '2026-12-10'
+  basis: cfp-topics
+- node: distributed-systems
+  source_url: https://www.setta2026.sg/home/call-for-papers
+  verified: '2026-12-10'
+  basis: cfp-topics
 for_codes:
 - '4612'
 - '4613'

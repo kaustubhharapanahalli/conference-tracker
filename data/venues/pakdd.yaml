@@ -2,6 +2,11 @@ id: pakdd
 name: Pacific-Asia Conference on Knowledge Discovery and Data Mining
 acronym: PAKDD
 type: conference
+categories:
+- node: deep-learning
+  source_url: https://www.pakdd2027.org/pages/calls/research
+  verified: '2026-12-10'
+  basis: cfp-topics
 for_codes:
 - '4605'
 core:

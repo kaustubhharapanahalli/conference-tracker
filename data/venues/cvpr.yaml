@@ -6,6 +6,15 @@ homepage:
   url: https://cvpr.thecvf.com
   source_url: https://www.wikidata.org/entity/Q2992422
   verified: '2026-12-10'
+categories:
+- node: computer-vision
+  source_url: https://cvpr.thecvf.com/Conferences/2027/CallForPapers
+  verified: '2026-12-10'
+  basis: cfp-topics
+- node: deep-learning
+  source_url: https://cvpr.thecvf.com/Conferences/2027/CallForPapers
+  verified: '2026-12-10'
+  basis: cfp-topics
 for_codes:
 - '4603'
 core:

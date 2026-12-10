@@ -3,6 +3,11 @@ name: Software Quality, Reliability, and Security (was International Conference 
   that merged with SERE 2015)
 acronym: QRS
 type: conference
+categories:
+- node: wireless-mobile
+  source_url: https://qrs26.techconf.org/download/CFP-QRS-2026.pdf
+  verified: '2026-12-10'
+  basis: cfp-keywords
 for_codes:
 - '4612'
 core:

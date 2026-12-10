@@ -6,6 +6,15 @@ homepage:
   url: http://ieeevr.org/
   source_url: https://www.wikidata.org/entity/Q105455915
   verified: '2026-12-10'
+categories:
+- node: hci
+  source_url: https://ieeevr.org/2027/contribute/papers/
+  verified: '2026-12-10'
+  basis: cfp-topics
+- node: graphics
+  source_url: https://ieeevr.org/2027/contribute/papers/
+  verified: '2026-12-10'
+  basis: cfp-topics
 for_codes:
 - '4607'
 - '4608'

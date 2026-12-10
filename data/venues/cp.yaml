@@ -2,6 +2,19 @@ id: cp
 name: International Conference on Principles and Practice of Constraint Programming
 acronym: CP
 type: conference
+categories:
+- node: machine-learning
+  source_url: https://cp2026.a4cp.org/cfp.html
+  verified: '2026-12-10'
+  basis: cfp-keywords
+- node: planning-search
+  source_url: https://cp2026.a4cp.org/cfp.html
+  verified: '2026-12-10'
+  basis: cfp-keywords
+- node: operations-research
+  source_url: https://cp2026.a4cp.org/cfp.html
+  verified: '2026-12-10'
+  basis: cfp-keywords
 for_codes:
 - '4602'
 core:

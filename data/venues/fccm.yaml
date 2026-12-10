@@ -2,6 +2,15 @@ id: fccm
 name: IEEE Symposium on Field Programmable Custom Computing Machines
 acronym: FCCM
 type: conference
+categories:
+- node: computer-architecture
+  source_url: https://www.fccm.org/call-for-papers-2027/
+  verified: '2026-12-10'
+  basis: cfp-topics
+- node: hardware-accelerators
+  source_url: https://www.fccm.org/call-for-papers-2027/
+  verified: '2026-12-10'
+  basis: cfp-topics
 for_codes:
 - CSE
 - '4606'

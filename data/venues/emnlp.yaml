@@ -2,6 +2,11 @@ id: emnlp
 name: Empirical Methods in Natural Language Processing
 acronym: EMNLP
 type: conference
+categories:
+- node: nlp
+  source_url: https://2026.emnlp.org/calls/main_conference_papers/
+  verified: '2026-12-10'
+  basis: cfp-topics
 for_codes:
 - '4602'
 core:

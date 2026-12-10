@@ -2,6 +2,15 @@ id: sigspatial
 name: ACM International Conference on Advances in Geographic Information Systems
 acronym: SIGSPATIAL
 type: conference
+categories:
+- node: machine-learning
+  source_url: https://sigspatial2026.sigspatial.org/research-submission.html
+  verified: '2026-12-10'
+  basis: cfp-topics
+- node: deep-learning
+  source_url: https://sigspatial2026.sigspatial.org/research-submission.html
+  verified: '2026-12-10'
+  basis: cfp-topics
 for_codes:
 - '4601'
 - '4611'

@@ -2,6 +2,11 @@ id: apbc
 name: Asia-Pacific Bioinformatics Conference
 acronym: APBC
 type: conference
+categories:
+- node: bioinformatics
+  source_url: https://www.apbc2026.com/submission/call-for-papers
+  verified: '2026-12-10'
+  basis: cfp-keywords
 for_codes:
 - '4601'
 core:

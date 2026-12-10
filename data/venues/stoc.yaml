@@ -6,6 +6,11 @@ homepage:
   url: http://acm-stoc.org/
   source_url: https://www.wikidata.org/entity/Q7661893
   verified: '2026-12-10'
+categories:
+- node: theory
+  source_url: https://acm-stoc.org/stoc2027/stoc2027-cfp.html
+  verified: '2026-12-10'
+  basis: cfp-keywords
 for_codes:
 - '4613'
 core:

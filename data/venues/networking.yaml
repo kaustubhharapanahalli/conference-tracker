@@ -2,6 +2,11 @@ id: networking
 name: IFIP International Conference on Networking
 acronym: Networking
 type: conference
+categories:
+- node: networking
+  source_url: https://networking.ifip.org/2027/index.php/author-info/call-for-papers
+  verified: '2026-12-10'
+  basis: cfp-topics
 for_codes:
 - '4606'
 core:

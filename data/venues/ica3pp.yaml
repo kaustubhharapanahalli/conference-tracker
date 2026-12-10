@@ -2,6 +2,11 @@ id: ica3pp
 name: International Conference on Algorithms and Architectures for Parallel Processing
 acronym: ICA3PP
 type: conference
+categories:
+- node: computer-architecture
+  source_url: https://hpcn.exeter.ac.uk/ica3pp2026/call4paper.php
+  verified: '2026-12-10'
+  basis: cfp-topics
 for_codes:
 - '4606'
 core:

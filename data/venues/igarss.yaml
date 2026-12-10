@@ -6,6 +6,15 @@ homepage:
   url: https://www.grss-ieee.org/conferences/
   source_url: https://www.wikidata.org/entity/Q105692952
   verified: '2026-12-10'
+categories:
+- node: deep-learning
+  source_url: https://www.grss-ieee.org/publications/author-resources/call-for-papers/
+  verified: '2026-12-10'
+  basis: cfp-keywords
+- node: multimedia
+  source_url: https://www.grss-ieee.org/publications/author-resources/call-for-papers/
+  verified: '2026-12-10'
+  basis: cfp-keywords
 for_codes:
 - '4601'
 core:

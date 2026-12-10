@@ -2,6 +2,15 @@ id: fg
 name: IEEE International Conference on Automatic Face and Gesture Recognition
 acronym: FG
 type: conference
+categories:
+- node: machine-learning
+  source_url: https://fg2027.ieee-biometrics.org/call-for-papers/
+  verified: '2026-12-10'
+  basis: cfp-topics
+- node: computer-vision
+  source_url: https://fg2027.ieee-biometrics.org/call-for-papers/
+  verified: '2026-12-10'
+  basis: cfp-topics
 for_codes:
 - '4603'
 core:

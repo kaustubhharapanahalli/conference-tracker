@@ -6,6 +6,11 @@ homepage:
   url: https://www.usenix.org/
   source_url: https://www.wikidata.org/entity/Q105623489
   verified: '2026-12-10'
+categories:
+- node: operating-systems
+  source_url: https://www.usenix.org/conference/osdi27/call-for-papers
+  verified: '2026-12-10'
+  basis: cfp-keywords
 for_codes:
 - '4606'
 core:

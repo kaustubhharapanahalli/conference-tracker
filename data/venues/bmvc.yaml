@@ -6,6 +6,19 @@ homepage:
   url: https://www.bmva.org/bmvc
   source_url: https://www.wikidata.org/entity/Q18210447
   verified: '2026-12-10'
+categories:
+- node: computer-vision
+  source_url: https://bmvc2026.bmva.org/calls/call-for-papers/
+  verified: '2026-12-10'
+  basis: cfp-topics
+- node: deep-learning
+  source_url: https://bmvc2026.bmva.org/calls/call-for-papers/
+  verified: '2026-12-10'
+  basis: cfp-topics
+- node: multimedia
+  source_url: https://bmvc2026.bmva.org/calls/call-for-papers/
+  verified: '2026-12-10'
+  basis: cfp-topics
 for_codes:
 - '4603'
 core:

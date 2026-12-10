@@ -6,6 +6,15 @@ homepage:
   url: http://www.icaps-conference.org/
   source_url: https://www.wikidata.org/entity/Q105693000
   verified: '2026-12-10'
+categories:
+- node: planning-search
+  source_url: https://icaps27.icaps-conference.org/calls/cfp
+  verified: '2026-12-10'
+  basis: cfp-topics
+- node: knowledge-reasoning
+  source_url: https://icaps27.icaps-conference.org/calls/cfp
+  verified: '2026-12-10'
+  basis: cfp-topics
 for_codes:
 - '4602'
 core:

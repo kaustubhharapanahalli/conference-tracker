@@ -2,6 +2,19 @@ id: wowmom
 name: IEEE International Symposium on a World of Wireless, Mobile and Multimedia Networks
 acronym: WoWMoM
 type: conference
+categories:
+- node: networking
+  source_url: https://wowmom2027.dii.unipi.it/call-for-papers.html
+  verified: '2026-12-10'
+  basis: cfp-topics
+- node: wireless-mobile
+  source_url: https://wowmom2027.dii.unipi.it/call-for-papers.html
+  verified: '2026-12-10'
+  basis: cfp-topics
+- node: cyber-physical-iot
+  source_url: https://wowmom2027.dii.unipi.it/call-for-papers.html
+  verified: '2026-12-10'
+  basis: cfp-topics
 for_codes:
 - '4606'
 core:

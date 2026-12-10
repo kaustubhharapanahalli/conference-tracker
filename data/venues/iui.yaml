@@ -2,6 +2,11 @@ id: iui
 name: International Conference on Intelligent User Interfaces
 acronym: IUI
 type: conference
+categories:
+- node: hci
+  source_url: https://iui.acm.org/2027/call-for-papers/
+  verified: '2026-12-10'
+  basis: cfp-topics
 for_codes:
 - '4608'
 core:

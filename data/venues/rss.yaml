@@ -2,6 +2,11 @@ id: rss
 name: 'Robotics: Science and Systems'
 acronym: RSS
 type: conference
+categories:
+- node: robotics
+  source_url: https://roboticsconference.org/information/cfp/
+  verified: '2026-12-10'
+  basis: cfp-keywords
 for_codes:
 - CSE
 core:

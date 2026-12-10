@@ -6,6 +6,15 @@ homepage:
   url: http://jianying.space/acns/
   source_url: https://www.wikidata.org/entity/Q4781524
   verified: '2026-12-10'
+categories:
+- node: security
+  source_url: https://acns2027.isg.rhul.ac.uk/calls/papers
+  verified: '2026-12-10'
+  basis: cfp-topics
+- node: systems-security
+  source_url: https://acns2027.isg.rhul.ac.uk/calls/papers
+  verified: '2026-12-10'
+  basis: cfp-topics
 for_codes:
 - '4604'
 core:

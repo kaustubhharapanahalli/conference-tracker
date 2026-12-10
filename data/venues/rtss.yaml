@@ -2,6 +2,11 @@ id: rtss
 name: Real Time Systems Symposium
 acronym: RTSS
 type: conference
+categories:
+- node: cyber-physical-iot
+  source_url: https://2026.rtss.org/submissions/cfp/
+  verified: '2026-12-10'
+  basis: cfp-keywords
 for_codes:
 - '4606'
 core:

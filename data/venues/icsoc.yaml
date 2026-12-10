@@ -6,6 +6,15 @@ homepage:
   url: http://www.icsoc.org
   source_url: https://www.wikidata.org/entity/Q25109670
   verified: '2026-12-10'
+categories:
+- node: cyber-physical-iot
+  source_url: https://icsoc2026.it.p.lodz.pl/call-research-papers.html
+  verified: '2026-12-10'
+  basis: cfp-keywords
+- node: machine-learning
+  source_url: https://icsoc2026.it.p.lodz.pl/call-research-papers.html
+  verified: '2026-12-10'
+  basis: cfp-keywords
 for_codes:
 - '4606'
 core:

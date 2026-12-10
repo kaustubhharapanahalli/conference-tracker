@@ -2,6 +2,11 @@ id: nsdi
 name: Symposium on Networked Systems, Design and Implementation
 acronym: NSDI
 type: conference
+categories:
+- node: security
+  source_url: https://www.usenix.org/conferences/calls-for-papers
+  verified: '2026-12-10'
+  basis: cfp-keywords
 for_codes:
 - '4606'
 core:

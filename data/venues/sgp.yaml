@@ -2,6 +2,11 @@ id: sgp
 name: Symposium on Geometry Processing
 acronym: SGP
 type: conference
+categories:
+- node: graphics
+  source_url: https://sgp2027.github.io/call-for-papers.html
+  verified: '2026-12-10'
+  basis: cfp-keywords
 for_codes:
 - '4607'
 - '4603'

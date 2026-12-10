@@ -6,6 +6,15 @@ homepage:
   url: http://icmv.org/
   source_url: https://www.wikidata.org/entity/Q105695933
   verified: '2026-12-10'
+categories:
+- node: deep-learning
+  source_url: https://icmv.org/cfp.html
+  verified: '2026-12-10'
+  basis: cfp-keywords
+- node: computer-vision
+  source_url: https://icmv.org/cfp.html
+  verified: '2026-12-10'
+  basis: cfp-keywords
 for_codes:
 - '4603'
 core:

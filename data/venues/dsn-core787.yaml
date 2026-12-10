@@ -6,6 +6,23 @@ homepage:
   url: http://www.dsn.org/
   source_url: https://www.wikidata.org/entity/Q6049614
   verified: '2026-12-10'
+categories:
+- node: cyber-physical-iot
+  source_url: https://dsn2027-berlin.github.io/call-for-contributions/
+  verified: '2026-12-10'
+  basis: cfp-keywords
+- node: distributed-systems
+  source_url: https://dsn2027-berlin.github.io/call-for-contributions/
+  verified: '2026-12-10'
+  basis: cfp-keywords
+- node: memory-and-storage
+  source_url: https://dsn2027-berlin.github.io/call-for-contributions/
+  verified: '2026-12-10'
+  basis: cfp-keywords
+- node: systems-security
+  source_url: https://dsn2027-berlin.github.io/call-for-contributions/
+  verified: '2026-12-10'
+  basis: cfp-keywords
 for_codes:
 - '4606'
 - CSE

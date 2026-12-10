@@ -2,6 +2,15 @@ id: alt
 name: Algorithmic Learning Theory
 acronym: ALT
 type: conference
+categories:
+- node: machine-learning
+  source_url: https://algorithmiclearningtheory.org/alt2027/call-for-papers/
+  verified: '2026-12-10'
+  basis: cfp-topics
+- node: deep-learning
+  source_url: https://algorithmiclearningtheory.org/alt2027/call-for-papers/
+  verified: '2026-12-10'
+  basis: cfp-topics
 for_codes:
 - '4611'
 core:

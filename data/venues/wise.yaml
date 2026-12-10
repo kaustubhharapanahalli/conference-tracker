@@ -2,6 +2,11 @@ id: wise
 name: International Conference on Web Information Systems Engineering
 acronym: WISE
 type: conference
+categories:
+- node: web-social
+  source_url: https://conferences.sigappfr.org/wise2026/call-for-papers/
+  verified: '2026-12-10'
+  basis: cfp-topics
 for_codes:
 - '4605'
 - '4606'

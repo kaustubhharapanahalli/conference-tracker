@@ -2,6 +2,15 @@ id: ieee-vis
 name: IEEE Visualization
 acronym: IEEE VIS
 type: conference
+categories:
+- node: visualization
+  source_url: https://ieeevis.org/year/2026/info/call-participation/call-for-participation
+  verified: '2026-12-10'
+  basis: cfp-keywords
+- node: graphics
+  source_url: https://ieeevis.org/year/2026/info/call-participation/call-for-participation
+  verified: '2026-12-10'
+  basis: cfp-keywords
 for_codes:
 - '4608'
 core:

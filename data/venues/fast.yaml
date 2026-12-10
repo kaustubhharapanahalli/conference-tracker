@@ -2,6 +2,15 @@ id: fast
 name: Conference on File and Storage Technologies
 acronym: FAST
 type: conference
+categories:
+- node: memory-and-storage
+  source_url: https://www.usenix.org/conference/fast28/call-for-papers
+  verified: '2026-12-10'
+  basis: cfp-keywords
+- node: data
+  source_url: https://www.usenix.org/conference/fast28/call-for-papers
+  verified: '2026-12-10'
+  basis: cfp-keywords
 for_codes:
 - '4605'
 core:

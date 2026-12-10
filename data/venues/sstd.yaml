@@ -2,6 +2,15 @@ id: sstd
 name: International Symposium on Spatial and Temporal Databases
 acronym: SSTD
 type: conference
+categories:
+- node: databases
+  source_url: https://sstdconf27.github.io/calls.html
+  verified: '2026-12-10'
+  basis: cfp-topics
+- node: complexity
+  source_url: https://sstdconf27.github.io/calls.html
+  verified: '2026-12-10'
+  basis: cfp-topics
 for_codes:
 - '4601'
 core:

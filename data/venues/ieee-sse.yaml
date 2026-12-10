@@ -3,6 +3,11 @@ name: IEEE International Conference on Software Services Engineering (previously
   on Services Computing SCC)
 acronym: IEEE SSE
 type: conference
+categories:
+- node: software-engineering
+  source_url: https://services.conferences.computer.org/2026/sse/sse-call-for-papers
+  verified: '2026-12-10'
+  basis: cfp-keywords
 for_codes:
 - '4606'
 core:

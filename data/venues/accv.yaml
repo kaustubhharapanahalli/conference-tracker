@@ -2,6 +2,11 @@ id: accv
 name: Asian Conference on Computer Vision
 acronym: ACCV
 type: conference
+categories:
+- node: computer-vision
+  source_url: https://accv2026.org/submissions/
+  verified: '2026-12-10'
+  basis: cfp-topics
 for_codes:
 - '4603'
 core:

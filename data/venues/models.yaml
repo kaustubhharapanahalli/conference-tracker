@@ -3,6 +3,11 @@ name: International Conference on Model Driven Engineering Languages and Systems
   in 2005)
 acronym: MODELS
 type: conference
+categories:
+- node: software-engineering
+  source_url: https://conf.researchr.org/track/variability-2027/variability-2027-papers
+  verified: '2026-12-10'
+  basis: cfp-keywords
 for_codes:
 - '4612'
 core:

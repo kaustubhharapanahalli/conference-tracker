@@ -6,6 +6,11 @@ homepage:
   url: http://i-cav.org/
   source_url: https://www.wikidata.org/entity/Q5157410
   verified: '2026-12-10'
+categories:
+- node: formal-methods
+  source_url: https://conferences.i-cav.org/2027/cfp/
+  verified: '2026-12-10'
+  basis: cfp-topics
 for_codes:
 - '4612'
 - '4613'

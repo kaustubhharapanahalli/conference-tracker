@@ -6,6 +6,11 @@ homepage:
   url: http://www.ics-conference.org/
   source_url: https://www.wikidata.org/entity/Q105693135
   verified: '2026-12-10'
+categories:
+- node: hpc
+  source_url: https://klab-ai3.github.io/ics2027/calls-cfp.html
+  verified: '2026-12-10'
+  basis: cfp-keywords
 for_codes:
 - CSE
 - '4606'

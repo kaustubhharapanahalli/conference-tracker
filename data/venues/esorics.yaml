@@ -2,6 +2,15 @@ id: esorics
 name: European Symposium On Research In Computer Security
 acronym: ESORICS
 type: conference
+categories:
+- node: security
+  source_url: https://sites.google.com/di.uniroma1.it/esorics2026/call-for/papers
+  verified: '2026-12-10'
+  basis: cfp-topics
+- node: systems-security
+  source_url: https://sites.google.com/di.uniroma1.it/esorics2026/call-for/papers
+  verified: '2026-12-10'
+  basis: cfp-topics
 for_codes:
 - '4604'
 core:

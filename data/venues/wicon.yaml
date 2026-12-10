@@ -2,6 +2,15 @@ id: wicon
 name: International Wireless Internet Conference
 acronym: WiCon
 type: conference
+categories:
+- node: networking
+  source_url: https://wicon.eai-conferences.org/2026/call-for-papers/
+  verified: '2026-12-10'
+  basis: cfp-topics
+- node: wireless-mobile
+  source_url: https://wicon.eai-conferences.org/2026/call-for-papers/
+  verified: '2026-12-10'
+  basis: cfp-topics
 for_codes:
 - '1005'
 core:

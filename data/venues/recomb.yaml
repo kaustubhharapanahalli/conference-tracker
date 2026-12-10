@@ -2,6 +2,15 @@ id: recomb
 name: International Conference on Computational Molecular Biology
 acronym: RECOMB
 type: conference
+categories:
+- node: bioinformatics
+  source_url: https://recomb.org/recomb2027/call_for_papers
+  verified: '2026-12-10'
+  basis: cfp-topics
+- node: deep-learning
+  source_url: https://recomb.org/recomb2027/call_for_papers
+  verified: '2026-12-10'
+  basis: cfp-topics
 for_codes:
 - '4601'
 core:

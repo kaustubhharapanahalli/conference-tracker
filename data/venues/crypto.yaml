@@ -2,6 +2,11 @@ id: crypto
 name: Advances in Cryptology
 acronym: CRYPTO
 type: conference
+categories:
+- node: cryptography-theory
+  source_url: https://crypto.iacr.org/2026/callforpapers.php
+  verified: '2026-12-10'
+  basis: cfp-topics
 for_codes:
 - '4604'
 core:

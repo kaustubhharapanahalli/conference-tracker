@@ -2,6 +2,19 @@ id: isc-core827
 name: Information Security Conference
 acronym: ISC
 type: conference
+categories:
+- node: cryptography-theory
+  source_url: https://isc2026.github.io/call-for-papers/
+  verified: '2026-12-10'
+  basis: cfp-keywords
+- node: systems-security
+  source_url: https://isc2026.github.io/call-for-papers/
+  verified: '2026-12-10'
+  basis: cfp-keywords
+- node: applied-cryptography
+  source_url: https://isc2026.github.io/call-for-papers/
+  verified: '2026-12-10'
+  basis: cfp-keywords
 for_codes:
 - '4604'
 core:

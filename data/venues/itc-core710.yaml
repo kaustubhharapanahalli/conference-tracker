@@ -2,6 +2,11 @@ id: itc-core710
 name: IEEE International Test Conference
 acronym: ITC
 type: conference
+categories:
+- node: wireless-mobile
+  source_url: https://www.itctestweek.org/wp-content/uploads/2026/10/ITC_2027_CFP_v2026Oct10.pdf
+  verified: '2026-12-10'
+  basis: cfp-keywords
 for_codes:
 - CSE
 core:

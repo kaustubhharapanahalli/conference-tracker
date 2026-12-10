@@ -3,6 +3,11 @@ name: International Conference on Hardware/Software Codesign and System Synthesi
   in 2003)
 acronym: CODES+ISSS
 type: conference
+categories:
+- node: wireless-mobile
+  source_url: http://esweek.org/wp-content/uploads/2025/12/ESWeek2026_CFP_v0.5.pdf
+  verified: '2026-12-10'
+  basis: cfp-keywords
 for_codes:
 - CSE
 - '4606'

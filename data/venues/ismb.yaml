@@ -6,6 +6,15 @@ homepage:
   url: https://www.iscb.org/about-ismb
   source_url: https://www.wikidata.org/entity/Q6044067
   verified: '2026-12-10'
+categories:
+- node: bioinformatics
+  source_url: https://www.iscb.org/ismbeccb2027/call-for-submissions/abstracts
+  verified: '2026-12-10'
+  basis: cfp-keywords
+- node: deep-learning
+  source_url: https://www.iscb.org/ismbeccb2027/call-for-submissions/abstracts
+  verified: '2026-12-10'
+  basis: cfp-keywords
 for_codes:
 - '4601'
 core:

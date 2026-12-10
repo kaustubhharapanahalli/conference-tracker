@@ -2,6 +2,11 @@ id: cidr
 name: Conference on Innovative Data Systems Research
 acronym: CIDR
 type: conference
+categories:
+- node: data
+  source_url: https://www.cidrdb.org/cidr2027/cfp.html
+  verified: '2026-12-10'
+  basis: cfp-keywords
 for_codes:
 - '4605'
 core:

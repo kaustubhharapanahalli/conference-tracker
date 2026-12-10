@@ -2,6 +2,11 @@ id: ictai
 name: International Conference on Tools with Artificial Intelligence
 acronym: ICTAI
 type: conference
+categories:
+- node: wireless-mobile
+  source_url: https://ictai.computer.org/2026/wp-content/uploads/sites/7/2026/04/ICTAI-CFP-2026.pdf
+  verified: '2026-12-10'
+  basis: cfp-keywords
 for_codes:
 - '4602'
 core:

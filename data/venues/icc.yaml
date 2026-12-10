@@ -2,6 +2,11 @@ id: icc
 name: IEEE International Conference on Communications
 acronym: ICC
 type: conference
+categories:
+- node: cyber-physical-iot
+  source_url: https://icc2027.ieee-icc.org/authors/call-symposium-papers
+  verified: '2026-12-10'
+  basis: cfp-keywords
 for_codes:
 - '1006'
 core:

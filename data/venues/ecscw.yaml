@@ -2,6 +2,11 @@ id: ecscw
 name: European Conference on Computer Supported Cooperative Work
 acronym: ECSCW
 type: conference
+categories:
+- node: cscw
+  source_url: https://ecscw.eusset.eu/2027/submissions/
+  verified: '2026-12-10'
+  basis: cfp-keywords
 for_codes:
 - '4608'
 core:

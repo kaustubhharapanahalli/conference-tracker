@@ -2,6 +2,11 @@ id: hotos
 name: USENIX Workshop on Hot Topics in Operating Systems
 acronym: HotOS
 type: conference
+categories:
+- node: operating-systems
+  source_url: https://sigops.org/s/conferences/hotos/2027/cfp.html
+  verified: '2026-12-10'
+  basis: cfp-keywords
 for_codes:
 - '4606'
 core:

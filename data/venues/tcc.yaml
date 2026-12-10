@@ -2,6 +2,15 @@ id: tcc
 name: Theory of Cryptography Conference
 acronym: TCC
 type: conference
+categories:
+- node: applied-cryptography
+  source_url: https://tcc.iacr.org/2026/callforpapers.php
+  verified: '2026-12-10'
+  basis: cfp-topics
+- node: systems-security
+  source_url: https://tcc.iacr.org/2026/callforpapers.php
+  verified: '2026-12-10'
+  basis: cfp-topics
 for_codes:
 - '4604'
 - '4613'

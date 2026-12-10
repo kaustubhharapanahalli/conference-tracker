@@ -2,6 +2,11 @@ id: acisp
 name: Australasian Conference on Information Security and Privacy
 acronym: ACISP
 type: conference
+categories:
+- node: security
+  source_url: https://acisp.org/cfp.html
+  verified: '2026-12-10'
+  basis: cfp-keywords
 for_codes:
 - '4604'
 core:

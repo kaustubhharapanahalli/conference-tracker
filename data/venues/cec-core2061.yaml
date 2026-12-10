@@ -2,6 +2,11 @@ id: cec-core2061
 name: IEEE Congress on Evolutionary Computation
 acronym: CEC
 type: conference
+categories:
+- node: evolutionary-computation
+  source_url: https://ieeecec.org/2027/authors/call-for-papers
+  verified: '2026-12-10'
+  basis: cfp-keywords
 for_codes:
 - '4602'
 core:

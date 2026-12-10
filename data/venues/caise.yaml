@@ -2,6 +2,11 @@ id: caise
 name: International Conference on Advanced Information Systems Engineering
 acronym: CaiSE
 type: conference
+categories:
+- node: knowledge-reasoning
+  source_url: https://deal.us.es/caise27/calls/papers/
+  verified: '2026-12-10'
+  basis: cfp-topics
 for_codes:
 - '4605'
 core:

@@ -2,6 +2,11 @@ id: icnp
 name: International Conference on Network Protocols
 acronym: ICNP
 type: conference
+categories:
+- node: networking
+  source_url: https://icnp26.cs.ucr.edu/cfp.html
+  verified: '2026-12-10'
+  basis: cfp-topics
 for_codes:
 - '4606'
 core:

@@ -6,6 +6,15 @@ homepage:
   url: https://www.dcoss.org
   source_url: https://www.wikidata.org/entity/Q105693414
   verified: '2026-12-10'
+categories:
+- node: cyber-physical-iot
+  source_url: https://dcoss.org/call-for-papers/
+  verified: '2026-12-10'
+  basis: cfp-topics
+- node: machine-learning
+  source_url: https://dcoss.org/call-for-papers/
+  verified: '2026-12-10'
+  basis: cfp-topics
 for_codes:
 - '4606'
 core:

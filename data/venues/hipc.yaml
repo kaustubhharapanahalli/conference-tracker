@@ -6,6 +6,27 @@ homepage:
   url: https://hipc.org/
   source_url: https://www.wikidata.org/entity/Q6049632
   verified: '2026-12-10'
+categories:
+- node: distributed-systems
+  source_url: https://hipc.org/papers/
+  verified: '2026-12-10'
+  basis: cfp-topics
+- node: computer-architecture
+  source_url: https://hipc.org/papers/
+  verified: '2026-12-10'
+  basis: cfp-topics
+- node: quantum-computing
+  source_url: https://hipc.org/papers/
+  verified: '2026-12-10'
+  basis: cfp-topics
+- node: machine-learning
+  source_url: https://hipc.org/papers/
+  verified: '2026-12-10'
+  basis: cfp-topics
+- node: software-engineering
+  source_url: https://hipc.org/papers/
+  verified: '2026-12-10'
+  basis: cfp-topics
 for_codes:
 - '4606'
 core:

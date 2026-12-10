@@ -2,6 +2,15 @@ id: acl
 name: Association for Computational Linguistics
 acronym: ACL
 type: conference
+categories:
+- node: nlp
+  source_url: https://2027.aclweb.org/calls/main/
+  verified: '2026-12-10'
+  basis: cfp-topics
+- node: machine-learning
+  source_url: https://2027.aclweb.org/calls/main/
+  verified: '2026-12-10'
+  basis: cfp-topics
 for_codes:
 - '4602'
 core:

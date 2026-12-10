@@ -2,6 +2,11 @@ id: fse-core1475
 name: International Workshop on Fast Software Encryption
 acronym: FSE
 type: conference
+categories:
+- node: applied-cryptography
+  source_url: https://fse.iacr.org/2027/callforpapers.php
+  verified: '2026-12-10'
+  basis: cfp-keywords
 for_codes:
 - '4604'
 core:

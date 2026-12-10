@@ -2,6 +2,15 @@ id: pkc
 name: International Conference on Practice and Theory in Public Key Cryptography
 acronym: PKC
 type: conference
+categories:
+- node: networking
+  source_url: https://pkc.iacr.org/2027/callforpapers.php
+  verified: '2026-12-10'
+  basis: cfp-topics
+- node: hardware-security
+  source_url: https://pkc.iacr.org/2027/callforpapers.php
+  verified: '2026-12-10'
+  basis: cfp-topics
 for_codes:
 - '4604'
 core:

@@ -6,6 +6,15 @@ homepage:
   url: https://systor.org
   source_url: https://www.wikidata.org/entity/Q18351895
   verified: '2026-12-10'
+categories:
+- node: distributed-systems
+  source_url: https://www.systor.org/2026/cfp/
+  verified: '2026-12-10'
+  basis: cfp-topics
+- node: memory-and-storage
+  source_url: https://www.systor.org/2026/cfp/
+  verified: '2026-12-10'
+  basis: cfp-topics
 for_codes:
 - '4606'
 - '4605'

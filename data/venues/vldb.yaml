@@ -6,6 +6,15 @@ homepage:
   url: https://www.vldb.org/conference.html
   source_url: https://www.wikidata.org/entity/Q7907150
   verified: '2026-12-10'
+categories:
+- node: machine-learning
+  source_url: https://www.vldb.org/2027/call-for-research-track.html
+  verified: '2026-12-10'
+  basis: cfp-topics
+- node: databases
+  source_url: https://www.vldb.org/2027/call-for-research-track.html
+  verified: '2026-12-10'
+  basis: cfp-topics
 for_codes:
 - '4605'
 core:

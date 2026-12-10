@@ -6,6 +6,11 @@ homepage:
   url: https://www.europlop.net/
   source_url: https://www.wikidata.org/entity/Q104839591
   verified: '2026-12-10'
+categories:
+- node: software-engineering
+  source_url: https://www.europlop.net/call-for-papers/
+  verified: '2026-12-10'
+  basis: cfp-topics
 for_codes:
 - '4612'
 core:

@@ -6,6 +6,15 @@ homepage:
   url: http://www.icdcn.org/
   source_url: https://www.wikidata.org/entity/Q105692990
   verified: '2026-12-10'
+categories:
+- node: distributed-systems
+  source_url: https://cs3-lab.github.io/icdcn/submission/call-for-paper.html
+  verified: '2026-12-10'
+  basis: cfp-topics
+- node: networking
+  source_url: https://cs3-lab.github.io/icdcn/submission/call-for-paper.html
+  verified: '2026-12-10'
+  basis: cfp-topics
 for_codes:
 - '4606'
 core:

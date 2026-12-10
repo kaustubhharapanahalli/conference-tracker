@@ -2,6 +2,11 @@ id: cc-core936
 name: International Conference on Compiler Construction
 acronym: CC
 type: conference
+categories:
+- node: compilers
+  source_url: https://conf.researchr.org/track/CC-2027/CC-2027-research-papers
+  verified: '2026-12-10'
+  basis: cfp-topics
 for_codes:
 - '4606'
 core:

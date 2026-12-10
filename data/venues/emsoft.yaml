@@ -6,6 +6,11 @@ homepage:
   url: http://www.emsoft.org/
   source_url: https://www.wikidata.org/entity/Q105693705
   verified: '2026-12-10'
+categories:
+- node: wireless-mobile
+  source_url: http://esweek.org/wp-content/uploads/2025/12/ESWeek2026_CFP_v0.5.pdf
+  verified: '2026-12-10'
+  basis: cfp-keywords
 for_codes:
 - '4606'
 core:

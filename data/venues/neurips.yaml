@@ -6,6 +6,11 @@ homepage:
   url: https://neurips.cc/
   source_url: https://www.wikidata.org/entity/Q1961016
   verified: '2026-12-10'
+categories:
+- node: machine-learning
+  source_url: https://neurips.cc/Conferences/2026/CallForPapers
+  verified: '2026-12-10'
+  basis: cfp-keywords
 for_codes:
 - '4611'
 core:

@@ -2,6 +2,11 @@ id: date
 name: Design, Automation and Test in Europe Conference
 acronym: DATE
 type: conference
+categories:
+- node: wireless-mobile
+  source_url: https://www.date-conference.com/DATE2027-Call-for-Papers.pdf
+  verified: '2026-12-10'
+  basis: cfp-keywords
 for_codes:
 - CSE
 - '4612'

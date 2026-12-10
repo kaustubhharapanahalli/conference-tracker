@@ -2,6 +2,11 @@ id: icmr-core44
 name: International Conference on Multimedia Retrieval (previously MIR)
 acronym: ICMR
 type: conference
+categories:
+- node: multimedia
+  source_url: https://www.icmr2027.org/cfc
+  verified: '2026-12-10'
+  basis: cfp-topics
 for_codes:
 - '4603'
 - '4605'

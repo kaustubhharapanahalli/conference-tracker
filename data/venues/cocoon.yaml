@@ -2,6 +2,11 @@ id: cocoon
 name: International Conference on Computing and Combinatorics
 acronym: COCOON
 type: conference
+categories:
+- node: algorithms
+  source_url: https://event.ntu.edu.sg/cocoon2026/pages/call-for-papers
+  verified: '2026-12-10'
+  basis: cfp-keywords
 for_codes:
 - '4613'
 core:

@@ -2,6 +2,11 @@ id: usenix-security
 name: Usenix Security Symposium
 acronym: USENIX-Security
 type: conference
+categories:
+- node: systems-security
+  source_url: https://www.usenix.org/conference/usenixsecurity27/call-for-papers
+  verified: '2026-12-10'
+  basis: cfp-topics
 for_codes:
 - '4604'
 core:

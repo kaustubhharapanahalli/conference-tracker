@@ -2,6 +2,15 @@ id: sca
 name: ACM SIGGRAPH/Eurographics Symposium on Computer Animation
 acronym: SCA
 type: conference
+categories:
+- node: graphics
+  source_url: https://computeranimation.org/instructions.html
+  verified: '2026-12-10'
+  basis: cfp-topics
+- node: computational-science
+  source_url: https://computeranimation.org/instructions.html
+  verified: '2026-12-10'
+  basis: cfp-topics
 for_codes:
 - '4607'
 - '4603'

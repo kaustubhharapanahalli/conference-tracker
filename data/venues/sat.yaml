@@ -6,6 +6,11 @@ homepage:
   url: http://satisfiability.org/
   source_url: https://www.wikidata.org/entity/Q104594680
   verified: '2026-12-10'
+categories:
+- node: planning-search
+  source_url: https://satisfiability.org/SAT27/pages/cfp.html
+  verified: '2026-12-10'
+  basis: cfp-keywords
 for_codes:
 - '4602'
 - '4613'

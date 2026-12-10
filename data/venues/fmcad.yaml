@@ -2,6 +2,11 @@ id: fmcad
 name: Formal Methods in Computer-Aided Design
 acronym: FMCAD
 type: conference
+categories:
+- node: formal-methods
+  source_url: https://fmcad.forsyte.at/FMCAD26/cfp
+  verified: '2026-12-10'
+  basis: cfp-topics
 for_codes:
 - '4612'
 core:

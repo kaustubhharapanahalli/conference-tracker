@@ -6,6 +6,11 @@ homepage:
   url: http://icdm.bigke.org/
   source_url: https://www.wikidata.org/entity/Q105692820
   verified: '2026-12-10'
+categories:
+- node: data-mining
+  source_url: https://icdm2027-website.onrender.com/cfp/
+  verified: '2026-12-10'
+  basis: cfp-keywords
 for_codes:
 - '4605'
 - '4611'

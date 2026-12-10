@@ -2,6 +2,11 @@ id: esann
 name: European Symposium on Artificial Neural Networks
 acronym: ESANN
 type: conference
+categories:
+- node: deep-learning
+  source_url: https://www.esann.org/node/3
+  verified: '2026-12-10'
+  basis: cfp-keywords
 for_codes:
 - '4611'
 core:

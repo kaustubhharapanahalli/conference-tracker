@@ -2,6 +2,11 @@ id: iccv
 name: IEEE International Conference on Computer Vision
 acronym: ICCV
 type: conference
+categories:
+- node: computer-vision
+  source_url: https://iccv.thecvf.com/Conferences/2027/CallForWorkshops
+  verified: '2026-12-10'
+  basis: cfp-keywords
 for_codes:
 - '4603'
 core:

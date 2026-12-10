@@ -2,6 +2,15 @@ id: imc
 name: Internet Measurement Conference
 acronym: IMC
 type: conference
+categories:
+- node: performance-modeling
+  source_url: https://conferences.sigcomm.org/imc/2027/cfp/
+  verified: '2026-12-10'
+  basis: cfp-topics
+- node: networking
+  source_url: https://conferences.sigcomm.org/imc/2027/cfp/
+  verified: '2026-12-10'
+  basis: cfp-topics
 for_codes:
 - '4606'
 core:

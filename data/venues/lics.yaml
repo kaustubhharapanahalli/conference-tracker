@@ -6,6 +6,15 @@ homepage:
   url: https://lics.siglog.org/
   source_url: https://www.wikidata.org/entity/Q5970489
   verified: '2026-12-10'
+categories:
+- node: logic-semantics
+  source_url: https://lics.siglog.org/lics27/cfp.php
+  verified: '2026-12-10'
+  basis: cfp-keywords
+- node: knowledge-reasoning
+  source_url: https://lics.siglog.org/lics27/cfp.php
+  verified: '2026-12-10'
+  basis: cfp-keywords
 for_codes:
 - '4613'
 core:

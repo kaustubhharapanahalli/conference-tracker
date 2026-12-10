@@ -2,6 +2,15 @@ id: er
 name: International Conference on Conceptual Modelling
 acronym: ER
 type: conference
+categories:
+- node: databases
+  source_url: https://www.er2026.org/cfp.html
+  verified: '2026-12-10'
+  basis: cfp-keywords
+- node: knowledge-reasoning
+  source_url: https://www.er2026.org/cfp.html
+  verified: '2026-12-10'
+  basis: cfp-keywords
 for_codes:
 - '4605'
 core:

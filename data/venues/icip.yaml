@@ -2,6 +2,15 @@ id: icip
 name: IEEE International Conference on Image Processing
 acronym: ICIP
 type: conference
+categories:
+- node: computer-vision
+  source_url: https://2027.ieeeicip.org/call-for-papers/
+  verified: '2026-12-10'
+  basis: cfp-keywords
+- node: signal-processing
+  source_url: https://2027.ieeeicip.org/call-for-papers/
+  verified: '2026-12-10'
+  basis: cfp-keywords
 for_codes:
 - '4603'
 core:

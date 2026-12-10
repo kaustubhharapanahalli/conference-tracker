@@ -6,6 +6,11 @@ homepage:
   url: http://isfpga.org/
   source_url: https://www.wikidata.org/entity/Q105693471
   verified: '2026-12-10'
+categories:
+- node: hardware-accelerators
+  source_url: https://www.isfpga.org/call-for-papers/
+  verified: '2026-12-10'
+  basis: cfp-topics
 for_codes:
 - CSE
 core:

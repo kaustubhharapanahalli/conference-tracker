@@ -2,6 +2,15 @@ id: acm-wisec
 name: ACM Conference on Security and Privacy in Wireless and Mobile Networks
 acronym: ACM_WiSec
 type: conference
+categories:
+- node: systems-security
+  source_url: http://wisec26.events.cispa.de/call-for-papers/
+  verified: '2026-12-10'
+  basis: cfp-topics
+- node: privacy
+  source_url: http://wisec26.events.cispa.de/call-for-papers/
+  verified: '2026-12-10'
+  basis: cfp-topics
 for_codes:
 - '4604'
 core:

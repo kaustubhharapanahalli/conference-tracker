@@ -2,6 +2,11 @@ id: icml
 name: International Conference on Machine Learning
 acronym: ICML
 type: conference
+categories:
+- node: machine-learning
+  source_url: https://icml.cc/Conferences/2027/CallForPapers
+  verified: '2026-12-10'
+  basis: cfp-topics
 for_codes:
 - '4611'
 core:

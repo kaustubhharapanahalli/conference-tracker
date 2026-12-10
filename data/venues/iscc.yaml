@@ -2,6 +2,15 @@ id: iscc
 name: IEEE Symposium on Computers and Communications
 acronym: ISCC
 type: conference
+categories:
+- node: networking
+  source_url: https://ieee-iscc.computer.org/2026/call-for-papers/
+  verified: '2026-12-10'
+  basis: cfp-topics
+- node: software-engineering
+  source_url: https://ieee-iscc.computer.org/2026/call-for-papers/
+  verified: '2026-12-10'
+  basis: cfp-topics
 for_codes:
 - '4606'
 core:

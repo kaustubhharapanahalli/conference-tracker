@@ -2,6 +2,19 @@ id: collaboratecom
 name: 'International Conference on Collaborative Computing: Networks, Applications and Worksharing'
 acronym: CollaborateCom
 type: conference
+categories:
+- node: cscw
+  source_url: https://collaboratecom.eai-conferences.org/2026/call-for-papers/
+  verified: '2026-12-10'
+  basis: cfp-topics
+- node: networking
+  source_url: https://collaboratecom.eai-conferences.org/2026/call-for-papers/
+  verified: '2026-12-10'
+  basis: cfp-topics
+- node: distributed-systems
+  source_url: https://collaboratecom.eai-conferences.org/2026/call-for-papers/
+  verified: '2026-12-10'
+  basis: cfp-topics
 for_codes:
 - '4606'
 core:

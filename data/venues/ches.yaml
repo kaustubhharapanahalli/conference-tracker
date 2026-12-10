@@ -2,6 +2,11 @@ id: ches
 name: Workshop on Cryptographic Hardware and Embedded Systems
 acronym: CHES
 type: conference
+categories:
+- node: computer-architecture
+  source_url: https://ches.iacr.org/2027/callforpapers.php
+  verified: '2026-12-10'
+  basis: cfp-topics
 for_codes:
 - '4604'
 core:

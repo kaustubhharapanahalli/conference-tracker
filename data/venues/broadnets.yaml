@@ -6,6 +6,15 @@ homepage:
   url: http://broadnets.org/
   source_url: https://www.wikidata.org/entity/Q105693406
   verified: '2026-12-10'
+categories:
+- node: networking
+  source_url: https://broadnets.eai-conferences.org/2024/call-for-papers/index.html
+  verified: '2026-12-10'
+  basis: cfp-topics
+- node: systems-security
+  source_url: https://broadnets.eai-conferences.org/2024/call-for-papers/index.html
+  verified: '2026-12-10'
+  basis: cfp-topics
 for_codes:
 - '4606'
 core:

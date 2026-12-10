@@ -2,6 +2,11 @@ id: assets
 name: International ACM SIGACCESS Conference on Computers and Accessibility
 acronym: ASSETS
 type: conference
+categories:
+- node: hci
+  source_url: https://assets26.sigaccess.org/call_for_papers.html
+  verified: '2026-12-10'
+  basis: cfp-keywords
 for_codes:
 - '4608'
 core:

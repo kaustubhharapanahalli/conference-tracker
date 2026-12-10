@@ -6,6 +6,11 @@ homepage:
   url: https://www.ieee-ras.org/conferences-workshops/fully-sponsored/icra
   source_url: https://www.wikidata.org/entity/Q6049675
   verified: '2026-12-10'
+categories:
+- node: robotics
+  source_url: https://2027.ieee-icra.org/contribute/call-for-icra-2027-papers-now-accepting-submissions/
+  verified: '2026-12-10'
+  basis: cfp-keywords
 for_codes:
 - '4602'
 - CSE

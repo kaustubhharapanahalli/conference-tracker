@@ -6,6 +6,11 @@ homepage:
   url: http://mmar.edu.pl/
   source_url: https://www.wikidata.org/entity/Q105695937
   verified: '2026-12-10'
+categories:
+- node: control-systems
+  source_url: http://mmar.edu.pl/index.php/submission/call-for-papers/
+  verified: '2026-12-10'
+  basis: cfp-topics
 for_codes:
 - '4611'
 - '4602'

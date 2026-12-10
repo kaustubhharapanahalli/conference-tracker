@@ -2,6 +2,11 @@ id: colt
 name: Conference on Learning Theory
 acronym: COLT
 type: conference
+categories:
+- node: machine-learning
+  source_url: https://learningtheory.org/colt2027/cfp.html
+  verified: '2026-12-10'
+  basis: cfp-topics
 for_codes:
 - '4611'
 - '4602'

@@ -6,6 +6,11 @@ homepage:
   url: http://www.robot-learning.org/
   source_url: https://www.wikidata.org/entity/Q105698573
   verified: '2026-12-10'
+categories:
+- node: robotics
+  source_url: https://www.corl.org/contributions/call-for-papers
+  verified: '2026-12-10'
+  basis: cfp-keywords
 for_codes:
 - '4602'
 - '4611'

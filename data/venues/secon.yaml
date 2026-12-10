@@ -2,6 +2,15 @@ id: secon
 name: IEEE International Conference on Sensing, Communication and Networking
 acronym: SECON
 type: conference
+categories:
+- node: networking
+  source_url: https://secon2027.ieee-secon.org/call-papers
+  verified: '2026-12-10'
+  basis: cfp-topics
+- node: cyber-physical-iot
+  source_url: https://secon2027.ieee-secon.org/call-papers
+  verified: '2026-12-10'
+  basis: cfp-topics
 for_codes:
 - '4606'
 core:

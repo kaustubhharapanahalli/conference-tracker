@@ -3,6 +3,11 @@ name: The International Symposium on Research in Attacks, Intrusions and Defense
   on Recent Advances in Intrusion Detection)
 acronym: RAID
 type: conference
+categories:
+- node: systems-security
+  source_url: https://raid2026.org/call.html
+  verified: '2026-12-10'
+  basis: cfp-topics
 for_codes:
 - '4604'
 core:

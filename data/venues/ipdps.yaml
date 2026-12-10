@@ -6,6 +6,27 @@ homepage:
   url: http://www.ipdps.org/
   source_url: https://www.wikidata.org/entity/Q6052324
   verified: '2026-12-10'
+categories:
+- node: hpc
+  source_url: https://www.ipdps.org/ipdps2027/2027-call-for-papers.html
+  verified: '2026-12-10'
+  basis: cfp-keywords
+- node: distributed-systems
+  source_url: https://www.ipdps.org/ipdps2027/2027-call-for-papers.html
+  verified: '2026-12-10'
+  basis: cfp-keywords
+- node: machine-learning
+  source_url: https://www.ipdps.org/ipdps2027/2027-call-for-papers.html
+  verified: '2026-12-10'
+  basis: cfp-keywords
+- node: compilers
+  source_url: https://www.ipdps.org/ipdps2027/2027-call-for-papers.html
+  verified: '2026-12-10'
+  basis: cfp-keywords
+- node: data
+  source_url: https://www.ipdps.org/ipdps2027/2027-call-for-papers.html
+  verified: '2026-12-10'
+  basis: cfp-keywords
 for_codes:
 - '4606'
 - CSE

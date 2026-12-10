@@ -2,6 +2,11 @@ id: ispass
 name: IEEE International Symposium on Performance Analysis of Systems and Software
 acronym: ISPASS
 type: conference
+categories:
+- node: hardware-accelerators
+  source_url: https://ispass.org/2027/cfp/
+  verified: '2026-12-10'
+  basis: cfp-topics
 for_codes:
 - '4612'
 core:
