@@ -3,6 +3,7 @@
 // deadlines view (card #8). The logic lives in filters.js and countdown.js,
 // which have their own tests; this file only reads and writes the page.
 import { KINDS, countdown, inZone, stated, upcoming } from "./countdown.js";
+import { timeline } from "./timeline.js";
 import { encode, has, inWatch, load, merge, parseHash, save, toggle } from "./watchlist.js";
 import { DEFAULT_STATE, NONE, TIERS, buildTree, categoryLabels, coreRank, feedFor, filterOptions, groupByArea, matches, nextDeadline } from "./filters.js";
 
@@ -103,7 +104,7 @@ function renderWatch(area, tree) {
 
 function shareLink() {
   const params = encode(MINE.watch);
-  const viewPart = view() === "deadlines" ? "view=deadlines" : "";
+  const viewPart = view() === "venues" ? "" : `view=${view()}`;
   const hash = [viewPart, params].filter(Boolean).join("&");
   return `${location.origin}${location.pathname}${hash ? "#" + hash : ""}`;
 }
@@ -220,13 +221,52 @@ function deadlineRow(d, now, zone) {
   return tr;
 }
 
+function chosenDeadlines(shown, now) {
+  const kinds = new Set([...document.querySelectorAll("#kinds input:checked")].map((i) => i.value));
+  return upcoming(shown, now, { kinds, estimated: $("estimated").checked });
+}
+
 function renderDeadlines(shown) {
   const now = Date.now();
-  const kinds = new Set([...document.querySelectorAll("#kinds input:checked")].map((i) => i.value));
-  const rows = upcoming(shown, now, { kinds, estimated: $("estimated").checked });
+  const rows = chosenDeadlines(shown, now);
   const zone = $("zone").value;
   $("deadlines").querySelector("tbody").replaceChildren(...rows.map((d) => deadlineRow(d, now, zone)));
   return rows.length;
+}
+
+// Year timeline (card #11): one card per month, deadlines as the venue states them.
+function timelineItem(d, zone) {
+  const li = document.createElement("li");
+  if (d.estimated) li.classList.add("estimated");
+  // "Fri 22 Jan 2027, 23:59 AoE" -> "Fri 22, 23:59 AoE": the card names the month.
+  const when = Object.assign(document.createElement("span"), { className: "when", textContent: stated(d.due, d.timezone_label).replace(/ [A-Z][a-z]{2} \d{4},/, ",") });
+  // Round labels can be long free text, so they go in the hover, not the card.
+  when.title = [d.label, `Your time: ${inZone(d.ms, zone)}`, provenance(d)].filter(Boolean).join("\n");
+  const name = websiteOf(d.venue)
+    ? Object.assign(document.createElement("a"), { href: websiteOf(d.venue), rel: "noopener noreferrer", textContent: d.venue.acronym || d.venue.name })
+    : document.createTextNode(d.venue.acronym || d.venue.name);
+  const kind = `${KIND_LABEL.get(d.kind) || d.kind}${d.label ? "*" : ""}${d.estimated ? " (estimated)" : ""}`;
+  li.append(when, " ", star(d.venue), name, ` ${kind}`);
+  return li;
+}
+
+function renderTimeline(shown) {
+  const now = Date.now();
+  const t = timeline(chosenDeadlines(shown, now), now);
+  const zone = $("zone").value;
+  $("months").replaceChildren(
+    ...t.months.map((m) => {
+      const card = Object.assign(document.createElement("section"), { className: "month" });
+      const h = Object.assign(document.createElement("h3"), { textContent: m.label });
+      h.append(Object.assign(document.createElement("span"), { className: "small", textContent: ` (${m.rows.length || "none"})` }));
+      const ul = document.createElement("ul");
+      ul.append(...m.rows.map((d) => timelineItem(d, zone)));
+      card.append(h, ul);
+      return card;
+    }),
+  );
+  $("later").textContent = t.later ? `${t.later} more deadlines fall after ${t.months.at(-1).label}; the "Upcoming deadlines" view lists them.` : "";
+  return t.total;
 }
 
 // Calendar feeds (card #9): the chosen area's feed, or a pointer to the venue feeds.
@@ -250,13 +290,18 @@ function render(venues, tree) {
   const state = readState();
   const watched = $("watched").checked;
   const shown = venues.filter((v) => matches(v, state, tree) && (!watched || inWatch(v, active(), tree)));
-  const deadlines = view() === "deadlines";
+  const v = view();
+  const deadlines = v === "deadlines";
   renderFeed(state.area, tree);
   renderWatch(state.area, tree);
-  $("groups").hidden = deadlines;
+  $("groups").hidden = v !== "venues";
   $("deadlines").hidden = !deadlines;
-  $("deadline-controls").hidden = !deadlines;
-  if (deadlines) {
+  $("timeline").hidden = v !== "timeline";
+  $("deadline-controls").hidden = v === "venues";
+  if (v === "timeline") {
+    const n = renderTimeline(shown);
+    $("count").textContent = `${n} deadlines in the next twelve months from ${shown.length} of ${venues.length} venues`;
+  } else if (deadlines) {
     const n = renderDeadlines(shown);
     $("count").textContent = `${n} upcoming deadlines from ${shown.length} of ${venues.length} venues`;
   } else {
@@ -301,7 +346,7 @@ const SHARED = { watch: null };
 
 // The view is kept in the address (#deadlines), so it can be bookmarked.
 const opened = parseHash(location.hash, KNOWN);
-if (opened.view === "deadlines") document.querySelector("input[value=deadlines]").checked = true;
+document.querySelector(`input[name=view][value=${opened.view}]`).checked = true;
 if (opened.shared) {
   SHARED.watch = opened.shared;
   $("watched").checked = true;
@@ -326,7 +371,7 @@ $("share").addEventListener("click", () => {
 });
 const leaveShared = () => {
   SHARED.watch = null;
-  history.replaceState(null, "", view() === "deadlines" ? "#deadlines" : location.pathname);
+  history.replaceState(null, "", view() === "venues" ? location.pathname : `#${view()}`);
   rerender();
 };
 $("shared-add").addEventListener("click", () => {
@@ -337,8 +382,8 @@ $("shared-add").addEventListener("click", () => {
 $("shared-close").addEventListener("click", leaveShared);
 for (const r of document.querySelectorAll("input[name=view]"))
   r.addEventListener("input", () => {
-    if (!SHARED.watch) history.replaceState(null, "", view() === "deadlines" ? "#deadlines" : location.pathname);
+    if (!SHARED.watch) history.replaceState(null, "", view() === "venues" ? location.pathname : `#${view()}`);
     rerender();
   });
-setInterval(() => view() === "deadlines" && rerender(), 60_000);
+setInterval(() => view() !== "venues" && rerender(), 60_000);
 rerender();

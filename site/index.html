@@ -16,7 +16,7 @@
         came from. Deadlines come from ccf-deadlines and are checked against
         each venue's own page where possible; hover over a date to see its
         source. Estimated dates (in italics) are projected from last year. The
-        upcoming deadlines view lists them in time order, in your own time zone.
+        upcoming deadlines view lists them in time order, in your own time zone, and the year timeline lays them out by month.
       </p>
     </header>
     <main>
@@ -48,6 +48,7 @@
       <nav class="views" aria-label="View">
         <label><input type="radio" name="view" value="venues" checked /> Venues by area</label>
         <label><input type="radio" name="view" value="deadlines" /> Upcoming deadlines</label>
+        <label><input type="radio" name="view" value="timeline" /> Year timeline</label>
       </nav>
       <div class="controls">
         <input id="q" type="search" placeholder="Search title or acronym" aria-label="Search" />
@@ -76,6 +77,15 @@
       </div>
       <p id="feed" class="small"></p>
       <div id="groups"></div>
+      <div id="timeline" hidden>
+        <p class="small">
+          The next twelve months of deadlines, each in the month the venue states it in. Hover over a
+          deadline's date for the time in the zone chosen above and where the date comes from; a kind marked
+          * has a round label there.
+        </p>
+        <div id="months"></div>
+        <p id="later" class="small"></p>
+      </div>
       <div id="deadlines" hidden>
         <p class="small">
           Times are shown twice: as the venue states them (AoE is Anywhere on Earth, UTC−12), and in

@@ -30,3 +30,12 @@ a.ics { font-size: 0.85em; }
 button.star { border: none; background: none; padding: 0 0.15em; cursor: pointer; font-size: 1.1em; color: #b8860b; }
 .notice { background: #fff8e1; border: 1px solid #e0c97f; padding: 0.5em 0.75em; margin: 0.5em 0; border-radius: 4px; }
 #share-out { overflow-wrap: anywhere; }
+
+/* Year timeline (card #11) */
+#months { display: grid; grid-template-columns: repeat(auto-fill, minmax(17em, 1fr)); gap: 0.75em; }
+.month { border: 1px solid #d0d7de; border-radius: 4px; padding: 0.4em 0.6em; }
+.month h3 { margin: 0 0 0.3em; font-size: 1em; }
+.month ul { list-style: none; margin: 0; padding: 0; font-size: 0.9em; }
+.month li { padding: 0.15em 0; }
+.month li.estimated { font-style: italic; color: #59636e; }
+.month .when { white-space: nowrap; color: #424a53; }

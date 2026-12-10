@@ -125,3 +125,9 @@ test("guard: saving after a change keeps stored ids this build does not know", (
   save(s, toggle(load(s, KNOWN), "venues", "icml"), KNOWN);
   assert.deepEqual(JSON.parse(s.m.get("conftrack.watchlist")).venues, ["osdi", "retired"]);
 });
+
+test("the hash names the timeline view too, alone or with a shared watchlist", () => {
+  assert.deepEqual(parseHash("#timeline", KNOWN), { view: "timeline", shared: null });
+  assert.deepEqual(parseHash("#view=timeline&v=icml", KNOWN), { view: "timeline", shared: { venues: ["icml"], areas: [] } });
+  assert.deepEqual(parseHash("#view=nonsense", KNOWN), { view: "venues", shared: null });
+});

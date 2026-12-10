@@ -3,6 +3,8 @@
 - Card #6: import -> categories -> build-site -> ``site/filters.js`` groups and filters.
 - Card #8: import -> seed-deadlines -> build-site -> ``site/countdown.js`` lists,
   counts down and converts deadlines.
+- Card #11: import -> seed-deadlines -> build-site -> ``site/timeline.js`` lays
+  the deadlines out by month.
 - Card #10: import -> categories -> build-site -> ``site/watchlist.js`` saves a
   watchlist, shares it in a link, and filters the built venues by it.
 """
@@ -163,3 +165,45 @@ def test_a_watchlist_is_saved_shared_and_filters_the_built_venues(tmp_path):
     assert got["shared"] == {"venues": ["edw-r"], "areas": ["systems"]}  # the unknown id is dropped
     # espd is watched through its sub-area of Systems; edw-r because it is starred.
     assert got["mine"] == got["theirs"] == ["edw-r", "espd"]
+
+
+TIMELINE = """
+import { readFileSync } from "node:fs";
+import { upcoming } from "%s";
+import { timeline } from "%s";
+const data = JSON.parse(readFileSync(process.argv[2], "utf8"));
+const now = Date.parse(process.argv[3]);
+const t = timeline(upcoming(data.venues, now), now);
+console.log(JSON.stringify({
+  months: t.months.map((m) => [m.key, m.rows.map((r) => `${r.venue.id}:${r.kind}`)]).filter(([, r]) => r.length),
+  first: t.months[0].key, last: t.months.at(-1).key, later: t.later, total: t.total,
+}));
+"""
+
+
+@pytest.mark.skipif(NODE is None, reason="Node.js is needed to run the page's own code")
+def test_seeded_deadlines_lay_out_by_month_in_the_browser_code(tmp_path):
+    venues = tmp_path / "data/venues"
+    venues.mkdir(parents=True)
+    assert main(["import-core", str(FIX), str(venues)]) == 0
+    p = venues / "espd.yaml"
+    v = yaml.safe_load(p.read_text())
+    v["editions"] = [{"year": 2026, "source_url": f"{CCF_BLOB}/conference/AI/espd.yml", "verified": "2025-10-01"}]
+    p.write_text(yaml.safe_dump(v, sort_keys=False))
+    assert main(["seed-deadlines", str(venues), str(ROOT / "tests/fixtures/ccfddl"), "--today", "2025-10-01"]) == 0
+    out = tmp_path / "venues.json"
+    assert main(["build-site", str(venues), str(out), "--generated", "2025-10-01"]) == 0
+
+    script = tmp_path / "timeline.mjs"
+    script.write_text(TIMELINE % ((ROOT / "site/countdown.js").as_uri(), (ROOT / "site/timeline.js").as_uri()))
+    run = lambda now: subprocess.run([NODE, str(script), str(out), now], capture_output=True, text=True, check=True).stdout  # noqa: E731
+    first = run("2025-10-01T00:00:00Z")
+    assert first == run("2025-10-01T00:00:00Z")  # same data, same timeline
+    got = json.loads(first)
+    # 1 October 00:00 UTC is still 30 September in AoE, so the window opens in September.
+    assert (got["first"], got["last"]) == ("2025-09", "2026-08")
+    # The seeded deadline is 14 November 23:59 AoE (15 November in UTC): a November deadline.
+    assert got["months"] == [["2025-11", ["espd:paper"]]]
+    assert (got["total"], got["later"]) == (1, 0)
+    # A window that opens after it has closed holds nothing and counts nothing.
+    assert json.loads(run("2025-12-01T12:00:00Z"))["total"] == 0

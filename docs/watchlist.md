@@ -23,7 +23,7 @@ A watchlist is two lists of ids: starred venues and watched areas.
   Architecture".
 - Both lists are kept sorted and without repeats. The same selection therefore
   always gives the same link, whatever order it was made in.
-- "My watchlist only" applies to both views, on top of the other filters.
+- "My watchlist only" applies to every view, on top of the other filters.
 
 ## Where it is kept
 
@@ -55,8 +55,8 @@ Nothing is sent anywhere. Each guard below has a test:
 ```
 
 - `v` is starred venues and `a` is watched areas, each comma-separated. `view`
-  is present when the link was made from the deadlines view. The older
-  `#deadlines` address still works.
+  is `deadlines` or `timeline` when the link was made from one of those views.
+  The older `#deadlines` address still works, as does `#timeline`.
 - The link is shown at once and copied when the browser allows it, so it never
   depends on clipboard permission.
 - The hash is never sent to the server, so a shared watchlist does not appear

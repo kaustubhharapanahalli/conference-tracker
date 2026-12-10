@@ -7,7 +7,8 @@ diff.
 
 **Status:** early. The data model, the importer for the CORE conference
 rankings, categories for linked venues, deadlines, a venue browser and a
-deadline countdown view, calendar feeds and a personal watchlist exist.
+deadline countdown view, a year timeline, calendar feeds and a personal
+watchlist exist.
 
 ## What it does today
 
@@ -41,9 +42,14 @@ deadline countdown view, calendar feeds and a personal watchlist exist.
   deadlines. The page links to them (see `docs/calendar-feeds.md`).
 - Keeps a personal watchlist in your browser, with no account: star venues
   and watch areas (a watched area includes its sub-areas), then show only the
-  watchlist in either view. "Copy a link to my watchlist" puts it in the
+  watchlist in any view. "Copy a link to my watchlist" puts it in the
   address to share; opening such a link shows that watchlist without changing
   your own, and offers to add it (see `docs/watchlist.md`).
+- Lays the next twelve months of deadlines out month by month (the "Year
+  timeline" view, or `#timeline`), for planning which venue to aim a paper at.
+  Each deadline sits in the month the venue states it in. It follows the same
+  filters, kinds and watchlist as the deadline list, and says how many
+  deadlines fall after the twelfth month (see `docs/timeline.md`).
 
 ## What it does not do (yet)
 
@@ -142,6 +148,7 @@ uv run conftrack apply-categories data/venues data/work/category-proposals.yaml
 | `docs/data-sources/`     | Where each upstream file came from, and its quirks         |
 | `docs/calendar-feeds.md` | What the .ics feeds contain and why                        |
 | `docs/watchlist.md`      | How the watchlist is stored and shared                     |
+| `docs/timeline.md`       | Which month a deadline goes in, and where the year starts  |
 
 ## Data and licensing
 
