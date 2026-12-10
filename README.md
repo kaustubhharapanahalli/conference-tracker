@@ -6,8 +6,8 @@ built from plain YAML files, one per venue, so every change is a reviewable
 diff.
 
 **Status:** early. The data model, the importer for the CORE conference
-rankings, and a skeleton venue list exist. Categories, deadlines, countdowns,
-calendar export and the watchlist are planned, not built.
+rankings, categories for linked venues and a venue browser exist. Deadlines,
+countdowns, calendar export and the watchlist are planned, not built.
 
 ## What it does today
 
@@ -17,10 +17,12 @@ calendar export and the watchlist are planned, not built.
 - Validates every venue against a JSON Schema plus checks the schema cannot
   express (one current CORE rank, deadlines in time order, unique ids, every
   category a node of `data/taxonomy.yaml`).
-- Builds `site/data/venues.json` and serves a searchable table. With
-  `--linked-only` (as CI builds it) the site lists only venues that have a
-  website link. Venues with only a legacy CORE rank are hidden unless you ask
-  for them.
+- Builds `site/data/venues.json` and serves a venue browser: venues grouped by
+  top-level area and ranked within each group (current rank first, then A\*,
+  A, B, C, then acronym), with search by acronym or title and filters for
+  area, rank, type and rank edition. With `--linked-only` (as CI builds it) the
+  site lists only venues that have a website link. Venues with only a legacy
+  CORE rank are hidden unless you ask for them.
 - Records each venue's website and latest edition link where an open source
   has one and the page passes a check (see `docs/data-sources/websites.md`).
 
@@ -39,6 +41,7 @@ Requires [uv](https://docs.astral.sh/uv/).
 ```bash
 uv sync
 uv run pytest -q                                   # unit, functional and doctests
+node --test tests/js/*.test.mjs                    # browser filtering and grouping
 uv run conftrack validate data/venues
 uv run conftrack build-site data/venues site/data/venues.json --linked-only
 python3 -m http.server 8000 -d site                # open http://localhost:8000
@@ -92,17 +95,17 @@ uv run conftrack apply-categories data/venues data/work/category-proposals.yaml
 
 ## Layout
 
-| Path                 | What it holds                                       |
-| -------------------- | --------------------------------------------------- |
-| `data/sources/`      | Upstream exports, kept locally, never committed     |
-| `data/taxonomy.yaml` | Category tree venues are tagged with                |
-| `data/work/`         | Review files built from sources, never committed    |
-| `data/venues/`       | One `<id>.yaml` per venue: the source of truth      |
-| `src/conftrack/`     | Importer, schema, validator, site-data builder, CLI |
-| `site/`              | Static site (HTML, CSS, JavaScript; no build step)  |
-| `tests/`             | Unit and functional tests, fixtures                 |
-| `docs/adr/`          | Architecture decision records                       |
-| `docs/data-sources/` | Where each upstream file came from, and its quirks  |
+| Path                 | What it holds                                              |
+| -------------------- | ---------------------------------------------------------- |
+| `data/sources/`      | Upstream exports, kept locally, never committed            |
+| `data/taxonomy.yaml` | Category tree venues are tagged with                       |
+| `data/work/`         | Review files built from sources, never committed           |
+| `data/venues/`       | One `<id>.yaml` per venue: the source of truth             |
+| `src/conftrack/`     | Importer, schema, validator, site-data builder, CLI        |
+| `site/`              | Static site (HTML, CSS, JavaScript; no build step)         |
+| `tests/`             | Unit and functional tests, fixtures; `js/` for the browser |
+| `docs/adr/`          | Architecture decision records                              |
+| `docs/data-sources/` | Where each upstream file came from, and its quirks         |
 
 ## Data and licensing
 

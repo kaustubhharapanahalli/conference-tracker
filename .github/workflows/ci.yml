@@ -12,6 +12,8 @@ jobs:
       - run: uv sync --locked
       - name: Tests (unit, functional, doctests)
         run: uv run pytest -q
+      - name: Browser logic tests (Node's built-in runner)
+        run: node --test tests/js/*.test.mjs
       - name: Validate venue data
         run: uv run conftrack validate data/venues
       - name: Build site data

@@ -10,8 +10,10 @@
     <header>
       <h1>Conference Tracker</h1>
       <p class="sub">
-        Ranked, categorized conferences, journals and workshops. Skeleton build:
-        the full browser, categories and deadlines are in progress.
+        Ranked, categorized computer science conferences, grouped by area.
+        Categories are read by a program from each venue's call for papers and
+        not checked by hand; hover over a venue's categories to see where each
+        came from. Deadlines are not listed yet.
       </p>
     </header>
     <main>
@@ -42,15 +44,14 @@
       </aside>
       <div class="controls">
         <input id="q" type="search" placeholder="Search title or acronym" aria-label="Search" />
+        <label>Area <select id="area"><option value="">All areas</option></select></label>
+        <label>Rank <select id="rank"><option value="">All ranks</option></select></label>
+        <label>Type <select id="type"><option value="">All types</option></select></label>
+        <label>Rank edition <select id="edition"><option value="">All editions</option></select></label>
         <label><input id="legacy" type="checkbox" /> Show venues with only a legacy CORE rank</label>
         <span id="count" aria-live="polite"></span>
       </div>
-      <table>
-        <thead>
-          <tr><th>Acronym</th><th>Name</th><th>Rank (ICORE/CORE)</th><th>Rank edition</th></tr>
-        </thead>
-        <tbody id="rows"></tbody>
-      </table>
+      <div id="groups"></div>
     </main>
     <footer>
       <p>

@@ -85,3 +85,28 @@ def test_website_links_and_their_provenance_are_published():
     ed = {"year": 2026, "url": "https://espd2026.example.org/", "source_url": "https://github.com/x", "verified": "2026-12-10"}
     out = publish_venue({"id": "espd", "homepage": hp, "editions": [ed]})
     assert out["homepage"] == hp and out["editions"] == [ed]
+
+
+# --- The taxonomy travels with the data (card #6) ---
+
+from conftrack.taxonomy import parse_taxonomy
+
+TAX = parse_taxonomy(
+    [
+        {"id": "ai", "name": "AI", "keywords": ["artificial intelligence"]},
+        {"id": "machine-learning", "name": "Machine Learning", "parent": "ai", "topic_words": ["ml"]},
+    ]
+)
+
+
+def test_build_carries_the_taxonomy_tree_in_file_order_without_keywords():
+    """The page needs names and parents to group and to expand an area; keywords stay private to extraction."""
+    out = build_site_data(V, generated="x", taxonomy=TAX)
+    assert out["taxonomy"] == [
+        {"id": "ai", "name": "AI", "parent": None},
+        {"id": "machine-learning", "name": "Machine Learning", "parent": "ai"},
+    ]
+
+
+def test_build_without_a_taxonomy_has_an_empty_tree():
+    assert build_site_data(V, generated="x")["taxonomy"] == []

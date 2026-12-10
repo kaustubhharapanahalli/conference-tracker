@@ -13,6 +13,7 @@ import copy
 from typing import Any
 
 from conftrack.catalog import has_link
+from conftrack.taxonomy import Taxonomy
 
 # Links as CORE itself gives them on its portal and website (read 2026-11-19).
 # CORE's reporting guidelines ask that a reported rank be preceded by a link to
@@ -66,7 +67,12 @@ def publish_venue(venue: dict[str, Any]) -> dict[str, Any]:
     return out
 
 
-def build_site_data(venues: list[dict[str, Any]], generated: str, linked_only: bool = False) -> dict[str, Any]:
+def build_site_data(
+    venues: list[dict[str, Any]],
+    generated: str,
+    linked_only: bool = False,
+    taxonomy: Taxonomy | None = None,
+) -> dict[str, Any]:
     """Assemble the site's data file.
 
     Venues are sorted by id so the output does not depend on file-system order.
@@ -76,9 +82,12 @@ def build_site_data(venues: list[dict[str, Any]], generated: str, linked_only: b
         generated: Build date (ISO 8601), shown on the site.
         linked_only: Keep only venues with a website link. The rest are
             listed in the catalog instead (see :mod:`conftrack.catalog`).
+        taxonomy: Category tree. Its ids, names and parents are published, in
+            file order, so the page can name areas and expand an area to its
+            sub-areas. Keywords are not published: they only drive extraction.
 
     Returns:
-        ``{"generated", "count", "attribution", "venues"}``.
+        ``{"generated", "count", "attribution", "taxonomy", "venues"}``.
 
     Examples:
         >>> build_site_data([{"id": "b"}, {"id": "a"}], "2026-11-19")["count"]
@@ -91,5 +100,6 @@ def build_site_data(venues: list[dict[str, Any]], generated: str, linked_only: b
         "generated": generated,
         "count": len(ordered),
         "attribution": copy.deepcopy(ATTRIBUTION),
+        "taxonomy": [{"id": n.id, "name": n.name, "parent": n.parent} for n in taxonomy.nodes()] if taxonomy else [],
         "venues": ordered,
     }

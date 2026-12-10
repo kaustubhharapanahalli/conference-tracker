@@ -110,8 +110,9 @@ def main(argv: list[str] | None = None) -> int:
             print(f"{len(venues)} venues valid")
         elif args.command == "build-site":
             venues = load_venues(args.venues_dir)
-            validate_collection(venues, taxonomy())
-            data = build_site_data(venues, args.generated or date.today().isoformat(), args.linked_only)
+            tax = taxonomy()
+            validate_collection(venues, tax)
+            data = build_site_data(venues, args.generated or date.today().isoformat(), args.linked_only, tax)
             args.out.parent.mkdir(parents=True, exist_ok=True)
             args.out.write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
             print(f"wrote {data['count']} venues to {args.out}")
