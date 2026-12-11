@@ -259,9 +259,13 @@ def propose_from_topics(
     - it is not a top-level area supported only by its children (robotics
       plus vision is not evidence of AI in general).
 
-    An ancestor of a proposed node is dropped as implied, unless its own votes
-    reach the 2-vote floor and ``min_share``: an architecture venue with a
-    memory track keeps computer architecture beside memory and storage.
+    An ancestor of a proposed node is dropped as implied, unless the support
+    its proposed descendants do not explain (its own votes, plus those of
+    children too weak to propose) reaches the 2-vote floor and
+    ``min_share``. An architecture venue with a memory track keeps computer
+    architecture beside memory and storage, and a machine learning venue whose
+    bullets spread over many sub-areas keeps machine learning beside the one
+    sub-area strong enough to show.
 
     Args:
         items: Output of :func:`topic_items`.
@@ -313,11 +317,24 @@ def propose_from_topics(
     top = max((support[n] for n in cand), default=0.0)
     kept = {n for n in cand if support[n] + eps >= min_share * top}
     strong = max(2, need)
+
+    def unexplained(a: str) -> float:
+        # Support not carried by a kept descendant shown below `a`: its own
+        # votes plus those of children too weak to show.
+        # A descendant counts once, through its topmost kept ancestor below
+        # `a`, so a kept chain is not subtracted twice.
+        explained = 0.0
+        for n in kept:
+            up = tax.ancestors(n)
+            if a in up and not any(b in kept for b in up[: up.index(a)]):
+                explained += support[n]
+        return support[a] - explained
+
     implied = {
         a
         for n in kept
         for a in tax.ancestors(n)
-        if not (own.get(a, 0) + eps >= strong and own.get(a, 0) + eps >= min_share * top)
+        if not (unexplained(a) + eps >= strong and unexplained(a) + eps >= min_share * top)
     }
     nodes = sorted(kept - implied, key=lambda n: (-support[n], first[n]))[:limit]
     def num(x: float) -> float | int:

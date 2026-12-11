@@ -5,11 +5,11 @@ type: conference
 categories:
 - node: networking
   source_url: https://iwqos2027.ieee-iwqos.org/call-papers
-  verified: '2026-12-10'
+  verified: '2026-12-11'
   basis: cfp-topics
 - node: systems-security
   source_url: https://iwqos2027.ieee-iwqos.org/call-papers
-  verified: '2026-12-10'
+  verified: '2026-12-11'
   basis: cfp-topics
 for_codes:
 - '4606'

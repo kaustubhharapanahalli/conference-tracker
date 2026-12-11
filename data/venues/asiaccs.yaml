@@ -5,11 +5,11 @@ type: conference
 categories:
 - node: systems-security
   source_url: https://asiaccs2027.cityu.edu.mo/call-for-papers/index.html
-  verified: '2026-12-10'
+  verified: '2026-12-11'
   basis: cfp-keywords
 - node: applied-cryptography
   source_url: https://asiaccs2027.cityu.edu.mo/call-for-papers/index.html
-  verified: '2026-12-10'
+  verified: '2026-12-11'
   basis: cfp-keywords
 for_codes:
 - '4604'

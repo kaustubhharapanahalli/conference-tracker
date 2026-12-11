@@ -9,7 +9,7 @@ homepage:
 categories:
 - node: information-retrieval
   source_url: https://recsys.acm.org/recsys27/call/
-  verified: '2026-12-10'
+  verified: '2026-12-11'
   basis: cfp-topics
 for_codes:
 - '4605'

@@ -2,6 +2,15 @@ id: icdar
 name: IEEE International Conference on Document Analysis and Recognition
 acronym: ICDAR
 type: conference
+categories:
+- node: document-analysis
+  source_url: https://icdar2027.org/call-for-papers
+  verified: '2026-12-11'
+  basis: cfp-topics
+- node: nlp
+  source_url: https://icdar2027.org/call-for-papers
+  verified: '2026-12-11'
+  basis: cfp-topics
 for_codes:
 - '4605'
 core:

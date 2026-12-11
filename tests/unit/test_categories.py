@@ -287,7 +287,10 @@ def test_in_a_long_list_a_node_needs_two_votes_counting_its_descendants():
         ("Robotics", ""),
     ]
     got, _ = propose_from_topics(items, TAX)
-    assert [(p["node"], p["items"]) for p in got] == [("deep-learning", 2)]
+    # Robotics, RL and graph learning have one vote each and are left out.
+    # Machine learning is shown: 5 of its 6 bullets are machine learning, and
+    # deep learning explains only 2 of them (see the test of that rule below).
+    assert [(p["node"], p["items"]) for p in got] == [("machine-learning", 5), ("deep-learning", 2)]
 
 
 def test_a_topics_list_mostly_unmatched_falls_back_to_page_keywords():
@@ -331,3 +334,23 @@ def test_a_topic_node_needs_a_fifth_of_the_strongest_nodes_support():
     items = [("Databases", "")] * 11 + [("Deep learning", "")] * 2
     got, _ = propose_from_topics(items, TAX)
     assert [(p["node"], p["items"]) for p in got] == [("databases", 11)]
+
+
+def test_a_parent_is_kept_when_its_shown_child_explains_little_of_its_support():
+    """A parent's support spread over children too weak to show is still evidence.
+
+    ACML's call has 5.68 votes under machine learning, only 2 of them from
+    deep learning, the one child strong enough to show. Judging the parent by
+    its own votes alone (1.75) hid machine learning from a machine learning
+    venue.
+    """
+    items = [("Deep learning", ""), ("Deep learning", ""), ("Reinforcement learning", ""), ("Graph neural network", ""), ("Machine learning", "")]
+    got, _ = propose_from_topics(items, TAX)
+    assert [(p["node"], p["items"]) for p in got] == [("machine-learning", 5), ("deep-learning", 2)]
+
+
+def test_a_parent_whose_shown_children_explain_its_support_is_still_implied():
+    """The guard against the rule above going too far: two strong children, nothing else."""
+    items = [("Deep learning", "")] * 3 + [("Reinforcement learning", "")] * 3
+    got, _ = propose_from_topics(items, TAX)
+    assert [(p["node"], p["items"]) for p in got] == [("deep-learning", 3), ("reinforcement-learning", 3)]

@@ -5,15 +5,15 @@ type: conference
 categories:
 - node: distributed-systems
   source_url: https://hpcclab.org/?page_id=1886
-  verified: '2026-12-10'
+  verified: '2026-12-11'
   basis: cfp-keywords
 - node: performance-modeling
   source_url: https://hpcclab.org/?page_id=1886
-  verified: '2026-12-10'
+  verified: '2026-12-11'
   basis: cfp-keywords
 - node: systems-security
   source_url: https://hpcclab.org/?page_id=1886
-  verified: '2026-12-10'
+  verified: '2026-12-11'
   basis: cfp-keywords
 for_codes:
 - '4606'

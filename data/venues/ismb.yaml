@@ -9,11 +9,11 @@ homepage:
 categories:
 - node: bioinformatics
   source_url: https://www.iscb.org/ismbeccb2027/call-for-submissions/abstracts
-  verified: '2026-12-10'
+  verified: '2026-12-11'
   basis: cfp-keywords
 - node: deep-learning
   source_url: https://www.iscb.org/ismbeccb2027/call-for-submissions/abstracts
-  verified: '2026-12-10'
+  verified: '2026-12-11'
   basis: cfp-keywords
 for_codes:
 - '4601'

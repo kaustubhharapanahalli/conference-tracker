@@ -5,7 +5,11 @@ type: conference
 categories:
 - node: multimedia
   source_url: https://www.icmr2027.org/cfc
-  verified: '2026-12-10'
+  verified: '2026-12-11'
+  basis: cfp-topics
+- node: machine-learning
+  source_url: https://www.icmr2027.org/cfc
+  verified: '2026-12-11'
   basis: cfp-topics
 for_codes:
 - '4603'

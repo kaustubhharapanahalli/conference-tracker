@@ -61,7 +61,7 @@ watchlist exist.
   public address.
 - A watchlist stays in one browser. It does not sync between devices, except
   by its link, and has no calendar feed of its own.
-- Categories cover only the 176 linked venues whose call for papers gave a
+- Categories cover only the 179 linked venues whose call for papers gave a
   proposal. They are read by a program, not checked by hand, and a venue file
   says which method found each one (`basis`).
 - No ranks other than CORE.

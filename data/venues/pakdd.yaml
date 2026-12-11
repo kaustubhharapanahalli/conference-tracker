@@ -5,7 +5,7 @@ type: conference
 categories:
 - node: deep-learning
   source_url: https://www.pakdd2027.org/pages/calls/research
-  verified: '2026-12-10'
+  verified: '2026-12-11'
   basis: cfp-topics
 for_codes:
 - '4605'

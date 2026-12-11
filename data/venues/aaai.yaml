@@ -5,15 +5,15 @@ type: conference
 categories:
 - node: ai
   source_url: https://aaai.org/conference/aaai/aaai-27/journal-track-call-for-papers/
-  verified: '2026-12-10'
+  verified: '2026-12-11'
   basis: cfp-topics
 - node: machine-learning
   source_url: https://aaai.org/conference/aaai/aaai-27/journal-track-call-for-papers/
-  verified: '2026-12-10'
+  verified: '2026-12-11'
   basis: cfp-topics
 - node: robotics
   source_url: https://aaai.org/conference/aaai/aaai-27/journal-track-call-for-papers/
-  verified: '2026-12-10'
+  verified: '2026-12-11'
   basis: cfp-topics
 for_codes:
 - '4602'

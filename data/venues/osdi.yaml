@@ -9,7 +9,7 @@ homepage:
 categories:
 - node: operating-systems
   source_url: https://www.usenix.org/conference/osdi27/call-for-papers
-  verified: '2026-12-10'
+  verified: '2026-12-11'
   basis: cfp-keywords
 for_codes:
 - '4606'

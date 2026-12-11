@@ -5,7 +5,7 @@ type: conference
 categories:
 - node: distributed-systems
   source_url: https://icdcs2027.icdcs.org/calls/call-for-research-papers/
-  verified: '2026-12-10'
+  verified: '2026-12-11'
   basis: cfp-topics
 for_codes:
 - '4606'

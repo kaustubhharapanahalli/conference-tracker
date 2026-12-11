@@ -5,7 +5,7 @@ type: conference
 categories:
 - node: data
   source_url: https://www.cidrdb.org/cidr2027/cfp.html
-  verified: '2026-12-10'
+  verified: '2026-12-11'
   basis: cfp-keywords
 for_codes:
 - '4605'

@@ -9,23 +9,23 @@ homepage:
 categories:
 - node: cyber-physical-iot
   source_url: https://www.isncc-conf.org/calls/call-for-papers
-  verified: '2026-12-10'
+  verified: '2026-12-11'
   basis: cfp-keywords
 - node: data
   source_url: https://www.isncc-conf.org/calls/call-for-papers
-  verified: '2026-12-10'
+  verified: '2026-12-11'
   basis: cfp-keywords
 - node: wireless-mobile
   source_url: https://www.isncc-conf.org/calls/call-for-papers
-  verified: '2026-12-10'
+  verified: '2026-12-11'
   basis: cfp-keywords
 - node: signal-processing
   source_url: https://www.isncc-conf.org/calls/call-for-papers
-  verified: '2026-12-10'
+  verified: '2026-12-11'
   basis: cfp-keywords
 - node: machine-learning
   source_url: https://www.isncc-conf.org/calls/call-for-papers
-  verified: '2026-12-10'
+  verified: '2026-12-11'
   basis: cfp-keywords
 for_codes:
 - '4606'

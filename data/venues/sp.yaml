@@ -5,15 +5,15 @@ type: conference
 categories:
 - node: security
   source_url: https://sp2027.ieee-security.org/cfpapers.html
-  verified: '2026-12-10'
+  verified: '2026-12-11'
   basis: cfp-topics
 - node: systems-security
   source_url: https://sp2027.ieee-security.org/cfpapers.html
-  verified: '2026-12-10'
+  verified: '2026-12-11'
   basis: cfp-topics
 - node: machine-learning
   source_url: https://sp2027.ieee-security.org/cfpapers.html
-  verified: '2026-12-10'
+  verified: '2026-12-11'
   basis: cfp-topics
 for_codes:
 - '4604'

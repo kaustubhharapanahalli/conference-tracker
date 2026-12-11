@@ -9,11 +9,11 @@ homepage:
 categories:
 - node: planning-search
   source_url: https://icaps27.icaps-conference.org/calls/cfp
-  verified: '2026-12-10'
+  verified: '2026-12-11'
   basis: cfp-topics
 - node: knowledge-reasoning
   source_url: https://icaps27.icaps-conference.org/calls/cfp
-  verified: '2026-12-10'
+  verified: '2026-12-11'
   basis: cfp-topics
 for_codes:
 - '4602'

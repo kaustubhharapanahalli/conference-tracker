@@ -5,19 +5,19 @@ type: conference
 categories:
 - node: wireless-mobile
   source_url: https://www.sigmobile.org/mobihoc/2026/cfp.html
-  verified: '2026-12-10'
+  verified: '2026-12-11'
   basis: cfp-keywords
 - node: distributed-systems
   source_url: https://www.sigmobile.org/mobihoc/2026/cfp.html
-  verified: '2026-12-10'
+  verified: '2026-12-11'
   basis: cfp-keywords
 - node: cyber-physical-iot
   source_url: https://www.sigmobile.org/mobihoc/2026/cfp.html
-  verified: '2026-12-10'
+  verified: '2026-12-11'
   basis: cfp-keywords
 - node: machine-learning
   source_url: https://www.sigmobile.org/mobihoc/2026/cfp.html
-  verified: '2026-12-10'
+  verified: '2026-12-11'
   basis: cfp-keywords
 for_codes:
 - '4606'

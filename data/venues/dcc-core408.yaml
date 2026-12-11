@@ -2,6 +2,11 @@ id: dcc-core408
 name: Data Compression Conference
 acronym: DCC
 type: conference
+categories:
+- node: coding-compression
+  source_url: https://datacompressionconference.org/call-for-papers/
+  verified: '2026-12-11'
+  basis: cfp-keywords
 for_codes:
 - '4605'
 core:

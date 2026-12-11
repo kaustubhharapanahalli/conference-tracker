@@ -5,7 +5,7 @@ type: conference
 categories:
 - node: compilers
   source_url: https://conf.researchr.org/track/CC-2027/CC-2027-research-papers
-  verified: '2026-12-10'
+  verified: '2026-12-11'
   basis: cfp-topics
 for_codes:
 - '4606'

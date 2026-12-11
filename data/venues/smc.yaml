@@ -5,23 +5,23 @@ type: conference
 categories:
 - node: robotics
   source_url: https://www.ieeesmc2026.org/call-for-papers
-  verified: '2026-12-10'
+  verified: '2026-12-11'
   basis: cfp-keywords
 - node: cyber-physical-iot
   source_url: https://www.ieeesmc2026.org/call-for-papers
-  verified: '2026-12-10'
+  verified: '2026-12-11'
   basis: cfp-keywords
 - node: cscw
   source_url: https://www.ieeesmc2026.org/call-for-papers
-  verified: '2026-12-10'
+  verified: '2026-12-11'
   basis: cfp-keywords
 - node: information-systems
   source_url: https://www.ieeesmc2026.org/call-for-papers
-  verified: '2026-12-10'
+  verified: '2026-12-11'
   basis: cfp-keywords
 - node: intelligent-transportation
   source_url: https://www.ieeesmc2026.org/call-for-papers
-  verified: '2026-12-10'
+  verified: '2026-12-11'
   basis: cfp-keywords
 for_codes:
 - '4608'

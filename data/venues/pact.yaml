@@ -5,15 +5,15 @@ type: conference
 categories:
 - node: hpc
   source_url: https://pact2026.github.io/submit
-  verified: '2026-12-10'
+  verified: '2026-12-11'
   basis: cfp-topics
 - node: distributed-systems
   source_url: https://pact2026.github.io/submit
-  verified: '2026-12-10'
+  verified: '2026-12-11'
   basis: cfp-topics
 - node: computer-architecture
   source_url: https://pact2026.github.io/submit
-  verified: '2026-12-10'
+  verified: '2026-12-11'
   basis: cfp-topics
 for_codes:
 - '4606'

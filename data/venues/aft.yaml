@@ -5,11 +5,11 @@ type: conference
 categories:
 - node: applied-cryptography
   source_url: https://aft.ifca.ai/aft26/CFP.html
-  verified: '2026-12-10'
+  verified: '2026-12-11'
   basis: cfp-topics
 - node: distributed-systems
   source_url: https://aft.ifca.ai/aft26/CFP.html
-  verified: '2026-12-10'
+  verified: '2026-12-11'
   basis: cfp-topics
 for_codes:
 - '4606'

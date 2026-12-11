@@ -5,7 +5,7 @@ type: conference
 categories:
 - node: data
   source_url: https://bigdataieee.org/BigData2026/calls/papers/
-  verified: '2026-12-10'
+  verified: '2026-12-11'
   basis: cfp-topics
 for_codes:
 - '4605'

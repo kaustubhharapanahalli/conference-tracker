@@ -9,7 +9,7 @@ homepage:
 categories:
 - node: theory
   source_url: https://acm-stoc.org/stoc2027/stoc2027-cfp.html
-  verified: '2026-12-10'
+  verified: '2026-12-11'
   basis: cfp-keywords
 for_codes:
 - '4613'

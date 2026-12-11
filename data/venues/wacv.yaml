@@ -5,19 +5,23 @@ type: conference
 categories:
 - node: computer-vision
   source_url: https://wacv.thecvf.com/Conferences/2027/CallForPapers
-  verified: '2026-12-10'
+  verified: '2026-12-11'
+  basis: cfp-topics
+- node: benchmarks-evaluation
+  source_url: https://wacv.thecvf.com/Conferences/2027/CallForPapers
+  verified: '2026-12-11'
   basis: cfp-topics
 - node: web-social
   source_url: https://wacv.thecvf.com/Conferences/2027/CallForPapers
-  verified: '2026-12-10'
+  verified: '2026-12-11'
   basis: cfp-topics
 - node: cyber-physical-iot
   source_url: https://wacv.thecvf.com/Conferences/2027/CallForPapers
-  verified: '2026-12-10'
+  verified: '2026-12-11'
   basis: cfp-topics
 - node: graphics
   source_url: https://wacv.thecvf.com/Conferences/2027/CallForPapers
-  verified: '2026-12-10'
+  verified: '2026-12-11'
   basis: cfp-topics
 for_codes:
 - '4603'

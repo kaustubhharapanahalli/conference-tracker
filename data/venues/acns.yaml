@@ -9,11 +9,15 @@ homepage:
 categories:
 - node: security
   source_url: https://acns2027.isg.rhul.ac.uk/calls/papers
-  verified: '2026-12-10'
+  verified: '2026-12-11'
   basis: cfp-topics
 - node: systems-security
   source_url: https://acns2027.isg.rhul.ac.uk/calls/papers
-  verified: '2026-12-10'
+  verified: '2026-12-11'
+  basis: cfp-topics
+- node: privacy
+  source_url: https://acns2027.isg.rhul.ac.uk/calls/papers
+  verified: '2026-12-11'
   basis: cfp-topics
 for_codes:
 - '4604'

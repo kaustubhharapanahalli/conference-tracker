@@ -9,11 +9,19 @@ homepage:
 categories:
 - node: hci
   source_url: https://ieeevr.org/2027/contribute/papers/
-  verified: '2026-12-10'
+  verified: '2026-12-11'
   basis: cfp-topics
 - node: graphics
   source_url: https://ieeevr.org/2027/contribute/papers/
-  verified: '2026-12-10'
+  verified: '2026-12-11'
+  basis: cfp-topics
+- node: 3d-vision
+  source_url: https://ieeevr.org/2027/contribute/papers/
+  verified: '2026-12-11'
+  basis: cfp-topics
+- node: computational-science
+  source_url: https://ieeevr.org/2027/contribute/papers/
+  verified: '2026-12-11'
   basis: cfp-topics
 for_codes:
 - '4607'

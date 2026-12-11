@@ -5,12 +5,12 @@ type: conference
 categories:
 - node: computer-vision
   source_url: https://2027.ieeeicip.org/call-for-papers/
-  verified: '2026-12-10'
-  basis: cfp-keywords
-- node: signal-processing
+  verified: '2026-12-11'
+  basis: cfp-topics
+- node: trustworthy-ml
   source_url: https://2027.ieeeicip.org/call-for-papers/
-  verified: '2026-12-10'
-  basis: cfp-keywords
+  verified: '2026-12-11'
+  basis: cfp-topics
 for_codes:
 - '4603'
 core:

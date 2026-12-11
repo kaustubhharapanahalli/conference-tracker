@@ -6,6 +6,11 @@ homepage:
   url: http://aistats.org/other.html
   source_url: https://www.wikidata.org/entity/Q47449932
   verified: '2026-12-10'
+categories:
+- node: machine-learning
+  source_url: https://virtual.aistats.org/Conferences/2027/CallForPapers
+  verified: '2026-12-11'
+  basis: cfp-topics
 for_codes:
 - '4611'
 - '4602'

@@ -5,15 +5,15 @@ type: conference
 categories:
 - node: networking
   source_url: https://wowmom2027.dii.unipi.it/call-for-papers.html
-  verified: '2026-12-10'
+  verified: '2026-12-11'
   basis: cfp-topics
 - node: wireless-mobile
   source_url: https://wowmom2027.dii.unipi.it/call-for-papers.html
-  verified: '2026-12-10'
+  verified: '2026-12-11'
   basis: cfp-topics
 - node: cyber-physical-iot
   source_url: https://wowmom2027.dii.unipi.it/call-for-papers.html
-  verified: '2026-12-10'
+  verified: '2026-12-11'
   basis: cfp-topics
 for_codes:
 - '4606'

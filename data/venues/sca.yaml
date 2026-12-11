@@ -5,11 +5,11 @@ type: conference
 categories:
 - node: graphics
   source_url: https://computeranimation.org/instructions.html
-  verified: '2026-12-10'
+  verified: '2026-12-11'
   basis: cfp-topics
 - node: computational-science
   source_url: https://computeranimation.org/instructions.html
-  verified: '2026-12-10'
+  verified: '2026-12-11'
   basis: cfp-topics
 for_codes:
 - '4607'

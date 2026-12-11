@@ -87,7 +87,7 @@ nodes:
     name: Machine Learning
     parent: ai
     keywords: ["machine learning", "statistical learning", "supervised learning", "unsupervised learning", "probabilistic model", "bayesian inference", "kernel method", "online learning", "transfer learning", "few-shot", "federated learning", "active learning", "meta-learning"]
-    topic_words: ["ml", "probabilistic", "bayesian", "fairness", "interpretability", "explainability", "trustworthy"]
+    topic_words: ["ml", "probabilistic", "bayesian"]
   - id: deep-learning
     name: Deep Learning
     parent: machine-learning
@@ -109,11 +109,35 @@ nodes:
     name: Learning Theory
     parent: machine-learning
     keywords: ["learning theory", "computational learning theory", "pac learning", "sample complexity", "generalization bound", "statistical learning theory"]
+  - id: trustworthy-ml
+    name: Trustworthy and Responsible Machine Learning
+    parent: machine-learning
+    keywords: ["algorithmic fairness", "explainable ai", "responsible ai", "trustworthy ai", "trustworthy machine learning", "interpretable machine learning", "adversarial robustness", "ai safety", "ai ethics"]
+    topic_words: ["fairness", "interpretability", "explainability", "trustworthy"]
+  - id: benchmarks-evaluation
+    name: Benchmarks, Datasets and Evaluation
+    parent: machine-learning
+    keywords: ["datasets and benchmarks", "benchmark dataset", "evaluation methodology", "evaluation metric", "new dataset"]
+    topic_words: ["benchmark"]
   - id: computer-vision
     name: Computer Vision
     parent: ai
-    keywords: ["computer vision", "image recognition", "object detection", "image segmentation", "visual recognition", "3d reconstruction", "image processing", "video analysis", "pattern recognition", "scene understanding"]
+    keywords: ["computer vision", "image recognition", "object detection", "image segmentation", "visual recognition", "image processing", "video analysis", "pattern recognition", "scene understanding"]
     topic_words: ["vision", "image", "video", "segmentation", "tracking"]
+  - id: 3d-vision
+    name: 3D Vision and Geometry
+    parent: computer-vision
+    keywords: ["3d vision", "3d reconstruction", "point cloud", "multi-view geometry", "structure from motion", "depth estimation", "3d shape"]
+    topic_words: ["3d"]
+  - id: document-analysis
+    name: Document Analysis and Recognition
+    parent: computer-vision
+    keywords: ["document analysis", "document image", "document recognition", "document understanding", "handwriting recognition", "optical character recognition", "layout analysis"]
+    topic_words: ["ocr"]
+  - id: biometrics
+    name: Biometrics
+    parent: computer-vision
+    keywords: ["biometric", "face recognition", "fingerprint recognition", "iris recognition", "presentation attack detection"]
   - id: nlp
     name: Natural Language Processing
     parent: ai
@@ -178,6 +202,11 @@ nodes:
     keywords: ["quantum computing", "quantum algorithm", "quantum information", "quantum computation", "quantum software", "quantum network"]
     topic_words: ["quantum"]
 
+  - id: coding-compression
+    name: Information Theory, Coding and Compression
+    parent: theory
+    keywords: ["information theory", "coding theory", "data compression", "source coding", "channel coding", "error-correcting code", "lossless compression", "image compression"]
+    topic_words: ["coding", "compression"]
   # --- Software & PL ---
   - id: software-pl
     name: Software Engineering and Programming Languages
@@ -206,6 +235,11 @@ nodes:
     keywords: ["software testing", "test generation", "fuzzing", "debugging", "program analysis", "regression testing", "mutation testing", "fault localization", "program repair"]
     topic_words: ["testing"]
 
+  - id: software-variability
+    name: Software Product Lines and Variability
+    parent: software-engineering
+    keywords: ["software product line", "variability modeling", "variability management", "configurable system", "feature model", "software variability"]
+    topic_words: ["variability"]
   # --- Security ---
   - id: security
     name: Security and Privacy

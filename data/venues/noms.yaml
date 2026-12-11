@@ -5,7 +5,7 @@ type: conference
 categories:
 - node: networking
   source_url: https://noms2027.ieee-noms.org/authors/call-technical-session-paper
-  verified: '2026-12-10'
+  verified: '2026-12-11'
   basis: cfp-topics
 for_codes:
 - '4606'

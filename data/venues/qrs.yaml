@@ -6,7 +6,7 @@ type: conference
 categories:
 - node: wireless-mobile
   source_url: https://qrs26.techconf.org/download/CFP-QRS-2026.pdf
-  verified: '2026-12-10'
+  verified: '2026-12-11'
   basis: cfp-keywords
 for_codes:
 - '4612'

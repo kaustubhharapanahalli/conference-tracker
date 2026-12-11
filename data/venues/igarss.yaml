@@ -9,11 +9,11 @@ homepage:
 categories:
 - node: deep-learning
   source_url: https://www.grss-ieee.org/publications/author-resources/call-for-papers/
-  verified: '2026-12-10'
+  verified: '2026-12-11'
   basis: cfp-keywords
 - node: multimedia
   source_url: https://www.grss-ieee.org/publications/author-resources/call-for-papers/
-  verified: '2026-12-10'
+  verified: '2026-12-11'
   basis: cfp-keywords
 for_codes:
 - '4601'

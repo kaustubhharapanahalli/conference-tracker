@@ -5,7 +5,7 @@ type: conference
 categories:
 - node: web-social
   source_url: https://conferences.sigappfr.org/wise2026/call-for-papers/
-  verified: '2026-12-10'
+  verified: '2026-12-11'
   basis: cfp-topics
 for_codes:
 - '4605'

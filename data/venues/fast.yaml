@@ -5,12 +5,12 @@ type: conference
 categories:
 - node: memory-and-storage
   source_url: https://www.usenix.org/conference/fast28/call-for-papers
-  verified: '2026-12-10'
-  basis: cfp-keywords
-- node: data
+  verified: '2026-12-11'
+  basis: cfp-topics
+- node: coding-compression
   source_url: https://www.usenix.org/conference/fast28/call-for-papers
-  verified: '2026-12-10'
-  basis: cfp-keywords
+  verified: '2026-12-11'
+  basis: cfp-topics
 for_codes:
 - '4605'
 core:

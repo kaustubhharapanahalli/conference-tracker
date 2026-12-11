@@ -5,8 +5,16 @@ type: conference
 categories:
 - node: graphics
   source_url: https://sgp2027.github.io/call-for-papers.html
-  verified: '2026-12-10'
-  basis: cfp-keywords
+  verified: '2026-12-11'
+  basis: cfp-topics
+- node: 3d-vision
+  source_url: https://sgp2027.github.io/call-for-papers.html
+  verified: '2026-12-11'
+  basis: cfp-topics
+- node: machine-learning
+  source_url: https://sgp2027.github.io/call-for-papers.html
+  verified: '2026-12-11'
+  basis: cfp-topics
 for_codes:
 - '4607'
 - '4603'

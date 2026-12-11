@@ -9,11 +9,11 @@ homepage:
 categories:
 - node: deep-learning
   source_url: https://icmv.org/cfp.html
-  verified: '2026-12-10'
+  verified: '2026-12-11'
   basis: cfp-keywords
 - node: computer-vision
   source_url: https://icmv.org/cfp.html
-  verified: '2026-12-10'
+  verified: '2026-12-11'
   basis: cfp-keywords
 for_codes:
 - '4603'

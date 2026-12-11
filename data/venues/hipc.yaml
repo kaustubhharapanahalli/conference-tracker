@@ -9,23 +9,23 @@ homepage:
 categories:
 - node: distributed-systems
   source_url: https://hipc.org/papers/
-  verified: '2026-12-10'
+  verified: '2026-12-11'
   basis: cfp-topics
 - node: computer-architecture
   source_url: https://hipc.org/papers/
-  verified: '2026-12-10'
+  verified: '2026-12-11'
   basis: cfp-topics
 - node: quantum-computing
   source_url: https://hipc.org/papers/
-  verified: '2026-12-10'
+  verified: '2026-12-11'
   basis: cfp-topics
 - node: machine-learning
   source_url: https://hipc.org/papers/
-  verified: '2026-12-10'
+  verified: '2026-12-11'
   basis: cfp-topics
 - node: software-engineering
   source_url: https://hipc.org/papers/
-  verified: '2026-12-10'
+  verified: '2026-12-11'
   basis: cfp-topics
 for_codes:
 - '4606'

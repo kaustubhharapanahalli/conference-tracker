@@ -5,15 +5,15 @@ type: conference
 categories:
 - node: distributed-systems
   source_url: https://icpp2026.github.io/call-for-papers/
-  verified: '2026-12-10'
+  verified: '2026-12-11'
   basis: cfp-keywords
 - node: quantum-computing
   source_url: https://icpp2026.github.io/call-for-papers/
-  verified: '2026-12-10'
+  verified: '2026-12-11'
   basis: cfp-keywords
 - node: machine-learning
   source_url: https://icpp2026.github.io/call-for-papers/
-  verified: '2026-12-10'
+  verified: '2026-12-11'
   basis: cfp-keywords
 for_codes:
 - '4606'

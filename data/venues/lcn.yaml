@@ -9,7 +9,7 @@ homepage:
 categories:
 - node: wireless-mobile
   source_url: https://www.ieeelcn.org/LCN2027-CfP.pdf
-  verified: '2026-12-10'
+  verified: '2026-12-11'
   basis: cfp-keywords
 for_codes:
 - '4606'
