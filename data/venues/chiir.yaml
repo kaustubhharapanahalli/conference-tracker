@@ -16,6 +16,108 @@ ranks:
   raw: B
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2020
+  url: http://sigir.org/chiir2020/
+  location: Virtual (originally Vancouver, Canada)
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/chiir.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2019-10-15T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: notification
+    due: '2019-12-10T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2021
+  url: https://acm-chiir.github.io/chiir2021/
+  location: Virtual (originally Canberra, Australia)
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/chiir.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2020-10-06T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2020-10-16T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: notification
+    due: '2020-12-08T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2022
+  url: https://ai.ur.de/chiir2022/
+  location: Virtual (originally Regensburg, Germany)
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/chiir.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2021-10-05T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2021-10-12T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: notification
+    due: '2021-12-07T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2023
+  url: https://sigir.org/chiir2023/
+  location: Austin, Texas, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/chiir.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2022-10-12T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2022-10-19T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: notification
+    due: '2022-12-13T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2024
+  url: https://chiir2024.github.io/
+  location: Sheffield, UK
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/chiir.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2023-10-10T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2023-10-20T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: notification
+    due: '2023-12-12T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2025
+  url: https://chiir2025.github.io/
+  location: Melbourne, Australia
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/chiir.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2024-10-17T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2024-10-24T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: notification
+    due: '2024-12-17T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2026
+  url: https://chiir2026.github.io/
+  location: Seattle, Washington, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/chiir.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2025-10-08T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2025-10-15T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: notification
+    due: '2025-12-10T23:59:59-12:00'
+    timezone_label: AoE
 - year: 2027
   url: https://chiir2027.github.io/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/chiir.yml
@@ -30,6 +132,7 @@ editions:
   - kind: notification
     due: '2026-12-15T23:59:59-12:00'
     timezone_label: AoE
+  location: Berlin, Germany
 - year: 2028
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/chiir.yml
   verified: '2026-12-10'

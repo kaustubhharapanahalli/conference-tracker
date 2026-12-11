@@ -15,6 +15,123 @@ ranks:
   raw: A*
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://www.ndss-symposium.org/ndss2021/
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/ndss.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: Summer
+    due: '2020-05-22T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    label: Fall
+    due: '2020-07-31T23:59:59-12:00'
+    timezone_label: UTC-12
+  acceptance:
+    submitted: 573
+    accepted: 87
+    source_url: https://www.ndss-symposium.org/wp-content/uploads/NDSS2021_Proceedings_Front_Matter.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SC/ndss.yml
+- year: 2022
+  url: https://www.ndss-symposium.org/ndss2022/
+  location: San Diego, California
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/ndss.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: Summer
+    due: '2021-05-21T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    label: Fall
+    due: '2021-07-23T23:59:59-12:00'
+    timezone_label: UTC-12
+  acceptance:
+    submitted: 513
+    accepted: 83
+    source_url: https://www.ndss-symposium.org/wp-content/uploads/NDSS2022_Proceedings_Front_Matter.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SC/ndss.yml
+- year: 2023
+  url: https://www.ndss-symposium.org/ndss2023/
+  location: San Diego, California
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/ndss.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: Summer
+    due: '2022-05-13T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    label: Fall
+    due: '2022-07-29T23:59:59-12:00'
+    timezone_label: UTC-12
+  acceptance:
+    submitted: 574
+    accepted: 94
+    source_url: https://www.ndss-symposium.org/wp-content/uploads/2023/08/NDSS2023_Proceedings_Front_Matter.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SC/ndss.yml
+- year: 2024
+  url: https://www.ndss-symposium.org/ndss2024/
+  location: San Diego, California
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/ndss.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: Summer
+    due: '2023-04-19T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    label: Fall
+    due: '2023-06-28T23:59:59-12:00'
+    timezone_label: UTC-12
+  acceptance:
+    submitted: 694
+    accepted: 140
+    source_url: https://www.ndss-symposium.org/ndss-2024/ndss-2024-largest-ndss-signals-continued-importance-of-distributed-systems-security/
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SC/ndss.yml
+- year: 2025
+  url: https://www.ndss-symposium.org/ndss2025/
+  location: San Diego, California
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/ndss.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: Summer
+    due: '2024-04-17T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    label: Fall
+    due: '2024-07-10T23:59:59-12:00'
+    timezone_label: UTC-12
+- year: 2026
+  url: https://www.ndss-symposium.org/ndss2026/
+  location: San Diego, California
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/ndss.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    label: Summer
+    due: '2025-04-16T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    label: Summer
+    due: '2025-04-23T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: abstract
+    label: Fall
+    due: '2025-07-30T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    label: Fall
+    due: '2025-08-06T23:59:59-12:00'
+    timezone_label: UTC-12
+  acceptance:
+    submitted: 1481
+    accepted: 265
+    source_url: https://www.ndss-symposium.org/wp-content/uploads/NDSS2026_Proceedings_Front_Matter.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SC/ndss.yml
 - year: 2027
   url: https://www.ndss-symposium.org/ndss2027/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/ndss.yml
@@ -44,6 +161,7 @@ editions:
     label: Fall; decision is final major-revision notification
     due: '2027-01-25T23:59:59-12:00'
     timezone_label: UTC-12
+  location: Seoul, Republic of Korea
 - year: 2028
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/ndss.yml
   verified: '2026-12-10'

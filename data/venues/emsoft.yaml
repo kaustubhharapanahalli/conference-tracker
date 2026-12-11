@@ -24,6 +24,76 @@ ranks:
   raw: Journal Published
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://esweek.org/wp-content/uploads/2020/12/EMSOFT_2021_CfP.pdf
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/MX/emsoft.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2021-04-02T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2021-04-09T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2022
+  url: https://esweek.org/wp-content/uploads/2022/02/PDF-EMSOFT_2022_CFP.pdf
+  location: Shanghai, China; Phoenix, USA; Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/MX/emsoft.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2022-03-31T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2022-04-07T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2023
+  url: https://esweek.org/wp-content/uploads/2023/01/CFP-EMSOFT-ESWEEK2023.pdf
+  location: Hamburg, Germany
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/MX/emsoft.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2023-03-16T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2023-03-23T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 90
+    accepted: 21
+    source_url: https://sigbed.org/2023/10/16/emsoft23-report/
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/MX/emsoft.yml
+- year: 2024
+  url: https://2024.esweek.org/
+  location: Raleigh, NC, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/MX/emsoft.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2024-03-24T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2024-03-31T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2025
+  url: https://esweek.org/emsoft/
+  location: TAIPEI, TAIWAN
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/MX/emsoft.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2025-03-23T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2025-03-30T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 100
+    accepted: 27
+    source_url: https://ieee-ceda.org/files/ieeeceda/2026-02/to-post-master_october-2025-ec-meeting-ieee-ceda-presentation.pptx.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/MX/emsoft.yml
 - year: 2026
   url: https://esweek.org/emsoft/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/MX/emsoft.yml
@@ -35,6 +105,12 @@ editions:
   - kind: paper
     due: '2026-03-30T23:59:59-12:00'
     timezone_label: AoE
+  location: Barcelona, Spain
+  acceptance:
+    submitted: 184
+    accepted: 49
+    source_url: https://emsoft26.hotcrp.com/
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/MX/emsoft.yml
 - year: 2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/MX/emsoft.yml
   verified: '2026-12-10'

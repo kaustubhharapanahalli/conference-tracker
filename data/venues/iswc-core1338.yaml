@@ -15,6 +15,113 @@ ranks:
   raw: A
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://iswc2021.semanticweb.org/
+  location: Online
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/iswc.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2021-04-12T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2021-04-19T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 202
+    accepted: 42
+    source_url: https://crossmark.crossref.org/dialog/?doi=10.1007%2F978-3-030-88361-4_35
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/DB/iswc.yml
+- year: 2022
+  url: https://iswc2022.semanticweb.org/
+  location: Online
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/iswc.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2022-04-28T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2022-05-05T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 156
+    accepted: 30
+    source_url: https://link.springer.com/content/pdf/bfm:978-3-031-19433-7/1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/DB/iswc.yml
+- year: 2023
+  url: https://iswc2023.semanticweb.org
+  location: Athens, Greece
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/iswc.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2023-05-02T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2023-05-09T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 170
+    accepted: 33
+    source_url: https://ir.cwi.nl/pub/33560/33560.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/DB/iswc.yml
+- year: 2024
+  url: https://iswc2024.semanticweb.org/
+  location: Baltimore, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/iswc.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2024-04-10T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2024-04-17T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 111
+    accepted: 26
+    source_url: https://link.springer.com/content/pdf/bfm:978-3-031-77844-5/1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/DB/iswc.yml
+- year: 2025
+  url: https://iswc2025.semanticweb.org
+  location: Nara, Japan
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/iswc.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2025-05-06T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2025-05-14T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 277
+    accepted: 60
+    source_url: https://link.springer.com/book/10.1007/978-3-032-09527-5
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/DB/iswc.yml
+- year: 2026
+  url: https://iswc2026.semanticweb.org/
+  location: Bari, Italy
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/iswc.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    label: ESWC resubmissions must be committed by April 11, 2026
+    due: '2026-05-02T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: ESWC resubmissions must be committed by April 11, 2026
+    due: '2026-05-07T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: rebuttal-end
+    label: ESWC resubmissions must be committed by April 11, 2026
+    due: '2026-06-18T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: notification
+    label: ESWC resubmissions must be committed by April 11, 2026
+    due: '2026-07-16T23:59:59-12:00'
+    timezone_label: AoE
 - year: 2027
   url: https://iswc2027.semanticweb.org/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/iswc.yml
@@ -40,3 +147,4 @@ editions:
     due: '2027-07-16T23:59:59-12:00'
     timezone_label: AoE
     estimated: true
+  location: Montevideo, Uruguay

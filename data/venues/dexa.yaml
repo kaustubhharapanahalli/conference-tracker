@@ -33,6 +33,12 @@ editions:
     label: Final and firm main conference deadline
     due: '2026-05-17T23:59:59-12:00'
     timezone_label: AoE
+  location: Graz, Austria
+  acceptance:
+    submitted: 123
+    accepted: 54
+    source_url: https://link.springer.com/book/10.1007/978-3-032-34374-1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/DB/dexa.yml
 - year: 2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/dexa.yml
   verified: '2026-12-10'

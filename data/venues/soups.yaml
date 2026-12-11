@@ -20,6 +20,103 @@ ranks:
   raw: A
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://www.usenix.org/conference/soups2021
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/soups.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2021-02-18T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2021-02-25T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 136
+    accepted: 36
+    source_url: https://www.usenix.org/sites/default/files/soups2021_message.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SC/soups.yml
+- year: 2022
+  url: https://www.usenix.org/conference/soups2022
+  location: Boston, MA, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/soups.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2022-02-11T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2022-02-17T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 133
+    accepted: 37
+    source_url: https://www.usenix.org/sites/default/files/soups2022-message.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SC/soups.yml
+- year: 2023
+  url: https://www.usenix.org/conference/soups2023
+  location: Anaheim, CA, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/soups.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2023-02-10T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2023-02-16T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 147
+    accepted: 33
+    source_url: https://www.usenix.org/sites/default/files/soups2023-message.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SC/soups.yml
+- year: 2024
+  url: https://www.usenix.org/conference/soups2024
+  location: Philadelphia, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/soups.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2024-02-08T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2024-02-15T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 156
+    accepted: 33
+    source_url: https://www.usenix.org/sites/default/files/soups2024-message.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SC/soups.yml
+- year: 2025
+  url: https://www.usenix.org/conference/soups2025
+  location: Seattle, WA, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/soups.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2025-02-06T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2025-02-13T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 157
+    accepted: 30
+    source_url: https://www.usenix.org/sites/default/files/soups2025_message.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SC/soups.yml
+- year: 2026
+  url: https://soups.page/
+  location: Hannover, Germany
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/soups.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2026-02-12T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2026-02-19T23:59:59-12:00'
+    timezone_label: AoE
 - year: 2027
   url: https://www.usenix.org/conference/soups2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/soups.yml
@@ -33,3 +130,4 @@ editions:
     due: '2027-02-19T23:59:59-12:00'
     timezone_label: AoE
     estimated: true
+  location: Denver, Colorado, USA

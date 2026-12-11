@@ -24,6 +24,124 @@ ranks:
   raw: A*
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://conf.researchr.org/home/icse-2021
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/icse.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2020-08-28T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 615
+    accepted: 138
+    source_url: https://speakerdeck.com/avandeursen/opening-icse-2021-technical-track
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/icse.yml
+- year: 2022
+  url: https://conf.researchr.org/home/icse-2022
+  location: Pittsburgh, PA, USA and Online
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/icse.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2021-08-27T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2021-09-03T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 691
+    accepted: 197
+    source_url: https://www.computer.org/csdl/proceedings-article/icse/2022/922100z031/1EmrWHZ7Sc8
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/icse.yml
+- year: 2023
+  url: https://conf.researchr.org/home/icse-2023
+  location: Melbourne, Australia
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/icse.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2022-09-01T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 797
+    accepted: 208
+    source_url: https://doi.org/10.1109/ICSE48619.2023.00006
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/icse.yml
+- year: 2024
+  url: https://conf.researchr.org/home/icse-2024
+  location: Lisbon, Portugal
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/icse.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: Cycle 1
+    due: '2023-03-29T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Cycle 2
+    due: '2023-08-01T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 1051
+    accepted: 234
+    source_url: https://twitter.com/ICSEconf/status/1738152138608406742
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/icse.yml
+- year: 2025
+  url: https://conf.researchr.org/home/icse-2025
+  location: Ottawa, Ontario, Canada
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/icse.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    label: Cycle 1
+    due: '2024-03-15T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Cycle 1
+    due: '2024-03-22T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: abstract
+    label: Cycle 2
+    due: '2024-07-26T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Cycle 2
+    due: '2024-08-02T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 1150
+    accepted: 245
+    source_url: http://www.mysmu.edu/faculty/davidlo/talks/ICSE2025-Opening-v2.4.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/icse.yml
+- year: 2026
+  url: https://conf.researchr.org/home/icse-2026
+  location: Rio De Janeiro, Brazil
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/icse.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    label: Cycle 1
+    due: '2025-03-07T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Cycle 1
+    due: '2025-03-14T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: abstract
+    label: Cycle 2; optional abstract
+    due: '2025-07-11T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Cycle 2; optional abstract
+    due: '2025-07-18T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 1469
+    accepted: 321
+    source_url: https://icse2026.hotcrp.com/
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/icse.yml
 - year: 2027
   url: https://conf.researchr.org/home/icse-2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/icse.yml
@@ -45,6 +163,7 @@ editions:
     label: Single Submission Cycle Deadline
     due: '2026-12-18T23:59:59-12:00'
     timezone_label: AoE
+  location: Dublin, Ireland
 - year: 2028
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/icse.yml
   verified: '2026-12-10'

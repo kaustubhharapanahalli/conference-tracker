@@ -19,6 +19,90 @@ ranks:
   raw: C
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://www.iccbr.org/iccbr21/
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/iccbr.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2021-05-05T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 85
+    accepted: 21
+    source_url: https://link.springer.com/book/10.1007/978-3-030-86957-1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/iccbr.yml
+- year: 2022
+  url: https://iccbr2022.loria.fr/
+  location: Nancy, France
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/iccbr.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2022-05-01T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 68
+    accepted: 26
+    source_url: https://link.springer.com/book/10.1007/978-3-031-14923-8
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/iccbr.yml
+- year: 2023
+  url: https://www.iccbr2023.org/
+  location: Aberdeen, Scotland, UK
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/iccbr.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2023-04-24T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 79
+    accepted: 26
+    source_url: https://link.springer.com/book/10.1007/978-3-031-40177-0
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/iccbr.yml
+- year: 2024
+  url: https://link.springer.com/book/10.1007/978-3-031-63646-2
+  location: Merida, Yucatan, Mexico
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/iccbr.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: Early Submission
+    due: '2024-02-26T00:00:00-06:00'
+    timezone_label: UTC-6
+  - kind: paper
+    label: Late Submission
+    due: '2024-04-02T00:00:00-06:00'
+    timezone_label: UTC-6
+  acceptance:
+    submitted: 91
+    accepted: 29
+    source_url: https://link.springer.com/book/10.1007/978-3-031-63646-2
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/iccbr.yml
+- year: 2025
+  url: https://2025.iccbr.org/
+  location: Biarritz, France
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/iccbr.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: Early submission
+    due: '2025-02-26T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: abstract
+    label: Late submission
+    due: '2025-03-16T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Late submission
+    due: '2025-03-16T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 81
+    accepted: 30
+    source_url: https://link.springer.com/book/10.1007/978-3-031-96559-3
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/iccbr.yml
 - year: 2026
   url: https://2026.iccbr.org/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/iccbr.yml
@@ -30,6 +114,12 @@ editions:
   - kind: paper
     due: '2026-03-27T23:59:59-12:00'
     timezone_label: AoE
+  location: Bremen, Germany
+  acceptance:
+    submitted: 85
+    accepted: 36
+    source_url: https://link.springer.com/content/pdf/bfm:978-3-032-33865-5/1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/iccbr.yml
 - year: 2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/iccbr.yml
   verified: '2026-12-10'

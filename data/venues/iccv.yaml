@@ -20,6 +20,54 @@ ranks:
   raw: A*
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://iccv2021.thecvf.com/
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/iccv.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2021-03-11T00:59:00-07:00'
+    timezone_label: UTC-7
+  - kind: paper
+    due: '2021-03-17T23:59:59-07:00'
+    timezone_label: UTC-7
+  acceptance:
+    submitted: 6152
+    accepted: 1612
+    source_url: https://ieeexplore.ieee.org/document/9710682
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/iccv.yml
+- year: 2023
+  url: https://iccv2023.thecvf.com/
+  location: Paris
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/iccv.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2023-03-08T23:59:59+00:00'
+    timezone_label: UTC+0
+  acceptance:
+    submitted: 8260
+    accepted: 2161
+    source_url: https://iccv2023.thecvf.com/telechargements/fichiers/1695875157.iccv.2023.main.conference.program.guide.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/iccv.yml
+- year: 2025
+  url: https://iccv.thecvf.com/Conferences/2025
+  location: Honolulu, Hawaii (Hybrid)
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/iccv.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2025-03-04T09:59:59+00:00'
+    timezone_label: UTC+0
+  - kind: paper
+    due: '2025-03-08T09:59:59+00:00'
+    timezone_label: UTC+0
+  acceptance:
+    submitted: 11239
+    accepted: 2701
+    source_url: https://media.eventhosts.cc/Conferences/ICCV2025/iccv25_main_program.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/iccv.yml
 - year: 2027
   url: https://iccv.thecvf.com/Conferences/2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/iccv.yml
@@ -33,3 +81,4 @@ editions:
     due: '2027-03-08T09:59:59+00:00'
     timezone_label: UTC+0
     estimated: true
+  location: Hong Kong, China

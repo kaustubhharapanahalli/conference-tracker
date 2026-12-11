@@ -19,6 +19,100 @@ ranks:
   raw: A
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://2021.issre.net/
+  location: Wuhan, China / Hybrid
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/issre.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2021-05-14T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2021-05-14T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 189
+    accepted: 52
+    source_url: https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=9700302
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/issre.yml
+- year: 2022
+  url: https://issre2022.github.io/
+  location: Charlotte, North Carolina, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/issre.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2022-05-13T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2022-05-22T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 162
+    accepted: 47
+    source_url: https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=9978986
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/issre.yml
+- year: 2023
+  url: https://issre.github.io/2023/index.html
+  location: Florence, Italy
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/issre.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2023-06-01T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2023-06-07T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 247
+    accepted: 70
+    source_url: https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10301264
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/issre.yml
+- year: 2024
+  url: https://issre.github.io/2024/index.html
+  location: Tsukuba, Japan
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/issre.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2024-05-15T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 205
+    accepted: 53
+    source_url: https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10771427
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/issre.yml
+- year: 2025
+  url: https://issre.github.io/2025/index.html
+  location: São Paulo, Brazil
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/issre.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2025-05-05T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2025-05-12T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 170
+    accepted: 47
+    source_url: https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11229737
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/issre.yml
+- year: 2026
+  url: https://cyprusconferences.org/issre2026/
+  location: Limassol, Cyprus
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/issre.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2026-04-24T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2026-04-24T23:59:59-12:00'
+    timezone_label: AoE
 - year: 2027
   url: https://conf.researchr.org/home/issre-2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/issre.yml
@@ -32,3 +126,4 @@ editions:
     due: '2027-04-24T23:59:59-12:00'
     timezone_label: AoE
     estimated: true
+  location: Taipa, Macao SAR, China

@@ -24,6 +24,84 @@ ranks:
   raw: B
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://iab-rubric.org/fg2021/
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/fg.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: Round 1
+    due: '2021-05-01T23:59:59-07:00'
+    timezone_label: UTC-7
+  - kind: paper
+    label: Round 2
+    due: '2021-08-20T23:59:59-07:00'
+    timezone_label: UTC-7
+- year: 2023
+  url: https://fg2023.ieee-biometrics.org/
+  location: Waikoloa, Hawaii, USA (Hybrid)
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/fg.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2022-07-15T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 85
+    accepted: 51
+    source_url: https://fg2023.ieee-biometrics.org/assets/FG2023-program.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/fg.yml
+- year: 2024
+  url: https://fg2024.ieee-biometrics.org/
+  location: Istanbul, Turkey
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/fg.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: Round 1
+    due: '2023-10-02T23:59:59-08:00'
+    timezone_label: UTC-8
+  - kind: paper
+    label: Round 2
+    due: '2024-01-26T23:59:59-08:00'
+    timezone_label: UTC-8
+- year: 2025
+  url: https://fg2025.ieee-biometrics.org/
+  location: Clearwater, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/fg.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: Round 1
+    due: '2024-09-30T23:59:59-08:00'
+    timezone_label: UTC-8
+  - kind: paper
+    label: Round 2
+    due: '2025-01-31T23:59:59-08:00'
+    timezone_label: UTC-8
+- year: 2026
+  url: https://fg2026.ieee-biometrics.org/
+  location: Kyoto, Japan
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/fg.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    label: Round 1
+    due: '2025-09-25T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Round 1
+    due: '2025-10-06T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: abstract
+    label: Round 2
+    due: '2026-01-25T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Round 2
+    due: '2026-01-25T23:59:59-12:00'
+    timezone_label: AoE
 - year: 2027
   url: https://fg2027.ieee-biometrics.org/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/fg.yml
@@ -38,6 +116,7 @@ editions:
   - kind: notification
     due: '2026-12-20T23:59:59-12:00'
     timezone_label: AoE
+  location: Marrakesh, Morocco
 - year: 2028
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/fg.yml
   verified: '2026-12-10'

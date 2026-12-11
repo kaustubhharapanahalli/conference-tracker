@@ -19,6 +19,94 @@ ranks:
   raw: A*
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://easyconferences.eu/icalp2021/cfp/
+  location: Online
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CT/icalp.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2021-02-12T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 362
+    accepted: 137
+    source_url: https://drops.dagstuhl.de/storage/00lipics/lipics-vol198-icalp2021/LIPIcs.ICALP.2021.0/LIPIcs.ICALP.2021.0.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/CT/icalp.yml
+- year: 2022
+  url: https://icalp2022.irif.fr/
+  location: Paris, France (hybrid)
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CT/icalp.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2022-02-10T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 433
+    accepted: 127
+    source_url: https://drops.dagstuhl.de/storage/00lipics/lipics-vol229-icalp2022/LIPIcs.ICALP.2022.0/LIPIcs.ICALP.2022.0.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/CT/icalp.yml
+- year: 2023
+  url: https://icalp2023.cs.upb.de/
+  location: Paderborn, Germany
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CT/icalp.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2023-02-11T11:00:00+01:00'
+    timezone_label: UTC+1
+  acceptance:
+    submitted: 443
+    accepted: 132
+    source_url: https://drops.dagstuhl.de/storage/00lipics/lipics-vol261-icalp2023/LIPIcs.ICALP.2023.0/LIPIcs.ICALP.2023.0.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/CT/icalp.yml
+- year: 2024
+  url: https://compose.ioc.ee/icalp2024/
+  location: Tallinn, Estonia
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CT/icalp.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2024-02-14T13:00:00+01:00'
+    timezone_label: UTC+1
+  acceptance:
+    submitted: 519
+    accepted: 153
+    source_url: https://drops.dagstuhl.de/storage/00lipics/lipics-vol297-icalp2024/LIPIcs.ICALP.2024.0/LIPIcs.ICALP.2024.0.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/CT/icalp.yml
+- year: 2025
+  url: https://conferences.au.dk/icalp2025
+  location: Aarhus, Denmark
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CT/icalp.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: Submissions
+    due: '2025-02-08T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 563
+    accepted: 170
+    source_url: https://conferences.au.dk/icalp2025/accepted-papers
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/CT/icalp.yml
+- year: 2026
+  url: https://icalppodcspaa2026.cs.rhul.ac.uk/
+  location: London, UK
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CT/icalp.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2026-02-03T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2026-02-06T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 628
+    accepted: 190
+    source_url: https://drops.dagstuhl.de/storage/00lipics/lipics-vol374-icalp2026/LIPIcs.ICALP.2026.0/LIPIcs.ICALP.2026.0.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/CT/icalp.yml
 - year: 2027
   url: https://icalp.uj.edu.pl/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CT/icalp.yml
@@ -36,6 +124,7 @@ editions:
     label: Track B first round; Track A and Track B second round TBA
     due: '2026-12-08T23:59:59-12:00'
     timezone_label: AoE
+  location: Kraków, Poland
 - year: 2028
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CT/icalp.yml
   verified: '2026-12-10'

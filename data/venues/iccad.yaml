@@ -29,6 +29,86 @@ ranks:
   raw: A
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://www.informatik.uni-bremen.de/iccad2021/
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/iccad.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2021-05-21T17:00:00-07:00'
+    timezone_label: UTC-7
+  - kind: paper
+    due: '2021-05-28T17:00:00-07:00'
+    timezone_label: UTC-7
+  acceptance:
+    submitted: 514
+    accepted: 121
+    source_url: https://events-siteplex.confcats.io/iccad2022/wp-content/uploads/sites/72/2021/12/iccad21-program-Final.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/DS/iccad.yml
+- year: 2022
+  url: https://iccad.com/
+  location: San Diego, CA, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/iccad.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2022-05-16T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    due: '2022-05-23T23:59:59-12:00'
+    timezone_label: UTC-12
+  acceptance:
+    submitted: 595
+    accepted: 132
+    source_url: https://events-siteplex.confcats.io/iccad2022/wp-content/uploads/sites/72/2022/11/ICCAD_2022_Virtual-Program_V11.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/DS/iccad.yml
+- year: 2023
+  url: https://iccad.com/
+  location: San Francisco, CA, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/iccad.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2023-05-15T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    due: '2023-05-22T23:59:59-12:00'
+    timezone_label: UTC-12
+  acceptance:
+    submitted: 750
+    accepted: 172
+    source_url: https://confcats-siteplex.s3.us-east-1.amazonaws.com/iccad23/ICCAD_2023_Proceedings_v3_f24f2addb7.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/DS/iccad.yml
+- year: 2024
+  url: https://2024.iccad.com/
+  location: Newark, New Jersey, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/iccad.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2024-04-28T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    due: '2024-05-05T23:59:59-12:00'
+    timezone_label: UTC-12
+- year: 2025
+  url: https://2025.iccad.com
+  location: MUNICH, GERMANY
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/iccad.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2025-04-14T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    due: '2025-04-21T23:59:59-12:00'
+    timezone_label: UTC-12
+  acceptance:
+    submitted: 1078
+    accepted: 266
+    source_url: https://confcats-event-sessions.s3.us-east-1.amazonaws.com/iccad25/uploads/ICCAD_2025_Program_v8.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/DS/iccad.yml
 - year: 2026
   url: https://iccad.com/2026
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/iccad.yml
@@ -44,6 +124,12 @@ editions:
     timezone_label: UTC-12
     source_url: https://iccad.com/2026/authors/call-for-papers
     verified: '2026-12-10'
+  location: San Jose, California, USA
+  acceptance:
+    submitted: 1465
+    accepted: 371
+    source_url: https://iccad2026.hotcrp.com/
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/DS/iccad.yml
 - year: 2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/iccad.yml
   verified: '2026-12-10'

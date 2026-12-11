@@ -19,6 +19,93 @@ ranks:
   raw: A*
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://uist.acm.org/uist2021/
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/HI/uist.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2021-03-31T17:00:00-07:00'
+    timezone_label: PT
+  - kind: paper
+    due: '2021-04-07T17:00:00-07:00'
+    timezone_label: PT
+- year: 2022
+  url: https://uist.acm.org/uist2022/
+  location: Bend, Oregon, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/HI/uist.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2022-03-31T17:00:00-07:00'
+    timezone_label: PT
+  - kind: paper
+    due: '2022-04-07T17:00:00-07:00'
+    timezone_label: PT
+  acceptance:
+    submitted: 372
+    accepted: 98
+    source_url: https://github.com/emeryberger/csconferences
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/HI/uist.yml
+- year: 2023
+  url: https://uist.acm.org/2023/
+  location: San Francisco, California, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/HI/uist.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2023-03-30T17:00:00-07:00'
+    timezone_label: PT
+  - kind: paper
+    due: '2023-04-05T17:00:00-07:00'
+    timezone_label: PT
+  acceptance:
+    submitted: 483
+    accepted: 121
+    source_url: https://hci.cs.uni-saarland.de/wp-content/uploads/publications/follmer_uist23_frontmatter.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/HI/uist.yml
+- year: 2024
+  url: https://uist.acm.org/2024
+  location: Pittsburgh, Pennsylvania, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/HI/uist.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2024-03-27T17:00:00-07:00'
+    timezone_label: UTC-7
+  - kind: paper
+    due: '2024-04-03T17:00:00-07:00'
+    timezone_label: UTC-7
+  acceptance:
+    submitted: 608
+    accepted: 146
+    source_url: https://dl.acm.org/action/showFmPdf?doi=10.1145%2F3654777
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/HI/uist.yml
+- year: 2025
+  url: https://uist.acm.org/2025/
+  location: Busan, Korea
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/HI/uist.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2025-04-02T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2025-04-09T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2026
+  url: https://uist.acm.org/2026/
+  location: GM Renaissance Center, Detroit, MI, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/HI/uist.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2026-03-24T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2026-03-31T23:59:59-12:00'
+    timezone_label: AoE
 - year: 2027
   url: https://uist.acm.org/2027/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/HI/uist.yml
@@ -34,3 +121,4 @@ editions:
     timezone_label: AoE
     source_url: https://uist.acm.org/2027/
     verified: '2026-12-10'
+  location: VIECON - Vienna Congress & Convention Center, Vienna, Austria

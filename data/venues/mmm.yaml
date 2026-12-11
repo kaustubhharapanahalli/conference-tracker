@@ -20,6 +20,76 @@ ranks:
   raw: B
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://mmm2021.cz/
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/mmm.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2020-08-31T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 166
+    accepted: 73
+    source_url: https://link.springer.com/content/pdf/bfm:978-3-030-67832-6/1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/CG/mmm.yml
+- year: 2022
+  url: https://mmm2022.org/
+  location: Phu Quoc, Vietnam (Hybrid)
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/mmm.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2021-09-13T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 163
+    accepted: 71
+    source_url: https://link.springer.com/content/pdf/bfm:978-3-030-98358-1/1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/CG/mmm.yml
+- year: 2023
+  url: https://www.mmm2023.no/
+  location: Bergen, Norway (Hybrid)
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/mmm.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2022-09-12T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 218
+    accepted: 86
+    source_url: https://link.springer.com/content/pdf/bfm:978-3-031-27077-2/1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/CG/mmm.yml
+- year: 2025
+  url: https://mmm2025.net/
+  location: Nara, Japan
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/mmm.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2024-08-19T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 277
+    accepted: 122
+    source_url: https://link.springer.com/content/pdf/bfm:978-981-96-2054-8/1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/CG/mmm.yml
+- year: 2026
+  url: https://mmm2026.cz/
+  location: Prague, Czech Republic
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/mmm.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2025-09-02T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 251
+    accepted: 137
+    source_url: https://link.springer.com/content/pdf/bfm:978-981-95-6957-1/1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/CG/mmm.yml
 - year: 2027
   url: https://www.mmm2027.net/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/mmm.yml
@@ -33,6 +103,7 @@ editions:
     label: Regular papers; extended deadline
     due: '2026-10-19T23:59:59-12:00'
     timezone_label: AoE
+  location: Siem Reap, Cambodia
 - year: 2028
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/mmm.yml
   verified: '2026-12-10'

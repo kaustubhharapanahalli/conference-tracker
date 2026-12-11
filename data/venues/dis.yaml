@@ -19,6 +19,83 @@ ranks:
   raw: A
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://dis.acm.org/2021/
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/HI/dis.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2021-02-04T17:00:00-08:00'
+    timezone_label: UTC-8
+  - kind: paper
+    due: '2021-02-11T17:00:00-08:00'
+    timezone_label: UTC-8
+- year: 2022
+  url: https://dis.acm.org/2022/
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/HI/dis.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2022-02-11T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2022-02-18T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 469
+    accepted: 101
+    source_url: https://dis.acm.org/2022/
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/HI/dis.yml
+- year: 2023
+  url: https://dis.acm.org/2023/
+  location: Pittsburgh, Pennsylvania, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/HI/dis.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2023-02-03T00:00:00-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2023-02-14T00:00:00-12:00'
+    timezone_label: AoE
+- year: 2024
+  url: https://dis.acm.org/2024/
+  location: Copenhagen, Denmark
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/HI/dis.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2024-02-01T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2024-02-08T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2025
+  url: https://dis.acm.org/2025/
+  location: Funchal, Madeira, Portugal
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/HI/dis.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2025-01-13T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2025-01-20T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2026
+  url: https://dis.acm.org/2026/
+  location: Singapore
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/HI/dis.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2026-01-09T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2026-01-19T23:59:59-12:00'
+    timezone_label: AoE
 - year: 2027
   url: https://dis.acm.org/2027/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/HI/dis.yml
@@ -30,3 +107,4 @@ editions:
   - kind: paper
     due: '2027-01-18T23:59:59-12:00'
     timezone_label: AoE
+  location: Stockholm, Sweden

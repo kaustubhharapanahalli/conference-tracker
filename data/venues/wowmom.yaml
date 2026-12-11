@@ -28,6 +28,63 @@ ranks:
   raw: C
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://wowmom2021.iit.cnr.it/
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/wowmom.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2020-12-31T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2022
+  url: https://computing.ulster.ac.uk/WoWMoM2022/
+  location: Belfast, Northern Ireland, UK (Hybrid)
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/wowmom.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2022-01-15T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2023
+  url: https://coe.northeastern.edu/Groups/wowmom2023/
+  location: Boston, MA, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/wowmom.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2023-01-19T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2024
+  url: https://cgi.cse.unsw.edu.au/~wowmom/2024/
+  location: Perth, Western Australia
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/wowmom.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2023-12-17T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2025
+  url: https://wowmomconference.uta.edu/index.html
+  location: Fort Worth, Texas, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/wowmom.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2024-12-09T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2026
+  url: https://www.cs.unibo.it/wowmom2026/
+  location: Bologna, Italy
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/wowmom.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2025-12-05T23:59:59-05:00'
+    timezone_label: UTC-5
+  - kind: paper
+    due: '2025-12-15T23:59:59-05:00'
+    timezone_label: UTC-5
 - year: 2027
   url: https://wowmom2027.dii.unipi.it/index.html
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/wowmom.yml
@@ -39,6 +96,7 @@ editions:
   - kind: notification
     due: '2027-02-10T23:59:59-12:00'
     timezone_label: AoE
+  location: Irvine, California, USA
 - year: 2028
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/wowmom.yml
   verified: '2026-12-10'

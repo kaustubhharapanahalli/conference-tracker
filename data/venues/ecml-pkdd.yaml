@@ -21,6 +21,162 @@ ranks:
   raw: A
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://2021.ecmlpkdd.org/
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/pkdd.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: Journal track, cycle 1; 2021 presentation conditional
+    due: '2020-09-20T10:59:00-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Journal track, cycle 2; 2021 presentation conditional
+    due: '2020-11-22T10:59:00-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Journal track, cycle 3; 2021 presentation conditional
+    due: '2021-01-31T10:59:00-12:00'
+    timezone_label: AoE
+  - kind: abstract
+    label: Research track
+    due: '2021-03-26T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Research track
+    due: '2021-04-02T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 685
+    accepted: 146
+    source_url: https://link.springer.com/content/pdf/bfm:978-3-030-86486-6/1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/DB/pkdd.yml
+- year: 2022
+  url: https://2022.ecmlpkdd.org/index.php/key-dates-deadlines/
+  location: Grenoble, France
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/pkdd.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    label: Research track
+    due: '2022-03-30T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Research track
+    due: '2022-04-06T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2023
+  url: https://2023.ecmlpkdd.org/submissions/key-dates-deadlines/
+  location: Turin, Italy
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/pkdd.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: Journal track, cycle 1
+    due: '2022-12-07T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Journal track, cycle 2
+    due: '2023-02-10T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: abstract
+    label: Research track
+    due: '2023-03-26T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Research track
+    due: '2023-04-02T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 829
+    accepted: 196
+    source_url: https://link.springer.com/book/10.1007/978-3-031-43421-1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/DB/pkdd.yml
+- year: 2024
+  url: https://2024.ecmlpkdd.org/submissions/key-dates-and-deadlines/
+  location: Vilnius, Lithuania
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/pkdd.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    label: Journal track; CMT abstract and journal manuscript
+    due: '2023-12-05T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Journal track; CMT abstract and journal manuscript
+    due: '2023-12-05T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: abstract
+    label: Research track
+    due: '2024-03-15T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Research track
+    due: '2024-03-22T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 826
+    accepted: 202
+    source_url: https://link.springer.com/book/10.1007/978-3-031-70341-6
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/DB/pkdd.yml
+- year: 2025
+  url: https://ecmlpkdd.org/2025/
+  location: Porto, Portugal
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/pkdd.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: Journal track, cycle 2
+    due: '2024-12-13T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Journal track, cycle 3
+    due: '2025-02-14T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: abstract
+    label: Research track
+    due: '2025-03-07T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Research track
+    due: '2025-03-14T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2026
+  url: https://ecmlpkdd.org/2026/
+  location: Naples, Italy
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/pkdd.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    label: Journal track, cycle 1; CMT abstract and journal manuscript
+    due: '2025-10-30T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Journal track, cycle 1; CMT abstract and journal manuscript
+    due: '2025-10-30T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: abstract
+    label: Journal track, cycle 2; CMT abstract and journal manuscript
+    due: '2026-01-15T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Journal track, cycle 2; CMT abstract and journal manuscript
+    due: '2026-01-15T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: abstract
+    label: Research track
+    due: '2026-03-05T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Research track
+    due: '2026-03-12T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 1150
+    accepted: 280
+    source_url: https://link.springer.com/book/9783032376787
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/DB/pkdd.yml
 - year: 2027
   url: https://ecmlpkdd.org/2027/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/pkdd.yml
@@ -56,3 +212,4 @@ editions:
     due: '2027-03-12T23:59:59-12:00'
     timezone_label: AoE
     estimated: true
+  location: Eindhoven, The Netherlands

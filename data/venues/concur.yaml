@@ -16,6 +16,105 @@ ranks:
   raw: B
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://qonfest2021.lacl.fr/concur21.php
+  location: Online
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CT/concur.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2021-04-23T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2021-04-30T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 96
+    accepted: 35
+    source_url: https://drops.dagstuhl.de/storage/00lipics/lipics-vol203-concur2021/LIPIcs.CONCUR.2021.0/LIPIcs.CONCUR.2021.0.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/CT/concur.yml
+- year: 2022
+  url: http://concur2022.mimuw.edu.pl/
+  location: Warsaw, Poland
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CT/concur.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2022-04-18T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2022-04-25T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 90
+    accepted: 32
+    source_url: https://drops.dagstuhl.de/storage/00lipics/lipics-vol243-concur2022/LIPIcs.CONCUR.2022.0/LIPIcs.CONCUR.2022.0.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/CT/concur.yml
+- year: 2023
+  url: https://lics.siglog.org/newsletters/236.html
+  location: Antwerp, Belgium
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CT/concur.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2023-04-24T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2023-05-02T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 98
+    accepted: 37
+    source_url: https://drops.dagstuhl.de/storage/00lipics/lipics-vol279-concur2023/LIPIcs.CONCUR.2023.0/LIPIcs.CONCUR.2023.0.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/CT/concur.yml
+- year: 2024
+  url: https://confest2024.github.io/CONCUR_call_for_papers.html
+  location: Calgary, Canada
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CT/concur.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2024-04-26T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 80
+    accepted: 37
+    source_url: https://drops.dagstuhl.de/storage/00lipics/lipics-vol311-concur2024/LIPIcs.CONCUR.2024.0/LIPIcs.CONCUR.2024.0.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/CT/concur.yml
+- year: 2025
+  url: https://conferences.au.dk/confest2025/concur
+  location: Aarhus, Denmark
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CT/concur.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2025-04-03T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2025-04-09T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 83
+    accepted: 36
+    source_url: https://drops.dagstuhl.de/storage/00lipics/lipics-vol348-concur2025/LIPIcs.CONCUR.2025.0/LIPIcs.CONCUR.2025.0.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/CT/concur.yml
+- year: 2026
+  url: https://confest-2026.github.io/concur/
+  location: Liverpool, UK
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CT/concur.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2026-04-20T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2026-04-27T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 114
+    accepted: 43
+    source_url: https://drops.dagstuhl.de/storage/00lipics/lipics-vol391-concur2026/LIPIcs.CONCUR.2026.0/LIPIcs.CONCUR.2026.0.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/CT/concur.yml
 - year: 2027
   url: https://www.cs.vu.nl/~wanf/profactivities.html
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CT/concur.yml
@@ -29,3 +128,4 @@ editions:
     due: '2027-04-27T23:59:59-12:00'
     timezone_label: AoE
     estimated: true
+  location: Lucca, Italy

@@ -15,6 +15,64 @@ ranks:
   raw: B
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://pldi21.sigplan.org/home/LCTES-2021
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/lctes.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2021-03-08T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2022
+  url: https://pldi22.sigplan.org/track/LCTES-2022
+  location: San Diego, California, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/lctes.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2022-03-14T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2023
+  url: https://pldi23.sigplan.org/home/LCTES-2023
+  location: Orlando, Florida, United States
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/lctes.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2023-03-24T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 35
+    accepted: 14
+    source_url: https://lctes23.hotcrp.com/
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/lctes.yml
+- year: 2024
+  url: https://pldi24.sigplan.org/home/LCTES-2024
+  location: Copenhagen, Denmark
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/lctes.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2024-02-22T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2024-02-29T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2025
+  url: https://pldi25.sigplan.org/home/LCTES-2025
+  location: Seoul, South Korea
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/lctes.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    label: Optional abstract
+    due: '2025-03-14T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Optional abstract
+    due: '2025-03-21T23:59:59-12:00'
+    timezone_label: AoE
 - year: 2026
   url: https://pldi26.sigplan.org/home/LCTES-2026
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/lctes.yml
@@ -26,6 +84,7 @@ editions:
   - kind: paper
     due: '2026-03-20T23:59:59-12:00'
     timezone_label: AoE
+  location: Boulder, Colorado, USA
 - year: 2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/lctes.yml
   verified: '2026-12-10'

@@ -15,6 +15,86 @@ ranks:
   raw: B
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://dimva2021.campus.ciencias.ulisboa.pt/
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/dimva.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2021-03-01T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 65
+    accepted: 19
+    source_url: https://link.springer.com/content/pdf/bfm:978-3-030-80825-9/1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SC/dimva.yml
+- year: 2022
+  url: https://sites.unica.it/dimva2022/
+  location: Cagliari, Italy
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/dimva.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2022-03-17T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 39
+    accepted: 11
+    source_url: https://link.springer.com/content/pdf/bfm:978-3-031-09484-2/1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SC/dimva.yml
+- year: 2023
+  url: https://dimva2023.de/
+  location: Hamburg, Germany
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/dimva.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: Cycle 1
+    due: '2022-12-07T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Cycle 2
+    due: '2023-02-01T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 43
+    accepted: 13
+    source_url: https://link.springer.com/content/pdf/bfm:978-3-031-35504-2/1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SC/dimva.yml
+- year: 2024
+  url: https://dimva.org/dimva2024/
+  location: Lausanne, Switzerland
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/dimva.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: Cycle 1
+    due: '2023-12-19T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Cycle 2
+    due: '2024-02-21T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2025
+  url: https://www.dimva.org/dimva2025/
+  location: Graz University of Technology, Graz, Austria
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/dimva.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: Cycle 1
+    due: '2024-12-10T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Cycle 2
+    due: '2025-02-19T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 103
+    accepted: 25
+    source_url: https://link.springer.com/content/pdf/bfm:978-3-031-97620-9/1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SC/dimva.yml
 - year: 2026
   url: https://www.dimva.org/dimva2026/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/dimva.yml
@@ -28,6 +108,7 @@ editions:
     label: Cycle 2
     due: '2026-02-18T23:59:59-12:00'
     timezone_label: AoE
+  location: Chania, Greece
 - year: 2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/dimva.yml
   verified: '2026-12-10'

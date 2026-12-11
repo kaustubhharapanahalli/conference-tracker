@@ -15,6 +15,168 @@ ranks:
   raw: A
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://petsymposium.org/cfp21.php
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/pets.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: Issue 1
+    due: '2020-05-31T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Issue 2
+    due: '2020-08-31T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Issue 3
+    due: '2020-11-30T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Issue 4
+    due: '2021-02-28T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 436
+    accepted: 82
+    source_url: https://www.petsymposium.org/acceptance-rates.php
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SC/pets.yml
+- year: 2022
+  url: https://petsymposium.org/cfp22.php
+  location: Sydney, Australia and Online
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/pets.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: Issue 1
+    due: '2021-05-31T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Issue 2
+    due: '2021-08-31T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Issue 3
+    due: '2021-11-30T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Issue 4
+    due: '2022-02-28T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 534
+    accepted: 128
+    source_url: https://www.petsymposium.org/acceptance-rates.php
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SC/pets.yml
+- year: 2023
+  url: https://petsymposium.org/cfp23.php
+  location: Lausanne, Switzerland and Online
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/pets.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: Issue 1
+    due: '2022-05-31T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Issue 2
+    due: '2022-08-31T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Issue 3
+    due: '2022-11-30T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Issue 4
+    due: '2023-02-28T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 563
+    accepted: 123
+    source_url: https://www.petsymposium.org/acceptance-rates.php
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SC/pets.yml
+- year: 2024
+  url: https://www.petsymposium.org/cfp24.php
+  location: Bristol, UK and Online
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/pets.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: Issue 1
+    due: '2023-05-31T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Issue 2
+    due: '2023-08-31T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Issue 3
+    due: '2023-11-30T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Issue 4
+    due: '2024-02-29T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 708
+    accepted: 148
+    source_url: https://www.petsymposium.org/acceptance-rates.php
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SC/pets.yml
+- year: 2025
+  url: https://petsymposium.org/cfp25.php
+  location: Washington, DC and Online
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/pets.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: Issue 1
+    due: '2024-05-31T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Issue 2
+    due: '2024-08-31T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Issue 3
+    due: '2024-11-30T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Issue 4
+    due: '2025-02-28T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 644
+    accepted: 169
+    source_url: https://www.petsymposium.org/acceptance-rates.php
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SC/pets.yml
+- year: 2026
+  url: https://petsymposium.org/cfp26.php
+  location: Calgary, Canada
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/pets.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: Issue 1
+    due: '2025-05-31T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Issue 2
+    due: '2025-08-31T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Issue 3
+    due: '2025-11-30T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Issue 4
+    due: '2026-02-28T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 714
+    accepted: 160
+    source_url: https://www.petsymposium.org/acceptance-rates.php
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SC/pets.yml
 - year: 2027
   url: https://petsymposium.org/cfp27.php
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/pets.yml
@@ -60,3 +222,4 @@ editions:
     label: Issue 4 Paper Submission Deadline
     due: '2027-04-16T23:59:59-12:00'
     timezone_label: AoE
+  location: Delft, The Netherlands

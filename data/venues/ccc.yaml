@@ -19,6 +19,90 @@ ranks:
   raw: A
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://computationalcomplexity.org/Archive/2021/cfp.html
+  location: Online
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CT/ccc.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2021-02-15T17:00:00-08:00'
+    timezone_label: UTC-8
+  acceptance:
+    submitted: 116
+    accepted: 41
+    source_url: https://drops.dagstuhl.de/storage/00lipics/lipics-vol200-ccc2021/LIPIcs.CCC.2021.0/LIPIcs.CCC.2021.0.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/CT/ccc.yml
+- year: 2022
+  url: https://computationalcomplexity.org/Archive/2022/cfp.html
+  location: Philadelphia, Pennsylvania, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CT/ccc.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2022-02-14T17:00:00-08:00'
+    timezone_label: UTC-8
+  acceptance:
+    submitted: 89
+    accepted: 38
+    source_url: https://drops.dagstuhl.de/storage/00lipics/lipics-vol234-ccc2022/LIPIcs.CCC.2022.0/LIPIcs.CCC.2022.0.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/CT/ccc.yml
+- year: 2023
+  url: https://computationalcomplexity.org/Archive/2023/cfp.html
+  location: Warwick, UK
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CT/ccc.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2023-02-10T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 74
+    accepted: 36
+    source_url: https://drops.dagstuhl.de/storage/00lipics/lipics-vol264-ccc2023/LIPIcs.CCC.2023.0/LIPIcs.CCC.2023.0.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/CT/ccc.yml
+- year: 2024
+  url: https://computationalcomplexity.org/Archive/2024/cfp.html
+  location: Ann Arbor, Michigan, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CT/ccc.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2024-02-16T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 105
+    accepted: 36
+    source_url: https://drops.dagstuhl.de/storage/00lipics/lipics-vol300-ccc2024/LIPIcs.CCC.2024.0/LIPIcs.CCC.2024.0.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/CT/ccc.yml
+- year: 2025
+  url: https://computationalcomplexity.org/Archive/2025/cfp.html
+  location: Toronto, Canada
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CT/ccc.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2025-02-07T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 91
+    accepted: 36
+    source_url: https://drops.dagstuhl.de/storage/00lipics/lipics-vol339-ccc2025/LIPIcs.CCC.2025.0/LIPIcs.CCC.2025.0.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/CT/ccc.yml
+- year: 2026
+  url: https://computationalcomplexity.org/Archive/2026/cfp.html
+  location: Lisbon, Portugal
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CT/ccc.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2026-02-06T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 124
+    accepted: 42
+    source_url: https://drops.dagstuhl.de/storage/00lipics/lipics-vol383-ccc2026/LIPIcs.CCC.2026.0/LIPIcs.CCC.2026.0.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/CT/ccc.yml
 - year: 2027
   url: https://computationalcomplexity.org/Archive/2027/cfp.html
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CT/ccc.yml
@@ -34,3 +118,4 @@ editions:
     timezone_label: AoE
     source_url: https://computationalcomplexity.org/Archive/2027/cfp.html
     verified: '2026-12-10'
+  location: Seattle, Washington, USA

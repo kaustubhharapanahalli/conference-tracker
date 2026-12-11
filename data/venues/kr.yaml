@@ -20,6 +20,108 @@ ranks:
   raw: A*
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://kr.org/KR2021/
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/kr.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2021-03-24T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    due: '2021-03-31T23:59:59-12:00'
+    timezone_label: UTC-12
+  acceptance:
+    submitted: 287
+    accepted: 75
+    source_url: https://proceedings.kr.org/2021/kr2021-preface.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/kr.yml
+- year: 2022
+  url: https://kr.org/KR2022/
+  location: Haifa, Israel
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/kr.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2022-02-02T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    due: '2022-02-11T23:59:59-12:00'
+    timezone_label: UTC-12
+  acceptance:
+    submitted: 218
+    accepted: 58
+    source_url: https://proceedings.kr.org/2022/kr2022-preface.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/kr.yml
+- year: 2023
+  url: https://kr.org/KR2023/
+  location: Rhodes, Greece
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/kr.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2023-03-03T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    due: '2023-03-14T23:59:59-12:00'
+    timezone_label: UTC-12
+  acceptance:
+    submitted: 339
+    accepted: 80
+    source_url: https://proceedings.kr.org/2023/kr2023-preface.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/kr.yml
+- year: 2024
+  url: https://kr.org/KR2024/
+  location: Hanoi, Vietnam
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/kr.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2024-04-24T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    due: '2024-05-01T23:59:59-12:00'
+    timezone_label: UTC-12
+  acceptance:
+    submitted: 372
+    accepted: 91
+    source_url: https://proceedings.kr.org/2024/kr2024-preface.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/kr.yml
+- year: 2025
+  url: https://kr.org/KR2025/
+  location: Melbourne, Australia
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/kr.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2025-05-07T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    due: '2025-05-12T23:59:59-12:00'
+    timezone_label: UTC-12
+  acceptance:
+    submitted: 245
+    accepted: 85
+    source_url: https://proceedings.kr.org/2025/kr2025-preface.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/kr.yml
+- year: 2026
+  url: https://kr.org/KR2026/
+  location: Lisbon, Portugal
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/kr.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2026-02-08T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    due: '2026-02-13T23:59:59-12:00'
+    timezone_label: UTC-12
+  acceptance:
+    submitted: 459
+    accepted: 112
+    source_url: https://proceedings.kr.org/2026/kr2026-preface.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/kr.yml
 - year: 2027
   url: https://kr.org/KR2027/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/kr.yml
@@ -41,3 +143,4 @@ editions:
     label: 'Main track; author response period: June 15-18, 2027'
     due: '2027-06-30T23:59:59-12:00'
     timezone_label: AoE
+  location: Buenos Aires, Argentina

@@ -20,6 +20,95 @@ ranks:
   raw: A
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://www.sigmobile.org/mobisys/2021/
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/mobisys.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2021-01-08T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2021-01-15T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2022
+  url: https://www.sigmobile.org/mobisys/2022/
+  location: Portland, Oregon, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/mobisys.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2021-12-13T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    due: '2021-12-20T23:59:59-12:00'
+    timezone_label: UTC-12
+  acceptance:
+    submitted: 176
+    accepted: 38
+    source_url: https://mobisys22.hotcrp.com/
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/NW/mobisys.yml
+- year: 2023
+  url: https://www.sigmobile.org/mobisys/2023/
+  location: Helsinki, Finland
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/mobisys.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2022-12-09T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2024
+  url: https://www.sigmobile.org/mobisys/2024/
+  location: Tokyo, Japan
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/mobisys.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2023-11-23T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2023-11-30T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 263
+    accepted: 43
+    source_url: https://mobisys24.hotcrp.com/
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/NW/mobisys.yml
+- year: 2025
+  url: https://www.sigmobile.org/mobisys/2025/
+  location: Anaheim, California, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/mobisys.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2024-12-02T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2024-12-09T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 233
+    accepted: 42
+    source_url: https://dl.acm.org/doi/proceedings/10.1145/3711875
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/NW/mobisys.yml
+- year: 2026
+  url: https://www.sigmobile.org/mobisys/2026/
+  location: Cambridge, UK
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/mobisys.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2025-11-28T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2025-12-05T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 302
+    accepted: 68
+    source_url: https://mobisys26.hotcrp.com/
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/NW/mobisys.yml
 - year: 2027
   url: https://www.sigmobile.org/mobisys/2027/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/mobisys.yml
@@ -51,6 +140,7 @@ editions:
     timezone_label: AoE
     source_url: https://www.sigmobile.org/mobisys/2027/call_for_papers/
     verified: '2026-12-10'
+  location: Ho Chi Minh City, Vietnam
 - year: 2028
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/mobisys.yml
   verified: '2026-12-10'

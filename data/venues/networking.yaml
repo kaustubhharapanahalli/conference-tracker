@@ -20,6 +20,73 @@ ranks:
   raw: B
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://networking.ifip.org/2021/
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/networking.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    label: Title/abstract optional; full required
+    due: '2021-01-21T23:59:59+02:00'
+    timezone_label: UTC+2
+  - kind: paper
+    label: Title/abstract optional; full required
+    due: '2021-01-21T23:59:59+02:00'
+    timezone_label: UTC+2
+- year: 2022
+  url: https://networking.ifip.org/2022/
+  location: Catania, Italy (Hybrid)
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/networking.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2022-02-13T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2022-02-16T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2023
+  url: https://networking.ifip.org/2023/
+  location: Barcelona, Spain
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/networking.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2023-02-13T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 192
+    accepted: 52
+    source_url: https://networking.ifip.org/images/IFIP-Networking-2023-program.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/NW/networking.yml
+- year: 2024
+  url: https://networking.ifip.org/2024/
+  location: Thessaloniki, Greece
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/networking.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2024-03-08T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2025
+  url: https://networking.ifip.org/2025/
+  location: Limassol, Cyprus
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/networking.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2025-03-14T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2026
+  url: https://networking.ifip.org/2026/
+  location: Lugano, Switzerland
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/networking.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2026-02-28T23:59:59-12:00'
+    timezone_label: AoE
 - year: 2027
   url: https://networking.ifip.org/2027/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/networking.yml
@@ -34,3 +101,4 @@ editions:
   - kind: notification
     due: '2027-04-09T23:59:59-12:00'
     timezone_label: AoE
+  location: Dublin, Ireland

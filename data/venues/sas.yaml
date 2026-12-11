@@ -15,6 +15,81 @@ ranks:
   raw: B
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://conf.researchr.org/home/sas-2021
+  location: Online
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/sas.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2021-04-30T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 48
+    accepted: 22
+    source_url: https://link.springer.com/book/10.1007/978-3-030-88806-0
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/sas.yml
+- year: 2022
+  url: https://conf.researchr.org/home/sas-2022
+  location: Auckland, New Zealand
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/sas.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2022-05-04T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 43
+    accepted: 18
+    source_url: https://link.springer.com/content/pdf/bfm:978-3-031-22308-2/1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/sas.yml
+- year: 2023
+  url: https://conf.researchr.org/home/sas-2023
+  location: Cascais, Portugal
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/sas.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    label: Optional abstract
+    due: '2023-04-24T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Optional abstract
+    due: '2023-05-01T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 40
+    accepted: 20
+    source_url: https://link.springer.com/book/10.1007/978-3-031-44245-2
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/sas.yml
+- year: 2024
+  url: https://2024.splashcon.org/home/sas-2024
+  location: Pasadena, California, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/sas.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2024-05-19T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 45
+    accepted: 18
+    source_url: https://link.springer.com/book/10.1007/978-3-031-74776-2
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/sas.yml
+- year: 2025
+  url: https://2025.splashcon.org/home/sas-2025
+  location: Singapore
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/sas.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2025-05-11T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 32
+    accepted: 15
+    source_url: https://link.springer.com/book/10.1007/978-3-032-07106-4
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/sas.yml
 - year: 2026
   url: https://conf.researchr.org/home/splash-issta-2026/sas-2026
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/sas.yml
@@ -26,6 +101,12 @@ editions:
   - kind: paper
     due: '2026-05-07T23:59:59-12:00'
     timezone_label: AoE
+  location: Oakland, California, USA
+  acceptance:
+    submitted: 43
+    accepted: 20
+    source_url: https://link.springer.com/book/9783032403735
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/sas.yml
 - year: 2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/sas.yml
   verified: '2026-12-10'

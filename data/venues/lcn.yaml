@@ -24,6 +24,66 @@ ranks:
   raw: B
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://www.ieeelcn.org/prior/LCN46/index.html
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/lcn.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2021-05-31T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2021-05-31T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2022
+  url: https://www.ieeelcn.org/prior/LCN47/index.html
+  location: Edmonton, Canada / Hybrid
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/lcn.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2022-04-24T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2022-04-24T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2023
+  url: https://www.ieeelcn.org/prior/LCN48/index.html
+  location: Daytona Beach, FL, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/lcn.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2023-04-28T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2023-04-28T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2024
+  url: https://www.ieeelcn.org/prior/LCN49/index.html
+  location: Caen, France
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/lcn.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2024-05-03T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2024-05-03T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2025
+  url: https://www.ieeelcn.org/prior/LCN50/index.html
+  location: Sydney, Australia
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/lcn.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2025-05-11T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2025-05-11T23:59:59-12:00'
+    timezone_label: AoE
 - year: 2026
   url: https://www.ieeelcn.org/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/lcn.yml
@@ -37,6 +97,7 @@ editions:
     label: Registration / full paper
     due: '2026-05-04T23:59:59-12:00'
     timezone_label: AoE
+  location: Coimbra, Portugal
 - year: 2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/lcn.yml
   verified: '2026-12-10'

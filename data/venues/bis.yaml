@@ -28,6 +28,48 @@ ranks:
   raw: B
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://bisconf.org/2021/
+  location: Online
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/MX/bis.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2021-02-21T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 93
+    accepted: 32
+    source_url: https://doi.org/10.52825/bis.v1i.70
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/MX/bis.yml
+- year: 2025
+  url: https://bisconf.org/2025/
+  location: Poznań, Poland
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/MX/bis.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2025-01-31T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 54
+    accepted: 23
+    source_url: https://link.springer.com/book/10.1007/978-3-031-94193-1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/MX/bis.yml
+- year: 2026
+  url: https://bisconf.org/2026/
+  location: Prague, Czech Republic
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/MX/bis.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2026-01-25T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 73
+    accepted: 31
+    source_url: https://link.springer.com/book/10.1007/978-3-032-26363-6
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/MX/bis.yml
 - year: 2027
   url: https://bisconf.org/2027/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/MX/bis.yml
@@ -36,3 +78,4 @@ editions:
   - kind: paper
     due: '2027-01-10T23:59:59-12:00'
     timezone_label: AoE
+  location: Poznań, Poland

@@ -16,7 +16,7 @@
         came from. Deadlines come from ccf-deadlines and are checked against
         each venue's own page where possible; hover over a date to see its
         source. Estimated dates (in italics) are projected from the previous edition. The
-        upcoming deadlines view lists them in time order, in your own time zone, and the year timeline lays them out by month.
+        upcoming deadlines view lists them in time order, in your own time zone, and the year timeline lays them out by month. After a rejection, the resubmit view lists venues in the same subfield whose deadlines come soon after; each venue's page shows its past editions.
       </p>
     </header>
     <main>
@@ -49,6 +49,7 @@
         <label><input type="radio" name="view" value="venues" checked /> Venues by area</label>
         <label><input type="radio" name="view" value="deadlines" /> Upcoming deadlines</label>
         <label><input type="radio" name="view" value="timeline" /> Year timeline</label>
+        <label><input type="radio" name="view" value="resubmit" /> Resubmit after a rejection</label>
       </nav>
       <div class="controls">
         <input id="q" type="search" placeholder="Search title or acronym" aria-label="Search" />
@@ -86,6 +87,41 @@
         <div id="months"></div>
         <p id="later" class="small"></p>
       </div>
+      <div id="resubmit" hidden>
+        <div class="controls">
+          <label>Rejected by <input id="rs-venue" list="rs-venues" placeholder="Acronym, e.g. ICML" autocomplete="off" /></label>
+          <datalist id="rs-venues"></datalist>
+          <label>Decision date <input id="rs-date" type="date" /></label>
+          <label>Within <select id="rs-months"></select></label>
+        </div>
+        <p id="rs-note" class="small"></p>
+        <table>
+          <thead>
+            <tr>
+              <th>Time left</th><th>Your time</th><th>As stated</th><th>Venue</th><th>Rank</th><th>Kind</th><th>Categories</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+      <article id="venue-page" hidden>
+        <p><a href="#" id="vp-back">← All venues</a></p>
+        <h2 id="vp-title"></h2>
+        <p id="vp-facts"></p>
+        <p id="vp-links"></p>
+        <h3>Editions</h3>
+        <p class="small">
+          Past editions, places and acceptance counts come from ccf-deadlines. Each acceptance rate links to the
+          page its counts were first published on, and to the ccf-deadlines file they were read from. Counts
+          are as each source states them, and sources count differently, so check them before comparing venues.
+        </p>
+        <table>
+          <thead>
+            <tr><th>Year</th><th>Place</th><th>Abstract</th><th>Paper</th><th>Notification</th><th>Accepted</th></tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </article>
       <div id="deadlines" hidden>
         <p class="small">
           Times are shown twice: as the venue states them (AoE is Anywhere on Earth, UTC−12), and in

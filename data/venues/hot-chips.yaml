@@ -15,6 +15,56 @@ ranks:
   raw: A
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://hc33.hotchips.org/
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/hotchips.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: Technical presentation abstract
+    due: '2021-04-07T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2022
+  url: https://hc34.hotchips.org/
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/hotchips.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: Technical presentation abstract
+    due: '2022-04-05T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2023
+  url: https://hc2023.hotchips.org/
+  location: Dinkelspiel Auditorium, Stanford, CA, USA / Hybrid
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/hotchips.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: Technical presentation abstract
+    due: '2023-04-07T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2024
+  url: https://hc2024.hotchips.org/
+  location: Memorial Auditorium, Stanford, CA, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/hotchips.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: Technical presentation abstract
+    due: '2024-04-19T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2025
+  url: https://hc2025.hotchips.org/
+  location: Memorial Auditorium, Stanford, Palo Alto, CA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/hotchips.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: Technical presentation abstract
+    due: '2025-04-16T23:59:59-12:00'
+    timezone_label: AoE
 - year: 2026
   url: https://www.hotchips.org/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/hotchips.yml
@@ -24,6 +74,7 @@ editions:
     label: Technical presentation abstract
     due: '2026-04-08T23:59:59-12:00'
     timezone_label: AoE
+  location: Memorial Auditorium, Stanford, Palo Alto, CA
 - year: 2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/hotchips.yml
   verified: '2026-12-10'

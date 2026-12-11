@@ -15,6 +15,51 @@ ranks:
   raw: C
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://www.ieee-hpcc.org/2021/
+  location: Haikou, China
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/hpcc.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2021-09-15T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2022
+  url: https://www.ieee-hpcc.org/2022/
+  location: Chengdu, China
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/hpcc.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2022-09-20T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2023
+  url: http://www.swinflow.org/confs/2023/hpcc/
+  location: Melbourne, Australia
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/hpcc.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2023-09-15T23:59:59-10:00'
+    timezone_label: UTC-10
+- year: 2024
+  url: http://www.ieee-hust-ncc.org/2024/HPCC/index.html
+  location: Wuhan, China
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/hpcc.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2024-08-15T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2025
+  url: https://hpcn.exeter.ac.uk/hpcc2025/
+  location: Exeter, UK
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/hpcc.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2025-05-18T23:59:59-12:00'
+    timezone_label: AoE
 - year: 2026
   url: https://ieee-hyper-intelligence.org/2026/hpcc/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/hpcc.yml
@@ -23,6 +68,7 @@ editions:
   - kind: paper
     due: '2026-08-05T23:59:59-12:00'
     timezone_label: AoE
+  location: Luoyang, Henan, China
 - year: 2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/hpcc.yml
   verified: '2026-12-10'

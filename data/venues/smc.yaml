@@ -36,6 +36,33 @@ ranks:
   raw: B
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2023
+  url: https://ieeesmc2023.org/
+  location: Sheraton Waikiki, Honolulu, Hawaii, USA (Hybrid)
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/MX/smc.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2023-04-15T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2024
+  url: https://www.ieeesmc2024.org/
+  location: Borneo Convention Centre Kuching, Sarawak, Malaysia
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/MX/smc.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2024-04-30T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2025
+  url: https://www.ieeesmc2025.org/
+  location: Vienna, Austria (Hybrid)
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/MX/smc.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2025-05-04T23:59:59+08:00'
+    timezone_label: UTC+8
 - year: 2026
   url: https://www.ieeesmc2026.org/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/MX/smc.yml
@@ -44,6 +71,7 @@ editions:
   - kind: paper
     due: '2026-05-03T23:59:59-07:00'
     timezone_label: UTC-7
+  location: Bellevue, WA, USA
 - year: 2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/MX/smc.yml
   verified: '2026-12-10'

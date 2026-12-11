@@ -20,6 +20,139 @@ ranks:
   raw: A*
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://www.usenix.org/conference/usenixsecurity21
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/uss.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: Summer Deadline (Extended)
+    due: '2020-06-18T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    label: Fall Deadline
+    due: '2020-10-15T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    label: Winter Deadline
+    due: '2021-02-04T23:59:59-12:00'
+    timezone_label: UTC-12
+- year: 2022
+  url: https://www.usenix.org/conference/usenixsecurity22
+  location: BOSTON, MA, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/uss.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: 3 review cycles
+    due: '2021-06-08T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    label: 3 review cycles
+    due: '2021-10-12T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    label: 3 review cycles
+    due: '2022-02-01T23:59:59-12:00'
+    timezone_label: UTC-12
+  acceptance:
+    submitted: 1414
+    accepted: 256
+    source_url: https://www.usenix.org/sites/default/files/sec22_message.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SC/uss.yml
+- year: 2023
+  url: https://www.usenix.org/conference/usenixsecurity23
+  location: ANAHEIM, CA, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/uss.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: Summer Deadline
+    due: '2022-06-07T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    label: Fall Deadline
+    due: '2022-10-11T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    label: Winter Deadline
+    due: '2023-02-07T23:59:59-12:00'
+    timezone_label: UTC-12
+  acceptance:
+    submitted: 1444
+    accepted: 422
+    source_url: https://www.usenix.org/sites/default/files/sec23_message.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SC/uss.yml
+- year: 2024
+  url: https://www.usenix.org/conference/usenixsecurity24
+  location: PHILADELPHIA, PA, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/uss.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: Summer Deadline
+    due: '2023-06-06T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    label: Fall Deadline
+    due: '2023-10-17T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    label: Winter Deadline
+    due: '2024-02-08T23:59:59-12:00'
+    timezone_label: UTC-12
+  acceptance:
+    submitted: 2276
+    accepted: 414
+    source_url: https://www.usenix.org/sites/default/files/sec24_message.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SC/uss.yml
+- year: 2025
+  url: https://www.usenix.org/conference/usenixsecurity25
+  location: SEATTLE, WA, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/uss.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: Cycle 1 Deadline
+    due: '2024-09-04T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    label: Cycle 2 Deadline
+    due: '2025-01-22T23:59:59-12:00'
+    timezone_label: UTC-12
+  acceptance:
+    submitted: 2385
+    accepted: 407
+    source_url: https://www.usenix.org/sites/default/files/sec25_message.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SC/uss.yml
+- year: 2026
+  url: https://www.usenix.org/conference/usenixsecurity26
+  location: Baltimore, MD, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/uss.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    label: Cycle 1 Deadline
+    due: '2025-08-19T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    label: Cycle 1 Deadline
+    due: '2025-08-26T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: abstract
+    label: Cycle 2 Deadline
+    due: '2026-01-29T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    label: Cycle 2 Deadline
+    due: '2026-02-05T23:59:59-12:00'
+    timezone_label: UTC-12
+  acceptance:
+    submitted: 3028
+    accepted: 362
+    source_url: https://www.usenix.org/sites/default/files/sec26_message.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SC/uss.yml
 - year: 2027
   url: https://www.usenix.org/conference/usenixsecurity27
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/uss.yml
@@ -69,3 +202,4 @@ editions:
     timezone_label: UTC-12
     source_url: https://www.usenix.org/conference/usenixsecurity27/call-for-papers
     verified: '2026-12-10'
+  location: Denver, CO, USA

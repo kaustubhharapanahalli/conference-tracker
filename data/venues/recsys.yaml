@@ -24,6 +24,103 @@ ranks:
   raw: A
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://recsys.acm.org/recsys21/
+  location: Amsterdam, Netherlands / Online
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/recsys.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2021-04-27T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2021-05-04T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 267
+    accepted: 49
+    source_url: https://recsys.acm.org/statistics/
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/DB/recsys.yml
+- year: 2022
+  url: https://recsys.acm.org/recsys22/
+  location: Seattle, WA, USA (with remote attendance)
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/recsys.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2022-04-26T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2022-05-03T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 231
+    accepted: 39
+    source_url: https://recsys.acm.org/statistics/
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/DB/recsys.yml
+- year: 2023
+  url: https://recsys.acm.org/recsys23
+  location: Singapore / Online
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/recsys.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2023-04-14T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2023-04-21T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 269
+    accepted: 47
+    source_url: https://recsys.acm.org/statistics/
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/DB/recsys.yml
+- year: 2024
+  url: https://recsys.acm.org/recsys24
+  location: Bari, Italy
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/recsys.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2024-04-22T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2024-04-29T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 266
+    accepted: 58
+    source_url: https://recsys.acm.org/statistics/
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/DB/recsys.yml
+- year: 2025
+  url: https://recsys.acm.org/recsys25
+  location: Prague, Czech Republic
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/recsys.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2025-04-01T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2025-04-08T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 261
+    accepted: 49
+    source_url: https://recsys.acm.org/statistics/
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/DB/recsys.yml
+- year: 2026
+  url: https://recsys.acm.org/recsys26
+  location: Minneapolis, Minnesota, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/recsys.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2026-04-14T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2026-04-21T23:59:59-12:00'
+    timezone_label: AoE
 - year: 2027
   url: https://recsys.acm.org/recsys27/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/recsys.yml
@@ -37,3 +134,4 @@ editions:
     due: '2027-04-21T23:59:59-12:00'
     timezone_label: AoE
     estimated: true
+  location: Honolulu, O‘ahu, Hawaii, USA

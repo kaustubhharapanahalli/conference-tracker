@@ -20,6 +20,78 @@ ranks:
   raw: B
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://www.conll.org/2021
+  location: Punta Cana, Dominican Republic (Hybrid)
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/conll.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2021-06-14T23:59:59-12:00'
+    timezone_label: UTC-12
+  acceptance:
+    submitted: 226
+    accepted: 52
+    source_url: https://aclanthology.org/2021.conll-1.0.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/conll.yml
+- year: 2022
+  url: https://www.conll.org/2022
+  location: Abu Dhabi, United Arab Emirates (Hybrid)
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/conll.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: 'Direct submissions; ARR commitment deadline: August 1, 2022, 23:59 UTC-12'
+    due: '2022-06-30T23:59:59-12:00'
+    timezone_label: UTC-12
+  acceptance:
+    submitted: 107
+    accepted: 28
+    source_url: https://aclanthology.org/2022.conll-1.0.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/conll.yml
+- year: 2023
+  url: https://www.conll.org/2023
+  location: Singapore
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/conll.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2023-06-30T23:59:59-12:00'
+    timezone_label: UTC-12
+  acceptance:
+    submitted: 143
+    accepted: 40
+    source_url: https://aclanthology.org/2023.conll-1.0.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/conll.yml
+- year: 2024
+  url: https://www.conll.org/2024
+  location: Miami, Florida, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/conll.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: 'Direct submissions (extended); ARR commitment deadline: August 30, 2024, 23:59 UTC-12'
+    due: '2024-07-07T23:59:59-12:00'
+    timezone_label: UTC-12
+  acceptance:
+    submitted: 97
+    accepted: 40
+    source_url: https://aclanthology.org/2024.conll-1.0.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/conll.yml
+- year: 2025
+  url: https://www.conll.org/2025
+  location: Vienna, Austria
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/conll.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2025-03-14T23:59:59-12:00'
+    timezone_label: UTC-12
+  acceptance:
+    submitted: 217
+    accepted: 40
+    source_url: https://aclanthology.org/2025.conll-1.0.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/conll.yml
 - year: 2026
   url: https://www.conll.org/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/conll.yml
@@ -28,6 +100,12 @@ editions:
   - kind: paper
     due: '2026-02-19T23:59:59-12:00'
     timezone_label: UTC-12
+  location: San Diego, California, United States
+  acceptance:
+    submitted: 257
+    accepted: 47
+    source_url: https://aclanthology.org/2026.conll-main.0.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/conll.yml
 - year: 2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/conll.yml
   verified: '2026-12-10'

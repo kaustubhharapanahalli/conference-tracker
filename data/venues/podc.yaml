@@ -36,6 +36,71 @@ ranks:
   raw: A*
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://www.podc.org/podc2021/
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/podc.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2021-02-11T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2021-02-15T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 172
+    accepted: 44
+    source_url: https://dl.acm.org/doi/proceedings/10.1145/3465084
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/DS/podc.yml
+- year: 2022
+  url: https://www.podc.org/podc2022/
+  location: Salerno, Italy
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/podc.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2022-02-10T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2022-02-13T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2023
+  url: https://www.podc.org/podc2023/
+  location: Orlando, Florida, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/podc.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2023-01-06T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2023-01-10T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2024
+  url: https://www.podc.org/podc2024
+  location: Nantes, France
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/podc.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2024-02-11T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2024-02-15T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2025
+  url: https://www.podc.org/podc2025/
+  location: Santa María Huatulco, Mexico
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/podc.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2025-02-04T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2025-02-08T23:59:59-12:00'
+    timezone_label: AoE
 - year: 2026
   url: https://www.podc.org/podc2026/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/podc.yml
@@ -51,6 +116,7 @@ editions:
     timezone_label: AoE
     source_url: https://www.podc.org/podc2026/call-for-papers
     verified: '2026-12-10'
+  location: Egham, England
 - year: 2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/podc.yml
   verified: '2026-12-10'

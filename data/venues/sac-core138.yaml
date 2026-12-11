@@ -28,6 +28,93 @@ ranks:
   raw: B
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://www.sacworkshop.org/SAC21/call-for-papers.html
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/sac.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2021-07-07T23:59:59+00:00'
+    timezone_label: UTC
+  - kind: paper
+    due: '2021-07-12T23:59:59+00:00'
+    timezone_label: UTC
+  acceptance:
+    submitted: 60
+    accepted: 23
+    source_url: https://sacworkshop.org/historical-acceptance.html
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SC/sac.yml
+- year: 2022
+  url: https://sacworkshop.org/SAC22/home.html
+  location: Windsor, Ontario, Canada
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/sac.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2022-06-01T23:59:59+00:00'
+    timezone_label: UTC
+  - kind: paper
+    due: '2022-06-08T23:59:59+00:00'
+    timezone_label: UTC
+  acceptance:
+    submitted: 53
+    accepted: 21
+    source_url: https://sacworkshop.org/historical-acceptance.html
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SC/sac.yml
+- year: 2023
+  url: https://sacworkshop.org/SAC23/
+  location: Fredericton, New Brunswick, Canada
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/sac.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    label: Full-paper cutoff unconfirmed
+    due: '2023-05-16T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 45
+    accepted: 21
+    source_url: https://sacworkshop.org/historical-acceptance.html
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SC/sac.yml
+- year: 2024
+  url: https://sacworkshop.org/SAC24/
+  location: Montreal, Canada
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/sac.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: Cycle 1
+    due: '2024-02-07T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Cycle 2
+    due: '2024-05-07T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 89
+    accepted: 25
+    source_url: https://sacworkshop.org/historical-acceptance.html
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SC/sac.yml
+- year: 2025
+  url: https://sacworkshop.org/SAC25/
+  location: Toronto, Ontario, Canada
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/sac.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: Cycle 1
+    due: '2025-01-27T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Cycle 2
+    due: '2025-05-07T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 109
+    accepted: 29
+    source_url: https://sacworkshop.org/historical-acceptance.html
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SC/sac.yml
 - year: 2026
   url: https://sacworkshop.org/SAC26/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/sac.yml
@@ -41,6 +128,12 @@ editions:
     label: Cycle 2
     due: '2026-05-11T23:59:59-12:00'
     timezone_label: AoE
+  location: Ottawa, Ontario, Canada
+  acceptance:
+    submitted: 113
+    accepted: 29
+    source_url: https://sacworkshop.org/historical-acceptance.html
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SC/sac.yml
 - year: 2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/sac.yml
   verified: '2026-12-10'

@@ -7,8 +7,8 @@ diff.
 
 **Status:** early. The data model, the importer for the CORE conference
 rankings, categories for linked venues, deadlines, a venue browser and a
-deadline countdown view, a year timeline, calendar feeds and a personal
-watchlist exist.
+deadline countdown view, a year timeline, calendar feeds, a personal
+watchlist, a resubmit view and a history page per venue exist.
 
 ## What it does today
 
@@ -39,7 +39,7 @@ watchlist exist.
   full paper by default; rebuttal, notification and camera-ready on request)
   and estimated dates left out. The list follows the venue filters above.
 - Builds iCalendar (.ics) feeds with the site: one per venue with all its
-  deadlines, and one per area with its venues' abstract and full-paper
+  deadlines from the past year on, and one per area with its venues' abstract and full-paper
   deadlines. The page links to them (see `docs/calendar-feeds.md`).
 - Keeps a personal watchlist in your browser, with no account: star venues
   and watch areas (a watched area includes its sub-areas), then show only the
@@ -51,6 +51,16 @@ watchlist exist.
   Each deadline sits in the month the venue states it in. It follows the same
   filters, kinds and watchlist as the deadline list, and says how many
   deadlines fall after the twelfth month (see `docs/timeline.md`).
+- After a rejection, lists where to resubmit (the "Resubmit after a
+  rejection" view, or `#view=resubmit&venue=<id>`): venues in the rejecting
+  venue's categories, their sibling categories and the categories below them,
+  with an abstract or paper deadline within one to twelve months (three by
+  default) of its notification date, or of a date you type. Each venue is
+  listed once, at its first such deadline (see `docs/resubmit.md`).
+- Gives each venue a page (`#venue=<id>`, linked from its acronym) with its
+  editions by year: key deadlines, place, and the acceptance rate with the
+  counts behind it, each linked to the page that first published it and to
+  the ccf-deadlines file it was read from (see `docs/data-sources/history.md`).
 
 ## What it does not do (yet)
 
@@ -112,6 +122,13 @@ uv run conftrack check-deadlines data/venues --out data/work/deadline-checks.yam
 uv run conftrack apply-deadline-checks data/venues data/work/deadline-checks.yaml
 ```
 
+Past editions, places and acceptance counts are added from the same
+checkout (see `docs/data-sources/history.md`):
+
+```bash
+uv run conftrack seed-history data/venues data/sources/ccf-deadlines
+```
+
 Venues still without a link go into a catalog you can search in any
 spreadsheet. Type a link into a row's `url` column, then import it:
 
@@ -150,6 +167,7 @@ uv run conftrack apply-categories data/venues data/work/category-proposals.yaml
 | `docs/calendar-feeds.md` | What the .ics feeds contain and why                        |
 | `docs/watchlist.md`      | How the watchlist is stored and shared                     |
 | `docs/timeline.md`       | Which month a deadline goes in, and where the year starts  |
+| `docs/resubmit.md`       | Which venues the resubmit view lists, and from which date  |
 
 ## Data and licensing
 

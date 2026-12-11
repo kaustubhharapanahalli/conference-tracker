@@ -4,6 +4,8 @@
 // which have their own tests; this file only reads and writes the page.
 import { KINDS, countdown, inZone, stated, upcoming } from "./countdown.js";
 import { timeline } from "./timeline.js";
+import { nearbyNodes, notificationOf, resubmitNext } from "./resubmit.js";
+import { editionRows, rateText } from "./venuepage.js";
 import { encode, has, inWatch, load, merge, parseHash, save, toggle } from "./watchlist.js";
 import { DEFAULT_STATE, NONE, TIERS, buildTree, categoryLabels, coreRank, feedFor, filterOptions, groupByArea, matches, nextDeadline } from "./filters.js";
 
@@ -12,6 +14,13 @@ const $ = (id) => document.getElementById(id);
 function websiteOf(v) {
   const eds = (v.editions || []).filter((e) => e.url).sort((a, b) => b.year - a.year);
   return eds.length ? eds[0].url : v.homepage ? v.homepage.url : null;
+}
+
+// A link to the venue's own page on this site (card #12).
+function venueLink(v, text = v.acronym || v.name) {
+  const a = Object.assign(document.createElement("a"), { href: `#venue=${encodeURIComponent(v.id)}`, textContent: text });
+  a.title = `${v.name}: past editions and acceptance rates`;
+  return a;
 }
 
 function option(value, text) {
@@ -120,6 +129,7 @@ function row(v, tree, now) {
     if (!r.current) td.className = "legacy";
     tr.append(td);
   }
+  if (v.acronym) tr.children[0].replaceChildren(venueLink(v));
   tr.children[0].prepend(star(v), " ");
   // Link the name to the newest edition's page, else the series homepage.
   // The schema only admits http(s) URLs, so href cannot be a script URL.
@@ -282,8 +292,105 @@ function renderFeed(area, tree) {
   p.replaceChildren("Calendar feed: ", a, `. To subscribe, add ${url} to your calendar app by URL; it then updates itself.`);
 }
 
+// --- resubmit after a rejection, and venue pages (card #12) -----------------------
+
+const PAGE = { venue: null };
+const byAcronym = (venues, text) => {
+  const t = text.trim().toLowerCase();
+  return t ? venues.find((v) => (v.acronym || "").toLowerCase() === t) || venues.find((v) => v.id === t) || null : null;
+};
+
+function renderResubmit(venues, shown, tree) {
+  const now = Date.now();
+  const from = byAcronym(venues, $("rs-venue").value);
+  const note = notificationOf(from || {}, now);
+  // A typed date counts from the start of that day, Anywhere on Earth.
+  const typed = $("rs-date").value ? Date.parse(`${$("rs-date").value}T00:00:00-12:00`) : null;
+  const when = typed ?? note?.ms ?? null;
+  const nodes = from ? nearbyNodes(tree, (from.categories || []).map((c) => c.node)) : new Set();
+  const p = $("rs-note");
+  const body = $("resubmit").querySelector("tbody");
+  if (!from || !nodes.size || when === null) {
+    body.replaceChildren();
+    p.textContent = !from
+      ? "Type the acronym of the venue that rejected your paper."
+      : !nodes.size
+        ? `${from.acronym || from.name} has no categories yet, so there is no subfield to search.`
+        : `${from.acronym || from.name} has no notification date on record; enter the date you heard back.`;
+    return 0;
+  }
+  const rows = resubmitNext(shown, { from: when, now, nodes, months: Number($("rs-months").value), exclude: from.id, estimated: $("estimated").checked });
+  const names = [...new Set((from.categories || []).map((c) => tree.byId.get(c.node)?.name).filter(Boolean))];
+  const basis = typed !== null ? `the date entered` : `${from.acronym || from.name} ${note.year}'s notification (${stated(note.due)}${note.estimated ? ", estimated" : ""})`;
+  p.textContent = `Abstract and paper deadlines within ${$("rs-months").value} months of ${basis}, at venues in or next to ${names.join(", ")}. Each venue is listed once, at its first deadline.`;
+  const zone = $("zone").value;
+  body.replaceChildren(
+    ...rows.map((d) => {
+      const tr = deadlineRow(d, now, zone);
+      tr.lastChild.textContent = categoryLabels(d.venue, tree).join(", ");
+      return tr;
+    }),
+  );
+  return rows.length;
+}
+
+function dateCell(d) {
+  const td = document.createElement("td");
+  if (!d) return td;
+  td.textContent = stated(d.due, d.timezone_label) + (d.estimated ? " (estimated)" : "");
+  if (d.estimated) td.classList.add("estimated");
+  if (d.label) td.title = d.label;
+  return td;
+}
+
+function renderVenuePage(v, tree) {
+  const r = coreRank(v) || {};
+  $("vp-title").textContent = v.acronym ? `${v.acronym}: ${v.name}` : v.name;
+  const facts = [r.value ? `Rank ${r.value} (${r.edition})` : "No CORE rank", v.type, categoryLabels(v, tree).join(", ")].filter(Boolean);
+  $("vp-facts").textContent = facts.join(" · ");
+  const links = [];
+  const site = websiteOf(v);
+  if (site) links.push(Object.assign(document.createElement("a"), { href: site, rel: "noopener noreferrer", textContent: "website" }));
+  const ics = feedFor("venues", v.id, FEEDS);
+  if (ics) links.push(Object.assign(document.createElement("a"), { href: ics, textContent: "calendar feed (.ics)" }));
+  links.push(Object.assign(document.createElement("a"), { href: `#view=resubmit&venue=${encodeURIComponent(v.id)}`, textContent: "rejected here? venues to resubmit to" }));
+  $("vp-links").replaceChildren(star(v), ...links.flatMap((a, i) => (i ? [" · ", a] : [" ", a])));
+  const rows = editionRows(v);
+  $("venue-page").querySelector("tbody").replaceChildren(
+    ...rows.map((e) => {
+      const tr = document.createElement("tr");
+      const year = document.createElement("td");
+      year.append(e.url ? Object.assign(document.createElement("a"), { href: e.url, rel: "noopener noreferrer", textContent: String(e.year) }) : String(e.year));
+      year.title = `Source: ${e.source_url}`;
+      const place = Object.assign(document.createElement("td"), { textContent: e.location || "" });
+      const first = (kind) => e.dates.find((d) => d.kind === kind);
+      const acc = document.createElement("td");
+      if (e.acceptance) {
+        acc.append(
+          rateText(e.acceptance), " ",
+          Object.assign(document.createElement("a"), { href: e.acceptance.source_url, rel: "noopener noreferrer", textContent: "source" }), " · ",
+          Object.assign(document.createElement("a"), { href: e.acceptance.via_url, rel: "noopener noreferrer", textContent: "via ccf-deadlines" }),
+        );
+      }
+      tr.append(year, place, dateCell(first("abstract")), dateCell(first("paper")), dateCell(first("notification")), acc);
+      return tr;
+    }),
+  );
+  return rows.length;
+}
+
 function view() {
-  return document.querySelector("input[name=view]:checked").value;
+  return PAGE.venue ? "venue" : document.querySelector("input[name=view]:checked").value;
+}
+
+// The address names the view, and the venue for a venue page or resubmit view.
+function hashFor(v) {
+  if (v === "venue") return `#venue=${encodeURIComponent(PAGE.venue)}`;
+  if (v === "resubmit") {
+    const from = byAcronym(data.venues, $("rs-venue").value);
+    return from ? `#view=resubmit&venue=${encodeURIComponent(from.id)}` : "#resubmit";
+  }
+  return v === "venues" ? location.pathname : `#${v}`;
 }
 
 function render(venues, tree) {
@@ -297,8 +404,25 @@ function render(venues, tree) {
   $("groups").hidden = v !== "venues";
   $("deadlines").hidden = !deadlines;
   $("timeline").hidden = v !== "timeline";
-  $("deadline-controls").hidden = v === "venues";
-  if (v === "timeline") {
+  $("resubmit").hidden = v !== "resubmit";
+  $("venue-page").hidden = v !== "venue";
+  for (const el of [...document.querySelectorAll("main > .controls"), $("feed")]) el.hidden = v === "venue";
+  $("deadline-controls").hidden = v === "venues" || v === "venue";
+  for (const el of $("deadline-controls").querySelectorAll("#kinds")) el.hidden = v === "resubmit";
+  if (v === "venue") {
+    const page = venues.find((x) => x.id === PAGE.venue);
+    const n = renderVenuePage(page, tree);
+    $("count").textContent = "";
+    document.title = `${page.acronym || page.name} · Conference Tracker`;
+    return n;
+  }
+  document.title = "Conference Tracker";
+  if (v === "resubmit") {
+    // The subfield comes from the rejecting venue, so the area filter does not apply.
+    const pool = venues.filter((x) => matches(x, { ...state, area: "" }, tree) && (!watched || inWatch(x, active(), tree)));
+    const n = renderResubmit(venues, pool, tree);
+    $("count").textContent = `${n} venues to resubmit to, from ${pool.length} of ${venues.length} venues`;
+  } else if (v === "timeline") {
     const n = renderTimeline(shown);
     $("count").textContent = `${n} deadlines in the next twelve months from ${shown.length} of ${venues.length} venues`;
   } else if (deadlines) {
@@ -345,14 +469,44 @@ const MINE = { watch: load(STORE, KNOWN) };
 const SHARED = { watch: null };
 
 // The view is kept in the address (#deadlines), so it can be bookmarked.
-const opened = parseHash(location.hash, KNOWN);
-document.querySelector(`input[name=view][value=${opened.view}]`).checked = true;
+$("rs-venues").append(...data.venues.filter((v) => v.acronym).map((v) => option(v.acronym, v.name)));
+fillSelect("rs-months", [1, 2, 3, 4, 6, 9, 12].map((n) => [String(n), `${n} month${n === 1 ? "" : "s"}`]));
+$("rs-months").value = "3";
+
+function openHash() {
+  const o = parseHash(location.hash, KNOWN);
+  PAGE.venue = o.view === "venue" ? o.venue : null;
+  // On a venue page no view is chosen, so any view's radio leads back out.
+  for (const r of document.querySelectorAll("input[name=view]")) r.checked = r.value === o.view;
+  if (o.view === "resubmit" && o.venue) {
+    const v = data.venues.find((x) => x.id === o.venue);
+    $("rs-venue").value = v.acronym || v.id;
+  }
+  if (o.view === "venue") window.scrollTo(0, 0);
+  return o;
+}
+const opened = openHash();
 if (opened.shared) {
   SHARED.watch = opened.shared;
   $("watched").checked = true;
 }
 const rerender = () => render(data.venues, tree);
-for (const id of ["q", "area", "rank", "type", "edition", "legacy", "kinds", "estimated", "zone", "watched"]) $(id).addEventListener("input", rerender);
+for (const id of ["q", "area", "rank", "type", "edition", "legacy", "kinds", "estimated", "zone", "watched", "rs-date", "rs-months"]) $(id).addEventListener("input", rerender);
+$("rs-venue").addEventListener("input", () => {
+  if (!SHARED.watch) history.replaceState(null, "", hashFor("resubmit"));
+  rerender();
+});
+window.addEventListener("hashchange", () => {
+  openHash();
+  rerender();
+});
+$("vp-back").addEventListener("click", (e) => {
+  e.preventDefault();
+  PAGE.venue = null;
+  document.querySelector("input[name=view][value=venues]").checked = true;
+  history.replaceState(null, "", hashFor(view()));
+  rerender();
+});
 $("watch-area").addEventListener("click", () => change(toggle(MINE.watch, "areas", $("area").value)));
 $("share").addEventListener("click", () => {
   const out = $("share-out");
@@ -371,7 +525,7 @@ $("share").addEventListener("click", () => {
 });
 const leaveShared = () => {
   SHARED.watch = null;
-  history.replaceState(null, "", view() === "venues" ? location.pathname : `#${view()}`);
+  history.replaceState(null, "", hashFor(view()));
   rerender();
 };
 $("shared-add").addEventListener("click", () => {
@@ -382,8 +536,9 @@ $("shared-add").addEventListener("click", () => {
 $("shared-close").addEventListener("click", leaveShared);
 for (const r of document.querySelectorAll("input[name=view]"))
   r.addEventListener("input", () => {
-    if (!SHARED.watch) history.replaceState(null, "", view() === "venues" ? location.pathname : `#${view()}`);
+    PAGE.venue = null;
+    if (!SHARED.watch) history.replaceState(null, "", hashFor(view()));
     rerender();
   });
-setInterval(() => view() !== "venues" && rerender(), 60_000);
+setInterval(() => !["venues", "venue"].includes(view()) && rerender(), 60_000);
 rerender();

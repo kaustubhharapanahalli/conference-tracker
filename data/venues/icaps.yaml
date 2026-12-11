@@ -28,6 +28,103 @@ ranks:
   raw: A*
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://icaps21.icaps-conference.org/Calls/main-track.html
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/icaps.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2020-12-11T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    due: '2020-12-18T23:59:59-12:00'
+    timezone_label: UTC-12
+- year: 2022
+  url: https://icaps22.icaps-conference.org/
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/icaps.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2021-12-10T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    due: '2021-12-15T23:59:59-12:00'
+    timezone_label: UTC-12
+  acceptance:
+    submitted: 277
+    accepted: 85
+    source_url: https://cdn.aaai.org/ojs/19864/19864-40-23877-1-2-20220613.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/icaps.yml
+- year: 2023
+  url: https://icaps23.icaps-conference.org/
+  location: Prague, Czech Republic
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/icaps.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2022-11-25T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    due: '2022-11-30T23:59:59-12:00'
+    timezone_label: UTC-12
+  acceptance:
+    submitted: 258
+    accepted: 79
+    source_url: https://ojs.aaai.org/index.php/ICAPS/article/download/27251/27024
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/icaps.yml
+- year: 2024
+  url: https://icaps24.icaps-conference.org/
+  location: Banff, Alberta, Canada
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/icaps.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2023-12-07T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    due: '2023-12-13T23:59:59-12:00'
+    timezone_label: UTC-12
+  acceptance:
+    submitted: 335
+    accepted: 82
+    source_url: https://www.icaps-conference.org/wp-content/uploads/2025/12/MinutesICAPS2024CouncilMeeting_v2.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/icaps.yml
+- year: 2025
+  url: https://icaps25.icaps-conference.org/
+  location: Melbourne, Victoria, Australia
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/icaps.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2024-10-25T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    due: '2024-11-01T23:59:59-12:00'
+    timezone_label: UTC-12
+  acceptance:
+    submitted: 228
+    accepted: 51
+    source_url: https://ojs.aaai.org/index.php/ICAPS/article/download/36956/40918/41043
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/icaps.yml
+- year: 2026
+  url: https://icaps26.icaps-conference.org/
+  location: Dublin, Ireland
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/icaps.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2025-12-02T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    due: '2025-12-08T23:59:59-12:00'
+    timezone_label: UTC-12
+  acceptance:
+    submitted: 397
+    accepted: 90
+    source_url: https://ojs.aaai.org/index.php/ICAPS/article/download/42898/50458/47003
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/icaps.yml
 - year: 2027
   url: https://icaps27.icaps-conference.org/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/icaps.yml
@@ -51,3 +148,4 @@ editions:
     timezone_label: UTC-12
     source_url: https://icaps27.icaps-conference.org/calls/cfp
     verified: '2026-12-10'
+  location: Columbia, SC, USA

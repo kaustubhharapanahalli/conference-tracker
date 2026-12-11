@@ -15,6 +15,108 @@ ranks:
   raw: A
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://conferences2.sigcomm.org/co-next/2021/#!/home
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/conext.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2021-06-21T23:59:59+02:00'
+    timezone_label: UTC+2
+  - kind: paper
+    due: '2021-06-28T23:59:59+02:00'
+    timezone_label: UTC+2
+  acceptance:
+    submitted: 120
+    accepted: 27
+    source_url: https://www.sigcomm.org/events/conext-conference
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/NW/conext.yml
+- year: 2023
+  url: https://conferences.sigcomm.org/co-next/2023/#!/home
+  location: Paris, France
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/conext.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: November cycle
+    due: '2022-11-30T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: June cycle
+    due: '2023-06-28T00:00:00-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 157
+    accepted: 29
+    source_url: https://www.sigcomm.org/events/conext-conference
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/NW/conext.yml
+- year: 2024
+  url: https://conferences.sigcomm.org/co-next/2024/#!/home
+  location: Los Angeles, California, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/conext.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    label: December cycle
+    due: '2023-11-28T00:00:00-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: December cycle
+    due: '2023-12-05T00:00:00-12:00'
+    timezone_label: AoE
+  - kind: abstract
+    label: June cycle
+    due: '2024-06-08T00:00:00-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: June cycle
+    due: '2024-06-15T00:00:00-12:00'
+    timezone_label: AoE
+- year: 2025
+  url: https://conferences.sigcomm.org/co-next/2025/#!/home
+  location: HKUST, Hong Kong
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/conext.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    label: Winter submission
+    due: '2024-11-28T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Winter submission
+    due: '2024-12-05T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: abstract
+    label: June submission
+    due: '2025-05-29T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: June submission
+    due: '2025-06-05T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2026
+  url: https://conferences.sigcomm.org/co-next/2026/#!/home
+  location: Utrecht, The Netherlands
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/conext.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    label: December Cycle
+    due: '2025-12-05T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: December Cycle
+    due: '2025-12-12T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: abstract
+    label: June Cycle
+    due: '2026-05-29T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: June Cycle
+    due: '2026-06-05T23:59:59-12:00'
+    timezone_label: AoE
 - year: 2027
   url: https://conferences.sigcomm.org/co-next/2027/#!/home
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/conext.yml
@@ -36,3 +138,4 @@ editions:
     label: June Cycle
     due: '2027-06-04T23:59:59-12:00'
     timezone_label: AoE
+  location: Rio de Janeiro, Brazil

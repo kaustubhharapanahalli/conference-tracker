@@ -15,6 +15,98 @@ ranks:
   raw: A*
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: http://sigir.org/sigir2021/
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/sigir.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2021-02-02T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2021-02-09T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 720
+    accepted: 151
+    source_url: https://sigir.org/wp-content/uploads/2022/02/p08.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/DB/sigir.yml
+- year: 2022
+  url: https://sigir.org/sigir2022/
+  location: Madrid / Online
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/sigir.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2022-01-21T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2022-01-28T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 793
+    accepted: 161
+    source_url: https://opus.lib.uts.edu.au/bitstream/10453/163520/3/3477495.fm.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/DB/sigir.yml
+- year: 2023
+  url: https://sigir.org/sigir2023/
+  location: Taipei, Taiwan / Online
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/sigir.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2023-01-24T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2023-01-31T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 822
+    accepted: 165
+    source_url: https://github.com/emeryberger/csconferences
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/DB/sigir.yml
+- year: 2024
+  url: https://sigir-2024.github.io/index.html
+  location: Washington D.C., USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/sigir.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2024-01-18T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2024-01-25T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 791
+    accepted: 160
+    source_url: https://par.nsf.gov/servlets/purl/10580580
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/DB/sigir.yml
+- year: 2025
+  url: https://sigir2025.dei.unipd.it/
+  location: Padova, Italy
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/sigir.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2025-01-16T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2025-01-23T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2026
+  url: https://sigir2026.org/en-AU
+  location: Melbourne, Australia
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/sigir.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2026-01-15T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2026-01-22T23:59:59-12:00'
+    timezone_label: AoE
 - year: 2027
   url: https://sigir2027.org/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/sigir.yml
@@ -29,3 +121,4 @@ editions:
   - kind: notification
     due: '2027-04-05T23:59:59-12:00'
     timezone_label: AoE
+  location: San Jose, California, USA

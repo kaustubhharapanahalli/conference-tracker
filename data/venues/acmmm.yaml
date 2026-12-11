@@ -15,6 +15,103 @@ ranks:
   raw: A*
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://2021.acmmm.org/
+  location: Chengdu, China
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/mm.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2021-04-10T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2021-04-17T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 1942
+    accepted: 542
+    source_url: https://ir.cwi.nl/pub/31197/31197.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/CG/mm.yml
+- year: 2022
+  url: https://2022.acmmm.org/
+  location: Lisbon, Portugal
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/mm.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2022-03-31T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    due: '2022-04-11T23:59:59-12:00'
+    timezone_label: UTC-12
+  acceptance:
+    submitted: 2472
+    accepted: 691
+    source_url: https://acmmm.hosting2.acm.org/
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/CG/mm.yml
+- year: 2023
+  url: https://www.acmmm2023.org/
+  location: Ottawa, Ontario, Canada
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/mm.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2023-04-23T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    due: '2023-05-04T23:59:59-12:00'
+    timezone_label: UTC-12
+  acceptance:
+    submitted: 3669
+    accepted: 902
+    source_url: https://www.acmmm2023.org/
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/CG/mm.yml
+- year: 2024
+  url: https://2024.acmmm.org/
+  location: Melbourne, Australia
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/mm.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2024-04-08T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    due: '2024-04-12T23:59:59-12:00'
+    timezone_label: UTC-12
+  acceptance:
+    submitted: 4385
+    accepted: 1150
+    source_url: https://ir.cwi.nl/pub/34576/34576.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/CG/mm.yml
+- year: 2025
+  url: https://acmmm2025.org/
+  location: Dublin, Ireland
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/mm.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2025-04-04T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    due: '2025-04-11T23:59:59-12:00'
+    timezone_label: UTC-12
+  acceptance:
+    submitted: 5330
+    accepted: 1250
+    source_url: https://acmmm.hosting2.acm.org/
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/CG/mm.yml
+- year: 2026
+  url: https://2026.acmmm.org/
+  location: Rio de Janeiro, Brazil
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/mm.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2026-03-25T23:59:00-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2026-04-01T23:59:59-12:00'
+    timezone_label: AoE
 - year: 2027
   url: https://2027.acmmm.org/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/mm.yml
@@ -28,3 +125,4 @@ editions:
     due: '2027-04-01T23:59:59-12:00'
     timezone_label: AoE
     estimated: true
+  location: Hong Kong SAR, China

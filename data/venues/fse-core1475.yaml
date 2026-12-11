@@ -20,6 +20,131 @@ ranks:
   raw: B
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2022
+  url: https://fse.iacr.org/2022/
+  location: Athens, Greece
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/fse.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: ToSC 2021/2
+    due: '2021-03-01T12:00:00+00:00'
+    timezone_label: UTC+0
+  - kind: paper
+    label: ToSC 2021/3
+    due: '2021-06-01T12:00:00+00:00'
+    timezone_label: UTC+0
+  - kind: paper
+    label: ToSC 2021/4
+    due: '2021-09-01T12:00:00+00:00'
+    timezone_label: UTC+0
+  - kind: paper
+    label: ToSC 2022/1
+    due: '2021-11-23T12:00:00+00:00'
+    timezone_label: UTC+0
+  acceptance:
+    submitted: 242
+    accepted: 58
+    source_url: https://doi.org/10.46586/tosc.v2022.i1.1-4
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SC/fse.yml
+- year: 2023
+  url: https://fse.iacr.org/2023/
+  location: Beijing, China
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/fse.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: ToSC 2022/2
+    due: '2022-03-01T12:00:00+00:00'
+    timezone_label: UTC+0
+  - kind: paper
+    label: ToSC 2022/3
+    due: '2022-06-01T12:00:00+00:00'
+    timezone_label: UTC+0
+  - kind: paper
+    label: ToSC 2022/4
+    due: '2022-09-01T12:00:00+00:00'
+    timezone_label: UTC+0
+  - kind: paper
+    label: ToSC 2023/1
+    due: '2022-11-23T12:00:00+00:00'
+    timezone_label: UTC+0
+- year: 2024
+  url: https://fse.iacr.org/2024/
+  location: Leuven, Belgium
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/fse.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: ToSC 2023/2
+    due: '2023-03-01T12:00:00+00:00'
+    timezone_label: UTC+0
+  - kind: paper
+    label: ToSC 2023/3
+    due: '2023-06-01T12:00:00+00:00'
+    timezone_label: UTC+0
+  - kind: paper
+    label: ToSC 2023/4
+    due: '2023-09-01T12:00:00+00:00'
+    timezone_label: UTC+0
+  - kind: paper
+    label: ToSC 2024/1
+    due: '2023-11-23T12:00:00+00:00'
+    timezone_label: UTC+0
+  acceptance:
+    submitted: 175
+    accepted: 48
+    source_url: https://doi.org/10.46586/tosc.v2024.i1.1-4
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SC/fse.yml
+- year: 2025
+  url: https://fse.iacr.org/2025/
+  location: Rome, Italy
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/fse.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: ToSC 2024/2
+    due: '2024-03-01T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    label: ToSC 2024/3
+    due: '2024-06-01T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    label: ToSC 2024/4
+    due: '2024-09-01T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    label: ToSC 2025/1
+    due: '2024-11-22T23:59:59-12:00'
+    timezone_label: UTC-12
+- year: 2026
+  url: https://fse.iacr.org/2026/
+  location: Singapore, Singapore
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/fse.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: ToSC 2025/2
+    due: '2025-03-01T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    label: ToSC 2025/3
+    due: '2025-06-01T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    label: ToSC 2025/4
+    due: '2025-09-01T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    label: ToSC 2026/1
+    due: '2025-11-23T23:59:59-12:00'
+    timezone_label: UTC-12
+  acceptance:
+    submitted: 196
+    accepted: 55
+    source_url: https://doi.org/10.46586/tosc.v2026.i1.1-4
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SC/fse.yml
 - year: 2027
   url: https://fse.iacr.org/2027/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/fse.yml
@@ -41,6 +166,7 @@ editions:
     label: ToSC, Volume 2027, Issue 1 Submission deadline
     due: '2027-02-01T23:59:59-12:00'
     timezone_label: UTC-12
+  location: Maastricht, Netherlands
 - year: 2028
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/fse.yml
   verified: '2026-12-10'

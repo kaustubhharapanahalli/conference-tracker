@@ -24,6 +24,117 @@ ranks:
   raw: A
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://esorics2021.athene-center.de/
+  location: Online
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/esorics.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    label: Winter
+    due: '2021-01-05T22:59:00+00:00'
+    timezone_label: UTC
+  - kind: paper
+    label: Winter
+    due: '2021-01-12T22:59:00+00:00'
+    timezone_label: UTC
+  - kind: abstract
+    label: Spring
+    due: '2021-05-05T21:59:00+00:00'
+    timezone_label: UTC
+  - kind: paper
+    label: Spring
+    due: '2021-05-12T21:59:00+00:00'
+    timezone_label: UTC
+  acceptance:
+    submitted: 351
+    accepted: 71
+    source_url: https://link.springer.com/book/10.1007/978-3-030-88418-5
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SC/esorics.yml
+- year: 2022
+  url: https://esorics2022.compute.dtu.dk/
+  location: Copenhagen, Denmark
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/esorics.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    label: Winter
+    due: '2022-01-31T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Winter
+    due: '2022-01-31T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: abstract
+    label: Spring
+    due: '2022-05-22T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Spring
+    due: '2022-05-29T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 562
+    accepted: 104
+    source_url: https://link.springer.com/book/10.1007/978-3-031-17140-6
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SC/esorics.yml
+- year: 2023
+  url: https://esorics2023.org/
+  location: The Hague, The Netherlands
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/esorics.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: Winter
+    due: '2023-01-22T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Spring
+    due: '2023-06-04T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 478
+    accepted: 93
+    source_url: https://link.springer.com/book/10.1007/978-3-031-50594-2
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SC/esorics.yml
+- year: 2024
+  url: https://web.archive.org/web/20241007075853/https://esorics2024.org/
+  location: Bydgoszcz, Poland
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/esorics.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: Winter
+    due: '2024-01-08T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Spring
+    due: '2024-04-19T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 535
+    accepted: 86
+    source_url: https://link.springer.com/book/10.1007/978-3-031-70879-4
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SC/esorics.yml
+- year: 2025
+  url: https://esorics2025.sciencesconf.org/
+  location: Toulouse, France
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/esorics.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: Winter
+    due: '2025-01-10T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Spring
+    due: '2025-04-29T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 600
+    accepted: 100
+    source_url: https://link.springer.com/book/10.1007/978-3-032-07884-1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SC/esorics.yml
 - year: 2026
   url: https://sites.google.com/di.uniroma1.it/esorics2026/home
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/esorics.yml
@@ -41,6 +152,12 @@ editions:
     timezone_label: AoE
     source_url: https://sites.google.com/di.uniroma1.it/esorics2026/call-for/papers
     verified: '2026-12-10'
+  location: Rome, Italy
+  acceptance:
+    submitted: 882
+    accepted: 130
+    source_url: https://link.springer.com/book/9783032386915
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SC/esorics.yml
 - year: 2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/esorics.yml
   verified: '2026-12-10'

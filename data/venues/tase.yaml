@@ -25,6 +25,97 @@ ranks:
   country: China
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://tase2021.github.io/
+  location: Online
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/tase.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    label: Optional abstract
+    due: '2021-02-28T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Optional abstract
+    due: '2021-03-21T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 59
+    accepted: 24
+    source_url: https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=9546735
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/tase.yml
+- year: 2022
+  url: https://www.cs.ubbcluj.ro/tase2022/
+  location: Cluj-Napoca, Romania
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/tase.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    label: Optional abstract
+    due: '2022-02-14T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Optional abstract
+    due: '2022-02-27T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 71
+    accepted: 26
+    source_url: https://link.springer.com/content/pdf/bfm:978-3-031-10363-6/1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/tase.yml
+- year: 2023
+  url: https://plrg-bristol.github.io/tase2023/
+  location: Bristol, United Kingdom
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/tase.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    label: Optional abstract
+    due: '2023-02-17T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Optional abstract
+    due: '2023-02-24T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 49
+    accepted: 21
+    source_url: https://link.springer.com/content/pdf/bfm:978-3-031-35257-7/1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/tase.yml
+- year: 2024
+  url: https://tase2024.github.io/index.html
+  location: Guiyang, China
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/tase.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2024-02-27T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2024-03-05T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 76
+    accepted: 26
+    source_url: https://link.springer.com/content/pdf/bfm:978-3-031-64626-3/1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/tase.yml
+- year: 2025
+  url: https://cyprusconferences.org/tase2025/
+  location: Limassol, Cyprus
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/tase.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2025-03-01T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2025-03-08T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 66
+    accepted: 21
+    source_url: https://link.springer.com/content/pdf/bfm:978-3-031-98208-8/1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/tase.yml
 - year: 2026
   url: https://tase2026.github.io/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/tase.yml
@@ -36,6 +127,12 @@ editions:
   - kind: paper
     due: '2026-03-07T23:59:59-12:00'
     timezone_label: AoE
+  location: Shanghai, China
+  acceptance:
+    submitted: 64
+    accepted: 28
+    source_url: https://link.springer.com/content/pdf/bfm:978-3-032-30693-7/1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/tase.yml
 - year: 2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/tase.yml
   verified: '2026-12-10'

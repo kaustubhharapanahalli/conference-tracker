@@ -15,6 +15,81 @@ ranks:
   raw: A
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://conf.researchr.org/home/esem-2021
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/esem.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2021-05-08T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2021-05-15T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 124
+    accepted: 24
+    source_url: https://conf.researchr.org/home/esem-2021
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/esem.yml
+- year: 2022
+  url: https://conf.researchr.org/home/esem-2022
+  location: Helsinki, Finland
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/esem.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2022-04-25T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2022-05-02T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2023
+  url: https://conf.researchr.org/home/esem-2023
+  location: New Orleans, Louisiana, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/esem.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2023-04-24T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2023-05-02T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 129
+    accepted: 42
+    source_url: https://doi.org/10.1109/ESEM56168.2023.10304848
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/esem.yml
+- year: 2024
+  url: https://conf.researchr.org/home/esem-2024
+  location: Barcelona, Spain
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/esem.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2024-05-02T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2024-05-06T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2025
+  url: https://conf.researchr.org/home/esem-2025
+  location: Honolulu, Hawai, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/esem.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2025-04-18T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2025-04-25T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 145
+    accepted: 28
+    source_url: https://doi.org/10.1109/ESEM64174.2025.00005
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/esem.yml
 - year: 2026
   url: https://conf.researchr.org/home/eseiw-2026
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/esem.yml
@@ -26,6 +101,7 @@ editions:
   - kind: paper
     due: '2026-05-18T23:59:59-12:00'
     timezone_label: AoE
+  location: München, Germany
 - year: 2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/esem.yml
   verified: '2026-12-10'

@@ -19,6 +19,88 @@ ranks:
   raw: A*
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://conf.researchr.org/home/ase-2021
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/ase.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2021-04-20T17:00:00-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2021-04-23T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 440
+    accepted: 82
+    source_url: https://doi.org/10.1109/ASE51524.2021.9678694
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/ase.yml
+- year: 2022
+  url: https://conf.researchr.org/home/ase-2022
+  location: Oakland Center, Michigan, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/ase.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2022-04-29T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2022-05-06T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 531
+    accepted: 116
+    source_url: https://github.com/emeryberger/csconferences
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/ase.yml
+- year: 2023
+  url: https://conf.researchr.org/home/ase-2023
+  location: Kirchberg, Luxembourg
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/ase.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2023-04-28T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2023-05-05T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 633
+    accepted: 134
+    source_url: https://doi.org/10.1109/ASE56229.2023.00005
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/ase.yml
+- year: 2024
+  url: https://conf.researchr.org/home/ase-2024
+  location: Sacramento, California, United States
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/ase.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2024-06-03T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2024-06-07T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 587
+    accepted: 155
+    source_url: https://www.computer.org/csdl/proceedings-article/ase/2024/124800z039/22gEsWwlsek
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/ase.yml
+- year: 2025
+  url: https://conf.researchr.org/home/ase-2025
+  location: Seoul, South Korea
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/ase.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2025-05-30T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 1190
+    accepted: 247
+    source_url: https://doi.org/10.1109/ASE63991.2025.00005
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/ase.yml
 - year: 2026
   url: https://conf.researchr.org/home/ase-2026
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/ase.yml
@@ -28,6 +110,7 @@ editions:
     label: March 30 updates only
     due: '2026-03-26T23:59:59-12:00'
     timezone_label: AoE
+  location: Munich, Germany
 - year: 2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/ase.yml
   verified: '2026-12-10'

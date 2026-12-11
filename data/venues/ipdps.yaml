@@ -41,6 +41,78 @@ ranks:
   raw: A
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://www.ipdps.org/ipdps2021/
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/ipdps.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2020-10-12T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2020-10-19T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2022
+  url: https://www.ipdps.org/ipdps2022/
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/ipdps.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2021-10-08T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2021-10-15T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2023
+  url: https://www.ipdps.org/ipdps2023/
+  location: St. Petersburg, Florida USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/ipdps.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2022-09-29T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2022-10-06T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2024
+  url: https://www.ipdps.org/
+  location: San Francisco, California USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/ipdps.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2023-09-28T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2023-10-05T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2025
+  url: https://www.ipdps.org/
+  location: Politecnico di Milano, Milan, Italy
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/ipdps.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2024-10-03T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2024-10-10T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2026
+  url: https://www.ipdps.org/
+  location: New Orleans, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/ipdps.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2025-10-02T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2025-10-09T23:59:59-12:00'
+    timezone_label: AoE
 - year: 2027
   url: https://www.ipdps.org/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/ipdps.yml
@@ -66,6 +138,7 @@ editions:
     timezone_label: AoE
     source_url: https://www.ipdps.org/ipdps2027/2027-call-for-papers.html
     verified: '2026-12-10'
+  location: Seattle, USA
 - year: 2028
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/ipdps.yml
   verified: '2026-12-10'

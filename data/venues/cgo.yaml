@@ -15,6 +15,89 @@ ranks:
   raw: A
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://conf.researchr.org/home/cgo-2021
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/cgo.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    label: CFP September 1 conflicts with portal September 2; initial full-paper cutoff unresolved
+    due: '2020-08-30T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 89
+    accepted: 31
+    source_url: https://cgo21.hotcrp.com/
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/DS/cgo.yml
+- year: 2022
+  url: https://conf.researchr.org/home/cgo-2022
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/cgo.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2021-08-27T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2021-09-03T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 99
+    accepted: 27
+    source_url: https://cgo22.hotcrp.com/
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/DS/cgo.yml
+- year: 2023
+  url: https://conf.researchr.org/home/cgo-2023
+  location: Montreal, Canada
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/cgo.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2022-09-02T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2024
+  url: https://conf.researchr.org/home/cgo-2024
+  location: Edinburgh, United Kingdom
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/cgo.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: First submission round
+    due: '2023-05-19T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Second submission round
+    due: '2023-09-01T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2025
+  url: https://conf.researchr.org/home/cgo-2025
+  location: Las Vegas, Nevada, United States
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/cgo.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: First submission round
+    due: '2024-05-30T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Second submission round
+    due: '2024-09-12T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2026
+  url: https://conf.researchr.org/home/cgo-2026
+  location: Sydney, Australia
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/cgo.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: First Submission
+    due: '2025-05-29T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Second Submission
+    due: '2025-09-11T23:59:59-12:00'
+    timezone_label: AoE
 - year: 2027
   url: https://conf.researchr.org/home/cgo-2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/cgo.yml
@@ -32,6 +115,7 @@ editions:
     label: Second Submission
     due: '2026-09-10T23:59:59-12:00'
     timezone_label: AoE
+  location: Salt Lake City, Utah, USA
 - year: 2028
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/cgo.yml
   verified: '2026-12-10'

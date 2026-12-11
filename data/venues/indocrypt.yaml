@@ -16,6 +16,82 @@ ranks:
   country: India
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://indocrypt2021.lnmiit.ac.in/
+  location: Jaipur, India
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/indocrypt.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2021-09-07T11:59:00+00:00'
+    timezone_label: UTC
+  acceptance:
+    submitted: 66
+    accepted: 27
+    source_url: https://link.springer.com/content/pdf/bfm:978-3-030-92518-5/1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SC/indocrypt.yml
+- year: 2022
+  url: https://www.tcgcrest.org/indocrypt-2022/
+  location: Kolkata, India
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/indocrypt.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2022-09-01T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    due: '2022-09-07T23:59:59-12:00'
+    timezone_label: UTC-12
+  acceptance:
+    submitted: 88
+    accepted: 31
+    source_url: https://link.springer.com/content/pdf/bfm:978-3-031-22912-1/1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SC/indocrypt.yml
+- year: 2023
+  url: https://crsind.in/indocrypt2023/
+  location: BITS Pilani Goa, India
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/indocrypt.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2023-09-11T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    due: '2023-09-11T23:59:59-12:00'
+    timezone_label: UTC-12
+  acceptance:
+    submitted: 86
+    accepted: 27
+    source_url: https://link.springer.com/content/pdf/bfm:978-3-031-56232-7/1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SC/indocrypt.yml
+- year: 2024
+  url: https://setsindia.in/indocrypt2024/indocrypt
+  location: Chennai, India
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/indocrypt.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2024-09-20T23:59:59-12:00'
+    timezone_label: UTC-12
+  acceptance:
+    submitted: 96
+    accepted: 31
+    source_url: https://link.springer.com/content/pdf/bfm:978-3-031-80308-6/1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SC/indocrypt.yml
+- year: 2025
+  url: https://www.indocrypt2025.in/
+  location: IIIT Bhubaneswar, Odisha, India
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/indocrypt.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2025-09-10T23:59:59-12:00'
+    timezone_label: UTC-12
+  acceptance:
+    submitted: 83
+    accepted: 19
+    source_url: https://link.springer.com/content/pdf/bfm:978-3-032-13301-4/1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SC/indocrypt.yml
 - year: 2026
   url: https://indocrypt2026.cdacb.in/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/indocrypt.yml
@@ -25,6 +101,7 @@ editions:
     label: Extended submission deadline
     due: '2026-08-27T23:59:59-12:00'
     timezone_label: AoE
+  location: Bengaluru, India
 - year: 2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/indocrypt.yml
   verified: '2026-12-10'

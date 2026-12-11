@@ -15,6 +15,90 @@ ranks:
   raw: A
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://www.ecir2021.eu/
+  location: Online
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/ecir.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2020-10-15T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2022
+  url: https://ecir2022.org/
+  location: Stavanger, Norway (with remote attendance)
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/ecir.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2021-09-30T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2021-10-07T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 180
+    accepted: 35
+    source_url: https://www.bcs.org/media/8389/irsg-minutes-201021.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/DB/ecir.yml
+- year: 2023
+  url: https://ecir2023.org/
+  location: Dublin, Ireland / Online
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/ecir.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2022-09-30T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2022-10-07T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 228
+    accepted: 65
+    source_url: https://www.sigir.org/wp-content/uploads/2023/07/p11.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/DB/ecir.yml
+- year: 2024
+  url: https://www.ecir2024.org/
+  location: Glasgow, Scotland
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/ecir.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2023-09-27T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2023-10-04T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 280
+    accepted: 57
+    source_url: https://sigir.org/wp-content/uploads/2024/07/p06.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/DB/ecir.yml
+- year: 2025
+  url: https://ecir2025.eu/
+  location: Lucca, Italy
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/ecir.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2024-10-09T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    due: '2024-10-16T23:59:59-12:00'
+    timezone_label: UTC-12
+- year: 2026
+  url: https://ecir2026.eu/
+  location: Delft, The Netherlands
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/ecir.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2025-09-25T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2025-10-02T23:59:59-12:00'
+    timezone_label: AoE
 - year: 2027
   url: https://ecir2027.co.uk/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/ecir.yml
@@ -29,6 +113,7 @@ editions:
   - kind: notification
     due: '2026-12-08T11:59:59+00:00'
     timezone_label: UTC+0
+  location: Southampton, UK
 - year: 2028
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/ecir.yml
   verified: '2026-12-10'

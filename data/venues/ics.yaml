@@ -25,6 +25,113 @@ ranks:
   raw: A
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://ics21.github.io/
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/ics.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2021-01-28T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2021-02-04T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 157
+    accepted: 39
+    source_url: https://ics21.hotcrp.com/
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/DS/ics.yml
+- year: 2022
+  url: https://ics2022.github.io/
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/ics.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2022-01-28T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2022-02-04T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 161
+    accepted: 39
+    source_url: https://ics22.hotcrp.com/
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/DS/ics.yml
+- year: 2023
+  url: https://nschiele.github.io/ICS2023/
+  location: Orlando, Florida, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/ics.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2023-01-27T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2023-02-03T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 136
+    accepted: 40
+    source_url: https://acm-ics23.hotcrp.com/
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/DS/ics.yml
+- year: 2024
+  url: https://ics2024.github.io/
+  location: Kyoto University, Kyoto, Japan
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/ics.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2024-01-11T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2024-01-18T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2025
+  url: https://hpcrl.github.io/ICS2025-webpage/
+  location: Salt Lake City, U.S.A.
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/ics.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    label: Cycle 1
+    due: '2025-01-13T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Cycle 1
+    due: '2025-01-16T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: abstract
+    label: Cycle 2
+    due: '2025-02-24T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Cycle 2
+    due: '2025-02-27T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2026
+  url: https://dipsa-qub.github.io/ICS2026-webpage/
+  location: Belfast, Northern Ireland, United Kingdom
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/ics.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    label: Cycle 1
+    due: '2025-12-09T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Cycle 1
+    due: '2025-12-16T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: abstract
+    label: Cycle 2
+    due: '2026-02-02T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Cycle 2
+    due: '2026-02-09T23:59:59-12:00'
+    timezone_label: AoE
 - year: 2027
   url: https://klab-ai3.github.io/ics2027/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/ics.yml
@@ -45,6 +152,7 @@ editions:
     timezone_label: AoE
     source_url: https://klab-ai3.github.io/ics2027/calls-cfp.html
     verified: '2026-12-10'
+  location: Atlanta, Georgia, USA
 - year: 2028
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/ics.yml
   verified: '2026-12-10'

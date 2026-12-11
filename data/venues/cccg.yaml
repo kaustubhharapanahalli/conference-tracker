@@ -15,6 +15,76 @@ ranks:
   raw: C
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://projects.cs.dal.ca/cccg2021/
+  location: Online
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/cccg.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2021-05-10T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 56
+    accepted: 43
+    source_url: https://cccg.ca/proceedings/2021/CCCG2021.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/CG/cccg.yml
+- year: 2022
+  url: https://www.torontomu.ca/canadian-conference-computational-geometry-2022/
+  location: Toronto, Canada
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/cccg.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2022-05-06T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 65
+    accepted: 45
+    source_url: https://cccg.ca/proceedings/2022/CCCG2022.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/CG/cccg.yml
+- year: 2023
+  url: https://wadscccg2023.encs.concordia.ca/
+  location: Montreal, Canada
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/cccg.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2023-04-14T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 49
+    accepted: 36
+    source_url: https://cccg.ca/proceedings/2023/CCCG2023.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/CG/cccg.yml
+- year: 2024
+  url: https://brocku.ca/mathematics-science/canadian-conference-on-computational-geometry-2024/
+  location: St. Catharines, Canada
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/cccg.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2024-04-05T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 49
+    accepted: 39
+    source_url: https://cccg.ca/proceedings/2024/CCCG_2024_proceedings.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/CG/cccg.yml
+- year: 2025
+  url: https://sites.google.com/view/cccgwads-2025/cccg-2025
+  location: Toronto, Canada
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/cccg.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2025-05-07T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 69
+    accepted: 44
+    source_url: https://cccg.ca/proceedings/2025/CCCG2025-Proceedings.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/CG/cccg.yml
 - year: 2026
   url: https://sites.google.com/view/cccg-2026/home
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/cccg.yml
@@ -23,6 +93,12 @@ editions:
   - kind: paper
     due: '2026-05-12T23:59:59-12:00'
     timezone_label: AoE
+  location: Orillia, Ontario, Canada
+  acceptance:
+    submitted: 65
+    accepted: 50
+    source_url: https://drive.google.com/file/d/1M9pgpm5fKLCY0QVYJPiVnQM--ReVsrVV/view
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/CG/cccg.yml
 - year: 2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/cccg.yml
   verified: '2026-12-10'

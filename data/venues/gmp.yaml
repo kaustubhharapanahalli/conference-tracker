@@ -16,6 +16,108 @@ ranks:
   raw: C
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: http://www.kma.zcu.cz/gmp2021
+  location: Online
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/gmp.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2020-12-16T23:59:59+00:00'
+    timezone_label: UTC
+  - kind: paper
+    due: '2020-12-23T23:59:59+00:00'
+    timezone_label: UTC
+  acceptance:
+    submitted: 48
+    accepted: 17
+    source_url: https://asiagraphics.org/docs/AG-Newsletter-Issue1.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/CG/gmp.yml
+- year: 2022
+  url: https://indico.oist.jp/event/13/
+  location: Online
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/gmp.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2021-12-17T23:59:59+00:00'
+    timezone_label: UTC
+  - kind: paper
+    due: '2021-12-21T23:59:59+00:00'
+    timezone_label: UTC
+  acceptance:
+    submitted: 42
+    accepted: 14
+    source_url: https://asiagraphics.org/GMPConferences
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/CG/gmp.yml
+- year: 2023
+  url: https://gmpconf.github.io/GMP2023/index.html
+  location: Genova, Italy
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/gmp.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2022-12-15T23:59:59+00:00'
+    timezone_label: UTC
+  - kind: paper
+    due: '2022-12-22T23:59:59+00:00'
+    timezone_label: UTC
+  acceptance:
+    submitted: 36
+    accepted: 12
+    source_url: https://asiagraphics.org/docs/AG-Newsletter-Issue9.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/CG/gmp.yml
+- year: 2024
+  url: https://irc.cs.sdu.edu.cn/gmp2024/index.html
+  location: Qingdao, China
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/gmp.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2023-12-11T23:59:59+00:00'
+    timezone_label: UTC
+  - kind: paper
+    due: '2023-12-18T23:59:59+00:00'
+    timezone_label: UTC
+  acceptance:
+    submitted: 140
+    accepted: 40
+    source_url: https://asiagraphics.org/docs/GMP-2024-Summary-Report.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/CG/gmp.yml
+- year: 2025
+  url: https://sites.wustl.edu/gmp2025/
+  location: Washington University in St. Louis, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/gmp.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2024-12-09T23:59:59+00:00'
+    timezone_label: UTC
+  - kind: paper
+    due: '2024-12-16T23:59:59+00:00'
+    timezone_label: UTC
+  acceptance:
+    submitted: 56
+    accepted: 15
+    source_url: https://asiagraphics.org/docs/GMP-2025-Summary-Report.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/CG/gmp.yml
+- year: 2026
+  url: https://gmp2026.kma.zcu.cz/
+  location: Pilsen, Czech Republic
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/gmp.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2025-12-16T23:59:59+00:00'
+    timezone_label: UTC
+  - kind: paper
+    due: '2025-12-18T23:59:59+00:00'
+    timezone_label: UTC
+  acceptance:
+    submitted: 60
+    accepted: 21
+    source_url: https://asiagraphics.org/GMPConferences
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/CG/gmp.yml
 - year: 2027
   url: https://gmp-conference-2027.github.io/gmp2027/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/gmp.yml
@@ -30,3 +132,4 @@ editions:
   - kind: notification
     due: '2027-04-27T11:59:59+00:00'
     timezone_label: UTC
+  location: Singapore

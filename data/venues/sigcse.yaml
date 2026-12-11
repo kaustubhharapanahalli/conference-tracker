@@ -15,6 +15,93 @@ ranks:
   raw: A
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://sigcse2021.sigcse.org/
+  location: Online
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/MX/sigcse.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2020-08-21T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    due: '2020-08-28T23:59:59-12:00'
+    timezone_label: UTC-12
+- year: 2022
+  url: https://sigcse2022.sigcse.org/
+  location: Providence, Rhode Island, USA (Hybrid)
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/MX/sigcse.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2021-08-06T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    due: '2021-08-13T23:59:59-12:00'
+    timezone_label: UTC-12
+- year: 2023
+  url: https://sigcse2023.sigcse.org/
+  location: Toronto, Canada (Hybrid)
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/MX/sigcse.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2022-08-12T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    due: '2022-08-19T23:59:59-12:00'
+    timezone_label: UTC-12
+  acceptance:
+    submitted: 474
+    accepted: 165
+    source_url: https://sigcse.org/about/reports/BoardMinutes/2022-2025/Minutes-2023-10-24.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/MX/sigcse.yml
+- year: 2024
+  url: https://sigcse2024.sigcse.org/
+  location: Portland, Oregon, USA (Hybrid)
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/MX/sigcse.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2023-08-11T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    due: '2023-08-18T23:59:59-12:00'
+    timezone_label: UTC-12
+  acceptance:
+    submitted: 669
+    accepted: 216
+    source_url: https://sigcse.org/about/reports/BoardMinutes/2022-2025/Minutes-2023-10-24.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/MX/sigcse.yml
+- year: 2025
+  url: https://sigcse2025.sigcse.org/
+  location: Pittsburgh, Pennsylvania, USA (Hybrid)
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/MX/sigcse.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2024-07-14T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    due: '2024-07-21T23:59:59-12:00'
+    timezone_label: UTC-12
+- year: 2026
+  url: https://sigcse2026.sigcse.org/
+  location: St. Louis, Missouri, USA (Hybrid)
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/MX/sigcse.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2025-06-26T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    due: '2025-07-03T23:59:59-12:00'
+    timezone_label: UTC-12
+  acceptance:
+    submitted: 547
+    accepted: 174
+    source_url: https://sigcse.org/about/bulletin/bulletin.58.2/index.html
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/MX/sigcse.yml
 - year: 2027
   url: https://2027.sigcse-ts.acm.org/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/MX/sigcse.yml
@@ -30,6 +117,7 @@ editions:
     timezone_label: UTC-12
     source_url: https://2027.sigcse-ts.acm.org/
     verified: '2026-12-10'
+  location: Sacramento, California, USA
 - year: 2028
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/MX/sigcse.yml
   verified: '2026-12-10'

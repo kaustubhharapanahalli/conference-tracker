@@ -15,6 +15,57 @@ ranks:
   raw: A
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://www.cs.cmu.edu/~mheule/CADE28/
+  location: Online
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CT/cade.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2021-02-15T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2021-02-22T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 76
+    accepted: 36
+    source_url: https://link.springer.com/book/10.1007/978-3-030-79876-5
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/CT/cade.yml
+- year: 2023
+  url: https://easyconferences.eu/cade2023/
+  location: Rome, Italy
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CT/cade.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2023-02-27T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2023-03-06T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 74
+    accepted: 33
+    source_url: https://cadeinc.org/Reports/CADE-29_JuergenGiesl.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/CT/cade.yml
+- year: 2025
+  url: https://www.dhbw-stuttgart.de/cade-30/
+  location: DHBW Stuttgart, Stuttgart, Germany
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CT/cade.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2025-02-17T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2025-02-24T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 87
+    accepted: 37
+    source_url: https://link.springer.com/book/10.1007/978-3-031-99984-0
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/CT/cade.yml
 - year: 2027
   url: https://fscd-cade.science.ru.nl/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CT/cade.yml
@@ -40,3 +91,4 @@ editions:
     timezone_label: AoE
     source_url: https://fscd-cade.science.ru.nl/
     verified: '2026-12-10'
+  location: Nijmegen, Netherlands

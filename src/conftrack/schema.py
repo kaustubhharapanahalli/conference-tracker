@@ -72,6 +72,9 @@ def validate_venue(venue: dict[str, Any]) -> None:
         year = ed["year"]
         if "start" in ed and "end" in ed and date.fromisoformat(ed["end"]) < date.fromisoformat(ed["start"]):
             problems.append(f"edition {year}: end {ed['end']} is before start {ed['start']}")
+        acc = ed.get("acceptance")
+        if acc and acc["accepted"] > acc["submitted"]:
+            problems.append(f"edition {year}: {acc['accepted']} accepted is more than {acc['submitted']} submitted")
         dues = [(d["kind"], _parse_due(d["due"])) for d in ed.get("deadlines", [])]
         for (k1, t1), (k2, t2) in zip(dues, dues[1:]):
             if t2 < t1:

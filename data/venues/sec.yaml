@@ -15,6 +15,78 @@ ranks:
   raw: unranked
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://acm-ieee-sec.org/2021/
+  location: San Jose, CA, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/sec.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: Round 1
+    due: '2021-01-21T16:59:00-12:00'
+    timezone_label: AoE
+  - kind: abstract
+    label: Round 2
+    due: '2021-06-22T15:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Round 2
+    due: '2021-06-24T15:59:59-12:00'
+    timezone_label: AoE
+- year: 2022
+  url: https://acm-ieee-sec.org/2022/
+  location: Seattle, WA, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/sec.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: Round 1
+    due: '2022-01-31T16:59:59-12:00'
+    timezone_label: AoE
+  - kind: abstract
+    label: Round 2
+    due: '2022-06-19T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Round 2
+    due: '2022-06-26T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2023
+  url: https://acm-ieee-sec.org/2023/
+  location: Wilmington, DE, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/sec.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2023-06-30T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2023-07-07T09:00:00-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 71
+    accepted: 18
+    source_url: https://ieeexplore.ieee.org/document/10419275
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/DS/sec.yml
+- year: 2024
+  url: https://acm-ieee-sec.org/2024/
+  location: Rome, Italy
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/sec.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    label: Initial full-paper cutoff conflicts with later upload close
+    due: '2024-07-05T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2025
+  url: https://acm-ieee-sec.org/2025/
+  location: Washington, D.C., USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/sec.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2025-06-20T23:59:59-12:00'
+    timezone_label: AoE
 - year: 2026
   url: https://acm-ieee-sec.org/2026/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/sec.yml
@@ -26,6 +98,7 @@ editions:
   - kind: paper
     due: '2026-05-08T23:59:59-12:00'
     timezone_label: AoE
+  location: Santa Clara University, CA, USA
 - year: 2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/sec.yml
   verified: '2026-12-10'

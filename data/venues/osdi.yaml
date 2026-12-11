@@ -24,6 +24,108 @@ ranks:
   raw: A*
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://www.usenix.org/conference/osdi21
+  location: Online
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/osdi.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2020-12-03T15:00:00-08:00'
+    timezone_label: UTC-8
+  - kind: paper
+    due: '2020-12-10T15:00:00-08:00'
+    timezone_label: UTC-8
+  acceptance:
+    submitted: 165
+    accepted: 31
+    source_url: https://www.usenix.org/sites/default/files/osdi21-message.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/osdi.yml
+- year: 2022
+  url: https://www.usenix.org/conference/osdi22
+  location: Omni La Costa Resort & Spa in Carlsbad, CA, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/osdi.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2021-12-07T22:59:59+00:00'
+    timezone_label: UTC
+  - kind: paper
+    due: '2021-12-14T22:59:59+00:00'
+    timezone_label: UTC
+  acceptance:
+    submitted: 253
+    accepted: 49
+    source_url: https://www.usenix.org/sites/default/files/osdi22_message.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/osdi.yml
+- year: 2023
+  url: https://www.usenix.org/conference/osdi23
+  location: Boston, MA, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/osdi.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2022-12-06T22:59:59+00:00'
+    timezone_label: UTC
+  - kind: paper
+    due: '2022-12-13T22:59:59+00:00'
+    timezone_label: UTC
+  acceptance:
+    submitted: 255
+    accepted: 50
+    source_url: https://www.usenix.org/sites/default/files/osdi23_message.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/osdi.yml
+- year: 2024
+  url: https://www.usenix.org/conference/osdi24
+  location: Santa Clara, CA, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/osdi.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2023-11-30T22:59:59+00:00'
+    timezone_label: UTC
+  - kind: paper
+    due: '2023-12-07T22:59:59+00:00'
+    timezone_label: UTC
+  acceptance:
+    submitted: 272
+    accepted: 49
+    source_url: https://www.usenix.org/sites/default/files/osdi24_message.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/osdi.yml
+- year: 2025
+  url: https://www.usenix.org/conference/osdi25
+  location: Boston, MA, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/osdi.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2024-12-03T22:59:59+00:00'
+    timezone_label: UTC
+  - kind: paper
+    due: '2024-12-10T22:59:59+00:00'
+    timezone_label: UTC
+  acceptance:
+    submitted: 339
+    accepted: 53
+    source_url: https://www.usenix.org/sites/default/files/osdi25-message.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/osdi.yml
+- year: 2026
+  url: https://www.usenix.org/conference/osdi26
+  location: Seattle, WA, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/osdi.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2025-12-04T22:59:59+00:00'
+    timezone_label: UTC
+  - kind: paper
+    due: '2025-12-11T22:59:59+00:00'
+    timezone_label: UTC
+  acceptance:
+    submitted: 669
+    accepted: 134
+    source_url: https://www.usenix.org/sites/default/files/osdi26-message.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/osdi.yml
 - year: 2027
   url: https://www.usenix.org/conference/osdi27
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/osdi.yml
@@ -42,6 +144,7 @@ editions:
   - kind: notification
     due: '2027-03-17T11:59:59+00:00'
     timezone_label: UTC
+  location: Baltimore, MD, USA
 - year: 2028
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/osdi.yml
   verified: '2026-12-10'

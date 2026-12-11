@@ -4,7 +4,7 @@ title: "ADR 0001: Data sources and licensing"
 description: Which upstream datasets may seed the tracker, under what terms, and what stays private until reuse is cleared.
 resource: docs/adr/0001-data-sources-and-licensing.md
 tags: [conference-tracker, licensing, data-sources]
-timestamp: 2026-11-19T22:00:00+00:00
+timestamp: 2026-12-11T12:00:00+00:00
 status: accepted
 ---
 
@@ -84,6 +84,36 @@ All pages were read on 2026-11-19 (2026-11-20 UTC), unless noted.
    from; the call-for-papers text itself is never copied. The ranks
    ccf-deadlines records (CCF and others) are not used, per decision 3. See
    `docs/data-sources/websites.md`.
+8. Past editions and acceptance rates (added 2026-12-11). See 'Acceptance
+   rates' below.
+
+### Acceptance rates
+
+Card #12 ("Resubmit-next view and venue history pages") shows each venue's
+past editions, with the number of papers submitted and accepted. Both come
+from ccf-deadlines (MIT, covered by decision 4): past editions from its series
+files, and the counts from its `accept_rates/` files.
+
+Every acceptance row in ccf-deadlines is used, if it names a source and its
+counts are possible (whole numbers, at most as many accepted as submitted).
+The reasoning:
+
+- A count of submitted and accepted papers is a fact about an edition, not
+  creative expression, and ccf-deadlines distributes its files under MIT.
+- The rows were first published elsewhere: in proceedings front matter, on
+  publishers' pages, on venue pages and in social media posts. Of the 1,227
+  rows at ccf-deadlines commit `e5d1c0d`, 373 cite `link.springer.com`, 75
+  `ieeexplore.ieee.org` and 73 `doi.org`; 314 hosts in all. Those pages are
+  cited, not copied: only the two numbers are kept.
+- Each count therefore carries two links: `source_url`, the page the row names
+  as its source, and `via_url`, the ccf-deadlines file it was read from. The
+  site shows both beside the rate.
+- Sources count differently (main track only, or every track; long papers,
+  or all). The counts are kept as each source states them, and the site says
+  so next to the table. Comparing two venues' rates is the reader's call.
+
+A row with no source is not used. Neither is one with impossible counts, or
+one for a year that has no edition in the venue's file.
 
 ## Consequences
 
@@ -94,4 +124,7 @@ All pages were read on 2026-11-19 (2026-11-20 UTC), unless noted.
 - `data/venues/` (derived from CORE) is committed; `data/sources/core/` is
   ignored by git. A fresh clone cannot re-import CORE until someone downloads
   the exports by hand, as described in the README.
+- Acceptance rates are only as good as the page each one cites. A wrong
+  count is fixed upstream in ccf-deadlines, or by hand in the venue file with
+  a better `source_url`.
 - This is a reading of public terms, not legal advice.

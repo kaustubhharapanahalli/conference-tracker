@@ -19,6 +19,76 @@ ranks:
   raw: A
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://algo2021.tecnico.ulisboa.pt/ESA2021/
+  location: Online
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CT/esa.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2021-05-03T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 320
+    accepted: 80
+    source_url: https://drops.dagstuhl.de/storage/00lipics/lipics-vol204-esa2021/LIPIcs.ESA.2021.0/LIPIcs.ESA.2021.0.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/CT/esa.yml
+- year: 2022
+  url: https://algo-conference.org/2022/esa/
+  location: Potsdam, Germany
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CT/esa.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2022-04-21T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 300
+    accepted: 92
+    source_url: https://drops.dagstuhl.de/storage/00lipics/lipics-vol244-esa2022/LIPIcs.ESA.2022.0/LIPIcs.ESA.2022.0.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/CT/esa.yml
+- year: 2023
+  url: https://algo-conference.org/2023/esa/
+  location: Amsterdam, Netherlands
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CT/esa.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2023-04-28T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 370
+    accepted: 103
+    source_url: https://drops.dagstuhl.de/storage/00lipics/lipics-vol274-esa2023/LIPIcs.ESA.2023.0/LIPIcs.ESA.2023.0.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/CT/esa.yml
+- year: 2024
+  url: https://algo-conference.org/2024/esa/
+  location: Egham, UK
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CT/esa.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2024-04-22T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 333
+    accepted: 103
+    source_url: https://drops.dagstuhl.de/storage/00lipics/lipics-vol308-esa2024/LIPIcs.ESA.2024.0/LIPIcs.ESA.2024.0.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/CT/esa.yml
+- year: 2025
+  url: https://algo-conference.org/2025/esa/
+  location: Warsaw, Poland
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CT/esa.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2025-04-23T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 372
+    accepted: 115
+    source_url: https://drops.dagstuhl.de/storage/00lipics/lipics-vol351-esa2025/LIPIcs.ESA.2025.0/LIPIcs.ESA.2025.0.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/CT/esa.yml
 - year: 2026
   url: https://algo-conference.org/2026/esa/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CT/esa.yml
@@ -34,6 +104,12 @@ editions:
     timezone_label: AoE
     source_url: https://algo-conference.org/2026/esa/
     verified: '2026-12-10'
+  location: L'Aquila, Italy
+  acceptance:
+    submitted: 487
+    accepted: 158
+    source_url: https://drops.dagstuhl.de/storage/00lipics/lipics-vol388-esa2026/LIPIcs.ESA.2026.0/LIPIcs.ESA.2026.0.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/CT/esa.yml
 - year: 2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CT/esa.yml
   verified: '2026-12-10'

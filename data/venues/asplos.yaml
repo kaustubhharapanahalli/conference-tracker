@@ -16,6 +16,153 @@ ranks:
   raw: A*
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://asplos-conference.org/
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/asplos.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2020-08-14T14:59:59-07:00'
+    timezone_label: UTC-7
+  - kind: paper
+    due: '2020-08-21T14:59:59-07:00'
+    timezone_label: UTC-7
+  acceptance:
+    submitted: 398
+    accepted: 75
+    source_url: https://www.sigarch.org/wp-content/uploads/2022/08/2022-sigarch-annual-report.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/DS/asplos.yml
+- year: 2022
+  url: https://asplos-conference.org/
+  location: Lausanne, Switzerland
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/asplos.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2021-08-06T14:59:59-07:00'
+    timezone_label: UTC-7
+  - kind: paper
+    due: '2021-08-13T14:59:59-07:00'
+    timezone_label: UTC-7
+  acceptance:
+    submitted: 397
+    accepted: 80
+    source_url: https://www.sigarch.org/wp-content/uploads/2023/08/2023-sigarch-annual-report.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/DS/asplos.yml
+- year: 2023
+  url: https://asplos-conference.org/asplos-2023-cfp/
+  location: Vancouver, Canada
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/asplos.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    label: Spring Submission Deadline
+    due: '2022-03-24T19:59:59-04:00'
+    timezone_label: UTC-4
+  - kind: paper
+    label: Spring Submission Deadline
+    due: '2022-03-31T18:00:00-04:00'
+    timezone_label: UTC-4
+  - kind: abstract
+    label: Summer Submission Deadline
+    due: '2022-06-30T18:00:00-04:00'
+    timezone_label: UTC-4
+  - kind: paper
+    label: Summer Submission Deadline
+    due: '2022-07-07T18:00:00-04:00'
+    timezone_label: UTC-4
+  - kind: abstract
+    label: Fall; later portal upload cutoff has unconfirmed scope
+    due: '2022-10-13T18:00:00-04:00'
+    timezone_label: UTC-4
+  - kind: paper
+    label: Fall; later portal upload cutoff has unconfirmed scope
+    due: '2022-10-20T18:00:00-04:00'
+    timezone_label: UTC-4
+  acceptance:
+    submitted: 598
+    accepted: 151
+    source_url: https://github.com/emeryberger/csconferences
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/DS/asplos.yml
+- year: 2024
+  url: https://www.asplos-conference.org/asplos2024/cfp/
+  location: San Diego, CA, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/asplos.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    label: Spring Submission Deadline
+    due: '2023-04-14T03:00:00+08:00'
+    timezone_label: UTC+8
+  - kind: paper
+    label: Spring Submission Deadline
+    due: '2023-04-21T03:00:00+08:00'
+    timezone_label: UTC+8
+  - kind: abstract
+    label: Summer Submission Deadline
+    due: '2023-08-04T03:00:00+08:00'
+    timezone_label: UTC+8
+  - kind: paper
+    label: Summer Submission Deadline
+    due: '2023-08-11T03:00:00+08:00'
+    timezone_label: UTC+8
+  - kind: abstract
+    label: Fall Submission Deadline
+    due: '2023-11-25T04:00:00+08:00'
+    timezone_label: UTC+8
+  - kind: paper
+    label: Fall Submission Deadline
+    due: '2023-12-01T04:00:00+08:00'
+    timezone_label: UTC+8
+- year: 2025
+  url: https://www.asplos-conference.org/asplos2025/cfp/
+  location: Rotterdam, The Netherlands
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/asplos.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    label: Spring Submission Deadline
+    due: '2024-02-23T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Spring Submission Deadline
+    due: '2024-03-01T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: abstract
+    label: Summer Submission Deadline
+    due: '2024-06-18T02:59:00-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Summer Submission Deadline
+    due: '2024-06-24T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Fall Submission Deadline
+    due: '2024-10-18T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2026
+  url: https://www.asplos-conference.org/asplos2026/cfp/
+  location: Pittsburgh, PA, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/asplos.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    label: Spring; later portal upload cutoff has unconfirmed scope
+    due: '2025-03-06T00:59:59-04:00'
+    timezone_label: UTC-4
+  - kind: paper
+    label: Spring; later portal upload cutoff has unconfirmed scope
+    due: '2025-03-12T23:59:59-04:00'
+    timezone_label: UTC-4
+  - kind: abstract
+    label: Summer; later portal upload cutoff has unconfirmed scope
+    due: '2025-08-14T07:59:00-04:00'
+    timezone_label: UTC-4
+  - kind: paper
+    label: Summer; later portal upload cutoff has unconfirmed scope
+    due: '2025-08-20T23:59:59-04:00'
+    timezone_label: UTC-4
 - year: 2027
   url: https://www.asplos-conference.org/asplos2027/cfp/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/asplos.yml
@@ -45,6 +192,7 @@ editions:
     timezone_label: AoE
     source_url: https://www.asplos-conference.org/asplos2027/cfp/
     verified: '2026-12-10'
+  location: Heraklion, Crete, Greece
 - year: 2028
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/asplos.yml
   verified: '2026-12-10'

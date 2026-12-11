@@ -19,6 +19,98 @@ ranks:
   raw: A
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://gecco-2021.sigevo.org/
+  location: Online
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/gecco.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2021-01-28T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2021-02-04T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 362
+    accepted: 134
+    source_url: https://evolution.sigevo.org/issues/HTML/sigevolution-14-3/home.html
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/gecco.yml
+- year: 2022
+  url: https://gecco-2022.sigevo.org/
+  location: Boston, USA (Hybrid)
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/gecco.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2022-01-27T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2022-02-03T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 427
+    accepted: 158
+    source_url: https://researchmgt.monash.edu/ws/portalfiles/portal/607701324/605243465.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/gecco.yml
+- year: 2023
+  url: https://gecco-2023.sigevo.org/HomePage.html
+  location: Lisbon, Portugal (Hybrid)
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/gecco.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2023-02-03T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2023-02-10T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 519
+    accepted: 180
+    source_url: https://evolution.sigevo.org/issues/HTML/sigevolution-16-4/index.htm
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/gecco.yml
+- year: 2024
+  url: https://gecco-2024.sigevo.org/
+  location: Melbourne, Australia (Hybrid)
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/gecco.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2024-01-25T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2024-02-01T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2025
+  url: https://gecco-2025.sigevo.org/HomePage
+  location: Málaga, Spain (hybrid)
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/gecco.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2025-01-22T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2025-01-29T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 501
+    accepted: 181
+    source_url: https://gecco-2025.sigevo.org/display1863
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/gecco.yml
+- year: 2026
+  url: https://gecco-2026.sigevo.org/HomePage
+  location: San José, Costa Rica (hybrid)
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/gecco.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2026-01-19T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2026-01-26T23:59:59-12:00'
+    timezone_label: AoE
 - year: 2027
   url: https://gecco-2027.sigevo.org/HomePage
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/gecco.yml
@@ -33,3 +125,4 @@ editions:
   - kind: notification
     due: '2027-03-19T23:59:59-12:00'
     timezone_label: AoE
+  location: Kraków, Poland

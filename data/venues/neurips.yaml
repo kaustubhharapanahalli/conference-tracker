@@ -24,6 +24,91 @@ ranks:
   raw: A*
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://neurips.cc/Conferences/2021/
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/nips.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2021-05-21T20:00:00+00:00'
+    timezone_label: UTC+0
+  - kind: paper
+    due: '2021-05-28T20:00:00+00:00'
+    timezone_label: UTC+0
+  acceptance:
+    submitted: 9122
+    accepted: 2334
+    source_url: https://neurips.cc/media/Press/NeurIPS_2021-Fact_Sheet.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/nips.yml
+- year: 2022
+  url: https://neurips.cc/Conferences/2022
+  location: New Orleans, Louisiana, USA (Hybrid)
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/nips.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2022-05-16T20:00:00+00:00'
+    timezone_label: UTC+0
+  - kind: paper
+    due: '2022-05-19T20:00:00+00:00'
+    timezone_label: UTC+0
+  acceptance:
+    submitted: 10411
+    accepted: 2672
+    source_url: https://blog.neurips.cc/2023/12/09/reflections-on-the-neurips-2023-ethics-review-process/
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/nips.yml
+- year: 2023
+  url: https://neurips.cc/Conferences/2023
+  location: New Orleans, Louisiana, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/nips.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2023-05-11T20:00:00+00:00'
+    timezone_label: UTC+0
+  - kind: paper
+    due: '2023-05-17T20:00:00+00:00'
+    timezone_label: UTC+0
+  acceptance:
+    submitted: 12343
+    accepted: 3218
+    source_url: https://media.neurips.cc/Conferences/NeurIPS2023/NeurIPS2023-Fact_Sheet.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/nips.yml
+- year: 2024
+  url: https://neurips.cc/Conferences/2024
+  location: Vancouver, Canada
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/nips.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2024-05-15T20:00:00+00:00'
+    timezone_label: UTC+0
+  - kind: paper
+    due: '2024-05-22T20:00:00+00:00'
+    timezone_label: UTC+0
+  acceptance:
+    submitted: 15671
+    accepted: 4037
+    source_url: https://media.neurips.cc/Conferences/NeurIPS2024/NeurIPS2024-Fact_Sheet.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/nips.yml
+- year: 2025
+  url: https://neurips.cc/Conferences/2025
+  location: San Diego Convention Center, USA; Mexico City, Mexico
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/nips.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2025-05-11T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2025-05-15T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 21575
+    accepted: 5290
+    source_url: https://media.neurips.cc/Conferences/NeurIPS2025/press/NeurIPS2025-Fact_Sheet.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/nips.yml
 - year: 2026
   url: https://neurips.cc/Conferences/2026
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/nips.yml
@@ -41,6 +126,7 @@ editions:
   - kind: notification
     due: '2026-09-25T11:59:59+00:00'
     timezone_label: UTC+0
+  location: Sydney, Australia; Atlanta, USA; Paris, France
 - year: 2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/nips.yml
   verified: '2026-12-10'

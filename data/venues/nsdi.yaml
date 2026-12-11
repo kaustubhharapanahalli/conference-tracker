@@ -21,6 +21,166 @@ ranks:
   country: USA
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://www.usenix.org/conference/nsdi21/
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/nsdi.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    label: Spring round
+    due: '2020-04-10T23:59:59-04:00'
+    timezone_label: UTC-4
+  - kind: paper
+    label: Spring round
+    due: '2020-04-17T23:59:59-04:00'
+    timezone_label: UTC-4
+  - kind: abstract
+    label: Fall round
+    due: '2020-09-16T23:59:59-04:00'
+    timezone_label: UTC-4
+  - kind: paper
+    label: Fall round
+    due: '2020-09-17T23:59:59-04:00'
+    timezone_label: UTC-4
+  acceptance:
+    submitted: 369
+    accepted: 59
+    source_url: https://www.usenix.org/sites/default/files/nsdi21_message.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/NW/nsdi.yml
+- year: 2022
+  url: https://www.usenix.org/conference/nsdi22/
+  location: RENTON, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/nsdi.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2021-03-04T20:59:59-08:00'
+    timezone_label: PT
+  - kind: paper
+    due: '2021-03-10T20:59:59-08:00'
+    timezone_label: PT
+  - kind: abstract
+    due: '2021-09-09T20:59:59-07:00'
+    timezone_label: PT
+  - kind: paper
+    due: '2021-09-15T20:59:59-07:00'
+    timezone_label: PT
+  acceptance:
+    submitted: 396
+    accepted: 78
+    source_url: https://www.usenix.org/sites/default/files/nsdi22_message.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/NW/nsdi.yml
+- year: 2023
+  url: https://www.usenix.org/conference/nsdi23/
+  location: BOSTON, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/nsdi.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2022-04-13T17:59:59-07:00'
+    timezone_label: UTC-7
+  - kind: paper
+    due: '2022-04-20T17:59:59-07:00'
+    timezone_label: UTC-7
+  - kind: abstract
+    due: '2022-09-13T17:59:59-07:00'
+    timezone_label: UTC-7
+  - kind: paper
+    due: '2022-09-20T17:59:59-07:00'
+    timezone_label: UTC-7
+  acceptance:
+    submitted: 560
+    accepted: 96
+    source_url: https://www.usenix.org/sites/default/files/nsdi23_message.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/NW/nsdi.yml
+- year: 2024
+  url: https://www.usenix.org/conference/nsdi24/
+  location: Santa Clara, CA, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/nsdi.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2023-04-27T20:59:59-07:00'
+    timezone_label: UTC-7
+  - kind: paper
+    due: '2023-05-04T20:59:59-07:00'
+    timezone_label: UTC-7
+  - kind: abstract
+    due: '2023-09-14T20:59:59-07:00'
+    timezone_label: UTC-7
+  - kind: paper
+    due: '2023-09-21T20:59:59-07:00'
+    timezone_label: UTC-7
+  acceptance:
+    submitted: 601
+    accepted: 112
+    source_url: https://www.usenix.org/sites/default/files/nsdi24-message.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/NW/nsdi.yml
+- year: 2025
+  url: https://www.usenix.org/conference/nsdi25
+  location: Philadelphia, PA, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/nsdi.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2024-04-30T23:59:59-04:00'
+    timezone_label: UTC-4
+  - kind: paper
+    due: '2024-05-07T23:59:59-04:00'
+    timezone_label: UTC-4
+  - kind: abstract
+    due: '2024-09-12T23:59:59-04:00'
+    timezone_label: UTC-4
+  - kind: paper
+    due: '2024-09-19T23:59:59-04:00'
+    timezone_label: UTC-4
+  acceptance:
+    submitted: 666
+    accepted: 83
+    source_url: https://www.usenix.org/sites/default/files/nsdi25-message.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/NW/nsdi.yml
+- year: 2026
+  url: https://www.usenix.org/conference/nsdi26
+  location: Renton, WA, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/nsdi.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2025-04-18T23:59:59-07:00'
+    timezone_label: UTC-7
+  - kind: paper
+    due: '2025-04-25T23:59:59-07:00'
+    timezone_label: UTC-7
+  - kind: abstract
+    due: '2025-09-11T23:59:59-07:00'
+    timezone_label: UTC-7
+  - kind: paper
+    due: '2025-09-18T23:59:59-07:00'
+    timezone_label: UTC-7
+  acceptance:
+    submitted: 659
+    accepted: 150
+    source_url: https://www.usenix.org/sites/default/files/nsdi26-message.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/NW/nsdi.yml
+- year: 2027
+  url: https://www.usenix.org/conference/nsdi27
+  location: Providence, RI, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/nsdi.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2026-04-16T23:59:59-04:00'
+    timezone_label: UTC-4
+  - kind: paper
+    due: '2026-04-23T23:59:59-04:00'
+    timezone_label: UTC-4
+  - kind: abstract
+    due: '2026-09-10T23:59:59-04:00'
+    timezone_label: UTC-4
+  - kind: paper
+    due: '2026-09-17T23:59:59-04:00'
+    timezone_label: UTC-4
 - year: 2028
   url: https://www.usenix.org/conferences/byname/178
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/nsdi.yml
@@ -42,3 +202,4 @@ editions:
     due: '2027-09-17T23:59:59-04:00'
     timezone_label: UTC-4
     estimated: true
+  location: Santa Clara, CA, USA

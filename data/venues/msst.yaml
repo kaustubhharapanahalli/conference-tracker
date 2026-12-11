@@ -16,6 +16,24 @@ ranks:
   country: USA
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2024
+  url: https://storageconference.us/index.html
+  location: Santa Clara, CA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/msst.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2024-01-18T07:59:00+00:00'
+    timezone_label: UTC
+- year: 2026
+  url: https://msstconference.org/2026/index.html
+  location: Santa Clara University, Santa Clara, CA, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/msst.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2026-04-14T23:59:59+00:00'
+    timezone_label: UTC
 - year: 2027
   url: https://www.msstconference.org/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/msst.yml

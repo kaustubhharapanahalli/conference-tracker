@@ -17,6 +17,83 @@ ranks:
   raw: A
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://sc21.supercomputing.org/
+  location: St. Louis, Missouri, USA & Online
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/sc.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2021-04-02T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2021-04-09T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2022
+  url: https://sc22.supercomputing.org/
+  location: Dallas, Texas, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/sc.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2022-03-25T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2022-04-01T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2023
+  url: https://sc23.supercomputing.org/
+  location: DENVER, CO, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/sc.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2023-03-30T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2023-04-06T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2024
+  url: https://sc24.supercomputing.org/
+  location: ATLANTA, GA, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/sc.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2024-03-26T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2024-04-02T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2025
+  url: https://sc25.supercomputing.org/
+  location: St. louis, Missouri, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/sc.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2025-04-07T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2025-04-14T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 623
+    accepted: 137
+    source_url: https://sc25.supercomputing.org/2025/09/you-asked-we-listened-minimizing-overlap-in-papers-scheduling/
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/DS/sc.yml
+- year: 2026
+  url: https://sc26.supercomputing.org/
+  location: McCormick Place, Chicago, Illinois, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/sc.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2026-04-01T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2026-04-08T23:59:59-12:00'
+    timezone_label: AoE
 - year: 2027
   url: https://sc27.supercomputing.org/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/sc.yml
@@ -34,3 +111,4 @@ editions:
   - kind: notification
     due: '2027-07-01T23:59:59-12:00'
     timezone_label: AoE
+  location: Denver, Colorado, USA

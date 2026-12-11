@@ -20,6 +20,101 @@ ranks:
   raw: Australasian B
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://data61dsslab.github.io/acisp2021/
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/acisp.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2021-02-25T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 157
+    accepted: 35
+    source_url: https://link.springer.com/content/pdf/bfm:978-3-030-90567-5/1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SC/acisp.yml
+- year: 2022
+  url: https://uow-ic2.github.io/acisp2022/
+  location: Wollongong, Australia
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/acisp.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2022-02-21T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 62
+    accepted: 25
+    source_url: https://link.springer.com/content/pdf/bfm:978-3-031-22301-3/1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SC/acisp.yml
+- year: 2023
+  url: https://www.qut.edu.au/about/faculty-of-science/school-of-computer-science/acisp
+  location: Brisbane, Australia
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/acisp.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2023-02-13T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 87
+    accepted: 27
+    source_url: https://link.springer.com/content/pdf/bfm:978-3-031-35486-1/1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SC/acisp.yml
+- year: 2024
+  url: https://web.archive.org/web/20240807053657/https://www.acisp24.com/
+  location: Australia
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/acisp.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: Round 1
+    due: '2023-11-06T23:59:59+10:00'
+    timezone_label: UTC+10
+  - kind: paper
+    label: Round 2
+    due: '2024-02-19T23:59:59+10:00'
+    timezone_label: UTC+10
+  acceptance:
+    submitted: 232
+    accepted: 70
+    source_url: https://link.springer.com/content/pdf/bfm:978-981-97-5025-2/1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SC/acisp.yml
+- year: 2025
+  url: https://uow-ic2.github.io/acisp2025/
+  location: Wollongong, Australia
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/acisp.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: Round 1
+    due: '2024-11-06T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 181
+    accepted: 60
+    source_url: https://link.springer.com/content/pdf/bfm:978-981-96-9095-4/1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SC/acisp.yml
+- year: 2026
+  url: https://acisp-conference.github.io/acisp2026/index.html
+  location: Perth, Australia
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/acisp.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: Round 1
+    due: '2025-11-27T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Round 2
+    due: '2026-02-26T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 260
+    accepted: 69
+    source_url: https://link.springer.com/content/pdf/bfm:978-981-92-3012-9/1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SC/acisp.yml
 - year: 2027
   url: https://acisp.org/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/acisp.yml
@@ -37,3 +132,4 @@ editions:
     label: 2nd round Deadline
     due: '2027-04-16T23:59:59-12:00'
     timezone_label: AoE
+  location: Melbourne, Australia

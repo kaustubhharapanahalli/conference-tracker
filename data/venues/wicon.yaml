@@ -24,6 +24,58 @@ ranks:
   raw: C
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://wicon.eai-conferences.org/2021/
+  location: Online
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/wicon.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: Main and early-review track
+    due: '2021-08-02T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    label: Late track
+    due: '2021-09-06T23:59:59-12:00'
+    timezone_label: UTC-12
+- year: 2022
+  url: https://wicon.eai-conferences.org/2022/
+  location: Online
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/wicon.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2022-07-17T23:59:59-12:00'
+    timezone_label: UTC-12
+  acceptance:
+    submitted: 45
+    accepted: 16
+    source_url: https://link.springer.com/book/10.1007/978-3-031-27041-3
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/NW/wicon.yml
+- year: 2023
+  url: https://wicon.eai-conferences.org/2023/
+  location: Piraeus, Greece (Hybrid)
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/wicon.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: Late track
+    due: '2023-11-07T23:59:59-12:00'
+    timezone_label: UTC-12
+  acceptance:
+    submitted: 35
+    accepted: 14
+    source_url: https://link.springer.com/book/10.1007/978-3-031-58053-6
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/NW/wicon.yml
+- year: 2025
+  url: https://wicon.eai-conferences.org/2025/
+  location: Istanbul, Turkey (Online)
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/wicon.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2025-10-20T23:59:59+03:00'
+    timezone_label: UTC+3
 - year: 2026
   url: https://wicon.eai-conferences.org/2026/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/wicon.yml
@@ -32,6 +84,7 @@ editions:
   - kind: paper
     due: '2026-09-30T23:59:59+00:00'
     timezone_label: UTC+0
+  location: Bratislava, Slovakia (Hybrid)
 - year: 2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/wicon.yml
   verified: '2026-12-10'

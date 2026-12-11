@@ -17,6 +17,85 @@ ranks:
   raw: C
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://www.evostar.org/2021/evomusart/
+  location: Online
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/evomusart.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2020-11-19T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 66
+    accepted: 31
+    source_url: https://link.springer.com/content/pdf/bfm:978-3-030-72914-1/1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/evomusart.yml
+- year: 2022
+  url: https://www.evostar.org/2022/evomusart/
+  location: Madrid, Spain (Hybrid)
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/evomusart.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2021-11-24T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2023
+  url: https://www.evostar.org/2023/evomusart/
+  location: Brno, Czech Republic (Hybrid)
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/evomusart.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2022-11-16T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 55
+    accepted: 27
+    source_url: https://link.springer.com/content/pdf/bfm:978-3-031-29956-8/1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/evomusart.yml
+- year: 2024
+  url: https://easychair.org/cfp/EvoMUSART2024
+  location: Aberystwyth, Wales, UK
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/evomusart.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2023-11-15T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 55
+    accepted: 25
+    source_url: https://link.springer.com/content/pdf/bfm:978-3-031-56992-0/1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/evomusart.yml
+- year: 2025
+  url: https://www.evostar.org/2025/evomusart/
+  location: Trieste, Italy (Hybrid)
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/evomusart.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2024-11-15T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 52
+    accepted: 28
+    source_url: https://link.springer.com/content/pdf/bfm:978-3-031-90167-6/1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/evomusart.yml
+- year: 2026
+  url: https://www.evostar.org/2026/evomusart/
+  location: Toulouse, France (Hybrid)
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/evomusart.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2025-11-15T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 58
+    accepted: 28
+    source_url: https://link.springer.com/content/pdf/bfm:978-3-032-24350-8/1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/evomusart.yml
 - year: 2027
   url: https://www.evostar.org/2027/evomusart/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/evomusart.yml
@@ -30,6 +109,7 @@ editions:
     label: Full papers
     due: '2027-01-10T23:59:59-12:00'
     timezone_label: AoE
+  location: Mainz, Germany (hybrid)
 - year: 2028
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/evomusart.yml
   verified: '2026-12-10'

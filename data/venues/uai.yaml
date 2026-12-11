@@ -19,6 +19,66 @@ ranks:
   raw: A
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: http://auai.org/uai2021/
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/uai.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2021-02-20T23:59:59+00:00'
+    timezone_label: UTC+0
+  acceptance:
+    submitted: 777
+    accepted: 205
+    source_url: https://proceedings.mlr.press/v161/campos21a/campos21a.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/uai.yml
+- year: 2022
+  url: https://www.auai.org/uai2022/
+  location: Eindhoven, Netherlands (Hybrid)
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/uai.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2022-02-25T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2023
+  url: http://auai.org/uai2023/
+  location: Pittsburgh, PA, USA (Hybrid)
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/uai.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2023-02-17T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 778
+    accepted: 243
+    source_url: https://github.com/lixin4ever/Conference-Acceptance-Rate
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/uai.yml
+- year: 2024
+  url: http://auai.org/uai2024/
+  location: Barcelona, Spain (Hybrid)
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/uai.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2024-02-09T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 744
+    accepted: 200
+    source_url: https://raw.githubusercontent.com/mlresearch/v244/main/assets/kiyavash24a/kiyavash24a.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/uai.yml
+- year: 2025
+  url: https://www.auai.org/uai2025/
+  location: Rio de Janeiro, Brazil (Hybrid)
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/uai.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2025-02-10T23:59:59-12:00'
+    timezone_label: AoE
 - year: 2026
   url: https://www.auai.org/uai2026/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/uai.yml
@@ -27,6 +87,7 @@ editions:
   - kind: paper
     due: '2026-02-25T23:59:59-12:00'
     timezone_label: AoE
+  location: Amsterdam, Netherlands (Hybrid)
 - year: 2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/uai.yml
   verified: '2026-12-10'

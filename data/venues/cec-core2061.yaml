@@ -20,6 +20,64 @@ ranks:
   raw: B
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://cec2021.mini.pw.edu.pl/en/index.html
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/cec.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2021-02-23T23:59:59-12:00'
+    timezone_label: UTC-12
+- year: 2022
+  url: https://wcci2022.org/
+  location: Padua, Italy
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/cec.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2022-01-31T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2022-02-14T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2023
+  url: https://2023.ieee-cec.org/
+  location: Chicago, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/cec.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2023-01-27T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 230
+    accepted: 130
+    source_url: https://ieeexplore.ieee.org/abstract/document/10268824
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/cec.yml
+- year: 2024
+  url: https://2024.ieeewcci.org/
+  location: Yokohama, Japan (Hybrid)
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/cec.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2024-01-29T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 665
+    accepted: 350
+    source_url: https://confcats-siteplex.s3.us-east-1.amazonaws.com/wcci24/IEEE_WCCI_2024_Program_d597587f62.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/cec.yml
+- year: 2026
+  url: https://attend.ieee.org/wcci-2026/ieee-cec-2025/
+  location: Maastricht Exhibition & Congress Centre (MECC), The Netherlands
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/cec.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2026-01-31T23:59:59-12:00'
+    timezone_label: UTC-12
 - year: 2027
   url: https://ieeecec.org/2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/cec.yml
@@ -31,3 +89,4 @@ editions:
   - kind: notification
     due: '2027-04-07T23:59:59-12:00'
     timezone_label: UTC-12
+  location: Edinburgh, Scotland, UK

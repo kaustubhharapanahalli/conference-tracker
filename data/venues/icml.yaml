@@ -20,6 +20,100 @@ ranks:
   raw: A*
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://icml.cc/Conferences/2021
+  location: Virtual conference
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/icml.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2021-01-28T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    due: '2021-02-04T23:59:59-12:00'
+    timezone_label: UTC-12
+- year: 2022
+  url: https://icml.cc/Conferences/2022
+  location: Baltimore, Maryland USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/icml.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    label: Mandatory abstract deadline on Jan 20, 2022.
+    due: '2022-01-20T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    label: Mandatory abstract deadline on Jan 20, 2022.
+    due: '2022-01-27T23:59:59-12:00'
+    timezone_label: UTC-12
+- year: 2023
+  url: https://icml.cc/Conferences/2023
+  location: Hawaii Convention Center,Hawaii, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/icml.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: Single paper deadline at 15:00 EST; no separate abstract deadline.
+    due: '2023-01-26T07:59:59-12:00'
+    timezone_label: UTC-12
+  acceptance:
+    submitted: 6538
+    accepted: 1827
+    source_url: https://github.com/lixin4ever/Conference-Acceptance-Rate
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/icml.yml
+- year: 2024
+  url: https://icml.cc/Conferences/2024
+  location: Messe Wien Exhibition Congress Center, Vienna, Austria
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/icml.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: Paper Submissions Open on OpenReview Jan 09 2024 02:00 PM UTC
+    due: '2024-02-01T23:59:59-12:00'
+    timezone_label: UTC-12
+  acceptance:
+    submitted: 9473
+    accepted: 2609
+    source_url: https://csconfstats.xoveexu.com/
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/icml.yml
+- year: 2025
+  url: https://icml.cc/Conferences/2025
+  location: Vancouver Convention Center, Vancouver, Canada
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/icml.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    label: Paper Submissions Open on OpenReview Jan 08 2025 11:59 PM UTC
+    due: '2025-01-23T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    label: Paper Submissions Open on OpenReview Jan 08 2025 11:59 PM UTC
+    due: '2025-01-30T23:59:59-12:00'
+    timezone_label: UTC-12
+  acceptance:
+    submitted: 12107
+    accepted: 3260
+    source_url: https://x.com/CSProfKGD/status/1917934488295768526
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/icml.yml
+- year: 2026
+  url: https://icml.cc/Conferences/2026
+  location: Seoul, Korea
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/icml.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    label: Paper Submissions Open on OpenReview Jan 08 2026 12:00AM UTC-0
+    due: '2026-01-24T11:59:59+00:00'
+    timezone_label: UTC+0
+  - kind: paper
+    label: Paper Submissions Open on OpenReview Jan 08 2026 12:00AM UTC-0
+    due: '2026-01-29T11:59:59+00:00'
+    timezone_label: UTC+0
+  acceptance:
+    submitted: 24661
+    accepted: 6552
+    source_url: https://media.icml.cc/Conferences/ICML2026/ICML2026_Fact_Sheet.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/icml.yml
 - year: 2027
   url: https://icml.cc/Conferences/2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/icml.yml
@@ -40,3 +134,4 @@ editions:
     timezone_label: AoE
     source_url: https://icml.cc/Conferences/2027/CallForPapers
     verified: '2026-12-10'
+  location: Riocentro, Rio de Janeiro, Brazil

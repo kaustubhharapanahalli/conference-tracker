@@ -36,6 +36,33 @@ ranks:
   raw: B
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2023
+  url: https://ieee-cybermatics.org/2023/icpads/
+  location: Ocean Flower Island, Hainan, China
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/icpads.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2023-09-22T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2024
+  url: https://attend.ieee.org/icpads/
+  location: Belgrade, Serbia
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/icpads.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2024-07-15T23:59:59-07:00'
+    timezone_label: UTC-7
+- year: 2025
+  url: http://ieee-icpads.org.cn/
+  location: Hefei, China
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/icpads.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2025-08-31T18:00:00+08:00'
+    timezone_label: UTC+8
 - year: 2026
   url: https://www.cloud-conf.net/icpads2026
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/icpads.yml
@@ -44,6 +71,7 @@ editions:
   - kind: paper
     due: '2026-08-15T23:59:59-12:00'
     timezone_label: AoE
+  location: Tokyo, Japan
 - year: 2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/icpads.yml
   verified: '2026-12-10'

@@ -24,6 +24,105 @@ ranks:
   raw: A
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://asiaccs2021.comp.polyu.edu.hk/
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/asiaccs.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: Round 1
+    due: '2020-08-22T06:59:00-05:00'
+    timezone_label: UTC-5
+  - kind: paper
+    label: Round 2
+    due: '2020-12-12T07:59:00-05:00'
+    timezone_label: UTC-5
+  acceptance:
+    submitted: 362
+    accepted: 70
+    source_url: https://asiaccs21.hotcrp.com/
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SC/asiaccs.yml
+- year: 2022
+  url: https://asiaccs2022.conferenceservice.jp/
+  location: Nagasaki, Japan
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/asiaccs.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: Round 1
+    due: '2021-07-30T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Round 2
+    due: '2021-11-19T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 463
+    accepted: 85
+    source_url: https://asiaccs2022.conferenceservice.jp/doc/asiaccs22_opening_remark_pcc.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SC/asiaccs.yml
+- year: 2023
+  url: https://asiaccs2023.org/
+  location: Melbourne, Australia
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/asiaccs.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: Round 1
+    due: '2022-09-01T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Round 2
+    due: '2022-12-15T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 429
+    accepted: 74
+    source_url: https://asiaccs2023.org/wp-content/uploads/2023/07/Handbook.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SC/asiaccs.yml
+- year: 2024
+  url: https://asiaccs2024.sutd.edu.sg/
+  location: Singapore
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/asiaccs.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: Round 1
+    due: '2023-08-21T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Round 2
+    due: '2023-12-07T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2025
+  url: https://asiaccs2025.hust.edu.vn/
+  location: Hanoi, Vietnam
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/asiaccs.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: Round 1
+    due: '2024-09-20T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Round 2
+    due: '2025-01-20T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2026
+  url: https://asiaccs2026.cse.iitkgp.ac.in/
+  location: Bangalore, India
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/asiaccs.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: Round 1
+    due: '2025-08-25T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Round 2
+    due: '2025-12-12T23:59:59-12:00'
+    timezone_label: AoE
 - year: 2027
   url: https://asiaccs2027.cityu.edu.mo/index.html
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/asiaccs.yml
@@ -65,3 +164,4 @@ editions:
     timezone_label: AoE
     source_url: https://asiaccs2027.cityu.edu.mo/call-for-papers/index.html
     verified: '2026-12-10'
+  location: Macau, China

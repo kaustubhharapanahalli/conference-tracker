@@ -21,6 +21,34 @@ ranks:
   raw: C
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2022
+  url: https://www.ieee-smart-world.org/2022/uic/
+  location: Haikou, China (Hybrid)
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/HI/uic.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2022-09-20T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2023
+  url: https://ieee-smart-world-congress.org/program/uic2023/overview
+  location: Portsmouth, United Kingdom
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/HI/uic.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2023-04-14T23:59:59-08:00'
+    timezone_label: UTC-8
+- year: 2025
+  url: https://ieee-swc-2025.github.io/uic/
+  location: Calgary, Alberta, Canada
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/HI/uic.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: Conference Papers
+    due: '2025-05-01T23:59:59-04:00'
+    timezone_label: UTC-4
 - year: 2026
   url: https://swc-ieee-2026.github.io/uic/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/HI/uic.yml
@@ -29,6 +57,7 @@ editions:
   - kind: paper
     due: '2026-05-31T23:59:59+02:00'
     timezone_label: UTC+2
+  location: Rende, Italy
 - year: 2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/HI/uic.yml
   verified: '2026-12-10'

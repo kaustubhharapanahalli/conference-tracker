@@ -20,6 +20,105 @@ ranks:
   raw: A*
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://infocom2021.ieee-infocom.org/
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/infocom.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    label: Abstract soft; full hard
+    due: '2020-08-08T23:59:59-04:00'
+    timezone_label: UTC-4
+  - kind: paper
+    label: Abstract soft; full hard
+    due: '2020-08-15T23:59:59-04:00'
+    timezone_label: UTC-4
+- year: 2022
+  url: https://infocom2022.ieee-infocom.org/
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/infocom.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2021-07-24T23:59:59-04:00'
+    timezone_label: UTC-4
+  - kind: paper
+    due: '2021-07-31T23:59:59-04:00'
+    timezone_label: UTC-4
+  acceptance:
+    submitted: 1129
+    accepted: 224
+    source_url: https://infocom2022.ieee-infocom.org/program/chairs-messages.html
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/NW/infocom.yml
+- year: 2023
+  url: https://infocom2023.ieee-infocom.org/
+  location: New York, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/infocom.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2022-07-25T23:59:59-04:00'
+    timezone_label: UTC-4
+  - kind: paper
+    due: '2022-08-01T23:59:59-04:00'
+    timezone_label: UTC-4
+  acceptance:
+    submitted: 1312
+    accepted: 252
+    source_url: https://infocom2023.ieee-infocom.org/chairs-messages
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/NW/infocom.yml
+- year: 2024
+  url: https://infocom2024.ieee-infocom.org/
+  location: Vancouver, Canada
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/infocom.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2023-07-24T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2023-07-31T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 1307
+    accepted: 256
+    source_url: https://csconfstats.xoveexu.com/
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/NW/infocom.yml
+- year: 2025
+  url: https://infocom2025.ieee-infocom.org/
+  location: London, United Kingdom
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/infocom.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2024-07-24T23:59:59-07:00'
+    timezone_label: UTC-7
+  - kind: paper
+    due: '2024-07-31T23:59:59-07:00'
+    timezone_label: UTC-7
+  acceptance:
+    submitted: 1458
+    accepted: 272
+    source_url: https://infocom2025.ieee-infocom.org/program/chairs-messages
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/NW/infocom.yml
+- year: 2026
+  url: https://infocom2026.ieee-infocom.org/
+  location: Tokyo, Japan
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/infocom.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2025-07-24T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2025-07-31T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 1740
+    accepted: 327
+    source_url: https://infocom2026.ieee-infocom.org/chairs-message
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/NW/infocom.yml
 - year: 2027
   url: https://infocom2027.ieee-infocom.org/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/infocom.yml
@@ -35,6 +134,7 @@ editions:
     timezone_label: AoE
     source_url: https://infocom2027.ieee-infocom.org/call-papers
     verified: '2026-12-10'
+  location: Honolulu, HI, USA
 - year: 2028
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/infocom.yml
   verified: '2026-12-10'

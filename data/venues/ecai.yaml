@@ -21,6 +21,83 @@ ranks:
   raw: A
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2022
+  url: https://ijcai-22.org/
+  location: Vienna, Austria
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/ecai.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    label: Joint IJCAI-ECAI
+    due: '2022-01-08T12:59:00+01:00'
+    timezone_label: UTC+1
+  - kind: paper
+    label: Joint IJCAI-ECAI
+    due: '2022-01-14T23:59:59+01:00'
+    timezone_label: UTC+1
+  acceptance:
+    submitted: 4537
+    accepted: 679
+    source_url: https://www.ijcai.org/proceedings/2022/preface.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/ecai.yml
+- year: 2023
+  url: https://ecai2023.eu/
+  location: Kraków, Poland
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/ecai.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2023-05-02T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    due: '2023-05-08T23:59:59-12:00'
+    timezone_label: UTC-12
+  acceptance:
+    submitted: 1631
+    accepted: 391
+    source_url: https://github.com/tranhungnghiep/AI-Conference-Info
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/ecai.yml
+- year: 2024
+  url: https://www.ecai2024.eu/
+  location: Santiago de Compostela
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/ecai.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2024-04-19T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    due: '2024-04-25T23:59:59-12:00'
+    timezone_label: UTC-12
+  acceptance:
+    submitted: 2344
+    accepted: 547
+    source_url: https://github.com/tranhungnghiep/AI-Conference-Info
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/ecai.yml
+- year: 2025
+  url: https://ecai2025.org/deadlines/
+  location: Bologna, ITALY
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/ecai.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2025-04-29T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    due: '2025-05-06T23:59:59-12:00'
+    timezone_label: UTC-12
+- year: 2026
+  url: https://2026.ijcai.org/
+  location: Bremen, Germany
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/ecai.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2026-01-12T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    due: '2026-01-19T23:59:59-12:00'
+    timezone_label: UTC-12
 - year: 2027
   url: https://ecai2027.org/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/ecai.yml
@@ -50,3 +127,4 @@ editions:
     timezone_label: AoE
     source_url: https://ecai2027.org/
     verified: '2026-12-10'
+  location: Athens, Greece

@@ -24,6 +24,86 @@ ranks:
   raw: B
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2022
+  url: https://recomb.org/recomb2022/
+  location: La Jolla, CA, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/MX/recomb.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2021-11-04T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2021-11-04T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 188
+    accepted: 40
+    source_url: https://link.springer.com/content/pdf/bfm:978-3-031-04749-7/1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/MX/recomb.yml
+- year: 2023
+  url: https://recomb.org/recomb2023/
+  location: Istanbul, Turkey
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/MX/recomb.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2022-10-07T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2022-10-14T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 188
+    accepted: 44
+    source_url: https://link.springer.com/content/pdf/bfm:978-3-031-29119-7/1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/MX/recomb.yml
+- year: 2024
+  url: https://recomb.org/recomb2024/
+  location: Cambridge, MA, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/MX/recomb.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2023-10-23T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2023-11-03T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 352
+    accepted: 57
+    source_url: https://link.springer.com/content/pdf/bfm:978-1-0716-3989-4/1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/MX/recomb.yml
+- year: 2025
+  url: https://recomb.org/recomb2025/index.html
+  location: Seoul, Korea
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/MX/recomb.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2024-10-16T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2024-10-25T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 339
+    accepted: 55
+    source_url: https://link.springer.com/content/pdf/bfm:978-3-031-90252-9/1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/MX/recomb.yml
+- year: 2026
+  url: https://recomb.org/recomb2026/
+  location: Thessaloniki, Greece
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/MX/recomb.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2025-11-07T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2025-11-20T23:59:59-12:00'
+    timezone_label: AoE
 - year: 2027
   url: https://recomb.org/recomb2027/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/MX/recomb.yml
@@ -38,6 +118,7 @@ editions:
   - kind: notification
     due: '2026-12-22T23:59:59-12:00'
     timezone_label: AoE
+  location: Toronto, Canada
 - year: 2028
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/MX/recomb.yml
   verified: '2026-12-10'

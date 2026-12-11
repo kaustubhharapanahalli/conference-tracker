@@ -20,6 +20,81 @@ ranks:
   raw: A
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://2021.eacl.org/
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/eacl.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2020-10-07T23:59:59-12:00'
+    timezone_label: UTC-12
+  acceptance:
+    submitted: 1400
+    accepted: 326
+    source_url: https://aclanthology.org/2021.eacl-main.0.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/eacl.yml
+- year: 2023
+  url: https://2023.eacl.org/
+  location: Dubrovnik, Croatia (Hybrid)
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/eacl.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    label: Direct submission
+    due: '2022-10-13T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    label: ARR submission
+    due: '2022-10-15T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    label: Direct submission
+    due: '2022-10-20T23:59:59-12:00'
+    timezone_label: UTC-12
+  acceptance:
+    submitted: 1166
+    accepted: 281
+    source_url: https://aclanthology.org/2023.findings-eacl.0.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/eacl.yml
+- year: 2024
+  url: https://2024.eacl.org/
+  location: St. Julians, Malta (Hybrid)
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/eacl.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: ARR Submission
+    due: '2023-10-15T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    label: Commitment deadline for papers reviewed by ARR
+    due: '2023-12-20T23:59:59-12:00'
+    timezone_label: UTC-12
+  acceptance:
+    submitted: 1114
+    accepted: 226
+    source_url: https://aclanthology.org/2024.eacl-long.0.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/eacl.yml
+- year: 2026
+  url: https://2026.eacl.org/
+  location: Rabat, Morocco (Hybrid)
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/eacl.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: ARR Submission
+    due: '2025-10-06T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Commitment deadline for papers reviewed by ARR
+    due: '2025-12-14T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 2200
+    accepted: 445
+    source_url: https://aclanthology.org/2026.eacl-long.0.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/eacl.yml
 - year: 2027
   url: https://2027.eacl.org/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/eacl.yml
@@ -47,6 +122,7 @@ editions:
     timezone_label: UTC-12
     source_url: https://2027.eacl.org/calls/papers/
     verified: '2026-12-10'
+  location: Athens, Greece
 - year: 2028
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/eacl.yml
   verified: '2026-12-10'

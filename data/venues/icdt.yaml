@@ -15,6 +15,160 @@ ranks:
   raw: A
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://edbticdt2021.cs.ucy.ac.cy/index.html
+  location: Online
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/icdt.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    label: First cycle
+    due: '2020-04-02T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: First cycle
+    due: '2020-04-09T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: abstract
+    label: Second cycle
+    due: '2020-09-21T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Second cycle
+    due: '2020-09-28T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 42
+    accepted: 20
+    source_url: https://drops.dagstuhl.de/storage/00lipics/lipics-vol186-icdt2021/LIPIcs.ICDT.2021.0/LIPIcs.ICDT.2021.0.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/DB/icdt.yml
+- year: 2022
+  url: https://conferences.inf.ed.ac.uk/edbticdt2022/
+  location: Online
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/icdt.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    label: First cycle
+    due: '2021-04-03T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: First cycle
+    due: '2021-04-10T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: abstract
+    label: Second cycle
+    due: '2021-09-13T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Second cycle
+    due: '2021-09-20T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 41
+    accepted: 16
+    source_url: https://drops.dagstuhl.de/storage/00lipics/lipics-vol220-icdt2022/LIPIcs.ICDT.2022.0/LIPIcs.ICDT.2022.0.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/DB/icdt.yml
+- year: 2023
+  url: http://edbticdt2023.cs.uoi.gr/
+  location: Ioannina, Greece (Hybrid)
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/icdt.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    label: First cycle
+    due: '2022-03-14T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: First cycle
+    due: '2022-03-21T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: abstract
+    label: Second cycle
+    due: '2022-09-14T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Second cycle
+    due: '2022-09-21T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 49
+    accepted: 21
+    source_url: https://drops.dagstuhl.de/storage/00lipics/lipics-vol255-icdt2023/LIPIcs.ICDT.2023.0/LIPIcs.ICDT.2023.0.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/DB/icdt.yml
+- year: 2024
+  url: https://dastlab.github.io/edbticdt2024/
+  location: Paestum, Italy
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/icdt.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    label: First cycle
+    due: '2023-03-20T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: First cycle
+    due: '2023-03-27T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: abstract
+    label: Second cycle
+    due: '2023-09-13T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Second cycle
+    due: '2023-09-20T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 74
+    accepted: 22
+    source_url: https://drops.dagstuhl.de/storage/00lipics/lipics-vol290-icdt2024/LIPIcs.ICDT.2024.0/LIPIcs.ICDT.2024.0.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/DB/icdt.yml
+- year: 2025
+  url: https://edbticdt2025.upc.edu/
+  location: Barcelona, Spain
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/icdt.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2024-03-18T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2024-03-18T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: abstract
+    due: '2024-09-19T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2024-09-19T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 80
+    accepted: 29
+    source_url: https://drops.dagstuhl.de/storage/00lipics/lipics-vol328-icdt2025/LIPIcs.ICDT.2025.0/LIPIcs.ICDT.2025.0.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/DB/icdt.yml
+- year: 2026
+  url: https://edbticdt2026.github.io/
+  location: Tampere, Finland
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/icdt.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2025-03-13T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2025-03-20T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: abstract
+    due: '2025-09-03T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2025-09-10T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 73
+    accepted: 20
+    source_url: https://drops.dagstuhl.de/storage/00lipics/lipics-vol365-icdt2026/LIPIcs.ICDT.2026.0/LIPIcs.ICDT.2026.0.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/DB/icdt.yml
 - year: 2027
   url: https://edbticdt2027.github.io/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/icdt.yml
@@ -41,6 +195,7 @@ editions:
   - kind: notification
     due: '2026-12-01T23:59:59-12:00'
     timezone_label: AoE
+  location: Lille, France
 - year: 2028
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/icdt.yml
   verified: '2026-12-10'

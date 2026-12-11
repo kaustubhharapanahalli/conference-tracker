@@ -15,6 +15,72 @@ ranks:
   raw: B
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://easychair.org/cfp/iconip2021
+  location: Bali, Indonesia (Online)
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/iconip.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2021-07-14T23:59:59+07:00'
+    timezone_label: UTC+7
+- year: 2022
+  url: https://www.apnns.org/ICONIP2022/
+  location: Online
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/iconip.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2022-07-28T23:59:59-12:00'
+    timezone_label: UTC-12
+  acceptance:
+    submitted: 1003
+    accepted: 359
+    source_url: https://link.springer.com/content/pdf/bfm:978-3-031-30105-6/1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/iconip.yml
+- year: 2023
+  url: https://www.apnns.org/conferences/
+  location: Changsha, China
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/iconip.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2023-06-30T11:59:00-08:00'
+    timezone_label: UTC-8
+  acceptance:
+    submitted: 1274
+    accepted: 650
+    source_url: https://link.springer.com/content/pdf/bfm:978-981-99-8141-0/1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/iconip.yml
+- year: 2024
+  url: http://iconip2024.org/
+  location: Auckland, New Zealand (Hybrid)
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/iconip.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2024-07-22T23:59:59-12:00'
+    timezone_label: UTC-12
+  acceptance:
+    submitted: 1301
+    accepted: 790
+    source_url: https://link.springer.com/content/pdf/bfm:978-981-96-6966-0/1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/iconip.yml
+- year: 2025
+  url: https://iconip2025.apnns.org/
+  location: Okinawa, Japan
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/iconip.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    label: Abstract registration verified; conflicting full-paper cutoff
+    due: '2025-05-23T00:00:00-12:00'
+    timezone_label: UTC-12
+  acceptance:
+    submitted: 1092
+    accepted: 426
+    source_url: https://link.springer.com/content/pdf/bfm:978-981-95-4367-0/1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/iconip.yml
 - year: 2026
   url: https://www.iconip2026.org/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/iconip.yml
@@ -26,6 +92,7 @@ editions:
   - kind: notification
     due: '2026-08-14T23:59:59-12:00'
     timezone_label: UTC-12
+  location: Melbourne, Australia
 - year: 2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/iconip.yml
   verified: '2026-12-10'

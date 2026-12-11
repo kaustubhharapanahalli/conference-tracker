@@ -19,6 +19,108 @@ ranks:
   raw: A*
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://cse.buffalo.edu/socg21/
+  location: Online
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CT/socg.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2020-11-25T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2020-12-02T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 164
+    accepted: 58
+    source_url: https://drops.dagstuhl.de/storage/00lipics/lipics-vol189-socg2021/LIPIcs.SoCG.2021.0/LIPIcs.SoCG.2021.0.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/CT/socg.yml
+- year: 2022
+  url: https://www.inf.fu-berlin.de/inst/ag-ti/socg22/
+  location: Berlin, Germany
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CT/socg.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2021-11-25T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2021-12-02T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 174
+    accepted: 64
+    source_url: https://drops.dagstuhl.de/storage/00lipics/lipics-vol224-socg2022/LIPIcs.SoCG.2022.0/LIPIcs.SoCG.2022.0.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/CT/socg.yml
+- year: 2023
+  url: https://cs.utdallas.edu/SOCG23/index.html
+  location: Dallas, Texas, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CT/socg.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2022-11-25T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2022-12-02T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 175
+    accepted: 61
+    source_url: https://drops.dagstuhl.de/storage/00lipics/lipics-vol258-socg2023/LIPIcs.SoCG.2023.0/LIPIcs.SoCG.2023.0.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/CT/socg.yml
+- year: 2024
+  url: https://socg24.athenarc.gr/socg.html
+  location: Athens, Greece
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CT/socg.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2023-11-24T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2023-12-01T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 235
+    accepted: 82
+    source_url: https://drops.dagstuhl.de/storage/00lipics/lipics-vol293-socg2024/LIPIcs.SoCG.2024.0/LIPIcs.SoCG.2024.0.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/CT/socg.yml
+- year: 2025
+  url: https://socg25.github.io/
+  location: Kanazawa, Japan
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CT/socg.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2024-11-26T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2024-12-03T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 225
+    accepted: 78
+    source_url: https://drops.dagstuhl.de/storage/00lipics/lipics-vol332-socg2025/LIPIcs.SoCG.2025.0/LIPIcs.SoCG.2025.0.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/CT/socg.yml
+- year: 2026
+  url: https://cgweek26.computational-geometry.org/contribute/
+  location: New Brunswick, New Jersey, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CT/socg.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2025-11-25T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2025-12-02T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 272
+    accepted: 95
+    source_url: https://drops.dagstuhl.de/storage/00lipics/lipics-vol367-socg2026/LIPIcs.SoCG.2026.0/LIPIcs.SoCG.2026.0.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/CT/socg.yml
 - year: 2027
   url: https://cgweek27.computational-geometry.org/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CT/socg.yml
@@ -32,6 +134,7 @@ editions:
     label: 'Submission registration: November 25, 2026, 23:59 AoE'
     due: '2027-02-05T23:59:59-12:00'
     timezone_label: AoE
+  location: Bengaluru, India
 - year: 2028
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CT/socg.yml
   verified: '2026-12-10'

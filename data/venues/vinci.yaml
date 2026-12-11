@@ -15,6 +15,50 @@ ranks:
   raw: C
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://hpi.de/doellner/cgs-news/papers-accepted-for-vinci-2021.html
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/vinci.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2021-05-13T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2022
+  url: https://vinci-conf.github.io/website/
+  location: Chur, Switzerland
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/vinci.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2022-05-06T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2023
+  url: https://www.hkust-gz.edu.cn/zh/?p=5197%2F
+  location: Guangzhou, China
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/vinci.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2023-05-01T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2024
+  url: https://iaa.nycu.edu.tw/?p=7565
+  location: Hsinchu, Taiwan
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/vinci.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2024-06-05T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2025
+  url: https://vinci2025.games.cg.jku.at
+  location: Linz, Austria
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/vinci.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2025-06-27T23:59:59-12:00'
+    timezone_label: AoE
 - year: 2026
   url: https://vinci-symp.org/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/vinci.yml
@@ -23,6 +67,7 @@ editions:
   - kind: paper
     due: '2026-07-29T23:59:59-12:00'
     timezone_label: AoE
+  location: Hangzhou, China
 - year: 2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/vinci.yml
   verified: '2026-12-10'

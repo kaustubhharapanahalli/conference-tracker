@@ -16,6 +16,78 @@ ranks:
   raw: B
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2022
+  url: http://iceccs2022.xsrv.jp/
+  location: Online
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/iceccs.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    label: Optional abstract
+    due: '2021-10-01T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Optional abstract
+    due: '2021-10-15T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 55
+    accepted: 24
+    source_url: https://doi.org/10.1109/ICECCS54210.2022.00005
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/iceccs.yml
+- year: 2023
+  url: https://www.irit.fr/iceccs2023/
+  location: Toulouse, France
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/iceccs.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2023-01-16T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2023-01-16T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 58
+    accepted: 22
+    source_url: https://doi.org/10.1109/ICECCS59891.2023.00005
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/iceccs.yml
+- year: 2024
+  url: https://cyprusconferences.org/iceccs2024/
+  location: Limassol, Cyprus
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/iceccs.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2023-12-29T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2024-01-05T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 68
+    accepted: 22
+    source_url: https://link.springer.com/content/pdf/bfm:978-3-031-66456-4/1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/iceccs.yml
+- year: 2025
+  url: https://iceccs2025-hangzhou.github.io/
+  location: Hangzhou, China
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/iceccs.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    label: Optional abstract
+    due: '2025-01-28T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Optional abstract
+    due: '2025-02-11T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 70
+    accepted: 24
+    source_url: https://link.springer.com/content/pdf/bfm:978-3-032-00828-2/1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/iceccs.yml
 - year: 2026
   url: https://formal-analysis.com/iceccs/2026/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/iceccs.yml
@@ -27,6 +99,7 @@ editions:
   - kind: paper
     due: '2026-07-20T23:59:59-12:00'
     timezone_label: AoE
+  location: Brisbane, Australia
 - year: 2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/iceccs.yml
   verified: '2026-12-10'

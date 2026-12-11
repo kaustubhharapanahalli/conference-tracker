@@ -15,6 +15,81 @@ ranks:
   raw: C
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://e-nns.org/icann2021/
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/icann.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2021-04-15T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 496
+    accepted: 265
+    source_url: https://link.springer.com/book/10.1007/978-3-030-86362-3
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/icann.yml
+- year: 2022
+  url: https://e-nns.org/icann2022/
+  location: Bristol, UK (Hybrid)
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/icann.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2022-04-13T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 561
+    accepted: 255
+    source_url: https://link.springer.com/book/10.1007/978-3-031-15919-0
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/icann.yml
+- year: 2023
+  url: https://e-nns.org/icann2023/
+  location: Heraklion, Crete, Greece (Hybrid)
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/icann.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2023-04-19T23:59:59-12:00'
+    timezone_label: UTC-12
+  acceptance:
+    submitted: 947
+    accepted: 426
+    source_url: https://link.springer.com/book/10.1007/978-3-031-44207-0
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/icann.yml
+- year: 2024
+  url: https://e-nns.org/icann2024/
+  location: Lugano-Viganello, Switzerland
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/icann.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: March 29 updates only
+    due: '2024-03-26T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2025
+  url: https://e-nns.org/icann2025/
+  location: Kaunas, Lithuania
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/icann.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2025-03-29T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 375
+    accepted: 170
+    source_url: https://link.springer.com/book/10.1007/978-3-032-04558-4
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/icann.yml
+- year: 2026
+  url: https://e-nns.org/icann2026/
+  location: Conference center of the School of Psychology, University of Padua, Italy
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/icann.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2026-03-30T23:59:59-12:00'
+    timezone_label: AoE
 - year: 2027
   url: https://e-nns.org/icann2027/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/icann.yml
@@ -24,3 +99,4 @@ editions:
     due: '2027-03-30T23:59:59-12:00'
     timezone_label: AoE
     estimated: true
+  location: Linköping, Sweden

@@ -16,6 +16,101 @@ ranks:
   raw: A
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://icsme2021.github.io/
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/icsme.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2021-04-26T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2021-04-29T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 201
+    accepted: 43
+    source_url: https://doi.org/10.1109/ICSME52107.2021.00005
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/icsme.yml
+- year: 2022
+  url: https://cyprusconferences.org/icsme2022/
+  location: Limassol, Cyprus
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/icsme.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2022-03-25T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2022-04-01T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 136
+    accepted: 31
+    source_url: https://doi.org/10.1109/ICSME55016.2022.00005
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/icsme.yml
+- year: 2023
+  url: https://conf.researchr.org/home/icsme-2023
+  location: Bogota, Colombia
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/icsme.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2023-04-20T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2023-04-27T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 119
+    accepted: 27
+    source_url: https://doi.org/10.1109/ICSME58846.2023.00006
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/icsme.yml
+- year: 2024
+  url: https://conf.researchr.org/home/icsme-2024
+  location: Flagstaff, Arizona, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/icsme.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    label: CFP 23:59 vs date table 23:39
+    due: '2024-04-04T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 192
+    accepted: 49
+    source_url: https://doi.org/10.1109/ICSME58944.2024.00006
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/icsme.yml
+- year: 2025
+  url: https://conf.researchr.org/home/icsme-2025
+  location: Auckland, New Zealand
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/icsme.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2025-03-06T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2025-03-13T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 188
+    accepted: 45
+    source_url: https://doi.org/10.1109/ICSME64153.2025.00006
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/icsme.yml
+- year: 2026
+  url: https://conf.researchr.org/home/icsme-2026
+  location: Benevento, Italy
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/icsme.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2026-02-27T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2026-03-06T23:59:59-12:00'
+    timezone_label: AoE
 - year: 2027
   url: https://conf.researchr.org/home/icsme-2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/icsme.yml
@@ -45,3 +140,4 @@ editions:
     timezone_label: AoE
     source_url: https://conf.researchr.org/home/icsme-2027
     verified: '2026-12-10'
+  location: Toronto, Canada

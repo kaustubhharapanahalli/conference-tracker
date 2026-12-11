@@ -15,7 +15,7 @@ code is `src/conftrack/ics.py`.
 
 | Feed                       | Holds                                                                                                   |
 | -------------------------- | ------------------------------------------------------------------------------------------------------- |
-| `data/ics/venues/<id>.ics` | Every deadline of one venue, of every kind, past and future                                             |
+| `data/ics/venues/<id>.ics` | Every deadline of one venue, of every kind, from the past year and the future                           |
 | `data/ics/areas/<id>.ics`  | Abstract and full-paper deadlines of venues in that area or its sub-areas that have a current CORE rank |
 
 A venue or area with no deadlines gets no feed, because an iCalendar file
@@ -25,6 +25,12 @@ must hold at least one event. The data file lists the feeds that were built
 above the tables. Area feeds keep to submission deadlines and current ranks
 because that is what the site shows by default; a venue's own feed has the
 rest.
+
+Feeds leave out an edition whose deadlines all fell more than a year (365
+days) before the build date (`FEED_HISTORY`). Card #12 ("Resubmit-next view
+and venue history pages") added each venue's past editions, most of them back to 2021;
+in a calendar those would be years of finished deadlines, which a reader
+has no use for. They stay on the venue's page.
 
 ## How an event is written
 
@@ -56,8 +62,10 @@ The rules are from RFC 5545, the iCalendar standard.
 `tests/unit/test_ics.py` checks escaping, line folding at 75 octets without
 splitting a character, CRLF line ends, the event fields, stable `UID`s, the
 guards (a time without an offset, an unknown kind, an empty calendar, a
-repeated `UID`) and that feeds do not depend on input order. Calendars and feeds
-are also read back with the `icalendar` package, an independent parser.
+repeated `UID`), that feeds do not depend on input order, and that an
+edition more than a year past is left out while a recent one is kept.
+Calendars and feeds are also read back with the `icalendar` package, an
+independent parser.
 `tests/functional/test_ics_cli.py` runs the CLI from import to build. It
 checks that a rebuild gives the same bytes, and that a feed no longer built
 is deleted.

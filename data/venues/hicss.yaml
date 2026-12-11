@@ -15,6 +15,85 @@ ranks:
   raw: A
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://hicss.hawaii.edu/
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/HI/hicss.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2020-07-15T23:59:59-10:00'
+    timezone_label: UTC-10
+- year: 2022
+  url: https://hicss.hawaii.edu/
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/HI/hicss.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2021-06-15T23:59:59-10:00'
+    timezone_label: UTC-10
+  acceptance:
+    submitted: 1553
+    accepted: 759
+    source_url: https://aisel.aisnet.org/hicss-55/
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/HI/hicss.yml
+- year: 2023
+  url: https://hicss.hawaii.edu/
+  location: Maui, Hawaii, USA (hybrid)
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/HI/hicss.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2022-06-15T23:59:59-10:00'
+    timezone_label: UTC-10
+  acceptance:
+    submitted: 1429
+    accepted: 678
+    source_url: https://aisel.aisnet.org/hicss-56/
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/HI/hicss.yml
+- year: 2024
+  url: https://hicss.hawaii.edu/
+  location: Honolulu, Hawaii, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/HI/hicss.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2023-06-15T23:59:59-10:00'
+    timezone_label: UTC-10
+  acceptance:
+    submitted: 1620
+    accepted: 764
+    source_url: https://www.hawaii.edu/news/2024/01/12/hicss-harc-2024/
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/HI/hicss.yml
+- year: 2025
+  url: https://hicss.hawaii.edu/
+  location: Waikoloa, Hawaii, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/HI/hicss.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2024-06-15T23:59:59-10:00'
+    timezone_label: UTC-10
+  acceptance:
+    submitted: 1516
+    accepted: 736
+    source_url: https://www.hawaii.edu/news/2025/01/16/harc-hicss-2025/
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/HI/hicss.yml
+- year: 2026
+  url: https://hicss.hawaii.edu/
+  location: Maui, Hawaii, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/HI/hicss.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2025-06-15T23:59:59-10:00'
+    timezone_label: UTC-10
+  acceptance:
+    submitted: 1559
+    accepted: 727
+    source_url: https://www.hawaii.edu/news/2026/01/22/hicss-59/
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/HI/hicss.yml
 - year: 2027
   url: https://hicss.hawaii.edu/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/HI/hicss.yml
@@ -28,6 +107,7 @@ editions:
     label: Paper Submission Deadline
     due: '2026-09-11T23:59:59-10:00'
     timezone_label: UTC-10
+  location: Big Island, Hawaii, USA
 - year: 2028
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/HI/hicss.yml
   verified: '2026-12-10'

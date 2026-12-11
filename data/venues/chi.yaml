@@ -15,6 +15,103 @@ ranks:
   raw: A*
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://chi2021.acm.org/
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/HI/chi.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2020-09-10T12:00:00-07:00'
+    timezone_label: UTC-7
+  - kind: paper
+    due: '2020-09-17T12:00:00-07:00'
+    timezone_label: UTC-7
+- year: 2022
+  url: https://chi2022.acm.org/
+  location: New Orleans, Louisiana, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/HI/chi.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2021-09-02T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2021-09-09T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 2579
+    accepted: 637
+    source_url: https://github.com/emeryberger/csconferences
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/HI/chi.yml
+- year: 2023
+  url: https://chi2023.acm.org/
+  location: Hamburg, Germany
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/HI/chi.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2022-09-08T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2022-09-15T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 3180
+    accepted: 879
+    source_url: https://csconfstats.xoveexu.com/
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/HI/chi.yml
+- year: 2024
+  url: http://chi2024.acm.org/
+  location: Honolulu, Hawaii, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/HI/chi.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2023-09-07T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2023-09-14T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 4028
+    accepted: 1060
+    source_url: https://chi2024.acm.org/2024/01/29/chi-2024-papers-track-post-pc-outcomes-report/
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/HI/chi.yml
+- year: 2025
+  url: https://chi2025.acm.org/
+  location: Yokohama, Japan
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/HI/chi.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2024-09-05T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2024-09-12T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 5014
+    accepted: 1249
+    source_url: https://chi2025.acm.org/chi-2025-papers-track-post-pc-outcomes-report/
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/HI/chi.yml
+- year: 2026
+  url: https://chi2026.acm.org/
+  location: Centre de Convencions Internacional de Barcelona, Barcelona, Spain
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/HI/chi.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2025-09-04T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2025-09-11T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 6730
+    accepted: 1705
+    source_url: https://chi2026.acm.org/2026/02/06/insights-into-the-papers-track-post-pc-meeting-outcomes/
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/HI/chi.yml
 - year: 2027
   url: https://chi2027.acm.org/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/HI/chi.yml
@@ -35,6 +132,7 @@ editions:
     timezone_label: AoE
     source_url: https://chi2027.acm.org/
     verified: '2026-12-10'
+  location: David L. Lawrence Convention Center, Pittsburgh, USA
 - year: 2028
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/HI/chi.yml
   verified: '2026-12-10'

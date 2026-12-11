@@ -15,6 +15,100 @@ ranks:
   raw: A
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://2021.splashcon.org/track/splash-2021-oopsla
+  location: Chicago, Illinois, USA and Online
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/oopsla.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2021-04-16T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 205
+    accepted: 71
+    source_url: https://2021.splashcon.org/track/splash-2021-oopsla
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/oopsla.yml
+- year: 2022
+  url: https://2022.splashcon.org/track/splash-2022-oopsla
+  location: Online and Auckland, New Zealand
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/oopsla.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: Round 1
+    due: '2021-10-12T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Round 2
+    due: '2022-04-15T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2023
+  url: https://2023.splashcon.org/track/splash-2023-oopsla
+  location: Cascais, Portugal
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/oopsla.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: Round 1
+    due: '2022-10-28T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Round 2
+    due: '2023-04-14T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 304
+    accepted: 110
+    source_url: https://github.com/emeryberger/csconferences
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/oopsla.yml
+- year: 2024
+  url: https://2024.splashcon.org/track/splash-2024-oopsla
+  location: Pasadena, United States
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/oopsla.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: Round 1
+    due: '2023-10-21T07:59:59-04:00'
+    timezone_label: UTC-4
+  - kind: paper
+    label: Round 2
+    due: '2024-04-06T07:59:59-04:00'
+    timezone_label: UTC-4
+  acceptance:
+    submitted: 384
+    accepted: 148
+    source_url: https://oopsla24.hotcrp.com/
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/oopsla.yml
+- year: 2025
+  url: https://2025.splashcon.org/track/OOPSLA
+  location: Singapore
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/oopsla.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: Round 1
+    due: '2024-10-15T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    label: Round 2
+    due: '2025-03-25T23:59:59-12:00'
+    timezone_label: UTC-12
+- year: 2026
+  url: https://conf.researchr.org/track/splash-2026/oopsla-2026
+  location: Oakland, California, United States
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/oopsla.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: Round 1
+    due: '2025-10-10T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    label: Round 2
+    due: '2026-03-17T23:59:59-12:00'
+    timezone_label: UTC-12
 - year: 2027
   url: https://2027.splashcon.org/track/splashoopsla2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/oopsla.yml
@@ -56,3 +150,4 @@ editions:
     timezone_label: AoE
     source_url: https://2027.splashcon.org/track/splashoopsla2027
     verified: '2026-12-10'
+  location: Prague, Czechia

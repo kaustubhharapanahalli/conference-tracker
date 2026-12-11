@@ -16,6 +16,86 @@ ranks:
   raw: B
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://2021.euro-par.org/
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/europar.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2021-02-08T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2021-02-19T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 136
+    accepted: 38
+    source_url: https://link.springer.com/content/pdf/bfm:978-3-030-85665-6/1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/DS/europar.yml
+- year: 2022
+  url: https://2022.euro-par.org/
+  location: Glasgow, UK (hybrid)
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/europar.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2022-02-11T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2022-02-18T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 102
+    accepted: 25
+    source_url: https://link.springer.com/content/pdf/bfm:978-3-031-12597-3/1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/DS/europar.yml
+- year: 2023
+  url: https://2023.euro-par.org
+  location: Limassol, Cyprus
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/europar.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2023-02-24T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2023-03-03T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 164
+    accepted: 49
+    source_url: https://link.springer.com/content/pdf/bfm:978-3-031-39698-4/1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/DS/europar.yml
+- year: 2024
+  url: https://2024.euro-par.org
+  location: Madrid, Spain
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/europar.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2024-03-15T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2024-03-25T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2025
+  url: https://2025.euro-par.org/
+  location: Dresden, Germany
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/europar.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2025-03-03T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2025-03-17T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 264
+    accepted: 78
+    source_url: https://link.springer.com/content/pdf/bfm:978-3-031-99872-0/1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/DS/europar.yml
 - year: 2026
   url: https://2026.euro-par.org/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/europar.yml
@@ -27,6 +107,12 @@ editions:
   - kind: paper
     due: '2026-03-13T23:59:59-12:00'
     timezone_label: AoE
+  location: Pisa, Italy
+  acceptance:
+    submitted: 332
+    accepted: 87
+    source_url: https://link.springer.com/content/pdf/bfm:978-3-032-35248-4/1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/DS/europar.yml
 - year: 2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/europar.yml
   verified: '2026-12-10'

@@ -20,6 +20,60 @@ ranks:
   raw: A
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://www.cidrdb.org/cidr2021/
+  location: Online
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/cidr.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2020-08-28T23:59:59-07:00'
+    timezone_label: UTC-7
+- year: 2022
+  url: https://www.cidrdb.org/cidr2022/
+  location: Chaminade, CA, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/cidr.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2021-08-31T23:59:59-07:00'
+    timezone_label: UTC-7
+- year: 2023
+  url: https://www.cidrdb.org/cidr2023/
+  location: Amsterdam, The Netherlands
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/cidr.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2022-09-02T23:59:59-07:00'
+    timezone_label: UTC-7
+- year: 2024
+  url: https://www.cidrdb.org/cidr2024/
+  location: Chaminade, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/cidr.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2023-07-31T23:59:59-07:00'
+    timezone_label: UTC-7
+- year: 2025
+  url: https://www.cidrdb.org/cidr2025/
+  location: Amsterdam, The Netherlands
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/cidr.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2024-08-02T23:59:59-07:00'
+    timezone_label: UTC-7
+- year: 2026
+  url: https://www.cidrdb.org/cidr2026/
+  location: Chaminade Resort & Spa, Santa Cruz, California, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/cidr.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2025-08-05T23:59:59-07:00'
+    timezone_label: UTC-7
 - year: 2027
   url: https://www.cidrdb.org/cidr2027/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/cidr.yml
@@ -35,6 +89,7 @@ editions:
     timezone_label: UTC-7
     source_url: https://www.cidrdb.org/cidr2027/cfp.html
     verified: '2026-12-10'
+  location: Amsterdam, The Netherlands
 - year: 2028
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/cidr.yml
   verified: '2026-12-10'

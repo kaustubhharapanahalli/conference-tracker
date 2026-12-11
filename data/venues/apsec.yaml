@@ -15,6 +15,88 @@ ranks:
   raw: C
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://apsec2021.seat.org.tw/
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/apsec.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2021-07-26T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2021-07-26T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 147
+    accepted: 48
+    source_url: https://doi.org/10.1109/APSEC53868.2021.00005
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/apsec.yml
+- year: 2022
+  url: https://conf.researchr.org/home/apsec-2022
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/apsec.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2022-07-13T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2022-07-20T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 127
+    accepted: 42
+    source_url: https://doi.org/10.1109/APSEC57359.2022.00005
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/apsec.yml
+- year: 2023
+  url: https://conf.researchr.org/home/apsec-2023
+  location: Seoul, South Korea
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/apsec.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2023-07-07T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2023-07-14T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 128
+    accepted: 43
+    source_url: https://doi.org/10.1109/APSEC60848.2023.00005
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/apsec.yml
+- year: 2024
+  url: https://conf.researchr.org/home/apsec-2024
+  location: Chongqing, China
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/apsec.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2024-07-13T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2024-07-20T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2025
+  url: https://conf.researchr.org/home/apsec-2025
+  location: Macao SAR, China
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/apsec.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    label: Optional abstract
+    due: '2025-07-13T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Optional abstract
+    due: '2025-07-20T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 241
+    accepted: 68
+    source_url: https://doi.org/10.1109/APSEC66846.2025.00005
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/apsec.yml
 - year: 2026
   url: https://conf.researchr.org/home/apsec-2026
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/apsec.yml
@@ -28,6 +110,7 @@ editions:
     label: Optional abstract
     due: '2026-07-20T23:59:59-12:00'
     timezone_label: AoE
+  location: Bali, Indonesia
 - year: 2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/apsec.yml
   verified: '2026-12-10'

@@ -24,6 +24,106 @@ ranks:
   raw: A
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://middleware-conf.github.io/2021/
+  location: Online
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/middleware.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    label: Round 1
+    due: '2020-11-20T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Round 1
+    due: '2020-12-01T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: abstract
+    label: Round 2
+    due: '2021-05-22T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Round 2
+    due: '2021-06-01T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2022
+  url: https://middleware-conf.github.io/2022/
+  location: Fairmont Le Château Frontenac, Québec City, Québec, Canada
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/middleware.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: Submission R1
+    due: '2021-11-20T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Submission R2
+    due: '2022-05-25T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2023
+  url: https://middleware-conf.github.io/2023/
+  location: Bologna, Italy
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/middleware.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: Round 1
+    due: '2022-12-02T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Round 2 (extended)
+    due: '2023-06-02T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2024
+  url: https://middleware-conf.github.io/2024/
+  location: Hong Kong, China
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/middleware.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: Round 1
+    due: '2023-12-01T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Round 2
+    due: '2024-05-31T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2025
+  url: https://middleware-conf.github.io/2025/
+  location: Vanderbilt University, Nashville, TN, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/middleware.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: Round 1
+    due: '2024-12-13T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Round 2
+    due: '2025-06-06T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2026
+  url: https://middleware-conf.github.io/2026/
+  location: Universitat Rovira i Virgili, Tarragona, Spain
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/middleware.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    label: Round 1
+    due: '2025-12-09T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Round 1
+    due: '2025-12-12T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: abstract
+    label: Round 2
+    due: '2026-05-29T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Round 2
+    due: '2026-06-05T23:59:59-12:00'
+    timezone_label: AoE
 - year: 2027
   url: https://middleware-conf.github.io/2027/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/middleware.yml
@@ -61,3 +161,4 @@ editions:
     label: Summer cycle
     due: '2027-08-22T23:59:59-12:00'
     timezone_label: AoE
+  location: Kyoto, Japan

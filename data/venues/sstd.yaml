@@ -28,6 +28,60 @@ ranks:
   raw: B
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://sstd2021.github.io/
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/sstd.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    label: Regular research papers; extended from April 2 / April 9, 2021
+    due: '2021-04-09T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Regular research papers; extended from April 2 / April 9, 2021
+    due: '2021-04-23T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: notification
+    label: Regular research papers; extended from April 2 / April 9, 2021
+    due: '2021-06-14T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2023
+  url: https://sstd2023.github.io/
+  location: Calgary, Alberta, Canada
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/sstd.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    label: Regular research papers; extended from April 29 / May 6, 2023 (firm)
+    due: '2023-05-20T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Regular research papers; extended from April 29 / May 6, 2023 (firm)
+    due: '2023-05-20T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: notification
+    label: Regular research papers; extended from April 29 / May 6, 2023 (firm)
+    due: '2023-06-30T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2025
+  url: https://sstd2025.github.io/
+  location: Osaka, Japan
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/sstd.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    label: Regular research papers; extended from April 27 / May 4, 2025
+    due: '2025-05-11T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Regular research papers; extended from April 27 / May 4, 2025
+    due: '2025-05-18T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: notification
+    label: Regular research papers; extended from April 27 / May 4, 2025
+    due: '2025-07-01T23:59:59-12:00'
+    timezone_label: AoE
 - year: 2027
   url: https://sstdconf27.github.io/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/sstd.yml
@@ -51,3 +105,4 @@ editions:
     label: Round 2; Regular research papers; notification June 2027 (TBD)
     due: '2027-04-11T23:59:59-12:00'
     timezone_label: AoE
+  location: Raleigh, North Carolina, USA

@@ -15,6 +15,75 @@ ranks:
   raw: B
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://icmi.acm.org/2021/
+  location: Montreal, Canada (Hybrid)
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/HI/icmi.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2021-06-02T23:59:59-07:00'
+    timezone_label: UTC-7
+  acceptance:
+    submitted: 247
+    accepted: 93
+    source_url: https://icmi.acm.org/2021/docs/ICMI_2021_Booklet_Final.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/HI/icmi.yml
+- year: 2022
+  url: https://icmi.acm.org/2022/
+  location: Bengaluru, India
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/HI/icmi.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2022-05-27T23:59:59-07:00'
+    timezone_label: UTC-7
+  acceptance:
+    submitted: 201
+    accepted: 66
+    source_url: https://icmi.acm.org/2022/wp-content/uploads/2022/11/ICMI-2022-Booklet-FinalDraft-v2.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/HI/icmi.yml
+- year: 2023
+  url: https://icmi.acm.org/2023/
+  location: Paris, France
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/HI/icmi.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2023-05-01T23:59:59-07:00'
+    timezone_label: UTC-7
+  - kind: paper
+    due: '2023-05-08T23:59:59-07:00'
+    timezone_label: UTC-7
+- year: 2024
+  url: https://icmi.acm.org/2024/
+  location: San José, Costa Rica
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/HI/icmi.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2024-04-26T23:59:59-07:00'
+    timezone_label: UTC-7
+  - kind: paper
+    due: '2024-05-10T23:59:59-07:00'
+    timezone_label: UTC-7
+  acceptance:
+    submitted: 154
+    accepted: 59
+    source_url: https://repository.tudelft.nl/file/File_44197bd9-d822-46f3-91fb-4688cb57eb4a
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/HI/icmi.yml
+- year: 2025
+  url: https://icmi.acm.org/2025/
+  location: Canberra, Australia
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/HI/icmi.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2025-04-25T23:59:59+07:00'
+    timezone_label: UTC+7
+  - kind: paper
+    due: '2025-05-02T23:59:59+07:00'
+    timezone_label: UTC+7
 - year: 2026
   url: https://icmi.acm.org/2026/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/HI/icmi.yml
@@ -28,6 +97,7 @@ editions:
     label: Paper deadline extended to Apr 23, 23:59 AoE; normalized to UTC-7
     due: '2026-04-24T04:59:59-07:00'
     timezone_label: UTC-7
+  location: Napoli, Italy
 - year: 2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/HI/icmi.yml
   verified: '2026-12-10'

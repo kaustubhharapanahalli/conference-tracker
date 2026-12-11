@@ -30,6 +30,133 @@ ranks:
   raw: A*
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://aaai.org/Conferences/AAAI-21/
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/aaai.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    label: Regular round
+    due: '2020-09-01T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    label: Regular round
+    due: '2020-09-09T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: abstract
+    label: NeurIPS/EMNLP fast track
+    due: '2020-09-29T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    label: NeurIPS/EMNLP fast track
+    due: '2020-09-29T23:59:59-12:00'
+    timezone_label: UTC-12
+- year: 2022
+  url: https://aaai.org/Conferences/AAAI-22/
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/aaai.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    label: Regular round
+    due: '2021-08-30T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    label: Regular round
+    due: '2021-09-08T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: abstract
+    label: NeurIPS fast track
+    due: '2021-10-01T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    label: NeurIPS fast track
+    due: '2021-10-01T23:59:59-12:00'
+    timezone_label: UTC-12
+- year: 2023
+  url: https://www.aaai.org/Conferences/AAAI-23/
+  location: Washington, DC, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/aaai.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    label: Regular round
+    due: '2022-08-08T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    label: Regular round
+    due: '2022-08-15T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: abstract
+    label: NeurIPS fast track
+    due: '2022-09-16T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    label: NeurIPS fast track
+    due: '2022-09-16T23:59:59-12:00'
+    timezone_label: UTC-12
+- year: 2024
+  url: https://aaai.org/conference/aaai/aaai-24/
+  location: Vancouver, British Columbia, Canada
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/aaai.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    label: Regular round
+    due: '2023-08-08T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    label: Regular round
+    due: '2023-08-15T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: abstract
+    label: NeurIPS fast track
+    due: '2023-09-25T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    label: NeurIPS fast track
+    due: '2023-09-25T23:59:59-12:00'
+    timezone_label: UTC-12
+  acceptance:
+    submitted: 9862
+    accepted: 2342
+    source_url: https://github.com/lixin4ever/Conference-Acceptance-Rate
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/aaai.yml
+- year: 2025
+  url: https://aaai.org/conference/aaai/aaai-25/
+  location: PHILADELPHIA, PENNSYLVANIA, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/aaai.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2024-08-07T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    due: '2024-08-15T23:59:59-12:00'
+    timezone_label: UTC-12
+  acceptance:
+    submitted: 12957
+    accepted: 3032
+    source_url: https://csconfstats.xoveexu.com/
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/aaai.yml
+- year: 2026
+  url: https://aaai.org/conference/aaai/aaai-26/
+  location: Singapore EXPO
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/aaai.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2025-07-25T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    due: '2025-08-01T23:59:59-12:00'
+    timezone_label: UTC-12
+  acceptance:
+    submitted: 23680
+    accepted: 4167
+    source_url: https://csconfstats.xoveexu.com/
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/aaai.yml
 - year: 2027
   url: https://aaai.org/conference/aaai/aaai-27/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/aaai.yml
@@ -53,6 +180,7 @@ editions:
     timezone_label: UTC-12
     source_url: https://aaai.org/conference/aaai/aaai-27/
     verified: '2026-12-10'
+  location: Montréal, Québec, Canada
 - year: 2028
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/aaai.yml
   verified: '2026-12-10'

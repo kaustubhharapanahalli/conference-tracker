@@ -66,13 +66,14 @@ test("guard: unknown or malformed ids in a shared link are dropped, not trusted"
 });
 
 test("the hash keeps the old #deadlines form and adds a shared watchlist", () => {
-  assert.deepEqual(parseHash("#deadlines", KNOWN), { view: "deadlines", shared: null });
-  assert.deepEqual(parseHash("", KNOWN), { view: "venues", shared: null });
+  assert.deepEqual(parseHash("#deadlines", KNOWN), { view: "deadlines", shared: null, venue: null });
+  assert.deepEqual(parseHash("", KNOWN), { view: "venues", shared: null, venue: null });
   assert.deepEqual(parseHash("#view=deadlines&v=icml&a=ml", KNOWN), {
     view: "deadlines",
     shared: { venues: ["icml"], areas: ["ml"] },
+    venue: null,
   });
-  assert.deepEqual(parseHash("#v=nosuch", KNOWN), { view: "venues", shared: null });
+  assert.deepEqual(parseHash("#v=nosuch", KNOWN), { view: "venues", shared: null, venue: null });
 });
 
 test("a shared watchlist merges into one's own without losing either", () => {
@@ -127,7 +128,7 @@ test("guard: saving after a change keeps stored ids this build does not know", (
 });
 
 test("the hash names the timeline view too, alone or with a shared watchlist", () => {
-  assert.deepEqual(parseHash("#timeline", KNOWN), { view: "timeline", shared: null });
-  assert.deepEqual(parseHash("#view=timeline&v=icml", KNOWN), { view: "timeline", shared: { venues: ["icml"], areas: [] } });
-  assert.deepEqual(parseHash("#view=nonsense", KNOWN), { view: "venues", shared: null });
+  assert.deepEqual(parseHash("#timeline", KNOWN), { view: "timeline", shared: null, venue: null });
+  assert.deepEqual(parseHash("#view=timeline&v=icml", KNOWN), { view: "timeline", shared: { venues: ["icml"], areas: [] }, venue: null });
+  assert.deepEqual(parseHash("#view=nonsense", KNOWN), { view: "venues", shared: null, venue: null });
 });

@@ -24,6 +24,70 @@ ranks:
   raw: C
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://www.iscas2021.org/
+  location: Daegu, South Korea / Hybrid
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/iscas.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2020-11-22T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2022
+  url: https://2022.ieee-iscas.org/
+  location: Austin, TX, USA / Hybrid
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/iscas.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: Early bird regular papers
+    due: '2021-09-28T03:59:00-08:00'
+    timezone_label: UTC-8
+  - kind: paper
+    label: Regular papers
+    due: '2021-11-08T23:59:59-08:00'
+    timezone_label: UTC-8
+- year: 2023
+  url: https://2023.ieee-iscas.org/
+  location: Monterey, CA, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/iscas.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2022-11-07T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2024
+  url: https://2024.ieee-iscas.org/
+  location: Singapore
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/iscas.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2023-11-07T23:59:59-07:00'
+    timezone_label: UTC-7
+- year: 2025
+  url: https://2025.ieee-iscas.org/
+  location: London, UK
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/iscas.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2024-10-28T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2026
+  url: https://2026.ieee-iscas.org/
+  location: Shanghai, China
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/iscas.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2025-10-26T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 1673
+    accepted: 869
+    source_url: https://2026.ieee-iscas.org/assets/ISCAS_2026_Program.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/DS/iscas.yml
 - year: 2027
   url: https://2027.ieee-iscas.org/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/iscas.yml
@@ -32,6 +96,7 @@ editions:
   - kind: paper
     due: '2026-10-26T23:59:59-05:00'
     timezone_label: UTC-5
+  location: Bordeaux, France
 - year: 2028
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/iscas.yml
   verified: '2026-12-10'

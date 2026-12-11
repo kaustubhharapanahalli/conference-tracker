@@ -15,6 +15,90 @@ ranks:
   raw: B
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://popl21.sigplan.org/home/VMCAI-2021
+  location: Online
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/vmcai.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2020-10-11T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 48
+    accepted: 23
+    source_url: https://link.springer.com/content/pdf/bfm:978-3-030-67067-2/1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/vmcai.yml
+- year: 2022
+  url: https://popl22.sigplan.org/home/VMCAI-2022
+  location: Philadelphia, Pennsylvania, United States
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/vmcai.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2021-09-09T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 48
+    accepted: 22
+    source_url: https://link.springer.com/book/10.1007/978-3-030-94583-1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/vmcai.yml
+- year: 2023
+  url: https://popl23.sigplan.org/home/VMCAI-2023
+  location: Boston, Massachusetts, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/vmcai.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2022-09-15T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 34
+    accepted: 17
+    source_url: https://link.springer.com/content/pdf/bfm:978-3-031-24950-1/1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/vmcai.yml
+- year: 2024
+  url: https://popl24.sigplan.org/home/VMCAI-2024
+  location: London, United Kingdom
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/vmcai.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2023-09-07T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 74
+    accepted: 30
+    source_url: https://link.springer.com/content/pdf/bfm:978-3-031-50524-9/1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/vmcai.yml
+- year: 2025
+  url: https://conf.researchr.org/home/VMCAI-2025
+  location: Denver, Colorado, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/vmcai.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2024-10-01T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 48
+    accepted: 20
+    source_url: https://link.springer.com/content/pdf/bfm:978-3-031-82700-6/1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/vmcai.yml
+- year: 2026
+  url: https://conf.researchr.org/home/VMCAI-2026
+  location: Rennes, France
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/vmcai.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2025-09-15T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 54
+    accepted: 18
+    source_url: https://link.springer.com/content/pdf/bfm:978-3-032-15700-3/1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/vmcai.yml
 - year: 2027
   url: https://conf.researchr.org/home/VMCAI-2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/vmcai.yml
@@ -32,6 +116,7 @@ editions:
     label: Paper Submission
     due: '2026-11-06T23:59:59-12:00'
     timezone_label: AoE
+  location: Mexico City, Mexico
 - year: 2028
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/vmcai.yml
   verified: '2026-12-10'

@@ -24,6 +24,61 @@ ranks:
   raw: C
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://www.nspw.org/2021
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/nspw.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2021-06-04T23:59:59-11:00'
+    timezone_label: UTC-11
+  acceptance:
+    submitted: 32
+    accepted: 8
+    source_url: https://www.nspw.org/papers/2021/nspw2021-frontmatter.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SC/nspw.yml
+- year: 2022
+  url: https://www.nspw.org/2022
+  location: North Conway, New Hampshire, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/nspw.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2022-05-30T23:59:59-12:00'
+    timezone_label: UTC-12
+  acceptance:
+    submitted: 22
+    accepted: 10
+    source_url: https://www.nspw.org/papers/2022/nspw2022-frontmatter.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SC/nspw.yml
+- year: 2023
+  url: https://www.nspw.org/2023/cfp
+  location: Parador de Segovia, Segovia, Spain
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/nspw.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2023-05-26T23:59:59-11:00'
+    timezone_label: UTC-11
+- year: 2024
+  url: https://www.nspw.org/2024/cfp
+  location: Bedford, PA USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/nspw.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2024-04-28T23:59:59-11:00'
+    timezone_label: UTC-11
+- year: 2025
+  url: https://www.nspw.org/2025
+  location: Aerzen, Germany
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/nspw.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2025-04-25T23:59:59-12:00'
+    timezone_label: AoE
 - year: 2026
   url: https://www.nspw.org/2026
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/nspw.yml
@@ -32,6 +87,7 @@ editions:
   - kind: paper
     due: '2026-05-14T23:59:59-12:00'
     timezone_label: AoE
+  location: Sooke, BC, Canada
 - year: 2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/nspw.yml
   verified: '2026-12-10'

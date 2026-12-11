@@ -25,6 +25,56 @@ ranks:
   raw: B
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://computeranimation.org/2021/cfp.html
+  location: Online
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/sca.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2021-05-12T23:59:59+00:00'
+    timezone_label: UTC+0
+- year: 2022
+  url: https://computeranimation.org/2022/instructions.html
+  location: Durham, UK and Online
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/sca.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2022-05-24T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 78
+    accepted: 30
+    source_url: https://onlinelibrary.wiley.com/doi/full/10.1111/cgf.14648
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/CG/sca.yml
+- year: 2023
+  url: https://computeranimation.org/2023/
+  location: Los Angeles, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/sca.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2023-04-12T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2024
+  url: https://computeranimation.org/2024/
+  location: McGill University, Montreal, Canada
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/sca.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2024-04-29T23:59:59+00:00'
+    timezone_label: UTC
+- year: 2025
+  url: https://computeranimation.org/2025/
+  location: Vancouver, Canada
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/sca.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2025-04-07T23:59:59-12:00'
+    timezone_label: AoE
 - year: 2026
   url: https://computeranimation.org/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/sca.yml
@@ -36,6 +86,7 @@ editions:
   - kind: paper
     due: '2026-04-17T23:59:59+00:00'
     timezone_label: UTC+0
+  location: Barcelona, Spain
 - year: 2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/sca.yml
   verified: '2026-12-10'

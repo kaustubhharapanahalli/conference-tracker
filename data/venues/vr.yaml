@@ -37,6 +37,128 @@ ranks:
   raw: A*
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://ieeevr.org/2021/
+  location: Online
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/vr.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    label: Journal track
+    due: '2020-09-02T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Journal track
+    due: '2020-09-09T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: abstract
+    label: Conference track
+    due: '2020-11-06T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Conference track
+    due: '2020-11-13T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 389
+    accepted: 92
+    source_url: https://ieeexplore.ieee.org/document/9417726
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/CG/vr.yml
+- year: 2022
+  url: https://ieeevr.org/2022/
+  location: Online
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/vr.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    label: Journal track
+    due: '2021-09-01T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Journal track
+    due: '2021-09-06T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: abstract
+    label: Conference track
+    due: '2021-11-01T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Conference track
+    due: '2021-11-05T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 418
+    accepted: 90
+    source_url: https://ieeexplore.ieee.org/document/9756832
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/CG/vr.yml
+- year: 2023
+  url: https://ieeevr.org/2023/
+  location: Shanghai, China (Hybrid)
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/vr.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2022-10-07T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2022-10-14T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 612
+    accepted: 130
+    source_url: https://ieeexplore.ieee.org/document/10108431
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/CG/vr.yml
+- year: 2024
+  url: http://ieeevr.org/2024/
+  location: Orlando, Florida USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/vr.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2023-09-27T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2023-10-04T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 627
+    accepted: 180
+    source_url: https://ieeexplore.ieee.org/document/10494088
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/CG/vr.yml
+- year: 2025
+  url: https://ieeevr.org/2025/
+  location: Saint-Malo, France
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/vr.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2024-09-11T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2024-09-18T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 785
+    accepted: 211
+    source_url: https://ieeexplore.ieee.org/document/10937405
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/CG/vr.yml
+- year: 2026
+  url: https://ieeevr.org/2026/
+  location: Daegu, Korea
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/vr.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2025-09-05T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2025-09-12T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 775
+    accepted: 228
+    source_url: https://ieeexplore.ieee.org/document/11457554
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/CG/vr.yml
 - year: 2027
   url: https://ieeevr.org/2027/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/vr.yml
@@ -57,6 +179,7 @@ editions:
     timezone_label: AoE
     source_url: https://ieeevr.org/2027/contribute/papers/
     verified: '2026-12-10'
+  location: Melbourne, Australia
 - year: 2028
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/vr.yml
   verified: '2026-12-10'

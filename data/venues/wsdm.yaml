@@ -33,6 +33,76 @@ ranks:
   raw: A
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://www.wsdm-conference.org/2021/
+  location: Online
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/wsdm.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2020-08-16T23:59:59-11:00'
+    timezone_label: UTC-11
+- year: 2022
+  url: https://www.wsdm-conference.org/2022/
+  location: Online
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/wsdm.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2021-08-13T23:59:59-12:00'
+    timezone_label: UTC-12
+- year: 2023
+  url: https://www.wsdm-conference.org/2023/
+  location: Singapore / Online
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/wsdm.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2022-08-12T23:59:59-12:00'
+    timezone_label: UTC-12
+  acceptance:
+    submitted: 690
+    accepted: 123
+    source_url: https://www.sigir.org/wp-content/uploads/2023/07/p08.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/DB/wsdm.yml
+- year: 2024
+  url: https://www.wsdm-conference.org/2024/
+  location: Mérida, México / Online
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/wsdm.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2023-08-10T23:59:59-12:00'
+    timezone_label: UTC-12
+  acceptance:
+    submitted: 615
+    accepted: 109
+    source_url: https://csconfstats.xoveexu.com/
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/DB/wsdm.yml
+- year: 2025
+  url: https://www.wsdm-conference.org/2025/
+  location: Hannover, Germany
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/wsdm.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2024-08-09T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    due: '2024-08-14T23:59:59-12:00'
+    timezone_label: UTC-12
+- year: 2026
+  url: https://wsdm-conference.org/2026/
+  location: Boise, Idaho, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/wsdm.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2025-08-07T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    due: '2025-08-14T23:59:59-12:00'
+    timezone_label: UTC-12
 - year: 2027
   url: https://wsdm-conference.org/2027/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/wsdm.yml
@@ -58,6 +128,7 @@ editions:
     label: Short Paper
     due: '2026-12-18T23:59:59-12:00'
     timezone_label: UTC-12
+  location: Cordis, Hong Kong SAR, China
 - year: 2028
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/wsdm.yml
   verified: '2026-12-10'

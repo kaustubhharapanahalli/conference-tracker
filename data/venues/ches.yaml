@@ -20,6 +20,148 @@ ranks:
   raw: A
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://ches.iacr.org/2021/
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/ches.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: TCHES 2021/1
+    due: '2020-07-15T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: TCHES 2021/2
+    due: '2020-10-15T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: TCHES 2021/3
+    due: '2021-01-15T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: TCHES 2021/4
+    due: '2021-04-15T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 250
+    accepted: 78
+    source_url: https://tches.iacr.org/index.php/TCHES/article/download/9444/8981/7351
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SC/ches.yml
+- year: 2022
+  url: https://ches.iacr.org/2022/
+  location: Leuven, Belgium
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/ches.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: TCHES 2022/1
+    due: '2021-07-15T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: TCHES 2022/2
+    due: '2021-10-15T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: TCHES 2022/3
+    due: '2022-01-15T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: TCHES 2022/4
+    due: '2022-04-15T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2023
+  url: https://ches.iacr.org/2023/
+  location: Prague, Czech Republic
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/ches.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: TCHES 2023/1
+    due: '2022-07-15T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: TCHES 2023/2
+    due: '2022-10-15T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: TCHES 2023/3
+    due: '2023-01-15T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: TCHES 2023/4
+    due: '2023-04-15T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2024
+  url: https://ches.iacr.org/2024/
+  location: Halifax, Canada
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/ches.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: TCHES 2024/1
+    due: '2023-07-15T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: TCHES 2024/2
+    due: '2023-10-15T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: TCHES 2024/3
+    due: '2024-01-15T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: TCHES 2024/4
+    due: '2024-04-15T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 373
+    accepted: 101
+    source_url: https://ches.iacr.org/2024/PC-report.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SC/ches.yml
+- year: 2025
+  url: https://ches.iacr.org/2025/
+  location: Kuala Lumpur, Malaysia
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/ches.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: TCHES 2025/1
+    due: '2024-07-15T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: TCHES 2025/2
+    due: '2024-10-15T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: TCHES 2025/3
+    due: '2025-01-15T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: TCHES 2025/4
+    due: '2025-04-15T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2026
+  url: https://ches.iacr.org/2026/
+  location: Antalya, Türkiye
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/ches.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: TCHES 2026/1
+    due: '2025-07-15T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: TCHES 2026/2
+    due: '2025-10-15T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: TCHES 2026/3
+    due: '2026-01-15T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: TCHES 2026/4
+    due: '2026-04-15T23:59:59-12:00'
+    timezone_label: AoE
 - year: 2027
   url: https://ches.iacr.org/2027/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/ches.yml
@@ -49,3 +191,4 @@ editions:
     timezone_label: AoE
     source_url: https://ches.iacr.org/2027/
     verified: '2026-12-10'
+  location: Cancún, Mexico

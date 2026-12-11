@@ -25,7 +25,7 @@ from __future__ import annotations
 import re
 from pathlib import Path
 from collections import Counter
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from typing import Any
 
 from conftrack.taxonomy import Taxonomy
@@ -118,6 +118,10 @@ def stated(due: str, label: str | None = None) -> str:
     return f"{_WEEKDAYS[t.weekday()]} {t.day} {_MONTHS[t.month - 1]} {t.year}, {t:%H:%M} {zone}"
 
 
+FEED_HISTORY = timedelta(days=365)
+"""Editions whose deadlines all fell longer than this before the build are left out of feeds."""
+
+
 def _utc(t: datetime) -> str:
     return t.astimezone(timezone.utc).strftime("%Y%m%dT%H%M%SZ")
 
@@ -133,6 +137,9 @@ def _website(venue: dict[str, Any], edition: dict[str, Any]) -> str | None:
 
 def venue_events(venue: dict[str, Any], generated: str, kinds: tuple[str, ...] | None = None) -> list[list[str]]:
     """Return one event per deadline of a venue, as unfolded content lines.
+
+    Editions whose deadlines all fell more than `FEED_HISTORY` before
+    ``generated`` are left out: they are kept for the venue page's history.
 
     Args:
         venue: A validated venue record.
@@ -150,7 +157,13 @@ def venue_events(venue: dict[str, Any], generated: str, kinds: tuple[str, ...] |
     stamp = _utc(datetime.fromisoformat(generated).replace(tzinfo=timezone.utc))
     name = venue.get("acronym") or venue["name"]
     events = []
+    horizon = datetime.fromisoformat(generated).replace(tzinfo=timezone.utc) - FEED_HISTORY
     for ed in venue.get("editions", []):
+        # Past editions are imported for the venue page's history; a feed
+        # keeps only the last year, so subscribing does not flood a calendar.
+        dues = [datetime.fromisoformat(d["due"]) for d in ed.get("deadlines", [])]
+        if dues and all(t.tzinfo is not None and t < horizon for t in dues):  # no offset: refused below
+            continue
         seen: Counter[str] = Counter()
         for d in ed.get("deadlines", []):
             kind = d["kind"]

@@ -29,6 +29,106 @@ ranks:
   raw: B
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://sgp2021.github.io/
+  location: Online
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/sgp.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    label: Recommended abstract / full paper
+    due: '2021-04-19T23:59:59+00:00'
+    timezone_label: UTC+0
+  - kind: paper
+    label: Recommended abstract / full paper
+    due: '2021-04-24T23:59:59+00:00'
+    timezone_label: UTC+0
+- year: 2022
+  url: https://sgp2022.github.io/
+  location: Online
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/sgp.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    label: Recommended abstract / full paper
+    due: '2022-04-07T23:59:59+00:00'
+    timezone_label: UTC+0
+  - kind: paper
+    label: Recommended abstract / full paper
+    due: '2022-04-11T23:59:59+00:00'
+    timezone_label: UTC+0
+- year: 2023
+  url: https://sgp2023.github.io/
+  location: Genoa, Italy
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/sgp.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    label: Recommended abstract / full paper
+    due: '2023-04-07T23:59:59+00:00'
+    timezone_label: UTC+0
+  - kind: paper
+    label: Recommended abstract / full paper
+    due: '2023-04-12T23:59:59+00:00'
+    timezone_label: UTC+0
+- year: 2024
+  url: https://sgp2024.github.io/
+  location: Cambridge, MA, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/sgp.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    label: Recommended abstract / full paper
+    due: '2024-04-10T23:59:59+00:00'
+    timezone_label: UTC+0
+  - kind: paper
+    label: Recommended abstract / full paper
+    due: '2024-04-12T23:59:59+00:00'
+    timezone_label: UTC+0
+- year: 2025
+  url: https://sgp2025.my.canva.site/
+  location: BILBAO, SPAIN
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/sgp.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    label: 'First round: recommended abstract / full paper'
+    due: '2025-02-04T23:59:59+00:00'
+    timezone_label: UTC+0
+  - kind: paper
+    label: 'First round: recommended abstract / full paper'
+    due: '2025-02-07T23:59:59+00:00'
+    timezone_label: UTC+0
+  - kind: abstract
+    label: 'Second round: recommended abstract / full paper'
+    due: '2025-04-08T23:59:59+00:00'
+    timezone_label: UTC+0
+  - kind: paper
+    label: 'Second round: recommended abstract / full paper'
+    due: '2025-04-11T23:59:59+00:00'
+    timezone_label: UTC+0
+- year: 2026
+  url: https://sgp26.org/
+  location: Bern, Switzerland
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/sgp.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    label: 'First round: recommended abstract / full paper'
+    due: '2026-02-02T23:59:59+00:00'
+    timezone_label: UTC+0
+  - kind: paper
+    label: 'First round: recommended abstract / full paper'
+    due: '2026-02-04T23:59:59+00:00'
+    timezone_label: UTC+0
+  - kind: abstract
+    label: 'Second round: recommended abstract / full paper'
+    due: '2026-04-13T23:59:59+00:00'
+    timezone_label: UTC+0
+  - kind: paper
+    label: 'Second round: recommended abstract / full paper'
+    due: '2026-04-15T23:59:59+00:00'
+    timezone_label: UTC+0
 - year: 2027
   url: https://sgp2027.github.io/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/sgp.yml
@@ -54,3 +154,4 @@ editions:
     due: '2027-04-15T23:59:59+00:00'
     timezone_label: UTC+0
     estimated: true
+  location: Singapore

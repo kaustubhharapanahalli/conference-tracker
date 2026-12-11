@@ -28,6 +28,57 @@ ranks:
   raw: A*
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://ipsn.acm.org/2021/
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/ipsn.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2020-10-19T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2020-10-26T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 105
+    accepted: 26
+    source_url: https://ipsn2021.hotcrp.com/
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/NW/ipsn.yml
+- year: 2022
+  url: https://ipsn.acm.org/2022/
+  location: Milan, Italy
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/ipsn.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2021-10-22T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    due: '2021-10-29T23:59:59-12:00'
+    timezone_label: UTC-12
+  acceptance:
+    submitted: 126
+    accepted: 38
+    source_url: https://ipsn2022.hotcrp.com/
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/NW/ipsn.yml
+- year: 2023
+  url: https://ipsn.acm.org/2023/
+  location: San Antonio, Texas, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/ipsn.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2022-10-31T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    due: '2022-10-31T23:59:59-12:00'
+    timezone_label: UTC-12
+  acceptance:
+    submitted: 83
+    accepted: 22
+    source_url: https://ipsn2023.hotcrp.com/
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/NW/ipsn.yml
 - year: 2024
   url: https://ipsn.acm.org/2024/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/ipsn.yml
@@ -39,6 +90,12 @@ editions:
   - kind: paper
     due: '2023-10-31T23:59:59-12:00'
     timezone_label: UTC-12
+  location: Hong Kong, China
+  acceptance:
+    submitted: 93
+    accepted: 20
+    source_url: https://ipsn2024.hotcrp.com/
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/NW/ipsn.yml
 - year: 2025
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/ipsn.yml
   verified: '2026-12-10'

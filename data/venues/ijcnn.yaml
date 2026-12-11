@@ -24,6 +24,79 @@ ranks:
   raw: B
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://neural.memberclicks.net/ijcnn-2021-sessions
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/ijcnn.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2021-02-10T23:59:59-08:00'
+    timezone_label: UTC-8
+  acceptance:
+    submitted: 2032
+    accepted: 1183
+    source_url: https://www.inns.org/assets/docs/INNSNewsletterSept2021Sent.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/ijcnn.yml
+- year: 2022
+  url: https://wcci2022.org/
+  location: Padua, Italy
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/ijcnn.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2022-01-31T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2022-02-14T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2023
+  url: https://2023.ijcnn.org/
+  location: Gold Coast, Queensland, Australia
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/ijcnn.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2023-02-07T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 1888
+    accepted: 1034
+    source_url: https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10191349
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/ijcnn.yml
+- year: 2024
+  url: https://2024.ieeewcci.org/
+  location: Yokohama, Japan and Online
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/ijcnn.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2024-01-29T23:59:59-12:00'
+    timezone_label: UTC-12
+- year: 2025
+  url: https://2025.ijcnn.org/
+  location: Rome, Italy
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/ijcnn.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: Final extension unverified
+    due: '2025-02-05T23:59:59-12:00'
+    timezone_label: UTC-12
+  acceptance:
+    submitted: 5526
+    accepted: 2152
+    source_url: https://arxiv.org/html/2603.19244v1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/ijcnn.yml
+- year: 2026
+  url: https://attend.ieee.org/wcci-2026/
+  location: Maastricht Exhibition & Congress Center, Maastricht, The Netherlands (Hybrid)
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/ijcnn.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2026-01-31T23:59:59-12:00'
+    timezone_label: UTC-12
 - year: 2027
   url: https://ijcnn.org/2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/ijcnn.yml
@@ -35,3 +108,4 @@ editions:
   - kind: notification
     due: '2027-03-15T23:59:59-12:00'
     timezone_label: UTC-12
+  location: Cape Town, South Africa

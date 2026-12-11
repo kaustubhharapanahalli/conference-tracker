@@ -24,6 +24,152 @@ ranks:
   raw: A*
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://2021.aclweb.org/
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/acl.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2021-01-25T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    due: '2021-02-02T23:59:59-12:00'
+    timezone_label: UTC-12
+  acceptance:
+    submitted: 3350
+    accepted: 710
+    source_url: https://aclanthology.org/2021.acl-long.0.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/acl.yml
+- year: 2022
+  url: https://2022.aclweb.org/
+  location: Dublin, Ireland (Hybrid)
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/acl.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: ARR May cycle
+    due: '2021-05-15T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    label: ARR June cycle
+    due: '2021-06-15T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    label: ARR July cycle
+    due: '2021-07-15T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    label: ARR August cycle
+    due: '2021-08-15T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    due: '2021-09-15T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    due: '2021-10-15T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    label: Final ARR submission
+    due: '2021-11-15T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    label: ARR commitment; reviewed papers only
+    due: '2022-01-15T23:59:59-12:00'
+    timezone_label: UTC-12
+  acceptance:
+    submitted: 3378
+    accepted: 701
+    source_url: https://aclanthology.org/2022.acl-long.0.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/acl.yml
+- year: 2023
+  url: https://2023.aclweb.org/
+  location: Toronto, Canada (Hybrid)
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/acl.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: ARR submission
+    due: '2022-12-15T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: abstract
+    label: Direct submission
+    due: '2023-01-13T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    label: Direct submission
+    due: '2023-01-20T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    label: ARR commitment; reviewed papers only
+    due: '2023-03-17T23:59:59-12:00'
+    timezone_label: UTC-12
+  acceptance:
+    submitted: 4864
+    accepted: 1074
+    source_url: https://aclanthology.org/2023.acl-long.0.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/acl.yml
+- year: 2024
+  url: https://2024.aclweb.org/
+  location: Bangkok, Thailand
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/acl.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: ARR submission
+    due: '2024-02-15T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    label: ARR commitment; reviewed papers only
+    due: '2024-04-20T23:59:59-12:00'
+    timezone_label: UTC-12
+  acceptance:
+    submitted: 4407
+    accepted: 940
+    source_url: https://aclanthology.org/2024.acl-long.0.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/acl.yml
+- year: 2025
+  url: https://2025.aclweb.org/
+  location: Vienna, Austria (Hybrid)
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/acl.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: ARR submission
+    due: '2025-02-15T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    label: ARR commitment; reviewed papers only
+    due: '2025-04-20T23:59:59-12:00'
+    timezone_label: UTC-12
+  acceptance:
+    submitted: 8360
+    accepted: 1699
+    source_url: https://aclanthology.org/2025.acl-long.0.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/acl.yml
+- year: 2026
+  url: https://2026.aclweb.org/
+  location: San Diego, California, United States (Hybrid)
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/acl.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: ARR October cycle
+    due: '2025-10-06T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    label: ARR January cycle
+    due: '2026-01-05T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    label: ARR commitment; reviewed papers only
+    due: '2026-03-14T23:59:59-12:00'
+    timezone_label: UTC-12
+  acceptance:
+    submitted: 12148
+    accepted: 2296
+    source_url: https://aclanthology.org/2026.acl-long.0.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/acl.yml
 - year: 2027
   url: https://2027.aclweb.org/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/acl.yml
@@ -41,3 +187,4 @@ editions:
     timezone_label: UTC-12
     source_url: https://2027.aclweb.org/calls/main/
     verified: '2026-12-10'
+  location: Kyoto, Japan

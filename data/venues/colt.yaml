@@ -21,6 +21,85 @@ ranks:
   raw: A*
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://learningtheory.org/colt2021/
+  location: Boulder, Colorado, USA (Hybrid)
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/colt.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2021-01-29T16:00:00-08:00'
+    timezone_label: UTC-8
+  acceptance:
+    submitted: 387
+    accepted: 136
+    source_url: https://proceedings.mlr.press/v134/belkin21a/belkin21a.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/colt.yml
+- year: 2022
+  url: https://learningtheory.org/colt2022/index.html
+  location: London, UK (Hybrid)
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/colt.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2022-02-09T16:00:00-08:00'
+    timezone_label: UTC-8
+  acceptance:
+    submitted: 470
+    accepted: 155
+    source_url: https://proceedings.mlr.press/v178/preface-loh22a/preface-loh22a.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/colt.yml
+- year: 2023
+  url: https://learningtheory.org/colt2023/
+  location: Bangalore, India
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/colt.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2023-02-10T16:00:00-08:00'
+    timezone_label: UTC-8
+  acceptance:
+    submitted: 474
+    accepted: 164
+    source_url: https://proceedings.mlr.press/v195/neu23a/neu23a.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/colt.yml
+- year: 2024
+  url: https://learningtheory.org/colt2024/
+  location: Edmonton, Canada
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/colt.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2024-02-09T16:00:00-05:00'
+    timezone_label: UTC-5
+  acceptance:
+    submitted: 448
+    accepted: 160
+    source_url: https://proceedings.mlr.press/v247/agrawal24a/agrawal24a.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/colt.yml
+- year: 2025
+  url: https://learningtheory.org/colt2025/
+  location: Lyon, France
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/colt.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2025-02-06T17:00:00-05:00'
+    timezone_label: UTC-5
+- year: 2026
+  url: https://learningtheory.org/colt2026/
+  location: San Diego, California
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/colt.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2026-02-04T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 657
+    accepted: 191
+    source_url: https://raw.githubusercontent.com/mlresearch/v336/main/assets/hanneke26a/hanneke26a.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/colt.yml
 - year: 2027
   url: https://learningtheory.org/colt2027/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/colt.yml
@@ -44,3 +123,4 @@ editions:
     timezone_label: AoE
     source_url: https://learningtheory.org/colt2027/cfp.html
     verified: '2026-12-10'
+  location: Tokyo, Japan

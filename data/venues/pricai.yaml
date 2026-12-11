@@ -28,6 +28,76 @@ ranks:
   raw: B
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://easychair.org/cfp/pricai-2021
+  location: Hanoi, Vietnam (Online)
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/pricai.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2021-05-23T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 382
+    accepted: 120
+    source_url: https://link.springer.com/content/pdf/bfm:978-3-030-89188-6/1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/pricai.yml
+- year: 2022
+  url: https://2022.pricai.org/
+  location: Shanghai, China (Hybrid)
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/pricai.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2022-06-29T23:59:59-12:00'
+    timezone_label: UTC-12
+  acceptance:
+    submitted: 432
+    accepted: 130
+    source_url: https://link.springer.com/content/pdf/bfm:978-3-031-20862-1/1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/pricai.yml
+- year: 2023
+  url: https://www.pricai.org/2023/
+  location: Jakarta, Indonesia (Hybrid)
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/pricai.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2023-06-12T23:59:59-12:00'
+    timezone_label: UTC-12
+  acceptance:
+    submitted: 422
+    accepted: 131
+    source_url: https://link.springer.com/content/pdf/bfm:978-981-99-7019-3/1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/pricai.yml
+- year: 2024
+  url: https://www.pricai.org/2024/
+  location: Kyoto, Japan
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/pricai.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2024-06-26T23:59:59-12:00'
+    timezone_label: UTC-12
+  acceptance:
+    submitted: 543
+    accepted: 180
+    source_url: https://link.springer.com/content/pdf/bfm:978-981-96-0116-5/1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/pricai.yml
+- year: 2025
+  url: https://www.pricai.org/2025/
+  location: Wellington, New Zealand
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/pricai.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2025-06-27T23:59:59-12:00'
+    timezone_label: UTC-12
+  acceptance:
+    submitted: 679
+    accepted: 286
+    source_url: https://link.springer.com/content/pdf/bfm:978-981-95-7075-1/1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/pricai.yml
 - year: 2026
   url: https://2026.pricai.org/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/pricai.yml
@@ -39,6 +109,7 @@ editions:
   - kind: notification
     due: '2026-08-18T23:59:59-12:00'
     timezone_label: UTC-12
+  location: Guangzhou, China
 - year: 2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/pricai.yml
   verified: '2026-12-10'

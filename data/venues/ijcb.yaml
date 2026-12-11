@@ -26,6 +26,86 @@ ranks:
   raw: B
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://ijcb2021.iapr-tc4.org/
+  location: Online
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/ijcb.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2021-04-06T23:59:59-08:00'
+    timezone_label: UTC-8
+  acceptance:
+    submitted: 164
+    accepted: 66
+    source_url: https://iapr.org/archives/ijcb2021/index.html%3Fp=1403.html
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/ijcb.yml
+- year: 2022
+  url: https://iapr.org/archives/ijcb2022/
+  location: Abu Dhabi, United Arab Emirates (Hybrid)
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/ijcb.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2022-05-16T23:59:59-07:00'
+    timezone_label: UTC-7
+- year: 2023
+  url: https://ijcb2023.ieee-biometrics.org/
+  location: Ljubljana, Slovenia
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/ijcb.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2023-05-08T23:59:59-07:00'
+    timezone_label: UTC-7
+  acceptance:
+    submitted: 199
+    accepted: 72
+    source_url: https://ijcb2023.ieee-biometrics.org/accepted-papers/
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/ijcb.yml
+- year: 2024
+  url: https://iapr.org/archives/ijcb2024/index.html
+  location: Buffalo, New York, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/ijcb.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2024-04-30T23:59:59-07:00'
+    timezone_label: UTC-7
+  - kind: paper
+    due: '2024-04-30T23:59:59-07:00'
+    timezone_label: UTC-7
+  acceptance:
+    submitted: 174
+    accepted: 56
+    source_url: https://iapr.org/archives/ijcb2024/wp-content/uploads/sites/604/2024/09/ijcb_frontmatter.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/ijcb.yml
+- year: 2025
+  url: https://iapr.org/archives/ijcb2025/index.html
+  location: Osaka, Japan
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/ijcb.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2025-05-05T23:59:59-07:00'
+    timezone_label: UTC-7
+  - kind: paper
+    due: '2025-05-05T23:59:59-07:00'
+    timezone_label: UTC-7
+  acceptance:
+    submitted: 243
+    accepted: 95
+    source_url: https://iapr.org/archives/ijcb2025/wp-content/uploads/sites/696/2025/09/IJCB2025_booklet_V5.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/ijcb.yml
+- year: 2026
+  url: https://ijcb2026.ieee-biometrics.org/
+  location: Rome, Italy
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/ijcb.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2026-04-30T23:59:59-12:00'
+    timezone_label: AoE
 - year: 2027
   url: https://ijcb2027.ieee-biometrics.org/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/ijcb.yml
@@ -40,3 +120,4 @@ editions:
   - kind: notification
     due: '2027-07-12T23:59:59-12:00'
     timezone_label: AoE
+  location: Foz do Iguaçu, Brazil

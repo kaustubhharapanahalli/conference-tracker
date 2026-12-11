@@ -16,6 +16,90 @@ ranks:
   raw: A
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://www.iros2021.org/
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/iros.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: RA-L with IROS option
+    due: '2021-02-24T23:59:59-08:00'
+    timezone_label: UTC-8
+  - kind: paper
+    label: Conference papers
+    due: '2021-03-05T23:59:59-08:00'
+    timezone_label: UTC-8
+- year: 2022
+  url: https://iros2022.org/
+  location: Kyoto, Japan (Hybrid)
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/iros.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: RA-L with IROS option
+    due: '2022-02-24T23:59:59-08:00'
+    timezone_label: UTC-8
+  - kind: paper
+    label: Conference papers
+    due: '2022-03-01T23:59:59-08:00'
+    timezone_label: UTC-8
+  acceptance:
+    submitted: 3579
+    accepted: 1716
+    source_url: https://iros2022.org/cms/wp-content/uploads/2022/10/IROS2022_ConferenceDigest_Web.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/iros.yml
+- year: 2023
+  url: https://2023.ieee-iros.org/
+  location: Detroit, Michigan, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/iros.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2023-03-02T23:59:59-08:00'
+    timezone_label: UTC-8
+  acceptance:
+    submitted: 2760
+    accepted: 1196
+    source_url: https://ieeexplore.ieee.org/document/10557219
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/iros.yml
+- year: 2024
+  url: http://iros2024-abudhabi.org/
+  location: Abu Dhabi, UAE
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/iros.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2024-03-15T23:59:59-08:00'
+    timezone_label: UTC-8
+- year: 2025
+  url: http://www.iros25.org/
+  location: Hangzhou, China
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/iros.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2025-03-01T23:59:59-08:00'
+    timezone_label: UTC-8
+  acceptance:
+    submitted: 4306
+    accepted: 1991
+    source_url: https://ieeexplore.ieee.org/document/11246706
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/iros.yml
+- year: 2026
+  url: https://2026.ieee-iros.org/
+  location: Pittsburgh, PA, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/iros.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2026-03-02T23:59:59-08:00'
+    timezone_label: UTC-8
+  acceptance:
+    submitted: 4348
+    accepted: 1585
+    source_url: https://www.xiaohongshu.com/explore/6a31fd4600000000070201ae?xsec_token=ABSd6qmeYxHvw1BGgCCqULOvOsyDchtfb9pi_i4qQvGSc=&xsec_source=pc_search&source=web_explore_feed
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/iros.yml
 - year: 2027
   url: https://2027.ieee-iros.org/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/iros.yml
@@ -26,3 +110,4 @@ editions:
       the official IEEE RAS event page'
     due: '2027-03-01T23:59:59-12:00'
     timezone_label: AoE
+  location: Florence, Italy

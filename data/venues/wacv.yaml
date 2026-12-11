@@ -36,6 +36,134 @@ ranks:
   raw: A
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://wacv2021.thecvf.com/
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/wacv.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: First round
+    due: '2020-06-24T23:59:59-07:00'
+    timezone_label: UTC-7
+  - kind: paper
+    label: Second round
+    due: '2020-09-29T23:59:59-07:00'
+    timezone_label: UTC-7
+- year: 2022
+  url: https://wacv2022.thecvf.com/
+  location: Waikoloa, Hawaii, USA (Hybrid)
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/wacv.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: First round
+    due: '2021-06-09T23:59:59-07:00'
+    timezone_label: UTC-7
+  - kind: paper
+    label: Second round
+    due: '2021-08-18T23:59:59-07:00'
+    timezone_label: UTC-7
+  acceptance:
+    submitted: 1172
+    accepted: 406
+    source_url: https://drive.google.com/file/d/1m9zdIM2B65w71dAPdp0QlrqZ-dNThBwj/view?usp=sharing
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/wacv.yml
+- year: 2023
+  url: https://wacv2023.thecvf.com/
+  location: Waikoloa, Hawaii, USA (Hybrid)
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/wacv.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    label: First round
+    due: '2022-07-06T23:59:59-07:00'
+    timezone_label: UTC-7
+  - kind: paper
+    label: First round
+    due: '2022-07-13T11:59:00-07:00'
+    timezone_label: UTC-7
+  - kind: abstract
+    label: Second round
+    due: '2022-08-22T23:59:59-07:00'
+    timezone_label: UTC-7
+  - kind: paper
+    label: Second round
+    due: '2022-08-29T11:59:00-07:00'
+    timezone_label: UTC-7
+  acceptance:
+    submitted: 1577
+    accepted: 641
+    source_url: https://drive.google.com/file/d/12KiaWtyATjm0BlQlJTB0krQr62vAiZsb/view
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/wacv.yml
+- year: 2024
+  url: https://wacv2024.thecvf.com/
+  location: Waikoloa, Hawaii, USA (Hybrid)
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/wacv.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    label: First round
+    due: '2023-06-21T11:59:00-07:00'
+    timezone_label: UTC-7
+  - kind: paper
+    label: First round
+    due: '2023-06-28T11:59:00-07:00'
+    timezone_label: UTC-7
+  - kind: abstract
+    label: Second round
+    due: '2023-08-23T11:59:00-07:00'
+    timezone_label: UTC-7
+  - kind: paper
+    label: Second round
+    due: '2023-08-30T11:59:00-07:00'
+    timezone_label: UTC-7
+- year: 2025
+  url: https://wacv2025.thecvf.com/
+  location: Tucson, Arizona, USA (Hybrid)
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/wacv.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: first round
+    due: '2024-07-15T23:59:59-07:00'
+    timezone_label: UTC-7
+  - kind: paper
+    label: second round
+    due: '2024-09-09T23:59:59-07:00'
+    timezone_label: UTC-7
+  acceptance:
+    submitted: 2458
+    accepted: 930
+    source_url: https://doi.org/10.1109/WACV61041.2025.00005
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/wacv.yml
+- year: 2026
+  url: https://wacv.thecvf.com/Conferences/2026
+  location: Tucson, Arizona, USA (Hybrid)
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/wacv.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    label: First round
+    due: '2025-07-11T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: First round
+    due: '2025-07-18T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: abstract
+    label: Second round
+    due: '2025-09-12T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Second round
+    due: '2025-09-19T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 2550
+    accepted: 832
+    source_url: https://media.eventhosts.cc/Conferences/WACV2026/wacv_2026_program_v18_Digital.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/wacv.yml
 - year: 2027
   url: https://wacv.thecvf.com/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/wacv.yml
@@ -79,6 +207,7 @@ editions:
     label: Second round
     due: '2026-10-14T23:59:59-12:00'
     timezone_label: AoE
+  location: Disney Springs, Buena Vista, FL, USA
 - year: 2028
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/wacv.yml
   verified: '2026-12-10'

@@ -25,6 +25,85 @@ ranks:
   raw: A
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://hpdc.sci.utah.edu/2021/
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/hpdc.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2021-01-18T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2021-01-24T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2022
+  url: https://hpdc.sci.utah.edu/2022/
+  location: Minneapolis, MN, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/hpdc.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2022-01-20T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2022-01-27T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 108
+    accepted: 21
+    source_url: https://hpdc22.hotcrp.com/
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/DS/hpdc.yml
+- year: 2023
+  url: https://hpdc.sci.utah.edu/2023/
+  location: Orlando, FL, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/hpdc.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2023-01-27T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2024
+  url: https://hpdc.sci.utah.edu/2024/
+  location: Pisa, Italy
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/hpdc.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    label: 'Full-paper cutoff conflict: CFP January 25; portal January 28'
+    due: '2024-01-18T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 150
+    accepted: 26
+    source_url: https://hpdc24.hotcrp.com/
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/DS/hpdc.yml
+- year: 2025
+  url: https://hpdc.sci.utah.edu/2025/
+  location: Notre Dame, IN, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/hpdc.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2025-02-07T11:59:59+00:00'
+    timezone_label: UTC
+- year: 2026
+  url: https://hpdc.sci.utah.edu/2026/
+  location: Cleveland, OH, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/hpdc.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2026-01-29T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2026-02-05T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 281
+    accepted: 35
+    source_url: https://hpdc26.hotcrp.com/
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/DS/hpdc.yml
 - year: 2027
   url: https://hpdc.sci.utah.edu/2027/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/hpdc.yml
@@ -45,3 +124,4 @@ editions:
     timezone_label: AoE
     source_url: https://hpdc.sci.utah.edu/2027/calls-cfp.html
     verified: '2026-12-10'
+  location: Atlanta, GA, USA

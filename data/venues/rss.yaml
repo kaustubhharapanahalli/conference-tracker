@@ -20,6 +20,79 @@ ranks:
   raw: TBR
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://roboticsconference.org/2021/
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/rss.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2021-03-01T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 282
+    accepted: 92
+    source_url: https://roboticsfoundation.org/conferences/
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/rss.yml
+- year: 2023
+  url: https://roboticsconference.org/2023/
+  location: Daegu, Republic of Korea
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/rss.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2023-02-03T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 333
+    accepted: 112
+    source_url: https://roboticsfoundation.org/conferences/
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/rss.yml
+- year: 2024
+  url: https://roboticsconference.org/2024/
+  location: Delft, Netherlands
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/rss.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2024-02-02T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 423
+    accepted: 135
+    source_url: https://roboticsfoundation.org/conferences/
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/rss.yml
+- year: 2025
+  url: https://roboticsconference.org/2025/
+  location: Los Angeles, California, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/rss.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    label: Initial semi-complete paper required; title, abstract and authors become final
+    due: '2025-01-17T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Initial semi-complete paper required; title, abstract and authors become final
+    due: '2025-01-24T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 594
+    accepted: 163
+    source_url: https://roboticsfoundation.org/conferences/
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/rss.yml
+- year: 2026
+  url: https://roboticsconference.org/2026/
+  location: Sydney, Australia
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/rss.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2026-01-23T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2026-01-30T23:59:59-12:00'
+    timezone_label: AoE
 - year: 2027
   url: https://roboticsconference.org/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/rss.yml
@@ -37,6 +110,7 @@ editions:
     label: 'Stage 1: initial 6-page extended abstract submission'
     due: '2027-04-30T23:59:59-12:00'
     timezone_label: AoE
+  location: Athens, Greece
 - year: 2028
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/rss.yml
   verified: '2026-12-10'

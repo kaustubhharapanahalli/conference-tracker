@@ -20,6 +20,103 @@ ranks:
   raw: B
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://ispass.org/ispass2021/
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/ispass.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2020-10-23T23:59:59-04:00'
+    timezone_label: UTC-4
+  - kind: paper
+    due: '2020-10-30T23:59:59-04:00'
+    timezone_label: UTC-4
+  acceptance:
+    submitted: 65
+    accepted: 24
+    source_url: https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=9408201
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/ispass.yml
+- year: 2022
+  url: https://ispass.org/ispass2022/
+  location: Singapore
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/ispass.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2021-12-07T23:59:59-05:00'
+    timezone_label: UTC-5
+  - kind: paper
+    due: '2021-12-14T23:59:59-05:00'
+    timezone_label: UTC-5
+  acceptance:
+    submitted: 83
+    accepted: 24
+    source_url: https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=9804621
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/ispass.yml
+- year: 2023
+  url: https://ispass.org/ispass2023/
+  location: Raleigh, North Carolina, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/ispass.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2022-11-29T23:59:59-05:00'
+    timezone_label: UTC-5
+  - kind: paper
+    due: '2022-12-11T23:59:59-05:00'
+    timezone_label: UTC-5
+- year: 2024
+  url: https://ispass.org/ispass2024/
+  location: Indianapolis, Indiana
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/ispass.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2023-12-08T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2023-12-18T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 70
+    accepted: 24
+    source_url: https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10590026
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/ispass.yml
+- year: 2025
+  url: https://ispass.org/ispass2025/
+  location: Ghent, Belgium
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/ispass.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2024-12-09T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2024-12-16T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 99
+    accepted: 28
+    source_url: https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11096389
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/ispass.yml
+- year: 2026
+  url: https://ispass.org/ispass2026/
+  location: Seoul, South Korea
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/ispass.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2025-12-08T17:00:00-05:00'
+    timezone_label: UTC-5
+  - kind: paper
+    due: '2025-12-15T17:00:00-05:00'
+    timezone_label: UTC-5
+  acceptance:
+    submitted: 138
+    accepted: 54
+    source_url: https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11527309
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/ispass.yml
 - year: 2027
   url: https://ispass.org/2027/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/ispass.yml
@@ -37,3 +134,4 @@ editions:
   - kind: notification
     due: '2027-03-08T23:59:59-12:00'
     timezone_label: AoE
+  location: New York City, USA

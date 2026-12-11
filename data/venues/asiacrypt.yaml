@@ -15,6 +15,76 @@ ranks:
   raw: A
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://asiacrypt.iacr.org/2021/
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/asiacrypt.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2021-05-27T11:59:59+00:00'
+    timezone_label: UTC
+  acceptance:
+    submitted: 341
+    accepted: 95
+    source_url: https://link.springer.com/book/10.1007/978-3-030-92062-3
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SC/asiacrypt.yml
+- year: 2022
+  url: https://asiacrypt.iacr.org/2022/
+  location: Taipei, Taiwan
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/asiacrypt.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2022-05-27T11:59:00+00:00'
+    timezone_label: UTC
+  acceptance:
+    submitted: 364
+    accepted: 98
+    source_url: https://link.springer.com/book/10.1007/978-3-031-22963-3
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SC/asiacrypt.yml
+- year: 2023
+  url: https://asiacrypt.iacr.org/2023/
+  location: Guangzhou, China
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/asiacrypt.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2023-05-26T11:59:00+00:00'
+    timezone_label: UTC
+  acceptance:
+    submitted: 375
+    accepted: 106
+    source_url: https://link.springer.com/book/10.1007/978-981-99-8721-4
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SC/asiacrypt.yml
+- year: 2024
+  url: https://asiacrypt.iacr.org/2024/
+  location: Kolkata, India
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/asiacrypt.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2024-05-26T11:59:00+00:00'
+    timezone_label: UTC
+  acceptance:
+    submitted: 433
+    accepted: 127
+    source_url: https://link.springer.com/book/10.1007/978-981-96-0875-1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SC/asiacrypt.yml
+- year: 2025
+  url: https://asiacrypt.iacr.org/2025/
+  location: Melbourne, Australia
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/asiacrypt.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2025-05-16T12:00:00+00:00'
+    timezone_label: UTC
+  acceptance:
+    submitted: 533
+    accepted: 143
+    source_url: https://link.springer.com/book/10.1007/978-981-95-5119-4
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SC/asiacrypt.yml
 - year: 2026
   url: https://asiacrypt.iacr.org/2026/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/asiacrypt.yml
@@ -23,6 +93,7 @@ editions:
   - kind: paper
     due: '2026-05-22T11:59:59+00:00'
     timezone_label: UTC
+  location: Hong Kong, China
 - year: 2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/asiacrypt.yml
   verified: '2026-12-10'

@@ -24,6 +24,71 @@ ranks:
   raw: A*
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: http://acm-stoc.org/stoc2021/
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CT/stoc.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2020-11-06T23:59:59-05:00'
+    timezone_label: UTC-5
+- year: 2022
+  url: https://acm-stoc.org/stoc2022/
+  location: Rome, Italy
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CT/stoc.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2021-11-04T16:59:00-04:00'
+    timezone_label: UTC-4
+- year: 2023
+  url: https://acm-stoc.org/stoc2023/
+  location: Orlando, Florida, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CT/stoc.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2022-11-04T16:59:00-04:00'
+    timezone_label: UTC-4
+  - kind: paper
+    due: '2022-11-07T16:59:00-04:00'
+    timezone_label: UTC-4
+  acceptance:
+    submitted: 480
+    accepted: 155
+    source_url: https://pure.mpg.de/pubman/item/item_3490057_4/component/file_3561382/3564246.fm-1.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/CT/stoc.yml
+- year: 2024
+  url: https://acm-stoc.org/stoc2024/
+  location: Vancouver, Canada
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CT/stoc.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2023-11-10T16:59:00-05:00'
+    timezone_label: UTC-5
+  - kind: paper
+    due: '2023-11-13T16:59:00-05:00'
+    timezone_label: UTC-5
+- year: 2025
+  url: http://acm-stoc.org/stoc2025/
+  location: Prague, Czech Republic
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CT/stoc.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2024-11-04T19:59:59-05:00'
+    timezone_label: UTC-5
+- year: 2026
+  url: https://acm-stoc.org/stoc2026/
+  location: Salt Lake City, Utah, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CT/stoc.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2025-11-04T16:59:59-05:00'
+    timezone_label: UTC-5
 - year: 2027
   url: https://acm-stoc.org/stoc2027/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CT/stoc.yml
@@ -39,6 +104,7 @@ editions:
     timezone_label: UTC-12
     source_url: https://acm-stoc.org/stoc2027/stoc2027-cfp.html
     verified: '2026-12-10'
+  location: Atlanta, Georgia, USA
 - year: 2028
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CT/stoc.yml
   verified: '2026-12-10'

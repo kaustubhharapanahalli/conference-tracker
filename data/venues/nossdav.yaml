@@ -15,6 +15,109 @@ ranks:
   raw: B
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://nossdav.org/2021/
+  location: Istanbul, Turkey (Hybrid)
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/nossdav.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    label: Round 1
+    due: '2020-12-11T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Round 1
+    due: '2020-12-14T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: abstract
+    label: Round 2
+    due: '2021-03-05T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Round 2
+    due: '2021-03-08T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2022
+  url: https://nossdav.org/2022/
+  location: Athlone, Ireland
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/nossdav.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2022-03-18T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 38
+    accepted: 12
+    source_url: https://nossdav2022.hotcrp.com/
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/NW/nossdav.yml
+- year: 2023
+  url: https://nossdav.org/2023/
+  location: Vancouver, Canada
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/nossdav.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2023-03-10T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 35
+    accepted: 10
+    source_url: https://nossdav2023.hotcrp.com/
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/NW/nossdav.yml
+- year: 2024
+  url: https://nossdav.org/2024/
+  location: Bari, Italy
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/nossdav.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    label: Portal registration; full deadline agrees with CFP
+    due: '2024-02-02T11:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Portal registration; full deadline agrees with CFP
+    due: '2024-02-02T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 29
+    accepted: 10
+    source_url: https://nossdav2024.hotcrp.com/
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/NW/nossdav.yml
+- year: 2025
+  url: https://nossdav.org/2025/
+  location: Stellenbosch, South Africa
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/nossdav.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: Published full extension; portal upload close later
+    due: '2025-01-26T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 36
+    accepted: 14
+    source_url: https://nossdav2025.hotcrp.com/
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/NW/nossdav.yml
+- year: 2026
+  url: https://nossdav.org/2026/
+  location: Hong Kong, China
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/nossdav.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    label: Published registration and full cutoff; portal full close later
+    due: '2026-01-16T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Published registration and full cutoff; portal full close later
+    due: '2026-01-16T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 59
+    accepted: 23
+    source_url: https://nossdav26.hotcrp.com/
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/NW/nossdav.yml
 - year: 2027
   url: https://nossdav.org/2027/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/nossdav.yml
@@ -26,3 +129,4 @@ editions:
   - kind: notification
     due: '2027-02-01T23:59:59-12:00'
     timezone_label: AoE
+  location: Ghent, Belgium

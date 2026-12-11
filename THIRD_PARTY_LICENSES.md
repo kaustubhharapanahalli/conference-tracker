@@ -8,7 +8,10 @@ licenses. Each notice is reproduced as the license requires.
 Source: <https://github.com/ccfddl/ccf-deadlines>. Used for: each venue's
 latest edition link (`editions[].url` whose `source_url` points into this
 repository), and the deadlines of those editions (`editions[].deadlines`; see
-`docs/data-sources/deadlines.md`). Rankings recorded there are not used.
+`docs/data-sources/deadlines.md`), past editions with their places, and the
+counts of submitted and accepted papers (`editions[].acceptance`, whose
+`via_url` points into this repository; see `docs/data-sources/history.md`).
+Rankings recorded there are not used.
 
 ```text
 MIT License

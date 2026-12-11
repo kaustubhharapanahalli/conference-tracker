@@ -15,6 +15,106 @@ ranks:
   raw: B
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://2021.refsq.org/
+  location: Online
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/refsq.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2020-11-09T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2020-11-16T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 52
+    accepted: 15
+    source_url: https://link.springer.com/content/pdf/bfm:978-3-030-73128-1/1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/refsq.yml
+- year: 2022
+  url: https://2022.refsq.org/
+  location: Aston, Birmingham, United Kingdom
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/refsq.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2021-10-25T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2021-11-01T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 45
+    accepted: 19
+    source_url: https://link.springer.com/content/pdf/bfm:978-3-030-98464-9/1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/refsq.yml
+- year: 2023
+  url: https://2023.refsq.org/
+  location: Barcelona, Spain
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/refsq.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    label: Optional abstract
+    due: '2022-11-11T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Optional abstract
+    due: '2022-11-18T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2024
+  url: https://2024.refsq.org/
+  location: Winterthur, Switzerland
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/refsq.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    label: Optional abstract
+    due: '2023-11-03T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Optional abstract
+    due: '2023-11-10T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 59
+    accepted: 22
+    source_url: https://link.springer.com/content/pdf/bfm:978-3-031-57327-9/1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/refsq.yml
+- year: 2025
+  url: https://2025.refsq.org/
+  location: Barcelona, Spain
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/refsq.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    label: Regular research papers; abstract submission is optional
+    due: '2024-11-01T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Regular research papers; abstract submission is optional
+    due: '2024-11-08T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 74
+    accepted: 29
+    source_url: https://link.springer.com/content/pdf/bfm:978-3-031-88531-0/1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/refsq.yml
+- year: 2026
+  url: https://2026.refsq.org/
+  location: Poznań, Poland
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/refsq.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    label: Regular research papers; abstract submission is optional
+    due: '2025-10-10T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Regular research papers; abstract submission is optional
+    due: '2025-10-17T23:59:59-12:00'
+    timezone_label: AoE
 - year: 2027
   url: https://2027.refsq.org/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/refsq.yml
@@ -32,6 +132,7 @@ editions:
     label: Regular research papers; abstract submission is optional
     due: '2027-01-14T23:59:59-12:00'
     timezone_label: AoE
+  location: Basel, Switzerland
 - year: 2028
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/refsq.yml
   verified: '2026-12-10'

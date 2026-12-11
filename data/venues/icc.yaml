@@ -20,6 +20,80 @@ ranks:
   raw: B
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://icc2021.ieee-icc.org/
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/icc.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2020-10-30T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 1881
+    accepted: 758
+    source_url: https://doi.org/10.1109/ICC42927.2021.9500666
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/NW/icc.yml
+- year: 2022
+  url: https://icc2022.ieee-icc.org/
+  location: Seoul, South Korea / Hybrid
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/icc.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2021-11-14T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 2529
+    accepted: 962
+    source_url: https://doi.org/10.1109/ICC45855.2022.9882275
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/NW/icc.yml
+- year: 2023
+  url: https://icc2023.ieee-icc.org/
+  location: Rome, Italy
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/icc.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2022-11-13T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 2778
+    accepted: 1098
+    source_url: https://doi.org/10.1109/ICC45041.2023.10278735
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/NW/icc.yml
+- year: 2024
+  url: https://icc2024.ieee-icc.org/
+  location: Denver, CO, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/icc.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2023-11-12T23:59:59-04:00'
+    timezone_label: UTC-4
+  acceptance:
+    submitted: 2364
+    accepted: 939
+    source_url: https://doi.org/10.1109/ICC51166.2024.10622493
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/NW/icc.yml
+- year: 2025
+  url: https://icc2025.ieee-icc.org
+  location: Palais des congrès de Montréal in Montreal, Quebec, Canada
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/icc.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2024-11-08T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2026
+  url: https://icc2026.ieee-icc.org
+  location: Glasgow, Scotland, UK
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/icc.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2025-11-10T23:59:59-12:00'
+    timezone_label: AoE
 - year: 2027
   url: https://icc2027.ieee-icc.org
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/icc.yml
@@ -28,6 +102,7 @@ editions:
   - kind: paper
     due: '2026-10-30T23:59:59-07:00'
     timezone_label: UTC-7
+  location: Washington, DC, USA
 - year: 2028
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/icc.yml
   verified: '2026-12-10'

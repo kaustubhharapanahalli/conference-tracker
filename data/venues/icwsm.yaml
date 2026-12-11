@@ -16,6 +16,114 @@ ranks:
   raw: A
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://www.icwsm.org/2021/
+  location: Online
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/HI/icwsm.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: 1st Full-paper Deadline
+    due: '2020-05-15T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: 2nd Full-paper Deadline
+    due: '2020-09-15T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: 3rd Full-paper Deadline
+    due: '2021-01-15T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2022
+  url: https://www.icwsm.org/2022/
+  location: Atlanta, GA, USA (Hybrid)
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/HI/icwsm.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: 1st Full-paper Deadline
+    due: '2021-05-15T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: 2nd Full-paper Deadline
+    due: '2021-09-15T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: 3rd Full-paper Deadline
+    due: '2022-01-15T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2023
+  url: https://www.icwsm.org/2023/
+  location: Limassol, Cyprus
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/HI/icwsm.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: 1st Full-paper Deadline
+    due: '2022-05-15T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: 2nd Full-paper Deadline
+    due: '2022-09-15T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: 3rd Full-paper Deadline
+    due: '2023-01-15T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2024
+  url: https://www.icwsm.org/2024/
+  location: Buffalo, NY, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/HI/icwsm.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: 1st Full-paper Deadline
+    due: '2023-05-15T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: 2nd Full-paper Deadline
+    due: '2023-09-15T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: 3rd Full-paper Deadline
+    due: '2024-01-15T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2025
+  url: https://www.icwsm.org/2025/index.html
+  location: Copenhagen, Denmark
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/HI/icwsm.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: 1st Full-paper Deadline
+    due: '2024-05-15T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: 2nd Full-paper Deadline
+    due: '2024-09-15T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: 3rd Full-paper Deadline
+    due: '2025-01-15T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2026
+  url: https://www.icwsm.org/2026/index.html
+  location: Los Angeles, CA, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/HI/icwsm.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: 1st Full-paper Deadline
+    due: '2025-05-15T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: 2nd Full-paper Deadline
+    due: '2025-09-15T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: 3rd Full-paper Deadline
+    due: '2026-01-15T23:59:59-12:00'
+    timezone_label: AoE
 - year: 2027
   url: https://www.icwsm.org/2027/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/HI/icwsm.yml
@@ -33,3 +141,4 @@ editions:
     label: 3rd Full-paper Deadline
     due: '2027-01-15T23:59:59-12:00'
     timezone_label: AoE
+  location: Edinburgh, Scotland

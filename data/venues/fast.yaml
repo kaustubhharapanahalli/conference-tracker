@@ -24,6 +24,125 @@ ranks:
   raw: A
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://www.usenix.org/conference/fast21/
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/fast.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2020-09-24T23:59:59-07:00'
+    timezone_label: UTC-7
+  acceptance:
+    submitted: 130
+    accepted: 28
+    source_url: https://www.usenix.org/sites/default/files/fast21_message.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/DS/fast.yml
+- year: 2022
+  url: https://www.usenix.org/conference/fast22/
+  location: SANTA CLARA, CA, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/fast.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2021-09-23T23:59:59-07:00'
+    timezone_label: UTC-7
+  acceptance:
+    submitted: 130
+    accepted: 28
+    source_url: https://www.usenix.org/sites/default/files/fast22_message.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/DS/fast.yml
+- year: 2023
+  url: https://www.usenix.org/conference/fast23
+  location: SANTA CLARA, CA, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/fast.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2022-09-22T23:59:59-07:00'
+    timezone_label: UTC-7
+  acceptance:
+    submitted: 122
+    accepted: 28
+    source_url: https://www.usenix.org/sites/default/files/fast23_message.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/DS/fast.yml
+- year: 2024
+  url: https://www.usenix.org/conference/fast24
+  location: SANTA CLARA, CA, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/fast.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2023-09-21T23:59:59-07:00'
+    timezone_label: UTC-7
+  acceptance:
+    submitted: 123
+    accepted: 22
+    source_url: https://www.usenix.org/sites/default/files/fast24-message.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/DS/fast.yml
+- year: 2025
+  url: https://www.usenix.org/conference/fast25
+  location: SANTA CLARA, CA, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/fast.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2024-09-17T23:59:59-07:00'
+    timezone_label: UTC-7
+  acceptance:
+    submitted: 167
+    accepted: 36
+    source_url: https://www.usenix.org/sites/default/files/fast25-chairs_message.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/DS/fast.yml
+- year: 2026
+  url: https://www.usenix.net/conference/fast26
+  location: SANTA CLARA, CA, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/fast.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: Spring deadline
+    due: '2025-03-18T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Fall deadline
+    due: '2025-09-16T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 253
+    accepted: 44
+    source_url: https://www.usenix.org/sites/default/files/fast26_message_1.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/DS/fast.yml
+- year: 2027
+  url: https://www.usenix.org/conference/fast27
+  location: Renton, WA, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/fast.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: Spring deadline
+    due: '2026-03-17T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: rebuttal-end
+    label: Spring deadline
+    due: '2026-05-20T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: notification
+    label: Spring deadline
+    due: '2026-06-04T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Fall deadline
+    due: '2026-09-15T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: rebuttal-end
+    label: Fall deadline
+    due: '2026-11-19T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: notification
+    label: Fall deadline
+    due: '2026-12-08T23:59:59-12:00'
+    timezone_label: AoE
 - year: 2028
   url: https://www.usenix.org/conference/fast28
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/fast.yml
@@ -65,3 +184,4 @@ editions:
     timezone_label: AoE
     source_url: https://www.usenix.org/conference/fast28/call-for-papers
     verified: '2026-12-10'
+  location: Seattle, WA, USA

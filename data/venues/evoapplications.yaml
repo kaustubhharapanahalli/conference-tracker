@@ -17,6 +17,80 @@ ranks:
   raw: B
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://www.evostar.org/2021/evoapps/
+  location: Online
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/evoapps.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2020-11-19T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 78
+    accepted: 51
+    source_url: https://link.springer.com/content/pdf/bfm:978-3-030-72699-7/1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/evoapps.yml
+- year: 2022
+  url: https://www.evostar.org/2022/evoapps/
+  location: Madrid, Spain (Hybrid)
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/evoapps.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2021-11-24T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 67
+    accepted: 46
+    source_url: https://link.springer.com/content/pdf/bfm:978-3-031-02462-7/1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/evoapps.yml
+- year: 2023
+  url: https://www.evostar.org/2023/evoapps/
+  location: Brno, Czech Republic (Hybrid)
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/evoapps.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2022-11-16T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2024
+  url: https://www.evostar.org/2024/wp-content/uploads/2023/10/evo2024-conf-flyers-extended-deadline-evoapp-261023.pdf
+  location: Aberystwyth, Wales, UK
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/evoapps.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2023-11-15T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2025
+  url: https://www.evostar.org/2025/evoapps/
+  location: Trieste, Italy (Hybrid)
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/evoapps.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2024-11-15T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 96
+    accepted: 63
+    source_url: https://link.springer.com/content/pdf/bfm:978-3-031-90065-5/1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/evoapps.yml
+- year: 2026
+  url: https://www.evostar.org/2026/evoapps/
+  location: Toulouse, France (Hybrid)
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/evoapps.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2025-11-15T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 106
+    accepted: 67
+    source_url: https://link.springer.com/content/pdf/bfm:978-3-032-23604-3/1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/evoapps.yml
 - year: 2027
   url: https://www.evostar.org/2027/evoapps/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/evoapps.yml
@@ -30,6 +104,7 @@ editions:
     label: Full papers
     due: '2027-01-10T23:59:59-12:00'
     timezone_label: AoE
+  location: Mainz, Germany (hybrid)
 - year: 2028
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/evoapps.yml
   verified: '2026-12-10'

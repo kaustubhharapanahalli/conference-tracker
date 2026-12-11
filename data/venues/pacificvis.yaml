@@ -15,6 +15,138 @@ ranks:
   raw: B
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: http://vis.tju.edu.cn/pvis2021/index.html
+  location: Online
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/pacificvis.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2020-10-23T21:00:00-07:00'
+    timezone_label: UTC-7
+  - kind: paper
+    due: '2020-10-30T21:00:00-07:00'
+    timezone_label: UTC-7
+  acceptance:
+    submitted: 80
+    accepted: 20
+    source_url: https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=9438718
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/CG/pacificvis.yml
+- year: 2022
+  url: https://pvis2022.github.io/pvis2022/
+  location: Online
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/pacificvis.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2021-10-15T21:00:00-07:00'
+    timezone_label: UTC-7
+  - kind: paper
+    due: '2021-10-22T21:00:00-07:00'
+    timezone_label: UTC-7
+  acceptance:
+    submitted: 75
+    accepted: 21
+    source_url: https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=9787871
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/CG/pacificvis.yml
+- year: 2023
+  url: https://pvis2023.github.io/pvis2023/
+  location: Seoul, South Korea
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/pacificvis.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2022-10-21T21:00:00-07:00'
+    timezone_label: UTC-7
+  - kind: paper
+    due: '2022-10-28T21:00:00-07:00'
+    timezone_label: UTC-7
+  acceptance:
+    submitted: 80
+    accepted: 23
+    source_url: https://pure.rug.nl/ws/portalfiles/portal/916842874/Welcome_Message_from_the_IEEE_PacificVis_2023_Chairs.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/CG/pacificvis.yml
+- year: 2024
+  url: https://pacificvis.org/pvis2024/
+  location: Tokyo, Japan
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/pacificvis.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    label: Journal track
+    due: '2023-09-24T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Journal track
+    due: '2023-10-01T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: abstract
+    label: Conference track
+    due: '2023-11-16T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Conference track
+    due: '2023-11-22T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 90
+    accepted: 27
+    source_url: https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=10541638
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/CG/pacificvis.yml
+- year: 2025
+  url: https://pacificvis2025.github.io/pages/index.html
+  location: Chang Yung-fa Foundation International Convention Center, Taipei, Taiwan
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/pacificvis.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    label: Journal track
+    due: '2024-09-15T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Journal track
+    due: '2024-09-22T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: abstract
+    label: Conference track
+    due: '2024-11-13T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Conference track
+    due: '2024-11-20T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 123
+    accepted: 14
+    source_url: https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=11030230
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/CG/pacificvis.yml
+- year: 2026
+  url: https://pacificvis2026.github.io/
+  location: Sydney, Australia
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/pacificvis.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    label: Journal track
+    due: '2025-09-01T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Journal track
+    due: '2025-09-07T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: abstract
+    label: Conference track
+    due: '2025-11-01T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Conference track
+    due: '2025-11-08T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 99
+    accepted: 19
+    source_url: https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=11570241
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/CG/pacificvis.yml
 - year: 2027
   url: https://pacificvis2027.github.io/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/pacificvis.yml
@@ -44,6 +176,7 @@ editions:
     label: Conference track
     due: '2027-01-25T23:59:59-12:00'
     timezone_label: AoE
+  location: Busan, South Korea
 - year: 2028
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/pacificvis.yml
   verified: '2026-12-10'

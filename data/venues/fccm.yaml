@@ -25,6 +25,76 @@ ranks:
   raw: National/Regional
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://www.fccm.org/past/2021/
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/fccm.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2021-01-11T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2021-01-18T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2022
+  url: https://www.fccm.org/past/2022/
+  location: New York City, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/fccm.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2022-01-10T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2022-01-17T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2023
+  url: https://www.fccm.org/past/2023/
+  location: Marina del Rey, California, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/fccm.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    label: CFP January 16 conflicts with portal January 17; initial full-paper cutoff unresolved
+    due: '2023-01-09T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2024
+  url: https://www.fccm.org/past/2024/
+  location: Orlando, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/fccm.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2024-01-09T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2024-01-15T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2025
+  url: https://www.fccm.org/past/2025/
+  location: Fayetteville, Arkansas, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/fccm.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2025-01-10T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2025-01-19T19:59:00-12:00'
+    timezone_label: AoE
+- year: 2026
+  url: https://www.fccm.org/past/2026/
+  location: Atlanta, Georgia, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/fccm.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2026-01-10T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2026-01-17T23:59:59-12:00'
+    timezone_label: AoE
 - year: 2027
   url: https://www.fccm.org/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/fccm.yml
@@ -42,3 +112,4 @@ editions:
   - kind: notification
     due: '2027-03-14T23:59:59-12:00'
     timezone_label: UTC-12
+  location: Provo, Utah, USA

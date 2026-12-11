@@ -16,6 +16,93 @@ ranks:
   raw: A*
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://hpca-conf.org/2021/
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/hpca.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2020-07-24T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2020-07-31T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2022
+  url: https://hpca-conf.org/2022/
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/hpca.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2021-07-23T23:59:59+00:00'
+    timezone_label: UTC+0
+  - kind: paper
+    due: '2021-07-30T23:59:59+00:00'
+    timezone_label: UTC+0
+  acceptance:
+    submitted: 273
+    accepted: 80
+    source_url: https://www.sigarch.org/hpca22-trip-report/
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/DS/hpca.yml
+- year: 2023
+  url: https://hpca-conf.org/2023/
+  location: Montreal, QC, Canada
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/hpca.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2022-07-25T23:59:59+00:00'
+    timezone_label: UTC
+  - kind: paper
+    due: '2022-08-01T23:59:59+00:00'
+    timezone_label: UTC
+  acceptance:
+    submitted: 360
+    accepted: 91
+    source_url: https://github.com/emeryberger/csconferences
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/DS/hpca.yml
+- year: 2024
+  url: https://hpca-conf.org/2024/
+  location: Edinburgh, Scotland, UK
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/hpca.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2023-07-28T23:59:59-07:00'
+    timezone_label: UTC-7
+  - kind: paper
+    due: '2023-08-04T23:59:59-07:00'
+    timezone_label: UTC-7
+- year: 2025
+  url: https://hpca-conf.org/2025/
+  location: Las Vegas, USA.
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/hpca.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2024-07-27T06:59:59+00:00'
+    timezone_label: UTC
+  - kind: paper
+    due: '2024-08-03T06:59:59+00:00'
+    timezone_label: UTC
+- year: 2026
+  url: https://hpca-conf.org/2026/
+  location: Sydney, NSW, Australia
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/hpca.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2025-07-25T23:59:59+00:00'
+    timezone_label: UTC
+  - kind: paper
+    due: '2025-08-01T23:59:59+00:00'
+    timezone_label: UTC
+  acceptance:
+    submitted: 563
+    accepted: 119
+    source_url: https://hpca2026.hotcrp.com/
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/DS/hpca.yml
 - year: 2027
   url: https://conf.researchr.org/home/hpca-2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/hpca.yml
@@ -33,6 +120,7 @@ editions:
   - kind: notification
     due: '2026-11-06T23:59:59-12:00'
     timezone_label: AoE
+  location: Salt Lake City, Utah
 - year: 2028
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/hpca.yml
   verified: '2026-12-10'

@@ -15,6 +15,77 @@ ranks:
   raw: Multiconference
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://www.2021.ieeeicassp.org/2021.ieeeicassp.org/index.html
+  location: Online
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/icassp.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2020-10-21T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2022
+  url: https://2022.ieeeicassp.org
+  location: Singapore and Online
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/icassp.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2021-10-06T23:59:59+00:00'
+    timezone_label: UTC+0
+- year: 2023
+  url: https://2023.ieeeicassp.org
+  location: Rhodes Island, Greece
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/icassp.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2022-10-26T23:59:59-12:00'
+    timezone_label: UTC-12
+- year: 2024
+  url: https://2024.ieeeicassp.org/
+  location: COEX, Seoul, Korea
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/icassp.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2023-09-06T23:59:59-12:00'
+    timezone_label: UTC-12
+  acceptance:
+    submitted: 5796
+    accepted: 2812
+    source_url: https://github.com/lixin4ever/Conference-Acceptance-Rate
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/CG/icassp.yml
+- year: 2025
+  url: https://2025.ieeeicassp.org/
+  location: Hyderabad, India
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/icassp.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2024-09-09T23:59:59-08:00'
+    timezone_label: UTC-8
+- year: 2026
+  url: https://2026.ieeeicassp.org/
+  location: Barcelona, Spain
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/icassp.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2025-09-17T23:59:59-12:00'
+    timezone_label: UTC-12
+- year: 2027
+  url: https://2027.ieeeicassp.org/
+  location: Toronto, Canada
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/icassp.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2026-09-23T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: notification
+    due: '2027-01-13T23:59:59-12:00'
+    timezone_label: UTC-12
 - year: 2028
   url: https://2028.ieeeicassp.org/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/icassp.yml
@@ -28,3 +99,4 @@ editions:
     due: '2028-01-13T23:59:59-12:00'
     timezone_label: UTC-12
     estimated: true
+  location: Tokyo, Japan

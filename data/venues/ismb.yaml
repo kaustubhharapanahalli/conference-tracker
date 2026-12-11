@@ -28,6 +28,90 @@ ranks:
   raw: A
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://www.iscb.org/ismbeccb2021/
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/MX/ismb.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2021-01-28T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 289
+    accepted: 55
+    source_url: https://academic.oup.com/bioinformatics/article/37/Supplement_1/i7/6319708
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/MX/ismb.yml
+- year: 2022
+  url: https://www.iscb.org/ismb2022/
+  location: Madison, WI, USA (Hybrid)
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/MX/ismb.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2022-01-13T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 243
+    accepted: 48
+    source_url: https://academic.oup.com/bioinformatics/article/38/Supplement_1/i8/6617496
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/MX/ismb.yml
+- year: 2023
+  url: https://www.iscb.org/ismbeccb2023/
+  location: Lyon, France (Hybrid)
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/MX/ismb.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2023-01-19T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 336
+    accepted: 60
+    source_url: https://academic.oup.com/bioinformatics/article/39/Supplement_1/i1/7210454
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/MX/ismb.yml
+- year: 2024
+  url: https://www.iscb.org/ismb2024/
+  location: Montreal, Canada (Hybrid)
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/MX/ismb.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2024-01-25T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 318
+    accepted: 58
+    source_url: https://academic.oup.com/bioinformatics/article/40/Supplement_1/i1/7700873
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/MX/ismb.yml
+- year: 2025
+  url: https://www.iscb.org/ismbeccb2025/
+  location: Liverpool, UK (Hybrid)
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/MX/ismb.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2025-01-23T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 395
+    accepted: 67
+    source_url: https://academic.oup.com/bioinformatics/article/41/Supplement_1/i1/8199417
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/MX/ismb.yml
+- year: 2026
+  url: https://www.iscb.org/ismb2026/
+  location: Washington, DC, USA (Hybrid)
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/MX/ismb.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2026-01-20T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 408
+    accepted: 65
+    source_url: https://academic.oup.com/bioinformatics/article/42/Supplement_1/btag279/8726347
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/MX/ismb.yml
 - year: 2027
   url: https://www.iscb.org/ismbeccb2027/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/MX/ismb.yml
@@ -43,3 +127,4 @@ editions:
       AoE; no extensions to submission or revision deadlines'
     due: '2027-03-30T23:59:59-12:00'
     timezone_label: AoE
+  location: Copenhagen, Denmark

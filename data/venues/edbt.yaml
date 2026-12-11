@@ -15,6 +15,99 @@ ranks:
   raw: B
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://edbticdt2021.cs.ucy.ac.cy/index.html
+  location: Online
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/edbt.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    label: Abstract optional
+    due: '2020-10-02T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Abstract optional
+    due: '2020-10-09T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 108
+    accepted: 27
+    source_url: https://openproceedings.org/2021/conf/edbt/frontmatter.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/DB/edbt.yml
+- year: 2022
+  url: https://conferences.inf.ed.ac.uk/edbticdt2022/
+  location: Online
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/edbt.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: First cycle
+    due: '2021-06-01T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Second cycle
+    due: '2021-10-01T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2023
+  url: http://edbticdt2023.cs.uoi.gr/
+  location: Ioannina, Greece / Online
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/edbt.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2022-02-15T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2022-06-01T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2022-09-30T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2024
+  url: https://dastlab.github.io/edbticdt2024/
+  location: Paestum, Italy
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/edbt.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2023-02-15T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2023-06-01T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2023-10-03T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2025
+  url: https://edbticdt2025.upc.edu/
+  location: Barcelona, Spain
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/edbt.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2024-02-07T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2024-06-05T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2024-10-09T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2026
+  url: https://edbticdt2026.github.io/
+  location: Tampere, Finland
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/edbt.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2025-02-05T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2025-06-04T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2025-10-08T23:59:59-12:00'
+    timezone_label: AoE
 - year: 2027
   url: https://edbticdt2027.github.io/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/edbt.yml
@@ -33,6 +126,7 @@ editions:
   - kind: notification
     due: '2027-01-27T13:00:00-12:00'
     timezone_label: AoE
+  location: Lille, France
 - year: 2028
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/edbt.yml
   verified: '2026-12-10'

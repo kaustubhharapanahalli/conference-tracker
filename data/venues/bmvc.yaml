@@ -28,6 +28,91 @@ ranks:
   raw: A
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://bmva-archive.org.uk/bmvc/2021/
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/bmvc.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2021-06-18T23:59:59+00:00'
+    timezone_label: UTC+0
+  - kind: paper
+    due: '2021-06-25T23:59:59+00:00'
+    timezone_label: UTC+0
+  acceptance:
+    submitted: 1206
+    accepted: 435
+    source_url: https://www.bmva.org/bmvc/statistics/
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/bmvc.yml
+- year: 2022
+  url: https://bmvc2022.org/
+  location: London, UK (Hybrid)
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/bmvc.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2022-07-25T23:59:59+00:00'
+    timezone_label: UTC+0
+  - kind: paper
+    due: '2022-07-29T23:59:59+00:00'
+    timezone_label: UTC+0
+  acceptance:
+    submitted: 967
+    accepted: 365
+    source_url: https://www.bmva.org/bmvc/statistics/
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/bmvc.yml
+- year: 2023
+  url: https://www.bmvc2023.org/
+  location: Aberdeen, UK
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/bmvc.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2023-05-05T23:59:59+01:00'
+    timezone_label: UTC+1
+  - kind: paper
+    due: '2023-05-12T23:59:59+01:00'
+    timezone_label: UTC+1
+  acceptance:
+    submitted: 815
+    accepted: 267
+    source_url: https://www.bmva.org/bmvc/statistics/
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/bmvc.yml
+- year: 2024
+  url: https://bmvc2024.org/
+  location: Glasgow, UK
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/bmvc.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2024-04-27T07:59:59+08:00'
+    timezone_label: UTC+8
+  - kind: paper
+    due: '2024-05-11T07:59:59+08:00'
+    timezone_label: UTC+8
+  acceptance:
+    submitted: 1020
+    accepted: 264
+    source_url: https://bmvc2024.org/programme/accepted_papers/
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/bmvc.yml
+- year: 2025
+  url: https://bmvc2025.bmva.org/
+  location: Sheffield, UK
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/bmvc.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2025-05-13T23:59:59+00:00'
+    timezone_label: UTC+0
+  - kind: paper
+    due: '2025-05-16T23:59:59+00:00'
+    timezone_label: UTC+0
+  acceptance:
+    submitted: 865
+    accepted: 276
+    source_url: https://bmvc2025.bmva.org/programme/accepted_papers/
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/bmvc.yml
 - year: 2026
   url: https://bmvc2026.bmva.org/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/bmvc.yml
@@ -53,6 +138,12 @@ editions:
     timezone_label: AoE
     source_url: https://bmvc2026.bmva.org/calls/call-for-papers/
     verified: '2026-12-10'
+  location: Lancaster, UK
+  acceptance:
+    submitted: 1448
+    accepted: 404
+    source_url: https://www.bmva.org/bmvc/statistics/
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/bmvc.yml
 - year: 2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/bmvc.yml
   verified: '2026-12-10'

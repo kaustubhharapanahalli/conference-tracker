@@ -21,6 +21,71 @@ ranks:
   raw: B
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://conferences.computer.org/scc/2021/
+  location: Online
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/sse.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: Optional early round
+    due: '2021-03-01T05:00:00+00:00'
+    timezone_label: UTC+0
+  - kind: paper
+    label: Regular round
+    due: '2021-04-30T05:00:00+00:00'
+    timezone_label: UTC+0
+- year: 2022
+  url: https://conferences.computer.org/scc/2022/
+  location: Barcelona, Spain
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/sse.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2022-04-01T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2023
+  url: https://conferences.computer.org/sse/2023/
+  location: Chicago, Illinois, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/sse.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2023-03-25T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 43
+    accepted: 23
+    source_url: https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10234355
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/sse.yml
+- year: 2024
+  url: https://sse.conferences.computer.org/2024/
+  location: Shenzhen, China
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/sse.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2024-04-07T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 58
+    accepted: 22
+    source_url: https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10664320
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/sse.yml
+- year: 2025
+  url: https://services.conferences.computer.org/2025/sse/
+  location: Helsinki, Finland
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/sse.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2025-03-10T23:00:00-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 53
+    accepted: 19
+    source_url: https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11120385
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/sse.yml
 - year: 2026
   url: https://services.conferences.computer.org/2026/sse/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/sse.yml
@@ -29,6 +94,12 @@ editions:
   - kind: paper
     due: '2026-03-22T23:59:59-12:00'
     timezone_label: AoE
+  location: Sydney, Australia
+  acceptance:
+    submitted: 100
+    accepted: 40
+    source_url: https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11664965
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/sse.yml
 - year: 2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/sse.yml
   verified: '2026-12-10'

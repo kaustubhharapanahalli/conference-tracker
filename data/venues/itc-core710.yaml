@@ -20,6 +20,81 @@ ranks:
   raw: A
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://www.itctestweek.org/
+  location: Online
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/itc.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2021-04-23T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2021-05-07T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2022
+  url: https://www.itctestweek.org/
+  location: Anaheim, CA, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/itc.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2022-03-14T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2022-03-28T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2023
+  url: https://www.itctestweek.org/
+  location: Anaheim, CA, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/itc.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2023-04-03T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2023-04-17T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 162
+    accepted: 30
+    source_url: https://www.itctestweek.org/acceptance-rates/
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/DS/itc.yml
+- year: 2024
+  url: https://www.itctestweek.org/
+  location: San Diego, CA, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/itc.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2024-04-26T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2024-05-13T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 155
+    accepted: 36
+    source_url: https://www.itctestweek.org/acceptance-rates/
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/DS/itc.yml
+- year: 2025
+  url: https://www.itctestweek.org/
+  location: Hilton San Diego Bayfront, San Diego, CA, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/itc.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2025-03-07T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2025-04-05T18:59:00-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 164
+    accepted: 40
+    source_url: https://www.itctestweek.org/acceptance-rates/
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/DS/itc.yml
 - year: 2026
   url: https://www.itctestweek.org/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/itc.yml
@@ -31,6 +106,7 @@ editions:
   - kind: paper
     due: '2026-04-24T23:59:59-12:00'
     timezone_label: AoE
+  location: Grand Hyatt San Antonio Riverwalk, TX, USA
 - year: 2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/itc.yml
   verified: '2026-12-10'

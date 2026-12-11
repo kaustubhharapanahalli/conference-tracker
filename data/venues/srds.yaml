@@ -15,6 +15,86 @@ ranks:
   raw: B
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://srds21.cse.msu.edu/
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/srds.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2021-04-16T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2021-04-23T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 106
+    accepted: 31
+    source_url: https://doi.org/10.1109/SRDS53918.2021.00006
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SC/srds.yml
+- year: 2022
+  url: https://www.dedisys.org/srds22/
+  location: Vienna, Austria
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/srds.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    label: Optional abstract
+    due: '2022-04-18T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Optional abstract
+    due: '2022-04-25T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 105
+    accepted: 24
+    source_url: https://doi.org/10.1109/SRDS55811.2022.00006
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SC/srds.yml
+- year: 2023
+  url: https://srds-conference.org/2023/
+  location: Marrakech, Morocco
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/srds.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    label: Full-paper dates conflict between CFP and submission system
+    due: '2023-04-16T12:59:59+01:00'
+    timezone_label: UTC+1
+  acceptance:
+    submitted: 61
+    accepted: 23
+    source_url: https://doi.org/10.1109/SRDS60354.2023.00006
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SC/srds.yml
+- year: 2024
+  url: https://srds-conference.org/2024/
+  location: Charlotte, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/srds.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2024-05-03T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2024-05-10T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 87
+    accepted: 26
+    source_url: https://doi.org/10.1109/SRDS64841.2024.00006
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SC/srds.yml
+- year: 2025
+  url: https://srds-conference.org/2025/index.html
+  location: Porto, Portugal
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/srds.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2025-05-02T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2025-05-09T23:59:59-12:00'
+    timezone_label: AoE
 - year: 2026
   url: https://srds-conference.org/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/srds.yml
@@ -24,6 +104,12 @@ editions:
     label: Full-paper dates conflict between CFP and submission system
     due: '2026-05-01T23:59:59-12:00'
     timezone_label: AoE
+  location: Rome, Italy
+  acceptance:
+    submitted: 114
+    accepted: 35
+    source_url: https://hotcrp.inesctec.pt/srds26/
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SC/srds.yml
 - year: 2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/srds.yml
   verified: '2026-12-10'

@@ -22,6 +22,51 @@ ranks:
   raw: B
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://bigdataieee.org/BigData2021/
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/MX/bigdata.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2021-09-05T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2022
+  url: https://bigdataieee.org/BigData2022/
+  location: Osaka, Japan
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/MX/bigdata.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2022-09-03T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2023
+  url: https://bigdataieee.org/BigData2023/
+  location: Sorrento, Italy
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/MX/bigdata.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2023-09-03T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2024
+  url: https://bigdataieee.org/BigData2024/
+  location: Washington DC, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/MX/bigdata.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2024-09-08T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2025
+  url: https://conferences.cis.um.edu.mo/ieeebigdata2025/
+  location: Macau SAR, China
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/MX/bigdata.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2025-08-29T23:59:59-12:00'
+    timezone_label: AoE
 - year: 2026
   url: https://bigdataieee.org/BigData2026/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/MX/bigdata.yml
@@ -30,6 +75,7 @@ editions:
   - kind: paper
     due: '2026-08-21T23:59:59-12:00'
     timezone_label: AoE
+  location: Phoenix, Arizona, United State
 - year: 2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/MX/bigdata.yml
   verified: '2026-12-10'

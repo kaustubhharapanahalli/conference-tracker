@@ -15,6 +15,108 @@ ranks:
   raw: A
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://saner2021.shidler.hawaii.edu/
+  location: Online
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/saner.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2020-10-22T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2020-10-29T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 165
+    accepted: 42
+    source_url: https://doi.org/10.1109/SANER50967.2021.00005
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/saner.yml
+- year: 2022
+  url: https://saner2022.uom.gr/
+  location: Online
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/saner.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2021-10-14T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2021-10-21T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 199
+    accepted: 48
+    source_url: https://doi.org/10.1109/SANER53432.2022.00006
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/saner.yml
+- year: 2023
+  url: https://saner2023.must.edu.mo/
+  location: Macao, China
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/saner.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2022-10-14T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2022-10-21T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 207
+    accepted: 56
+    source_url: https://doi.org/10.1109/SANER56733.2023.00005
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/saner.yml
+- year: 2024
+  url: https://conf.researchr.org/home/saner-2024
+  location: Rovaniemi, Finland
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/saner.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2023-10-13T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2023-10-29T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 242
+    accepted: 62
+    source_url: https://doi.org/10.1109/SANER60148.2024.00005
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/saner.yml
+- year: 2025
+  url: https://conf.researchr.org/home/saner-2025
+  location: Montréal, Québec, Canada
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/saner.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2024-10-04T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2024-10-13T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 225
+    accepted: 52
+    source_url: https://doi.org/10.1109/SANER64311.2025.00005
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/saner.yml
+- year: 2026
+  url: https://conf.researchr.org/home/saner-2026
+  location: Limassol, Cyprus
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/saner.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2025-10-09T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2025-10-16T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 265
+    accepted: 47
+    source_url: https://doi.org/10.1109/SANER67736.2026.00005
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/saner.yml
 - year: 2027
   url: https://conf.researchr.org/home/saner-2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/saner.yml
@@ -32,6 +134,7 @@ editions:
     label: Research Track Paper submission deadline
     due: '2026-12-01T23:59:59-12:00'
     timezone_label: AoE
+  location: Richmond, Virginia, United States
 - year: 2028
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/saner.yml
   verified: '2026-12-10'

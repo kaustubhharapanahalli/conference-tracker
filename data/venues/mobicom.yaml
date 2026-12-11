@@ -32,6 +32,143 @@ ranks:
   raw: A*
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://www.sigmobile.org/mobicom/2021/
+  location: New Orleans, LA, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/mobicom.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    label: Summer cycle
+    due: '2020-08-14T23:59:59-04:00'
+    timezone_label: UTC-4
+  - kind: paper
+    label: Summer cycle
+    due: '2020-08-21T23:59:59-04:00'
+    timezone_label: UTC-4
+  - kind: abstract
+    label: Winter cycle
+    due: '2021-03-19T23:59:59-04:00'
+    timezone_label: UTC-4
+  - kind: paper
+    label: Winter cycle
+    due: '2021-03-26T23:59:59-04:00'
+    timezone_label: UTC-4
+- year: 2022
+  url: https://www.sigmobile.org/mobicom/2022/
+  location: Sydney, Australia
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/mobicom.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    label: Summer cycle
+    due: '2021-08-13T23:59:59-07:00'
+    timezone_label: UTC-7
+  - kind: paper
+    label: Summer cycle
+    due: '2021-08-20T23:59:59-07:00'
+    timezone_label: UTC-7
+  - kind: abstract
+    label: Winter cycle
+    due: '2022-03-18T23:59:59-07:00'
+    timezone_label: UTC-7
+  - kind: paper
+    label: Winter cycle
+    due: '2022-03-25T23:59:59-07:00'
+    timezone_label: UTC-7
+- year: 2023
+  url: https://www.sigmobile.org/mobicom/2023/
+  location: Madrid, Spain
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/mobicom.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    label: Summer cycle
+    due: '2022-08-12T23:59:59-07:00'
+    timezone_label: UTC-7
+  - kind: paper
+    label: Summer cycle
+    due: '2022-08-19T23:59:59-07:00'
+    timezone_label: UTC-7
+  - kind: abstract
+    label: Winter registration / full paper
+    due: '2023-03-11T00:59:59-07:00'
+    timezone_label: UTC-7
+  - kind: paper
+    label: Winter registration / full paper
+    due: '2023-03-17T23:59:59-07:00'
+    timezone_label: UTC-7
+- year: 2024
+  url: https://www.sigmobile.org/mobicom/2024/
+  location: Washington, D.C., USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/mobicom.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    label: Summer cycle
+    due: '2023-08-18T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    label: Summer cycle
+    due: '2023-08-25T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: abstract
+    label: Winter cycle
+    due: '2024-03-08T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    label: Winter cycle
+    due: '2024-03-15T23:59:59-12:00'
+    timezone_label: UTC-12
+  acceptance:
+    submitted: 494
+    accepted: 103
+    source_url: https://mobicom24.hotcrp.com/
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/NW/mobicom.yml
+- year: 2025
+  url: https://sigmobile.org/mobicom/2025/
+  location: Hong Kong, China
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/mobicom.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    label: Summer Deadlines
+    due: '2024-08-29T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    label: Summer Deadlines
+    due: '2024-09-05T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: abstract
+    label: Winter Deadlines
+    due: '2025-03-11T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    label: Winter Deadlines
+    due: '2025-03-18T23:59:59-12:00'
+    timezone_label: UTC-12
+- year: 2026
+  url: https://sigmobile.org/mobicom/2026/
+  location: Austin, Texas, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/mobicom.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    label: Summer Deadlines
+    due: '2025-08-27T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Summer Deadlines
+    due: '2025-09-03T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: abstract
+    label: Winter Deadlines
+    due: '2026-03-06T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Winter Deadlines
+    due: '2026-03-13T23:59:59-12:00'
+    timezone_label: AoE
 - year: 2027
   url: https://www.sigmobile.org/mobicom/2027/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/mobicom.yml

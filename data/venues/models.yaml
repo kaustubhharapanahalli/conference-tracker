@@ -21,6 +21,66 @@ ranks:
   raw: A
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2022
+  url: https://conf.researchr.org/home/models-2022
+  location: Montréal, Canada
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/models.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2022-05-18T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2022-05-18T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2023
+  url: https://conf.researchr.org/home/models-2023
+  location: Västerås, Sweden
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/models.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2023-04-07T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2023-04-14T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2024
+  url: https://conf.researchr.org/home/models-2024
+  location: Linz, Austria
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/models.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2024-03-21T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2024-03-28T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2025
+  url: https://conf.researchr.org/home/models-2025
+  location: Grand Rapids, Michigan, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/models.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2025-03-27T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2025-04-03T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2026
+  url: https://conf.researchr.org/home/models-2026
+  location: Málaga, Spain
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/models.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2026-03-20T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2026-03-27T23:59:59-12:00'
+    timezone_label: AoE
 - year: 2027
   url: https://conf.researchr.org/home/models-2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/models.yml
@@ -46,3 +106,4 @@ editions:
     timezone_label: AoE
     source_url: https://conf.researchr.org/home/models-2027
     verified: '2026-12-10'
+  location: Budapest, Hungary

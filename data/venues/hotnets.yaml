@@ -16,6 +16,77 @@ ranks:
   country: USA
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://conferences.sigcomm.org/hotnets/2021/
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/hotnets.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2021-06-18T18:00:00-04:00'
+    timezone_label: UTC-4
+  - kind: paper
+    due: '2021-06-25T18:00:00-04:00'
+    timezone_label: UTC-4
+  acceptance:
+    submitted: 101
+    accepted: 31
+    source_url: https://hotnets21.hotcrp.com/
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/NW/hotnets.yml
+- year: 2022
+  url: https://conferences.sigcomm.org/hotnets/2022/
+  location: Austin, Texas, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/hotnets.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2022-06-16T18:00:00-04:00'
+    timezone_label: UTC-4
+  - kind: paper
+    due: '2022-06-23T18:00:00-04:00'
+    timezone_label: UTC-4
+  acceptance:
+    submitted: 104
+    accepted: 32
+    source_url: https://hotnets22.hotcrp.com/
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/NW/hotnets.yml
+- year: 2023
+  url: https://conferences.sigcomm.org/hotnets/2023/
+  location: Cambridge, Massachusetts, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/hotnets.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2023-06-30T17:59:59-04:00'
+    timezone_label: UTC-4
+  acceptance:
+    submitted: 143
+    accepted: 40
+    source_url: https://hotnets23.hotcrp.com/
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/NW/hotnets.yml
+- year: 2024
+  url: https://conferences.sigcomm.org/hotnets/2024/
+  location: Irvine, California, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/hotnets.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2024-06-27T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2025
+  url: https://conferences.sigcomm.org/hotnets/2025/
+  location: College Park, Maryland, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/hotnets.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2025-07-09T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 178
+    accepted: 50
+    source_url: https://hotnets25.hotcrp.com/
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/NW/hotnets.yml
 - year: 2026
   url: https://conferences.sigcomm.org/hotnets/2026/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/hotnets.yml
@@ -29,6 +100,12 @@ editions:
     label: Registration / full paper
     due: '2026-07-16T23:59:59-12:00'
     timezone_label: UTC-12
+  location: Salt Lake City, Utah, USA
+  acceptance:
+    submitted: 188
+    accepted: 43
+    source_url: https://hotnets26.hotcrp.com/
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/NW/hotnets.yml
 - year: 2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/hotnets.yml
   verified: '2026-12-10'

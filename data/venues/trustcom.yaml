@@ -15,6 +15,46 @@ ranks:
   raw: B
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://trustcom2021.sau.edu.cn/
+  location: Shenyang, China
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/trustcom.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: Paper Submission Deadline
+    due: '2021-04-30T23:59:59+08:00'
+    timezone_label: UTC+8
+- year: 2022
+  url: http://www.ieee-hust-ncc.org/2022/TrustCom/
+  location: Wuhan, China
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/trustcom.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: Paper Submission Deadline
+    due: '2022-07-15T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2023
+  url: https://hpcn.exeter.ac.uk/trustcom2023/
+  location: Exeter, UK
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/trustcom.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: Paper Submission Deadline
+    due: '2023-07-31T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2024
+  url: https://ieee-aiplus.org/2024/trustcom/
+  location: Sanya, China
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/trustcom.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: Paper Submission Deadline
+    due: '2024-10-01T23:59:59-12:00'
+    timezone_label: AoE
 - year: 2025
   url: https://ieee-aiplus-2025.org/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/trustcom.yml
@@ -24,6 +64,7 @@ editions:
     label: Firm submission deadline
     due: '2025-08-25T23:59:59+08:00'
     timezone_label: UTC+8
+  location: Guiyang, China
 - year: 2026
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/trustcom.yml
   verified: '2026-12-10'

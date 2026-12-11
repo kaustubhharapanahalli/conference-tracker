@@ -28,6 +28,77 @@ ranks:
   raw: C
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://isc2021.petra.ac.id/
+  location: Online
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/isc.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2021-07-23T23:59:59+00:00'
+    timezone_label: UTC
+  acceptance:
+    submitted: 87
+    accepted: 21
+    source_url: https://link.springer.com/content/pdf/bfm:978-3-030-91356-4/1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SC/isc.yml
+- year: 2022
+  url: https://isc2022.petra.ac.id/
+  location: Bali, Indonesia (Hybrid)
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/isc.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2022-08-05T23:59:59+00:00'
+    timezone_label: UTC
+  acceptance:
+    submitted: 72
+    accepted: 21
+    source_url: https://link.springer.com/content/pdf/bfm:978-3-031-22390-7/1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SC/isc.yml
+- year: 2023
+  url: https://isc23.cs.rug.nl/
+  location: Groningen, Netherlands
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/isc.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2023-08-03T23:59:59-12:00'
+    timezone_label: UTC-12
+  acceptance:
+    submitted: 98
+    accepted: 29
+    source_url: https://link.springer.com/content/pdf/bfm:978-3-031-49187-0/1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SC/isc.yml
+- year: 2024
+  url: https://isc24.cs.gmu.edu/
+  location: VA, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/isc.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: Submission Deadline
+    due: '2024-06-13T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 120
+    accepted: 33
+    source_url: https://link.springer.com/content/pdf/bfm:978-3-031-75757-0/1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SC/isc.yml
+- year: 2025
+  url: https://isc25.skku.edu/
+  location: Seoul, South Korea
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/isc.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2025-06-11T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 77
+    accepted: 28
+    source_url: https://link.springer.com/content/pdf/bfm:978-3-032-08124-7/1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SC/isc.yml
 - year: 2026
   url: https://isc2026.github.io/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/isc.yml
@@ -36,6 +107,7 @@ editions:
   - kind: paper
     due: '2026-07-02T23:59:59-12:00'
     timezone_label: AoE
+  location: Rennes, France
 - year: 2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/isc.yml
   verified: '2026-12-10'

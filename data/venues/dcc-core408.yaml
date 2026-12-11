@@ -20,6 +20,51 @@ ranks:
   raw: B
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://dcc2019.signalprocessingsociety.org/www.cs.brandeis.edu/_dcc/index.html
+  location: Online
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/dcc.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2020-11-02T23:59:59-08:00'
+    timezone_label: PT
+- year: 2023
+  url: https://datacompressionconference.org/
+  location: Snowbird, Utah, United States
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/dcc.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2022-11-08T23:59:59-08:00'
+    timezone_label: PT
+- year: 2024
+  url: https://signalprocessingsociety.org/events/dcc-2024-2024-data-compression-conference
+  location: Snowbird, Utah, United States
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/dcc.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2023-11-08T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2025
+  url: https://datacompressionconference.org/
+  location: Snowbird, Utah, United States
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/dcc.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2024-10-11T23:59:59-07:00'
+    timezone_label: PT
+- year: 2026
+  url: https://datacompressionconference.org/
+  location: Snowbird, Utah, United States
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/dcc.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2025-10-03T23:59:59-12:00'
+    timezone_label: AoE
 - year: 2027
   url: https://datacompressionconference.org/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/dcc.yml
@@ -31,6 +76,7 @@ editions:
   - kind: notification
     due: '2026-11-23T03:59:00-08:00'
     timezone_label: PT
+  location: Snowbird, Utah, United States
 - year: 2028
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/dcc.yml
   verified: '2026-12-10'

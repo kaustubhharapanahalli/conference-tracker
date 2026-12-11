@@ -15,6 +15,46 @@ ranks:
   raw: B
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://interact.ifip-tc13.org/editions/2021/www.interact2021.org/index.html
+  location: Bari, Italy (hybrid)
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/HI/interact.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    label: Optional abstract
+    due: '2021-01-20T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Optional abstract
+    due: '2021-01-27T13:00:00-12:00'
+    timezone_label: AoE
+- year: 2023
+  url: https://interact.ifip-tc13.org/editions/2023/
+  location: York, UK (hybrid)
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/HI/interact.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2023-02-01T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 220
+    accepted: 71
+    source_url: https://crossmark.crossref.org/dialog/?doi=10.1007%2F978-3-031-42293-5_36
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/HI/interact.yml
+- year: 2025
+  url: https://interact.ifip-tc13.org/editions/2025/
+  location: Belo Horizonte, Brazil
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/HI/interact.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2025-02-17T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2025-02-24T23:59:59-12:00'
+    timezone_label: AoE
 - year: 2027
   url: https://interact2027.org/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/HI/interact.yml
@@ -29,3 +69,4 @@ editions:
   - kind: rebuttal-end
     due: '2027-03-22T23:59:59-12:00'
     timezone_label: AoE
+  location: Tallinn, Estonia

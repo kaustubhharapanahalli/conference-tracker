@@ -211,3 +211,20 @@ def test_area_events_are_in_time_order():
     feeds = build_feeds([venue(), early], TAX, GEN)
     starts = re.findall(r"DTSTART:(\S+)", feeds["areas/ml.ics"])
     assert starts == sorted(starts)
+
+
+def test_editions_whose_deadlines_all_passed_over_a_year_ago_are_left_out():
+    """Past editions are history for the venue page, not calendar events (card #12)."""
+    v = venue()
+    old = {"year": 2024, "source_url": CCF, "verified": GEN,
+           "deadlines": [{"kind": "paper", "due": "2025-12-01T23:59:59-12:00"}]}
+    recent = {"year": 2025, "source_url": CCF, "verified": GEN,
+              "deadlines": [{"kind": "paper", "due": "2025-12-11T23:59:59-12:00"}]}
+    v["editions"] = [old, recent] + v["editions"]
+    years = [title for e in venue_events(v, GEN) for title in e if title.startswith("SUMMARY:")]
+    assert not any(" 2024:" in t for t in years) and any(" 2025:" in t for t in years)
+
+
+def test_a_venue_with_only_old_editions_gets_no_feed():
+    v = venue(deadlines=[{"kind": "paper", "due": "2024-01-01T23:59:59-12:00"}])
+    assert build_feeds([v], TAX, GEN) == {}

@@ -15,6 +15,95 @@ ranks:
   raw: B
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://sites.google.com/site/ctrsa2021/
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/ct-rsa.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2020-12-01T23:59:59-12:00'
+    timezone_label: UTC-12
+  acceptance:
+    submitted: 100
+    accepted: 27
+    source_url: https://link.springer.com/content/pdf/bfm:978-3-030-75539-3/1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SC/ct-rsa.yml
+- year: 2022
+  url: https://ct-rsa-2022.auckland.ac.nz/
+  location: San Francisco, CA, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/ct-rsa.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: Submission deadline
+    due: '2021-09-23T23:59:59+00:00'
+    timezone_label: UTC
+  acceptance:
+    submitted: 87
+    accepted: 25
+    source_url: https://link.springer.com/content/pdf/bfm:978-3-030-95312-6/1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SC/ct-rsa.yml
+- year: 2023
+  url: https://ct-rsa-2023.eecs.oregonstate.edu/
+  location: San Francisco, CA, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/ct-rsa.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: Regular paper submission
+    due: '2022-10-18T23:59:59-12:00'
+    timezone_label: UTC-12
+  acceptance:
+    submitted: 76
+    accepted: 26
+    source_url: https://link.springer.com/content/pdf/bfm:978-3-031-30872-7/1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SC/ct-rsa.yml
+- year: 2024
+  url: https://ct-rsa-2024.aau.at/
+  location: San Francisco, CA, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/ct-rsa.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: Submission deadline
+    due: '2023-10-08T11:59:59+00:00'
+    timezone_label: UTC
+  acceptance:
+    submitted: 47
+    accepted: 18
+    source_url: https://link.springer.com/content/pdf/bfm:978-3-031-58868-6/1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SC/ct-rsa.yml
+- year: 2025
+  url: https://ct-rsa-2025.csa.iisc.ac.in/
+  location: San Francisco, California, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/ct-rsa.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: Paper submission deadline
+    due: '2024-10-30T23:59:59-12:00'
+    timezone_label: UTC-12
+  acceptance:
+    submitted: 51
+    accepted: 17
+    source_url: https://link.springer.com/content/pdf/bfm:978-3-031-88661-4/1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SC/ct-rsa.yml
+- year: 2026
+  url: https://conference.wsu.edu/ct-rsa-2026/
+  location: San Francisco, California, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/ct-rsa.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: Paper submission deadline
+    due: '2025-10-24T23:59:59-12:00'
+    timezone_label: UTC-12
+  acceptance:
+    submitted: 39
+    accepted: 12
+    source_url: https://link.springer.com/content/pdf/bfm:978-3-032-22931-1/1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SC/ct-rsa.yml
 - year: 2027
   url: https://www.esat.kuleuven.be/cosic/events/ct-rsa-2027/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/ct-rsa.yml
@@ -24,6 +113,7 @@ editions:
     label: Paper submission deadline
     due: '2026-10-22T23:59:59-12:00'
     timezone_label: UTC-12
+  location: San Francisco, California, USA
 - year: 2028
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/ct-rsa.yml
   verified: '2026-12-10'

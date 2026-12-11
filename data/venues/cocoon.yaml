@@ -21,6 +21,76 @@ ranks:
   country: China
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: http://cocoon-conference.org/2021/
+  location: Tainan, Taiwan
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CT/cocoon.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2021-06-30T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 131
+    accepted: 56
+    source_url: https://link.springer.com/book/10.1007/978-3-030-89543-3
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/CT/cocoon.yml
+- year: 2022
+  url: http://cocoon-conference.org/2022/
+  location: Online / Shenzhen, China (format unconfirmed)
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CT/cocoon.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2022-06-30T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 101
+    accepted: 51
+    source_url: https://link.springer.com/content/pdf/bfm:978-3-031-22105-7/1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/CT/cocoon.yml
+- year: 2023
+  url: https://theory.utdallas.edu/COCOON2023/index.html
+  location: Honolulu, Hawaii, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CT/cocoon.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2023-06-30T23:59:59+02:00'
+    timezone_label: UTC+2
+  acceptance:
+    submitted: 146
+    accepted: 60
+    source_url: https://link.springer.com/book/10.1007/978-3-031-49190-0
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/CT/cocoon.yml
+- year: 2024
+  url: https://anl.sjtu.edu.cn/cocoon2024/
+  location: Shanghai, China
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CT/cocoon.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2024-04-08T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 277
+    accepted: 90
+    source_url: https://link.springer.com/content/pdf/bfm:978-981-96-1090-7/1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/CT/cocoon.yml
+- year: 2025
+  url: https://tcsuestc.com/cocoon2025
+  location: Chengdu, China
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CT/cocoon.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2025-03-05T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 191
+    accepted: 54
+    source_url: https://link.springer.com/book/10.1007/978-981-95-0215-8
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/CT/cocoon.yml
 - year: 2026
   url: https://event.ntu.edu.sg/cocoon2026
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CT/cocoon.yml
@@ -29,6 +99,12 @@ editions:
   - kind: paper
     due: '2026-03-04T23:59:59-12:00'
     timezone_label: AoE
+  location: Singapore
+  acceptance:
+    submitted: 109
+    accepted: 34
+    source_url: https://link.springer.com/book/10.1007/978-981-92-3309-0
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/CT/cocoon.yml
 - year: 2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CT/cocoon.yml
   verified: '2026-12-10'

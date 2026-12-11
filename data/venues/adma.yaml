@@ -16,6 +16,81 @@ ranks:
   raw: C
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://adma21.webflow.io/
+  location: Online
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/adma.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2021-08-15T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 116
+    accepted: 61
+    source_url: https://link.springer.com/book/10.1007/978-3-030-95405-5
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/DB/adma.yml
+- year: 2022
+  url: https://adma2022.uqcloud.net/
+  location: Brisbane, Australia / Online
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/adma.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2022-07-15T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 198
+    accepted: 72
+    source_url: https://link.springer.com/book/10.1007/978-3-031-22064-7
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/DB/adma.yml
+- year: 2023
+  url: https://adma2023.uqcloud.net/index.html
+  location: Shenyang, China
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/adma.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2023-04-30T23:59:59-07:00'
+    timezone_label: UTC-7
+  acceptance:
+    submitted: 503
+    accepted: 216
+    source_url: https://link.springer.com/book/10.1007/978-3-031-46661-8
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/DB/adma.yml
+- year: 2024
+  url: https://adma2024.github.io
+  location: Sydney, Australia / Online
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/adma.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: Early track
+    due: '2024-03-15T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Main track
+    due: '2024-07-05T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 422
+    accepted: 159
+    source_url: https://link.springer.com/book/10.1007/978-981-96-0811-9
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/DB/adma.yml
+- year: 2025
+  url: https://adma2025.github.io
+  location: Kyoto, Japan
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/adma.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2025-06-05T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 327
+    accepted: 147
+    source_url: https://link.springer.com/content/pdf/bfm:978-981-95-3453-1/1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/DB/adma.yml
 - year: 2026
   url: https://adma2026.github.io/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/adma.yml
@@ -27,6 +102,7 @@ editions:
   - kind: notification
     due: '2026-09-02T23:59:59-12:00'
     timezone_label: AoE
+  location: Hong Kong, China
 - year: 2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/adma.yml
   verified: '2026-12-10'

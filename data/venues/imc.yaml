@@ -24,6 +24,118 @@ ranks:
   raw: A
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://conferences.sigcomm.org/imc/2021/
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/imc.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2021-05-19T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2021-05-26T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 197
+    accepted: 55
+    source_url: https://imc2021.hotcrp.com/
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/NW/imc.yml
+- year: 2022
+  url: https://conferences.sigcomm.org/imc/2022/
+  location: Nice, France
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/imc.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2022-05-11T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2022-05-18T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 143
+    accepted: 38
+    source_url: https://github.com/emeryberger/csconferences
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/NW/imc.yml
+- year: 2023
+  url: https://conferences.sigcomm.org/imc/2023/
+  location: Montreal, Canada
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/imc.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2023-05-20T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2023-05-26T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 208
+    accepted: 52
+    source_url: https://imc2023.hotcrp.com/
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/NW/imc.yml
+- year: 2024
+  url: https://conferences.sigcomm.org/imc/2024/
+  location: Madrid, Spain
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/imc.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2024-05-08T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2024-05-15T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 253
+    accepted: 55
+    source_url: https://dl.acm.org/action/showFmPdf?doi=10.1145%2F3646547
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/NW/imc.yml
+- year: 2025
+  url: https://conferences.sigcomm.org/imc/2025/
+  location: Madison, Wisconsin, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/imc.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    label: Fall round
+    due: '2024-11-14T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Fall round
+    due: '2024-11-21T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: abstract
+    label: Spring round
+    due: '2025-05-08T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Spring round
+    due: '2025-05-15T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2026
+  url: https://conferences.sigcomm.org/imc/2026/
+  location: Karlsruhe, Germany
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/imc.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    label: Cycle 1
+    due: '2025-11-13T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Cycle 1
+    due: '2025-11-20T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: abstract
+    label: Cycle 2
+    due: '2026-04-22T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Cycle 2
+    due: '2026-04-29T23:59:59-12:00'
+    timezone_label: AoE
 - year: 2027
   url: https://conferences.sigcomm.org/imc/2027/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/imc.yml
@@ -71,3 +183,4 @@ editions:
     timezone_label: AoE
     source_url: https://conferences.sigcomm.org/imc/2027/cfp/
     verified: '2026-12-10'
+  location: Atlanta, GA, USA

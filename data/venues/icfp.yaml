@@ -19,6 +19,70 @@ ranks:
   raw: A
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://icfp21.sigplan.org/
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/icfp.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2021-03-02T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 106
+    accepted: 35
+    source_url: https://icfp21.hotcrp.com/
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/icfp.yml
+- year: 2022
+  url: https://icfp22.sigplan.org/
+  location: Ljubljana, Slovenia
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/icfp.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2022-03-02T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2023
+  url: https://icfp23.sigplan.org/
+  location: Seattle, Washington, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/icfp.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2023-03-01T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 90
+    accepted: 33
+    source_url: https://icfp23.sigplan.org/details/icfp-2023-papers/44/PC-Chair-s-report
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/icfp.yml
+- year: 2024
+  url: https://icfp24.sigplan.org/
+  location: Milan, Italy
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/icfp.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2024-02-28T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2025
+  url: https://icfp25.sigplan.org/
+  location: Singapore
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/icfp.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2025-02-27T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2026
+  url: https://icfp26.sigplan.org/
+  location: Indiana University Indianapolis, United States
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/icfp.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2026-02-19T23:59:59-12:00'
+    timezone_label: AoE
 - year: 2027
   url: https://icfp27.sigplan.org/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/icfp.yml
@@ -39,3 +103,4 @@ editions:
     timezone_label: AoE
     source_url: https://icfp27.sigplan.org/
     verified: '2026-12-10'
+  location: Nijmegen, Netherlands

@@ -20,6 +20,105 @@ ranks:
   raw: B
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: http://dm.iis.sinica.edu.tw/DASFAA2021/
+  location: Online
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/dasfaa.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2020-10-28T23:59:59-07:00'
+    timezone_label: UTC-7
+  - kind: paper
+    due: '2020-11-11T23:59:59-07:00'
+    timezone_label: UTC-7
+  acceptance:
+    submitted: 490
+    accepted: 98
+    source_url: https://link.springer.com/content/pdf/bfm:978-3-030-73194-6/1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/DB/dasfaa.yml
+- year: 2022
+  url: https://www.dasfaa2022.org/
+  location: Online
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/dasfaa.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2021-10-31T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2021-11-07T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 543
+    accepted: 72
+    source_url: https://link.springer.com/book/10.1007/978-3-031-00129-1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/DB/dasfaa.yml
+- year: 2023
+  url: http://www.tjudb.cn/dasfaa2023/
+  location: Tianjin, China
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/dasfaa.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2022-11-04T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2022-11-11T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 652
+    accepted: 125
+    source_url: https://link.springer.com/article/10.1007/s41019-023-00231-w
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/DB/dasfaa.yml
+- year: 2024
+  url: https://www.dasfaa2024.org/
+  location: Gifu, Japan
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/dasfaa.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2023-12-15T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2023-12-22T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 722
+    accepted: 147
+    source_url: https://link.springer.com/book/10.1007/978-981-97-5552-3
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/DB/dasfaa.yml
+- year: 2025
+  url: https://dasfaa2025.github.io
+  location: Singapore
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/dasfaa.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2024-11-25T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 731
+    accepted: 136
+    source_url: https://link.springer.com/book/10.1007/978-981-95-4158-4
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/DB/dasfaa.yml
+- year: 2026
+  url: https://dasfaa2026.github.io/
+  location: Jeju Island, South Korea
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/dasfaa.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2025-10-20T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2025-10-27T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 834
+    accepted: 228
+    source_url: https://link.springer.com/book/10.1007/978-981-92-0363-5
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/DB/dasfaa.yml
 - year: 2027
   url: https://dasfaa2027.github.io/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/dasfaa.yml
@@ -33,6 +132,7 @@ editions:
     label: Research papers
     due: '2027-02-04T23:59:59-12:00'
     timezone_label: AoE
+  location: Shenyang, China
 - year: 2028
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/dasfaa.yml
   verified: '2026-12-10'

@@ -244,3 +244,22 @@ def test_category_node_must_exist_in_the_taxonomy():
     bad = dict(MINIMAL, categories=[dict(CAT, node="graph-lerning")])
     with pytest.raises(VenueInvalid, match="graph-lerning"):
         validate_collection([bad], taxonomy=tax)
+
+
+def test_more_accepted_than_submitted_raises():
+    v = copy.deepcopy(FULL)
+    v["editions"][0]["acceptance"] = {
+        "submitted": 100, "accepted": 101,
+        "source_url": "https://example.org/stats", "via_url": "https://example.org/rates.yml",
+    }
+    with pytest.raises(VenueInvalid, match="accepted"):
+        validate_venue(v)
+
+
+def test_possible_acceptance_counts_are_valid():
+    v = copy.deepcopy(FULL)
+    v["editions"][0]["acceptance"] = {
+        "submitted": 100, "accepted": 100,
+        "source_url": "https://example.org/stats", "via_url": "https://example.org/rates.yml",
+    }
+    validate_venue(v)

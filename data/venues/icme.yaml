@@ -20,6 +20,80 @@ ranks:
   raw: A
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://2021.ieeeicme.org/2021.ieeeicme.org/index.html
+  location: Online
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/icme.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2020-12-13T23:59:59-08:00'
+    timezone_label: UTC-8
+- year: 2022
+  url: http://2022.ieeeicme.org/paper.html
+  location: Taipei, Taiwan, China
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/icme.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2021-12-22T23:59:59-08:00'
+    timezone_label: UTC-8
+  acceptance:
+    submitted: 1285
+    accepted: 381
+    source_url: https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=9859798
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/CG/icme.yml
+- year: 2023
+  url: https://www.2023.ieeeicme.org/
+  location: Brisbane, Australia
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/icme.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2022-12-22T23:59:59-08:00'
+    timezone_label: UTC-8
+  acceptance:
+    submitted: 1415
+    accepted: 488
+    source_url: https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10219647
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/CG/icme.yml
+- year: 2024
+  url: https://2024.ieeeicme.org/
+  location: Niagara Falls, ON, Canada
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/icme.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2023-12-30T23:59:59+00:00'
+    timezone_label: UTC+0
+  acceptance:
+    submitted: 2049
+    accepted: 666
+    source_url: https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=10688105
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/CG/icme.yml
+- year: 2025
+  url: https://2025.ieeeicme.org/
+  location: Nantes, France
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/icme.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2024-12-23T23:59:59+00:00'
+    timezone_label: UTC+0
+  acceptance:
+    submitted: 3737
+    accepted: 1019
+    source_url: https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=11209086
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/CG/icme.yml
+- year: 2026
+  url: https://2026.ieeeicme.org/
+  location: Bangkok, Thailand
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/icme.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2025-12-31T23:59:59-12:00'
+    timezone_label: UTC-12
 - year: 2027
   url: https://2027.ieeeicme.org/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/icme.yml
@@ -38,3 +112,4 @@ editions:
     timezone_label: AoE
     source_url: https://2027.ieeeicme.org/authors/call-for-papers
     verified: '2026-12-10'
+  location: Xiamen, China

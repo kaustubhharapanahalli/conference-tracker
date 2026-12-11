@@ -15,6 +15,86 @@ ranks:
   raw: C
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://icics.cn/
+  location: Chongqing, China (Hybrid)
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/icics.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2021-05-22T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 202
+    accepted: 49
+    source_url: https://link.springer.com/content/pdf/bfm:978-3-030-86890-1/1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SC/icics.yml
+- year: 2022
+  url: https://icics2022.cyber.kent.ac.uk/
+  location: Canterbury, UK (Hybrid)
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/icics.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2022-04-11T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 150
+    accepted: 34
+    source_url: https://link.springer.com/content/pdf/bfm:978-3-031-15777-6/1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SC/icics.yml
+- year: 2023
+  url: https://icics23.nankai.edu.cn/
+  location: Nankai University, Tianjin, China
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/icics.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2023-04-06T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 210
+    accepted: 44
+    source_url: https://link.springer.com/content/pdf/bfm:978-981-99-7356-9/1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SC/icics.yml
+- year: 2024
+  url: http://icics2024.aegean.gr/
+  location: Mytilene, Greece
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/icics.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: First Cycle
+    due: '2024-02-16T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Second Cycle
+    due: '2024-05-03T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 123
+    accepted: 32
+    source_url: https://link.springer.com/content/pdf/bfm:978-981-97-8798-2/1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SC/icics.yml
+- year: 2025
+  url: https://www.icics2025.org/
+  location: Nanjing, China
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/icics.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: First round
+    due: '2025-03-09T23:59:59+08:00'
+    timezone_label: UTC+8
+  - kind: paper
+    label: Second round
+    due: '2025-05-23T23:59:59+08:00'
+    timezone_label: UTC+8
+  acceptance:
+    submitted: 357
+    accepted: 91
+    source_url: https://link.springer.com/content/pdf/bfm:978-981-95-3540-8/1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SC/icics.yml
 - year: 2026
   url: https://sulab-sever.u-aizu.ac.jp/icics2026/cfp.html
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/icics.yml
@@ -28,6 +108,7 @@ editions:
     label: Second round
     due: '2026-06-01T23:59:59-12:00'
     timezone_label: AoE
+  location: Fukui, Japan
 - year: 2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/icics.yml
   verified: '2026-12-10'

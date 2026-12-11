@@ -15,6 +15,76 @@ ranks:
   raw: C
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://popl21.sigplan.org/home/pepm-2021
+  location: Online
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/pepm.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2020-10-08T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 18
+    accepted: 10
+    source_url: https://pepm21.hotcrp.com/
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/pepm.yml
+- year: 2022
+  url: https://popl22.sigplan.org/home/pepm-2022
+  location: Online
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/pepm.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2021-10-07T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 8
+    accepted: 6
+    source_url: https://pepm22.hotcrp.com/
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/pepm.yml
+- year: 2023
+  url: https://popl23.sigplan.org/home/pepm-2023
+  location: Boston, Massachusetts, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/pepm.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2022-10-18T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 14
+    accepted: 7
+    source_url: https://pepm23.hotcrp.com/
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/pepm.yml
+- year: 2024
+  url: https://popl24.sigplan.org/home/pepm-2024
+  location: London, United Kingdom
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/pepm.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2023-10-20T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2025
+  url: https://popl25.sigplan.org/home/pepm-2025
+  location: Denver, Colorado, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/pepm.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    label: Full-paper window eligibility unclear
+    due: '2024-10-18T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2026
+  url: https://popl26.sigplan.org/home/pepm-2026
+  location: Rennes, France
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/pepm.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2025-10-24T23:59:59-12:00'
+    timezone_label: AoE
 - year: 2027
   url: https://popl27.sigplan.org/home/pepm-2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/pepm.yml
@@ -23,6 +93,7 @@ editions:
   - kind: paper
     due: '2026-10-23T23:59:59-12:00'
     timezone_label: AoE
+  location: Mexico City, Mexico
 - year: 2028
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/pepm.yml
   verified: '2026-12-10'

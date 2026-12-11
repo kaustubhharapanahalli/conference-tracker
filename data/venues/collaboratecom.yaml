@@ -28,6 +28,96 @@ ranks:
   raw: C
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://collaboratecom.eai-conferences.org/2021/
+  location: Online
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/HI/collaboratecom.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2021-08-30T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 206
+    accepted: 69
+    source_url: https://link.springer.com/content/pdf/bfm:978-3-030-92635-9/1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/HI/collaboratecom.yml
+- year: 2022
+  url: https://collaboratecom.eai-conferences.org/2022/
+  location: Hangzhou, China (Hybrid)
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/HI/collaboratecom.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: Round 1
+    due: '2022-06-15T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Round 2
+    due: '2022-08-20T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 171
+    accepted: 57
+    source_url: https://link.springer.com/content/pdf/bfm:978-3-031-24383-7/1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/HI/collaboratecom.yml
+- year: 2023
+  url: https://collaboratecom.eai-conferences.org/2023/
+  location: Corfu, Greece (Hybrid)
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/HI/collaboratecom.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: Round 1
+    due: '2023-06-01T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Round 2
+    due: '2023-08-15T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 176
+    accepted: 72
+    source_url: https://link.springer.com/book/10.1007/978-3-031-54531-3
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/HI/collaboratecom.yml
+- year: 2024
+  url: https://collaboratecom.eai-conferences.org/2024/
+  location: Wuzhen, China
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/HI/collaboratecom.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: Round 1
+    due: '2024-05-01T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Round 2
+    due: '2024-06-30T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 173
+    accepted: 62
+    source_url: https://link.springer.com/book/10.1007/978-3-031-93257-1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/HI/collaboratecom.yml
+- year: 2025
+  url: https://collaboratecom.eai-conferences.org/2025/
+  location: Shanghai, China
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/HI/collaboratecom.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: Round 1
+    due: '2025-05-01T23:59:59-08:00'
+    timezone_label: UTC-8
+  - kind: paper
+    label: Round 2
+    due: '2025-07-31T03:59:00-08:00'
+    timezone_label: UTC-8
+  acceptance:
+    submitted: 207
+    accepted: 58
+    source_url: https://link.springer.com/content/pdf/bfm:978-3-032-21168-2/1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/HI/collaboratecom.yml
 - year: 2026
   url: https://collaboratecom.eai-conferences.org/2026/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/HI/collaboratecom.yml
@@ -36,6 +126,7 @@ editions:
   - kind: paper
     due: '2026-05-01T23:59:59-12:00'
     timezone_label: AoE
+  location: Hong Kong SAR, China
 - year: 2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/HI/collaboratecom.yml
   verified: '2026-12-10'

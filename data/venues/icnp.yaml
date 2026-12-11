@@ -20,6 +20,79 @@ ranks:
   raw: B
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://icnp21.cs.ucr.edu/index.html
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/icnp.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2021-05-17T20:00:00-04:00'
+    timezone_label: UTC-4
+  - kind: paper
+    due: '2021-05-24T20:00:00-04:00'
+    timezone_label: UTC-4
+- year: 2022
+  url: https://icnp22.cs.ucr.edu/index.html
+  location: Lexington, Kentucky, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/icnp.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2022-05-19T20:00:00-04:00'
+    timezone_label: UTC-4
+  - kind: paper
+    due: '2022-05-26T20:00:00-04:00'
+    timezone_label: UTC-4
+- year: 2023
+  url: https://icnp23.cs.ucr.edu/index.html
+  location: Reykjavik, Iceland
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/icnp.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    label: 'Full clock: CFP 20:00 vs system 23:59:59 EDT'
+    due: '2023-05-24T23:59:59-04:00'
+    timezone_label: UTC-4
+  acceptance:
+    submitted: 181
+    accepted: 34
+    source_url: https://icnp23.hotcrp.com/
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/NW/icnp.yml
+- year: 2024
+  url: https://icnp24.cs.ucr.edu/index.html
+  location: Charleroi, Belgium
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/icnp.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2024-05-17T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2024-05-24T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 205
+    accepted: 50
+    source_url: https://icnp24.hotcrp.com/
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/NW/icnp.yml
+- year: 2025
+  url: https://ieeeicnp2025.pages.dev/
+  location: Seoul, South Korea
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/icnp.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2025-05-09T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2025-05-16T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 238
+    accepted: 60
+    source_url: https://icnp2025.hotcrp.com/
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/NW/icnp.yml
 - year: 2026
   url: https://icnp26.cs.ucr.edu/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/icnp.yml
@@ -31,6 +104,12 @@ editions:
   - kind: paper
     due: '2026-05-22T23:59:59-12:00'
     timezone_label: AoE
+  location: Tempe, Arizona, USA
+  acceptance:
+    submitted: 277
+    accepted: 67
+    source_url: https://icnp26.hotcrp.com/
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/NW/icnp.yml
 - year: 2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/icnp.yml
   verified: '2026-12-10'

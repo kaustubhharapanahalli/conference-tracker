@@ -24,6 +24,37 @@ ranks:
   raw: A*
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2022
+  url: https://eccv2022.ecva.net/
+  location: Tel-Aviv, Israel (Hybrid)
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/eccv.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2022-03-07T11:59:00-08:00'
+    timezone_label: UTC-8
+  acceptance:
+    submitted: 5804
+    accepted: 1645
+    source_url: https://eccv2022.ecva.net/files/2021/12/ECCV_2022_MainConference_ProgramGuide_Final_full.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/eccv.yml
+- year: 2024
+  url: https://eccv.ecva.net/Conferences/2024
+  location: MiCo Milano, Italy
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/eccv.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2024-02-29T13:00:00-08:00'
+    timezone_label: UTC-8
+  - kind: paper
+    due: '2024-03-07T13:00:00-08:00'
+    timezone_label: UTC-8
+  acceptance:
+    submitted: 8585
+    accepted: 2387
+    source_url: https://eccv2024.ecva.net/media/eccv-2024/Slides/2822.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/eccv.yml
 - year: 2026
   url: https://eccv.ecva.net/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/eccv.yml
@@ -39,6 +70,12 @@ editions:
     timezone_label: UTC-8
     source_url: https://eccv.ecva.net/Conferences/2026/CallForPapers
     verified: '2026-12-10'
+  location: Malmö, Sweden
+  acceptance:
+    submitted: 10473
+    accepted: 2834
+    source_url: https://link.springer.com/content/pdf/bfm:978-3-032-36984-0/1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/eccv.yml
 - year: 2028
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/eccv.yml
   verified: '2026-12-11'

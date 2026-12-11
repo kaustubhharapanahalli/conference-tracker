@@ -20,6 +20,61 @@ ranks:
   raw: A*
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://sosp2021.mpi-sws.org/
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/sosp.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2021-04-30T14:59:00-07:00'
+    timezone_label: UTC-7
+  - kind: paper
+    due: '2021-05-07T14:59:00-07:00'
+    timezone_label: UTC-7
+  acceptance:
+    submitted: 348
+    accepted: 54
+    source_url: https://sosp21.hotcrp.com/
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/sosp.yml
+- year: 2023
+  url: https://sosp2023.mpi-sws.org/
+  location: Koblenz, Germany
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/sosp.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    label: Regular papers; mandatory abstract registration; no extensions
+    due: '2023-04-10T23:59:59-04:00'
+    timezone_label: UTC-4
+  - kind: paper
+    label: Regular papers; mandatory abstract registration; no extensions
+    due: '2023-04-17T23:59:59-04:00'
+    timezone_label: UTC-4
+- year: 2024
+  url: https://sigops.org/s/conferences/sosp/2024/index.html
+  location: Hilton Austin, Texas, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/sosp.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2024-04-12T23:59:59-07:00'
+    timezone_label: UTC-7
+  - kind: paper
+    due: '2024-04-19T23:59:59-07:00'
+    timezone_label: UTC-7
+- year: 2025
+  url: https://sigops.org/s/conferences/sosp/2025/index.html
+  location: Lotte Hotel World, Seoul, Republic of Korea
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/sosp.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2025-04-10T23:59:59-07:00'
+    timezone_label: UTC-7
+  - kind: paper
+    due: '2025-04-17T23:59:59-07:00'
+    timezone_label: UTC-7
 - year: 2026
   url: https://sigops.org/s/conferences/sosp/2026/index.html
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/sosp.yml
@@ -35,6 +90,7 @@ editions:
     timezone_label: AoE
     source_url: https://sigops.org/s/conferences/sosp/2026/cfp.html
     verified: '2026-12-10'
+  location: Clarion Congress Hotel Prague, Prague, Czechia
 - year: 2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/sosp.yml
   verified: '2026-12-10'

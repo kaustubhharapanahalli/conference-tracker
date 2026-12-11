@@ -32,6 +32,56 @@ ranks:
   raw: C
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2022
+  url: https://www.icmla-conference.org/icmla22/
+  location: Atlantis Hotel, Bahamas
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/icmla.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: Main Conference Papers DDL.
+    due: '2022-07-18T23:59:59-05:00'
+    timezone_label: UTC-5
+- year: 2023
+  url: https://www.icmla-conference.org/icmla23/
+  location: Hyatt Regency Jacksonville Riverfront, Florida, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/icmla.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: Main Conference Papers DDL.
+    due: '2023-07-31T23:59:59-07:00'
+    timezone_label: PT
+- year: 2024
+  url: https://www.icmla-conference.org/icmla24/
+  location: Hyatt Regency Coral Gables, Miami, Florida, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/icmla.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: Main Conference Papers DDL.
+    due: '2024-07-31T23:59:59-07:00'
+    timezone_label: PT
+- year: 2025
+  url: https://www.icmla-conference.org/icmla25/
+  location: Boca Raton Marriot at Boca Center, Florida, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/icmla.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: Main Conference Papers DDL.
+    due: '2025-07-28T23:59:59-07:00'
+    timezone_label: PT
+- year: 2026
+  url: https://www.icmla-conference.org/icmla26/
+  location: Oakland Center, Rochester, Michigan, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/icmla.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: Main Conference Papers DDL.
+    due: '2026-05-31T23:59:59-07:00'
+    timezone_label: PT
 - year: 2027
   url: https://www.icmla-conference.org/icmla27/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/icmla.yml
@@ -45,3 +95,4 @@ editions:
     label: Main Conference Papers DDL.
     due: '2027-06-16T04:59:59-07:00'
     timezone_label: PT
+  location: University of Miami, Coral Gables Campus, Miami, Florida, USA

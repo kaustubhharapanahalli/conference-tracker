@@ -16,6 +16,25 @@ ranks:
   raw: B
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2026
+  url: https://mdm-2026.github.io/index.html
+  location: Athens, Greece
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/mdm.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: Research track regular and short papers; extended deadline
+    due: '2026-03-06T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: notification
+    label: Research track regular and short papers; extended deadline
+    due: '2026-04-17T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 59
+    accepted: 18
+    source_url: https://ieeexplore.ieee.org/document/11619353
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/DB/mdm.yml
 - year: 2027
   url: https://mdm2027.github.io/index.html
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/mdm.yml
@@ -27,3 +46,4 @@ editions:
   - kind: notification
     due: '2027-03-25T23:59:59-12:00'
     timezone_label: AoE
+  location: Hamilton, New Zealand

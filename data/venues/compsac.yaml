@@ -15,6 +15,85 @@ ranks:
   raw: B
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://ieeecompsac.computer.org/2021/
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/compsac.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2021-02-18T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2022
+  url: https://ieeecompsac.computer.org/2022/
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/compsac.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2022-02-18T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 264
+    accepted: 61
+    source_url: https://doi.org/10.1109/COMPSAC54236.2022.00007
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/compsac.yml
+- year: 2023
+  url: https://ieeecompsac.computer.org/2023/
+  location: Torino, Italy
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/compsac.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2023-02-15T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 235
+    accepted: 62
+    source_url: https://ieeecompsac.computer.org/2023/wp-content/uploads/sites/13/2023/06/COMPSAC2023_PROGRAM.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/compsac.yml
+- year: 2024
+  url: https://ieeecompsac.computer.org/2024/
+  location: Osaka, Japan
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/compsac.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2024-02-28T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 296
+    accepted: 71
+    source_url: https://ieeecompsac.computer.org/2024/wp-content/uploads/sites/14/2024/06/COMPSAC2024_webprogram.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/compsac.yml
+- year: 2025
+  url: https://ieeecompsac.computer.org/2025/
+  location: Toronto, Canada
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/compsac.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2025-03-05T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 295
+    accepted: 81
+    source_url: https://ieeecompsac.computer.org/2025/wp-content/uploads/sites/15/2025/07/WEB_COMPSAC2025_program-1.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/compsac.yml
+- year: 2026
+  url: https://ieeecompsac.computer.org/2026/
+  location: Madrid, Spain
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/compsac.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2026-02-20T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 437
+    accepted: 121
+    source_url: https://ieeecompsac.computer.org/2026/wp-content/uploads/sites/18/2026/07/compsac2026_program7_8.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/compsac.yml
 - year: 2027
   url: https://ieeecompsac.computer.org/2027/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/compsac.yml
@@ -26,3 +105,4 @@ editions:
   - kind: notification
     due: '2027-04-07T23:59:59-12:00'
     timezone_label: AoE
+  location: Tokyo, Japan

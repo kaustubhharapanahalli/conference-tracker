@@ -25,6 +25,95 @@ ranks:
   raw: A*
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://web.archive.org/web/20210615211913/http://ieee-icra.org/
+  location: Xi'an, China (Hybrid)
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/icra.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: RA-L with ICRA option
+    due: '2020-10-15T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Conference papers
+    due: '2020-10-31T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 3877
+    accepted: 1690
+    source_url: https://ieeexplore.ieee.org/document/9535348
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/icra.yml
+- year: 2022
+  url: https://ewh.ieee.org/soc/ras/conf/fullysponsored/icra/2022/icra2022.org/
+  location: Philadelphia (PA), USA (Hybrid)
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/icra.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: RA-L with ICRA option
+    due: '2021-09-09T23:59:59-07:00'
+    timezone_label: UTC-7
+  - kind: paper
+    label: Conference papers
+    due: '2021-09-15T23:59:59-07:00'
+    timezone_label: UTC-7
+  acceptance:
+    submitted: 3313
+    accepted: 1428
+    source_url: https://github.com/emeryberger/csconferences
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/icra.yml
+- year: 2023
+  url: https://ewh.ieee.org/soc/ras/conf/fullysponsored/icra/ICRA%202023/www.icra2023.org/
+  location: ExCeL London, UK (Hybrid)
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/icra.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2022-09-15T23:59:59-08:00'
+    timezone_label: UTC-8
+  acceptance:
+    submitted: 3125
+    accepted: 1341
+    source_url: https://www.icra2023.org/conference-statistics
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/icra.yml
+- year: 2024
+  url: https://2024.ieee-icra.org
+  location: Yokohama, Japan (Hybrid)
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/icra.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2023-09-15T23:59:59-08:00'
+    timezone_label: UTC-8
+  acceptance:
+    submitted: 3937
+    accepted: 1760
+    source_url: https://www.ieee-ras.org/images/AdCom_Meeting_Minutes/2024/APPROVED_AdCom_Meeting_Minutes__ICRA_2024_05172024pdf_1.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/icra.yml
+- year: 2025
+  url: https://2025.ieee-icra.org
+  location: Atlanta (GA), USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/icra.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2024-09-16T23:59:59-08:00'
+    timezone_label: UTC-8
+  acceptance:
+    submitted: 4250
+    accepted: 1606
+    source_url: https://2025.ieee-icra.org/announcements/icra-2025-highlight-statistics/
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/icra.yml
+- year: 2026
+  url: https://2026.ieee-icra.org/
+  location: Vienna, Austria
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/icra.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2025-09-15T23:59:59-08:00'
+    timezone_label: UTC-8
 - year: 2027
   url: https://2027.ieee-icra.org/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/icra.yml
@@ -40,6 +129,7 @@ editions:
     label: Extended submission deadline
     due: '2027-02-01T03:59:59-08:00'
     timezone_label: UTC-8
+  location: Seoul, Republic of Korea
 - year: 2028
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/icra.yml
   verified: '2026-12-10'

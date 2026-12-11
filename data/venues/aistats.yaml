@@ -25,6 +25,93 @@ ranks:
   raw: A
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://aistats.org/aistats2021/
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/aistats.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2020-10-08T08:00:00-08:00'
+    timezone_label: UTC-8
+  - kind: paper
+    due: '2020-10-15T08:00:00-08:00'
+    timezone_label: UTC-8
+  acceptance:
+    submitted: 1527
+    accepted: 455
+    source_url: https://slideslive.com/38955708/opening-remarks
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/aistats.yml
+- year: 2022
+  url: https://aistats.org/aistats2022/
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/aistats.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2021-10-09T11:59:00+00:00'
+    timezone_label: UTC+0
+  - kind: paper
+    due: '2021-10-15T11:59:00+00:00'
+    timezone_label: UTC+0
+- year: 2023
+  url: https://aistats.org/aistats2023/
+  location: Valencia, Spain
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/aistats.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2022-10-06T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    due: '2022-10-13T23:59:59-12:00'
+    timezone_label: UTC-12
+- year: 2024
+  url: https://aistats.org/aistats2024/
+  location: Valencia, Spain
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/aistats.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2023-10-06T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    due: '2023-10-16T23:59:59-12:00'
+    timezone_label: UTC-12
+  acceptance:
+    submitted: 1980
+    accepted: 546
+    source_url: https://github.com/lixin4ever/Conference-Acceptance-Rate
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/aistats.yml
+- year: 2025
+  url: https://aistats.org/aistats2025
+  location: Mai Khao, Thailand
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/aistats.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2024-10-03T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    due: '2024-10-10T23:59:59-12:00'
+    timezone_label: UTC-12
+- year: 2026
+  url: https://virtual.aistats.org/Conferences/2026
+  location: Tangier, Morocco
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/aistats.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2025-09-25T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    due: '2025-10-02T23:59:59-12:00'
+    timezone_label: UTC-12
+  acceptance:
+    submitted: 2102
+    accepted: 590
+    source_url: https://www.linkedin.com/posts/asolin_aistats2026-tangier-morocco-activity-7424831733768044544-DjfS
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/aistats.yml
 - year: 2027
   url: https://virtual.aistats.org/Conferences/2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/aistats.yml
@@ -48,6 +135,7 @@ editions:
     timezone_label: UTC-12
     source_url: https://virtual.aistats.org/Conferences/2027
     verified: '2026-12-10'
+  location: Montréal, Canada
 - year: 2028
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/aistats.yml
   verified: '2026-12-10'

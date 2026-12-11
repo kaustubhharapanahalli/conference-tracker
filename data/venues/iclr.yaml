@@ -32,6 +32,108 @@ ranks:
   raw: A*
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://iclr.cc/Conferences/2021
+  location: Virtual conference
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/iclr.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2020-09-28T08:00:00-07:00'
+    timezone_label: UTC-7
+  - kind: paper
+    due: '2020-10-02T08:00:00-07:00'
+    timezone_label: UTC-7
+  acceptance:
+    submitted: 2997
+    accepted: 860
+    source_url: https://iclr-conf.medium.com/the-iclr-2021-reviewing-process-and-accepted-papers-7dc65002668e
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/iclr.yml
+- year: 2022
+  url: https://iclr.cc/Conferences/2022
+  location: Virtual conference
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/iclr.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2021-09-28T17:00:00-07:00'
+    timezone_label: UTC-7
+  - kind: paper
+    due: '2021-10-05T17:00:00-07:00'
+    timezone_label: UTC-7
+  acceptance:
+    submitted: 3391
+    accepted: 1095
+    source_url: https://iclr.cc/media/Press/ICLR_2022_Fact_Sheet.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/iclr.yml
+- year: 2023
+  url: https://iclr.cc/Conferences/2023
+  location: Kigali, Rwanda (Hybrid)
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/iclr.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2022-09-21T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    due: '2022-09-28T23:59:59-12:00'
+    timezone_label: UTC-12
+  acceptance:
+    submitted: 4938
+    accepted: 1574
+    source_url: https://media.iclr.cc/Conferences/ICLR2023/ICLR2023-Fact_Sheet.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/iclr.yml
+- year: 2024
+  url: https://iclr.cc/Conferences/2024
+  location: Vienna, Austria
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/iclr.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2023-09-23T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    due: '2023-09-28T23:59:59-12:00'
+    timezone_label: UTC-12
+  acceptance:
+    submitted: 7262
+    accepted: 2260
+    source_url: https://media.iclr.cc/Conferences/ICLR2024/ICLR2024-Fact_Sheet.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/iclr.yml
+- year: 2025
+  url: https://iclr.cc/Conferences/2025
+  location: Singapore
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/iclr.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2024-09-27T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    due: '2024-10-01T23:59:59-12:00'
+    timezone_label: UTC-12
+  acceptance:
+    submitted: 11603
+    accepted: 3704
+    source_url: https://media.iclr.cc/Conferences/ICLR2025/ICLR2025_Fact_Sheet.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/iclr.yml
+- year: 2026
+  url: https://iclr.cc/Conferences/2026
+  location: Rio de Janeiro, Brazil
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/iclr.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2025-09-19T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2025-09-24T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 19525
+    accepted: 5355
+    source_url: https://blog.iclr.cc/2026/03/31/a-retrospective-on-the-iclr-2026-review-process/
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/iclr.yml
 - year: 2027
   url: https://iclr.cc/Conferences/2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/iclr.yml
@@ -57,6 +159,7 @@ editions:
     timezone_label: AoE
     source_url: https://iclr.cc/Conferences/2027/CallForPapers
     verified: '2026-12-10'
+  location: San Francisco, CA, USA
 - year: 2028
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/iclr.yml
   verified: '2026-12-10'

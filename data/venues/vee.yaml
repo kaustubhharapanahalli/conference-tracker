@@ -15,6 +15,20 @@ ranks:
   raw: B
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://conf.researchr.org/home/vee-2021
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/vee.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2021-01-22T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 27
+    accepted: 15
+    source_url: https://vee21.hotcrp.com/
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/DS/vee.yml
 - year: 2022
   url: https://conf.researchr.org/home/vee-2022
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/vee.yml
@@ -23,6 +37,7 @@ editions:
   - kind: paper
     due: '2021-12-03T23:59:59-12:00'
     timezone_label: AoE
+  location: Virtual
 - year: 2023
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/vee.yml
   verified: '2026-12-10'

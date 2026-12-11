@@ -22,6 +22,93 @@ ranks:
   raw: A*
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://www.iscaconf.org/isca2021/
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/isca.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2020-11-20T11:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2020-11-24T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2022
+  url: https://www.iscaconf.org/isca2022/
+  location: New York City, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/isca.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2021-11-16T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2021-11-23T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 400
+    accepted: 67
+    source_url: https://www.sigarch.org/wp-content/uploads/2023/08/2023-sigarch-annual-report.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/DS/isca.yml
+- year: 2023
+  url: https://www.iscaconf.org/isca2023/
+  location: Orlando, FL, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/isca.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2022-11-14T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2022-11-21T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 372
+    accepted: 79
+    source_url: https://www.sigarch.org/wp-content/uploads/2023/08/2023-sigarch-annual-report.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/DS/isca.yml
+- year: 2024
+  url: https://iscaconf.org/isca2024/
+  location: Buenos Aires, Argentina
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/isca.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2023-11-14T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2023-11-21T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 423
+    accepted: 83
+    source_url: https://www.sigarch.org/wp-content/uploads/2026/02/2024-sigarch-annual-report.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/DS/isca.yml
+- year: 2025
+  url: https://iscaconf.org/isca2025/
+  location: Tokyo, Japan
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/isca.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2024-11-15T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2024-11-22T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2026
+  url: https://iscaconf.org/isca2026/
+  location: Raleigh, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/isca.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2025-11-10T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2025-11-17T23:59:59-12:00'
+    timezone_label: AoE
 - year: 2027
   url: https://iscaconf.org/isca2027/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/isca.yml
@@ -73,3 +160,4 @@ editions:
     timezone_label: AoE
     source_url: https://iscaconf.org/isca2027/submit/callforpapers.php
     verified: '2026-12-10'
+  location: Atlanta, Georgia, USA

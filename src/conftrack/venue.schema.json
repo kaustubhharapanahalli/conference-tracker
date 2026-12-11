@@ -123,6 +123,18 @@
           "start": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
           "end": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
           "page_limit": { "type": "integer", "minimum": 1 },
+          "acceptance": {
+            "description": "Papers submitted to and accepted by this edition, as its source published them. source_url is where the counts were first published; via_url is the file they were read from.",
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["submitted", "accepted", "source_url", "via_url"],
+            "properties": {
+              "submitted": { "type": "integer", "minimum": 1 },
+              "accepted": { "type": "integer", "minimum": 0 },
+              "source_url": { "type": "string", "pattern": "^https?://" },
+              "via_url": { "type": "string", "pattern": "^https?://" }
+            }
+          },
           "review_model": { "enum": ["double-blind", "single-blind", "open", "unknown"] },
           "deadlines": {
             "description": "In chronological order. Every time carries an explicit UTC offset; AoE is -12:00.",

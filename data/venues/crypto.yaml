@@ -20,6 +20,76 @@ ranks:
   raw: A*
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://crypto.iacr.org/2021/
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/crypto.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2021-02-24T21:00:00+00:00'
+    timezone_label: UTC+0
+  acceptance:
+    submitted: 426
+    accepted: 103
+    source_url: https://link.springer.com/book/10.1007/978-3-030-84242-0
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SC/crypto.yml
+- year: 2022
+  url: https://crypto.iacr.org/2022/
+  location: Santa Barbara, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/crypto.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2022-02-16T23:59:59-12:00'
+    timezone_label: UTC-12
+  acceptance:
+    submitted: 455
+    accepted: 100
+    source_url: https://crypto.iacr.org/2022/papers/538805_1_En_BookFrontmatter_OnlinePDF.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SC/crypto.yml
+- year: 2023
+  url: https://crypto.iacr.org/2023/
+  location: Santa Barbara, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/crypto.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2023-02-16T18:00:00-05:00'
+    timezone_label: UTC-5
+  acceptance:
+    submitted: 479
+    accepted: 124
+    source_url: https://link.springer.com/book/10.1007/978-3-031-38557-5
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SC/crypto.yml
+- year: 2024
+  url: https://crypto.iacr.org/2024/
+  location: Santa Barbara, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/crypto.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2024-02-13T23:59:59-12:00'
+    timezone_label: UTC-12
+  acceptance:
+    submitted: 526
+    accepted: 143
+    source_url: https://link.springer.com/book/10.1007/978-3-031-68376-3
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SC/crypto.yml
+- year: 2025
+  url: https://crypto.iacr.org/2025/
+  location: Santa Barbara, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/crypto.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2025-02-13T23:59:59-12:00'
+    timezone_label: UTC-12
+  acceptance:
+    submitted: 643
+    accepted: 156
+    source_url: https://link.springer.com/book/10.1007/978-3-032-01855-7
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SC/crypto.yml
 - year: 2026
   url: https://crypto.iacr.org/2026/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/crypto.yml
@@ -30,6 +100,12 @@ editions:
     timezone_label: PT
     source_url: https://crypto.iacr.org/2026/callforpapers.php
     verified: '2026-12-10'
+  location: Santa Barbara, USA
+  acceptance:
+    submitted: 781
+    accepted: 193
+    source_url: https://link.springer.com/content/pdf/bfm:978-3-032-35367-2/1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SC/crypto.yml
 - year: 2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/crypto.yml
   verified: '2026-12-10'

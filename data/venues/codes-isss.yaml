@@ -22,6 +22,62 @@ ranks:
   raw: Journal Published
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://www.sigarch.org/call-contributions/esweek-2021/
+  location: Online
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/codesisss.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2021-04-02T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2021-04-09T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2022
+  url: https://www.sigarch.org/call-contributions/esweek-2022/
+  location: Shanghai, China / Hybrid
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/codesisss.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2022-03-31T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2022-04-07T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2023
+  url: https://www.sigarch.org/call-contributions/esweek-2023/
+  location: Hamburg, Germany
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/codesisss.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2023-03-16T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2023-03-23T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2024
+  url: https://2024.esweek.org/
+  location: Raleigh, NC, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/codesisss.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    label: CFP March 31; portal April 1 upload scope unconfirmed
+    due: '2024-03-24T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2025
+  url: https://2025.esweek.org/
+  location: Taipei, Taiwan
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/codesisss.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    label: CFP March 30; portal March 31 upload scope unconfirmed
+    due: '2025-03-30T23:59:59-12:00'
+    timezone_label: AoE
 - year: 2026
   url: https://esweek.org/codes_isss_cfp/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/codesisss.yml
@@ -33,6 +89,7 @@ editions:
   - kind: paper
     due: '2026-03-30T23:59:59-12:00'
     timezone_label: AoE
+  location: Barcelona, Spain
 - year: 2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/codesisss.yml
   verified: '2026-12-10'

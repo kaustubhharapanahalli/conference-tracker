@@ -25,6 +25,76 @@ ranks:
   raw: B
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://tcc.iacr.org/2021/
+  location: Raleigh, United States
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/tcc.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2021-05-25T21:00:00+00:00'
+    timezone_label: UTC
+  acceptance:
+    submitted: 161
+    accepted: 66
+    source_url: https://link.springer.com/book/10.1007/978-3-030-90459-3
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SC/tcc.yml
+- year: 2022
+  url: https://tcc.iacr.org/2022/
+  location: Chicago, United States
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/tcc.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2022-05-24T21:59:59+00:00'
+    timezone_label: UTC
+  acceptance:
+    submitted: 139
+    accepted: 60
+    source_url: https://link.springer.com/book/10.1007/978-3-031-22318-1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SC/tcc.yml
+- year: 2023
+  url: https://tcc.iacr.org/2023/
+  location: Taipei, Taiwan
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/tcc.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2023-06-01T15:00:00-04:00'
+    timezone_label: UTC-4
+  acceptance:
+    submitted: 168
+    accepted: 68
+    source_url: https://link.springer.com/book/10.1007/978-3-031-48615-9
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SC/tcc.yml
+- year: 2024
+  url: https://tcc.iacr.org/2024/
+  location: Milan, Italy
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/tcc.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2024-05-20T20:00:00+02:00'
+    timezone_label: UTC+2
+  acceptance:
+    submitted: 172
+    accepted: 68
+    source_url: https://link.springer.com/book/10.1007/978-3-031-78011-0
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SC/tcc.yml
+- year: 2025
+  url: https://tcc.iacr.org/2025/
+  location: Aarhus, Denmark
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/tcc.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2025-05-27T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 242
+    accepted: 70
+    source_url: https://link.springer.com/book/10.1007/978-3-032-12287-2
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SC/tcc.yml
 - year: 2026
   url: https://tcc.iacr.org/2026/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/tcc.yml
@@ -33,6 +103,7 @@ editions:
   - kind: paper
     due: '2026-05-19T23:59:59-12:00'
     timezone_label: AoE
+  location: New York City, USA
 - year: 2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/tcc.yml
   verified: '2026-12-10'

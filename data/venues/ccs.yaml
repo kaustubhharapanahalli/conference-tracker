@@ -15,6 +15,126 @@ ranks:
   raw: A*
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2020
+  url: https://www.sigsac.org/ccs/CCS2020/
+  location: Orlando, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/ccs.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: 2 review cycles
+    due: '2020-01-20T23:59:59-12:00'
+    timezone_label: UTC-12
+- year: 2021
+  url: https://www.sigsac.org/ccs/CCS2021/
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/ccs.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: Cycle 1
+    due: '2021-01-20T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    label: Cycle 2
+    due: '2021-05-06T23:59:59-12:00'
+    timezone_label: UTC-12
+  acceptance:
+    submitted: 880
+    accepted: 196
+    source_url: https://github.com/emeryberger/csconferences
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SC/ccs.yml
+- year: 2022
+  url: https://www.sigsac.org/ccs/CCS2022/
+  location: Los Angeles, U.S.A.
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/ccs.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: Cycle 1
+    due: '2022-01-14T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    label: Cycle 2
+    due: '2022-05-02T23:59:59-12:00'
+    timezone_label: UTC-12
+- year: 2023
+  url: https://www.sigsac.org/ccs/CCS2023/
+  location: Copenhagen, Denmark
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/ccs.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: Cycle 1
+    due: '2023-01-19T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    label: Cycle 2
+    due: '2023-05-04T23:59:59-12:00'
+    timezone_label: UTC-12
+  acceptance:
+    submitted: 1222
+    accepted: 234
+    source_url: https://www.sigsac.org/ccs/CCS2023/assets/img/album/opening/16.webp
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SC/ccs.yml
+- year: 2024
+  url: https://www.sigsac.org/ccs/CCS2024/
+  location: Salt Lake City, U.S.A
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/ccs.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: Cycle 1
+    due: '2024-01-28T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    label: Cycle 2
+    due: '2024-04-29T23:59:59-12:00'
+    timezone_label: UTC-12
+- year: 2025
+  url: https://www.sigsac.org/ccs/CCS2025/
+  location: TICC, Taipei, Taiwan
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/ccs.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    label: Cycle 1
+    due: '2025-01-02T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    label: Cycle 1
+    due: '2025-01-09T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: abstract
+    label: Cycle 2
+    due: '2025-04-07T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    label: Cycle 2
+    due: '2025-04-14T23:59:59-12:00'
+    timezone_label: UTC-12
+- year: 2026
+  url: https://www.sigsac.org/ccs/CCS2026/
+  location: World Forum, Hague, Netherlands
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/ccs.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    label: Cycle 1
+    due: '2026-01-07T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    label: Cycle 1
+    due: '2026-01-14T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: abstract
+    label: Cycle 2
+    due: '2026-04-22T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    label: Cycle 2
+    due: '2026-04-29T23:59:59-12:00'
+    timezone_label: UTC-12
 - year: 2027
   url: https://www.sigsac.org/ccs/CCS2027/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/ccs.yml
@@ -36,3 +156,4 @@ editions:
     label: Cycle 2
     due: '2027-04-19T23:59:59-12:00'
     timezone_label: AoE
+  location: Atlanta, USA

@@ -21,6 +21,82 @@ ranks:
   raw: B
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://www.wise-conferences.org/2021/
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/wise.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2021-06-24T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2021-07-01T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 229
+    accepted: 84
+    source_url: https://link.springer.com/content/pdf/bfm:978-3-030-90888-1/1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/DB/wise.yml
+- year: 2022
+  url: https://web.archive.org/web/20220809222604/https://wise2022.sigappfr.org/
+  location: Biarritz, France / Online
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/wise.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2022-06-07T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2023
+  url: https://www.wise-conferences.org/2023/
+  location: Melbourne, Australia / Online
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/wise.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2023-06-16T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2023-06-20T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 137
+    accepted: 73
+    source_url: https://link.springer.com/book/10.1007/978-981-99-7254-8
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/DB/wise.yml
+- year: 2024
+  url: https://web.archive.org/web/20241206053713/https://wise2024-qatar.com/
+  location: Doha, Qatar
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/wise.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    label: Abstract optional
+    due: '2024-06-30T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Abstract optional
+    due: '2024-07-15T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 368
+    accepted: 165
+    source_url: https://link.springer.com/book/10.1007/978-981-96-0579-8
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/DB/wise.yml
+- year: 2025
+  url: https://www.ficloud.org/wise2025/
+  location: Marrakech, Morocco / Online
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/wise.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2025-07-17T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 140
+    accepted: 76
+    source_url: https://link.springer.com/book/10.1007/978-981-95-7394-3
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/DB/wise.yml
 - year: 2026
   url: https://conferences.sigappfr.org/wise2026/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/wise.yml
@@ -30,6 +106,7 @@ editions:
     label: Extended submission deadline
     due: '2026-06-30T23:59:59-12:00'
     timezone_label: AoE
+  location: Venice, Italy
 - year: 2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/wise.yml
   verified: '2026-12-10'

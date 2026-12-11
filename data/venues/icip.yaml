@@ -24,6 +24,85 @@ ranks:
   raw: B
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://www.2021.ieeeicip.org/www.2021.ieeeicip.org/index.html
+  location: Online
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/icip.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2021-01-25T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 1723
+    accepted: 793
+    source_url: https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=9506761
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/CG/icip.yml
+- year: 2022
+  url: https://2022.ieeeicip.org/
+  location: Bordeaux, France
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/icip.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2022-02-25T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 1957
+    accepted: 863
+    source_url: https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=9897326
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/CG/icip.yml
+- year: 2023
+  url: https://2023.ieeeicip.org/
+  location: Kuala Lumpur, Malaysia
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/icip.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2023-02-24T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 1647
+    accepted: 732
+    source_url: https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10222530
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/CG/icip.yml
+- year: 2024
+  url: https://2024.ieeeicip.org/
+  location: Abu Dhabi, United Arab Emirates
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/icip.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2024-02-07T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 1258
+    accepted: 596
+    source_url: https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=10647663
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/CG/icip.yml
+- year: 2025
+  url: https://2025.ieeeicip.org/
+  location: Anchorage Alaska, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/icip.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2025-02-05T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 1040
+    accepted: 412
+    source_url: https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=11084753
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/CG/icip.yml
+- year: 2026
+  url: https://2026.ieeeicip.org/
+  location: Tampere, Finland
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/icip.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2026-02-04T23:59:59-12:00'
+    timezone_label: AoE
 - year: 2027
   url: https://2027.ieeeicip.org/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/icip.yml
@@ -38,3 +117,4 @@ editions:
   - kind: notification
     due: '2027-08-06T23:59:59-12:00'
     timezone_label: AoE
+  location: Singapore

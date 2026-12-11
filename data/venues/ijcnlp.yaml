@@ -20,6 +20,80 @@ ranks:
   raw: B
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://2021.aclweb.org/
+  location: Online
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/ijcnlp.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2021-01-25T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    due: '2021-02-02T23:59:59-12:00'
+    timezone_label: UTC-12
+  acceptance:
+    submitted: 3350
+    accepted: 710
+    source_url: https://aclanthology.org/2021.acl-long.0.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/ijcnlp.yml
+- year: 2022
+  url: https://www.aacl2022.org/
+  location: Online
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/ijcnlp.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: Direct submission
+    due: '2022-07-15T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    label: Reviewed-paper commitment
+    due: '2022-08-21T23:59:59-12:00'
+    timezone_label: UTC-12
+  acceptance:
+    submitted: 554
+    accepted: 147
+    source_url: https://aclanthology.org/2022.aacl-main.0.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/ijcnlp.yml
+- year: 2023
+  url: https://www.afnlp.org/conferences/ijcnlp2023/wp/
+  location: Bali, Indonesia
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/ijcnlp.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: Direct submission
+    due: '2023-05-23T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    label: Reviewed-paper commitment
+    due: '2023-08-15T23:59:59-12:00'
+    timezone_label: UTC-12
+  acceptance:
+    submitted: 363
+    accepted: 94
+    source_url: https://aclanthology.org/2023.ijcnlp-main.0.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/ijcnlp.yml
+- year: 2025
+  url: https://www.afnlp.org/conferences/ijcnlp2025/
+  location: Mumbai, India (Hybrid)
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/ijcnlp.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: ARR initial submission
+    due: '2025-07-28T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    label: Reviewed-paper commitment
+    due: '2025-10-10T23:59:59-12:00'
+    timezone_label: UTC-12
+  acceptance:
+    submitted: 1456
+    accepted: 232
+    source_url: https://aclanthology.org/2025.ijcnlp-long.0.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/ijcnlp.yml
 - year: 2026
   url: https://2026.aaclnet.org/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/ijcnlp.yml
@@ -45,6 +119,7 @@ editions:
     label: Reviewed-paper commitment, round 2
     due: '2026-09-07T23:59:59-12:00'
     timezone_label: UTC-12
+  location: Hengqin, Zhuhai, China (Hybrid)
 - year: 2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/ijcnlp.yml
   verified: '2026-12-10'

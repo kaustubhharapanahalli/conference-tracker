@@ -32,6 +32,103 @@ ranks:
   raw: A*
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://cvpr2021.thecvf.com/
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/cvpr.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2020-11-09T23:59:59-08:00'
+    timezone_label: UTC-8
+  - kind: paper
+    due: '2020-11-16T23:59:59-08:00'
+    timezone_label: UTC-8
+  acceptance:
+    submitted: 7093
+    accepted: 1661
+    source_url: https://ieeexplore.ieee.org/document/9577391
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/cvpr.yml
+- year: 2022
+  url: http://cvpr2022.thecvf.com/
+  location: New Orleans, Louisiana (Hybrid)
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/cvpr.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2021-11-09T23:59:59-08:00'
+    timezone_label: UTC-8
+  - kind: paper
+    due: '2021-11-18T11:59:00-08:00'
+    timezone_label: UTC-8
+- year: 2023
+  url: https://cvpr.thecvf.com/Conferences/2023
+  location: Vancouver, Canada (Hybrid)
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/cvpr.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2022-11-04T22:59:00-08:00'
+    timezone_label: UTC-8
+  - kind: paper
+    due: '2022-11-11T23:59:59-08:00'
+    timezone_label: UTC-8
+  acceptance:
+    submitted: 9155
+    accepted: 2359
+    source_url: https://cvpr.thecvf.com/Conferences/2023/AcceptedPapers
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/cvpr.yml
+- year: 2024
+  url: https://cvpr.thecvf.com/Conferences/2024
+  location: Seattle, USA (Hybrid)
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/cvpr.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2023-11-03T22:59:00-08:00'
+    timezone_label: UTC-8
+  - kind: paper
+    due: '2023-11-17T23:59:59-08:00'
+    timezone_label: UTC-8
+  acceptance:
+    submitted: 11532
+    accepted: 2719
+    source_url: https://media.eventhosts.cc/Conferences/CVPR2024/CVPR_main_conf_2024.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/cvpr.yml
+- year: 2025
+  url: https://cvpr.thecvf.com/Conferences/2025/CallForPapers
+  location: Nashville, Tennessee, USA (Hybrid)
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/cvpr.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2024-11-07T23:59:59-08:00'
+    timezone_label: UTC-8
+  - kind: paper
+    due: '2024-11-14T23:59:59-08:00'
+    timezone_label: UTC-8
+  acceptance:
+    submitted: 13008
+    accepted: 2878
+    source_url: https://media.eventhosts.cc/Conferences/CVPR2025/CVPR_main_conf_2025.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/cvpr.yml
+- year: 2026
+  url: https://cvpr.thecvf.com/Conferences/2026
+  location: Denver, Colorado, United States (Hybrid)
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/cvpr.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2025-11-07T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    due: '2025-11-13T23:59:59-12:00'
+    timezone_label: UTC-12
+  acceptance:
+    submitted: 16092
+    accepted: 4089
+    source_url: https://media.eventhosts.cc/Conferences/CVPR2026/CVPR_main_conf_2026_15.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/cvpr.yml
 - year: 2027
   url: https://cvpr.thecvf.com/Conferences/2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/cvpr.yml
@@ -57,6 +154,7 @@ editions:
     timezone_label: UTC-12
     source_url: https://cvpr.thecvf.com/Conferences/2027/CallForPapers
     verified: '2026-12-10'
+  location: Seattle, WA, United States
 - year: 2028
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/cvpr.yml
   verified: '2026-12-10'

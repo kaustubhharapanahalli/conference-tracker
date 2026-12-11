@@ -28,6 +28,278 @@ ranks:
   raw: A*
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: http://www.vldb.org/2021/
+  location: Copenhagen, Denmark / Online
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/vldb.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2020-04-01T17:00:00-07:00'
+    timezone_label: PT
+  - kind: paper
+    due: '2020-05-01T17:00:00-07:00'
+    timezone_label: PT
+  - kind: paper
+    due: '2020-06-01T17:00:00-07:00'
+    timezone_label: PT
+  - kind: paper
+    due: '2020-07-01T17:00:00-07:00'
+    timezone_label: PT
+  - kind: paper
+    due: '2020-08-01T17:00:00-07:00'
+    timezone_label: PT
+  - kind: paper
+    due: '2020-09-01T17:00:00-07:00'
+    timezone_label: PT
+  - kind: paper
+    due: '2020-10-01T17:00:00-07:00'
+    timezone_label: PT
+  - kind: paper
+    due: '2020-11-01T17:00:00-08:00'
+    timezone_label: PT
+  - kind: paper
+    due: '2020-12-01T17:00:00-08:00'
+    timezone_label: PT
+  - kind: paper
+    due: '2021-01-01T17:00:00-08:00'
+    timezone_label: PT
+  - kind: paper
+    due: '2021-02-01T17:00:00-08:00'
+    timezone_label: PT
+  - kind: paper
+    due: '2021-03-01T17:00:00-08:00'
+    timezone_label: PT
+  acceptance:
+    submitted: 882
+    accepted: 212
+    source_url: https://link.springer.com/article/10.1007/s00778-023-00792-2
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/DB/vldb.yml
+- year: 2022
+  url: http://www.vldb.org/2022/
+  location: Sydney, Australia / Online
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/vldb.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2021-04-01T17:00:00-07:00'
+    timezone_label: PT
+  - kind: paper
+    due: '2021-05-01T17:00:00-07:00'
+    timezone_label: PT
+  - kind: paper
+    due: '2021-06-01T17:00:00-07:00'
+    timezone_label: PT
+  - kind: paper
+    due: '2021-07-01T17:00:00-07:00'
+    timezone_label: PT
+  - kind: paper
+    due: '2021-08-01T17:00:00-07:00'
+    timezone_label: PT
+  - kind: paper
+    due: '2021-09-01T17:00:00-07:00'
+    timezone_label: PT
+  - kind: paper
+    due: '2021-10-01T17:00:00-07:00'
+    timezone_label: PT
+  - kind: paper
+    due: '2021-11-01T17:00:00-07:00'
+    timezone_label: PT
+  - kind: paper
+    due: '2021-12-01T17:00:00-08:00'
+    timezone_label: PT
+  - kind: paper
+    due: '2022-01-01T17:00:00-08:00'
+    timezone_label: PT
+  - kind: paper
+    due: '2022-02-01T17:00:00-08:00'
+    timezone_label: PT
+  - kind: paper
+    due: '2022-03-01T17:00:00-08:00'
+    timezone_label: PT
+  acceptance:
+    submitted: 976
+    accepted: 265
+    source_url: https://link.springer.com/content/pdf/10.1007/s00778-025-00930-y.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/DB/vldb.yml
+- year: 2023
+  url: http://www.vldb.org/2023/
+  location: Vancouver, Canada / Online (September 1 presentations)
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/vldb.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2022-04-01T17:00:00-07:00'
+    timezone_label: PT
+  - kind: paper
+    due: '2022-05-01T17:00:00-07:00'
+    timezone_label: PT
+  - kind: paper
+    due: '2022-06-01T17:00:00-07:00'
+    timezone_label: PT
+  - kind: paper
+    due: '2022-07-01T17:00:00-07:00'
+    timezone_label: PT
+  - kind: paper
+    due: '2022-08-01T17:00:00-07:00'
+    timezone_label: PT
+  - kind: paper
+    due: '2022-09-01T17:00:00-07:00'
+    timezone_label: PT
+  - kind: paper
+    due: '2022-10-01T17:00:00-07:00'
+    timezone_label: PT
+  - kind: paper
+    due: '2022-11-01T17:00:00-07:00'
+    timezone_label: PT
+  - kind: paper
+    due: '2022-12-01T17:00:00-08:00'
+    timezone_label: PT
+  - kind: paper
+    due: '2023-01-01T17:00:00-08:00'
+    timezone_label: PT
+  - kind: paper
+    due: '2023-02-01T17:00:00-08:00'
+    timezone_label: PT
+  - kind: paper
+    due: '2023-03-01T17:00:00-08:00'
+    timezone_label: PT
+  acceptance:
+    submitted: 1074
+    accepted: 266
+    source_url: https://github.com/emeryberger/csconferences
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/DB/vldb.yml
+- year: 2024
+  url: http://www.vldb.org/2024/
+  location: Guangzhou, China (and hybrid)
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/vldb.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2023-04-01T17:00:00-07:00'
+    timezone_label: PT
+  - kind: paper
+    due: '2023-05-01T17:00:00-07:00'
+    timezone_label: PT
+  - kind: paper
+    due: '2023-06-01T17:00:00-07:00'
+    timezone_label: PT
+  - kind: paper
+    due: '2023-07-01T17:00:00-07:00'
+    timezone_label: PT
+  - kind: paper
+    due: '2023-08-01T17:00:00-07:00'
+    timezone_label: PT
+  - kind: paper
+    due: '2023-09-01T17:00:00-07:00'
+    timezone_label: PT
+  - kind: paper
+    due: '2023-10-01T17:00:00-07:00'
+    timezone_label: PT
+  - kind: paper
+    due: '2023-11-01T17:00:00-07:00'
+    timezone_label: PT
+  - kind: paper
+    due: '2023-12-01T17:00:00-08:00'
+    timezone_label: PT
+  - kind: paper
+    due: '2024-01-01T17:00:00-08:00'
+    timezone_label: PT
+  - kind: paper
+    due: '2024-02-01T17:00:00-08:00'
+    timezone_label: PT
+  - kind: paper
+    due: '2024-03-01T17:00:00-08:00'
+    timezone_label: PT
+  acceptance:
+    submitted: 1437
+    accepted: 280
+    source_url: https://vldb.org/pvldb/volumes/17/
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/DB/vldb.yml
+- year: 2025
+  url: http://www.vldb.org/2025/
+  location: London, United Kingdom
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/vldb.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2024-04-01T17:00:00-07:00'
+    timezone_label: PT
+  - kind: paper
+    due: '2024-05-01T17:00:00-07:00'
+    timezone_label: PT
+  - kind: paper
+    due: '2024-06-01T17:00:00-07:00'
+    timezone_label: PT
+  - kind: paper
+    due: '2024-07-01T17:00:00-07:00'
+    timezone_label: PT
+  - kind: paper
+    due: '2024-08-01T17:00:00-07:00'
+    timezone_label: PT
+  - kind: paper
+    due: '2024-09-01T17:00:00-07:00'
+    timezone_label: PT
+  - kind: paper
+    due: '2024-10-01T17:00:00-07:00'
+    timezone_label: PT
+  - kind: paper
+    due: '2024-11-01T17:00:00-07:00'
+    timezone_label: PT
+  - kind: paper
+    due: '2024-12-01T17:00:00-08:00'
+    timezone_label: PT
+  - kind: paper
+    due: '2025-01-01T17:00:00-08:00'
+    timezone_label: PT
+  - kind: paper
+    due: '2025-02-01T17:00:00-08:00'
+    timezone_label: PT
+  - kind: paper
+    due: '2025-03-01T17:00:00-08:00'
+    timezone_label: PT
+- year: 2026
+  url: https://www.vldb.org/2026/
+  location: Boston, MA, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/vldb.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2025-04-01T17:00:00-07:00'
+    timezone_label: PT
+  - kind: paper
+    due: '2025-05-01T17:00:00-07:00'
+    timezone_label: PT
+  - kind: paper
+    due: '2025-06-01T17:00:00-07:00'
+    timezone_label: PT
+  - kind: paper
+    due: '2025-07-01T17:00:00-07:00'
+    timezone_label: PT
+  - kind: paper
+    due: '2025-08-01T17:00:00-07:00'
+    timezone_label: PT
+  - kind: paper
+    due: '2025-09-01T17:00:00-07:00'
+    timezone_label: PT
+  - kind: paper
+    due: '2025-10-01T17:00:00-07:00'
+    timezone_label: PT
+  - kind: paper
+    due: '2025-11-01T17:00:00-07:00'
+    timezone_label: PT
+  - kind: paper
+    due: '2025-12-01T17:00:00-08:00'
+    timezone_label: PT
+  - kind: paper
+    due: '2026-01-01T17:00:00-08:00'
+    timezone_label: PT
+  - kind: paper
+    due: '2026-02-01T17:00:00-08:00'
+    timezone_label: PT
+  - kind: paper
+    due: '2026-03-01T17:00:00-08:00'
+    timezone_label: PT
 - year: 2027
   url: https://www.vldb.org/2027/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/vldb.yml
@@ -105,3 +377,4 @@ editions:
   - kind: paper
     due: '2027-03-01T17:00:00-08:00'
     timezone_label: PT
+  location: Athens, Greece

@@ -20,6 +20,108 @@ ranks:
   raw: A
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://web.archive.org/web/20210725073223/https://caise21.org/
+  location: Online
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/caise.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2020-11-28T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2020-12-04T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 172
+    accepted: 33
+    source_url: https://link.springer.com/content/pdf/bfm:978-3-030-79382-1/1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/caise.yml
+- year: 2022
+  url: https://caise22.ugent.be/
+  location: Leuven
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/caise.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2021-11-22T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2021-11-29T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 203
+    accepted: 31
+    source_url: https://link.springer.com/book/10.1007/978-3-031-07472-1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/caise.yml
+- year: 2023
+  url: https://caise23.svit.usj.es/
+  location: Zaragoza, Spain
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/caise.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2022-11-22T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2022-11-29T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 161
+    accepted: 36
+    source_url: https://link.springer.com/book/10.1007/978-3-031-34560-9
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/caise.yml
+- year: 2024
+  url: https://cyprusconferences.org/caise2024/
+  location: Limassol, Cyprus
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/caise.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2023-12-01T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2023-12-08T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 180
+    accepted: 36
+    source_url: https://link.springer.com/book/10.1007/978-3-031-61057-8
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/caise.yml
+- year: 2025
+  url: https://conferences.big.tuwien.ac.at/caise2025/
+  location: Vienna, Austria
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/caise.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2024-11-29T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2024-12-06T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 229
+    accepted: 35
+    source_url: https://link.springer.com/book/10.1007/978-3-031-94569-4
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/caise.yml
+- year: 2026
+  url: https://caise26.polimi.it/
+  location: Verona, Italy
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/caise.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2025-11-21T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2025-11-28T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 331
+    accepted: 46
+    source_url: https://link.springer.com/book/10.1007/978-3-032-28110-4
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/caise.yml
 - year: 2027
   url: https://deal.us.es/caise27/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/caise.yml
@@ -40,6 +142,7 @@ editions:
     timezone_label: AoE
     source_url: https://deal.us.es/caise27/calls/papers/
     verified: '2026-12-10'
+  location: Seville, Spain
 - year: 2028
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/caise.yml
   verified: '2026-12-10'

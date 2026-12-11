@@ -32,6 +32,67 @@ ranks:
   raw: A
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://2021.naacl.org/
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/naacl.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2020-11-23T23:59:59-12:00'
+    timezone_label: UTC-12
+  acceptance:
+    submitted: 1797
+    accepted: 477
+    source_url: https://aclanthology.org/2021.naacl-main.0.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/naacl.yml
+- year: 2022
+  url: https://2022.naacl.org/
+  location: Seattle, Washington, USA (Hybrid)
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/naacl.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: ARR January cycle
+    due: '2022-01-15T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    label: Commitment deadline for papers reviewed by ARR
+    due: '2022-03-06T23:59:59-12:00'
+    timezone_label: UTC-12
+- year: 2024
+  url: https://2024.naacl.org/
+  location: Mexico City, Mexico (Hybrid)
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/naacl.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: ARR Submission
+    due: '2023-12-15T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    label: Commitment deadline for papers reviewed by ARR
+    due: '2024-02-20T23:59:59-12:00'
+    timezone_label: UTC-12
+  acceptance:
+    submitted: 2434
+    accepted: 565
+    source_url: https://aclanthology.org/2024.naacl-long.0.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/naacl.yml
+- year: 2025
+  url: https://2025.naacl.org/
+  location: Albuquerque, New Mexico, USA (Hybrid)
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/naacl.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: ARR Submission
+    due: '2024-10-15T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    label: Commitment deadline for papers reviewed by ARR
+    due: '2024-12-16T23:59:59-12:00'
+    timezone_label: UTC-12
 - year: 2027
   url: https://2027.naacl.org/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/naacl.yml
@@ -59,3 +120,4 @@ editions:
     timezone_label: UTC-12
     source_url: https://2027.naacl.org/calls/main_conference_papers/
     verified: '2026-12-10'
+  location: San Francisco, California, USA

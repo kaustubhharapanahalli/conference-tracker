@@ -20,6 +20,66 @@ ranks:
   raw: A
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://assets21.sigaccess.org/
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/HI/assets.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2021-04-14T17:00:00-07:00'
+    timezone_label: PT
+  acceptance:
+    submitted: 124
+    accepted: 36
+    source_url: https://www.sigaccess.org/newsletter/2022-01/assets21_overview.html
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/HI/assets.yml
+- year: 2022
+  url: https://assets22.sigaccess.org/
+  location: Athens, Greece
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/HI/assets.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2022-04-14T17:00:00-08:00'
+    timezone_label: UTC-8
+  acceptance:
+    submitted: 132
+    accepted: 35
+    source_url: https://assets22.sigaccess.org/talks/ASSETS2022_Day1_OpeningPlenary_v3-Optimized.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/HI/assets.yml
+- year: 2023
+  url: https://assets23.sigaccess.org/
+  location: New York, NY, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/HI/assets.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2023-05-03T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2024
+  url: https://assets24.sigaccess.org/
+  location: St. John's, Newfoundland and Labrador, Canada
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/HI/assets.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2024-04-24T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2025
+  url: https://assets25.sigaccess.org/
+  location: Denver, Colorado
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/HI/assets.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2025-04-16T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 279
+    accepted: 83
+    source_url: https://assets25.sigaccess.org/registration.html
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/HI/assets.yml
 - year: 2026
   url: https://assets26.sigaccess.org/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/HI/assets.yml
@@ -30,6 +90,7 @@ editions:
     timezone_label: AoE
     source_url: https://assets26.sigaccess.org/call_for_papers.html
     verified: '2026-12-10'
+  location: Porto, Portugal
 - year: 2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/HI/assets.yml
   verified: '2026-12-10'

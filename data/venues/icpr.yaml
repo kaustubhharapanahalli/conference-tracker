@@ -20,6 +20,55 @@ ranks:
   raw: B
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2022
+  url: https://iapr.org/archives/icpr2022/index.html
+  location: Montreal, Canada and Online
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/icpr.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2022-01-17T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2022-01-24T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 1547
+    accepted: 716
+    source_url: https://iapr.org/docs/newsletters/2022-Vol-44-No-4.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/icpr.yml
+- year: 2024
+  url: https://icpr2024.org/
+  location: Kolkata, India
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/icpr.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    label: First round
+    due: '2024-04-10T23:59:59-07:00'
+    timezone_label: UTC-7
+  - kind: paper
+    label: First round
+    due: '2024-04-17T23:59:59-07:00'
+    timezone_label: UTC-7
+  - kind: paper
+    label: Second round
+    due: '2024-07-08T23:59:59-07:00'
+    timezone_label: UTC-7
+  acceptance:
+    submitted: 2135
+    accepted: 945
+    source_url: https://link.springer.com/content/pdf/bfm:978-3-031-78107-0/1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/icpr.yml
+- year: 2026
+  url: https://icpr2026.org/
+  location: Lyon, France
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/icpr.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2026-01-10T23:59:59-12:00'
+    timezone_label: AoE
 - year: 2027
   url: https://www.icpr2027.com/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/icpr.yml
@@ -40,3 +89,4 @@ editions:
       unspecified)
     due: '2027-06-14T23:59:59-12:00'
     timezone_label: AoE
+  location: Online

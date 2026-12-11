@@ -19,6 +19,98 @@ ranks:
   raw: A*
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://dac.com/58th-dac
+  location: San Francisco, CA, USA / Hybrid
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/dac.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2020-11-16T17:00:00-08:00'
+    timezone_label: UTC-8
+  - kind: paper
+    due: '2020-11-23T17:00:00-08:00'
+    timezone_label: UTC-8
+  acceptance:
+    submitted: 914
+    accepted: 215
+    source_url: https://archive.dac.com/media-center/dac-press-releases/58th-design-automation-conference-announces-preliminary-attendance-numbers.html
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/DS/dac.yml
+- year: 2022
+  url: https://www.dac.com/DAC-2022
+  location: San Francisco, CA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/dac.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2021-11-15T17:00:00-08:00'
+    timezone_label: UTC-8
+  - kind: paper
+    due: '2021-11-22T17:00:00-08:00'
+    timezone_label: UTC-8
+  acceptance:
+    submitted: 987
+    accepted: 223
+    source_url: https://archive.dac.com/media-center/dac-press-releases/the-59th-design-automation-conference-returns-with-a-strong-technical-program-and-expanded-training-sessions-advance-registration-now-open.html
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/DS/dac.yml
+- year: 2023
+  url: https://www.dac.com/Conference/2023-Call-for-Contributions
+  location: San Francisco, CA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/dac.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2022-11-14T17:00:00-08:00'
+    timezone_label: UTC-8
+  - kind: paper
+    due: '2022-11-21T17:00:00-08:00'
+    timezone_label: UTC-8
+  acceptance:
+    submitted: 1156
+    accepted: 263
+    source_url: https://archive.dac.com/media-center/dac-press-releases/the-design-automation-conference-announces-the-technical-program-with-prominent-invited-speakers-to-celebrate-60-years-influencing-innovation.html
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/DS/dac.yml
+- year: 2024
+  url: https://www.dac.com/Conference/2024-Call-for-Contributions
+  location: San Francisco, CA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/dac.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2023-11-13T17:00:00-08:00'
+    timezone_label: UTC-8
+  - kind: paper
+    due: '2023-11-20T17:00:00-08:00'
+    timezone_label: UTC-8
+  acceptance:
+    submitted: 1545
+    accepted: 337
+    source_url: https://dac.com/press-release/the-61st-dac-chips-to-systems-conference-best-paper-awards
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/DS/dac.yml
+- year: 2025
+  url: https://www.dac.com/Conference/2025-Call-for-Contributions
+  location: San Francisco, CA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/dac.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2024-11-12T17:00:00-08:00'
+    timezone_label: UTC-8
+  - kind: paper
+    due: '2024-11-20T17:00:00-08:00'
+    timezone_label: UTC-8
+- year: 2026
+  url: https://dac.com/2026/call-for-contributions
+  location: Long Beach, CA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/dac.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2025-11-11T17:00:00-08:00'
+    timezone_label: UTC-8
+  - kind: paper
+    due: '2025-11-19T17:00:00-08:00'
+    timezone_label: UTC-8
 - year: 2027
   url: https://dac.com/2027/authors/call-for-contributions
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/dac.yml
@@ -33,6 +125,7 @@ editions:
   - kind: notification
     due: '2027-03-09T03:59:59-08:00'
     timezone_label: UTC-8
+  location: San Jose, CA
 - year: 2028
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/dac.yml
   verified: '2026-12-10'

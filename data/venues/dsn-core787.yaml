@@ -37,6 +37,105 @@ ranks:
   raw: A
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://www.dependability.org/dsn2021/
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/dsn.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2020-12-11T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2020-12-11T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 295
+    accepted: 48
+    source_url: https://www.dependability.org/?page_id=808
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SC/dsn.yml
+- year: 2022
+  url: https://dsn2022.github.io/
+  location: Baltimore, Maryland, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/dsn.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2021-12-03T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2021-12-10T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 269
+    accepted: 49
+    source_url: https://www.dependability.org/?page_id=808
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SC/dsn.yml
+- year: 2023
+  url: https://dsn2023.dei.uc.pt/
+  location: Porto, Portugal
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/dsn.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2022-12-07T00:00:00-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 240
+    accepted: 47
+    source_url: https://www.dependability.org/?page_id=808
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SC/dsn.yml
+- year: 2024
+  url: https://dsn2024uq.github.io
+  location: Brisbane, Australia
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/dsn.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2023-11-29T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2023-12-06T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 204
+    accepted: 42
+    source_url: https://www.dependability.org/?page_id=808
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SC/dsn.yml
+- year: 2025
+  url: https://dsn2025.github.io/
+  location: Naples, Italy
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/dsn.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2024-11-27T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2024-12-04T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 277
+    accepted: 56
+    source_url: https://www.dependability.org/?page_id=808
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SC/dsn.yml
+- year: 2026
+  url: https://dsn2026.github.io
+  location: Charlotte, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/dsn.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2025-11-27T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2025-12-04T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 329
+    accepted: 65
+    source_url: https://www.dependability.org/?page_id=808
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SC/dsn.yml
 - year: 2027
   url: https://dsn2027-berlin.github.io/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/dsn.yml
@@ -60,6 +159,7 @@ editions:
     timezone_label: AoE
     source_url: https://dsn2027-berlin.github.io/call-for-contributions/
     verified: '2026-12-10'
+  location: Berlin, Germany
 - year: 2028
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/dsn.yml
   verified: '2026-12-10'

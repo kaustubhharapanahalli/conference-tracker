@@ -16,6 +16,98 @@ ranks:
   raw: A
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://2021.msrconf.org/
+  location: Online
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/msr.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2021-01-05T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2021-01-12T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 140
+    accepted: 48
+    source_url: https://kblincoe.github.io/publications/2021_MSR_Welcome.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/msr.yml
+- year: 2022
+  url: https://conf.researchr.org/home/msr-2022
+  location: Pittsburgh, PA, USA and Online
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/msr.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2022-01-17T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2022-01-20T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 138
+    accepted: 47
+    source_url: https://publicatio.bibl.u-szeged.hu/31944/2/33038172_c%C3%ADmlap_tartalom.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/msr.yml
+- year: 2023
+  url: https://conf.researchr.org/home/msr-2023
+  location: Melbourne, Australia
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/msr.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2023-01-16T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2023-01-19T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 118
+    accepted: 43
+    source_url: https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10174047
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/msr.yml
+- year: 2024
+  url: https://conf.researchr.org/home/msr-2024
+  location: Lisbon, Portugal
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/msr.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2023-11-14T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2023-11-17T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2025
+  url: https://2025.msrconf.org/
+  location: Ottawa, Canada
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/msr.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2024-11-06T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2024-11-09T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 161
+    accepted: 47
+    source_url: https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11025537
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/msr.yml
+- year: 2026
+  url: https://2026.msrconf.org/
+  location: Rio de Janeiro, Brazil
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/msr.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2025-10-20T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2025-10-23T23:59:59-12:00'
+    timezone_label: AoE
 - year: 2027
   url: https://2027.msrconf.org/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/msr.yml
@@ -37,6 +129,7 @@ editions:
     timezone_label: AoE
     source_url: https://2027.msrconf.org/
     verified: '2026-12-10'
+  location: Dublin, Ireland
 - year: 2028
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/msr.yml
   verified: '2026-12-10'

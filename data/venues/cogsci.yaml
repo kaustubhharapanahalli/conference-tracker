@@ -15,6 +15,42 @@ ranks:
   raw: B
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2023
+  url: https://cognitivesciencesociety.org/cogsci-2023/
+  location: Sydney, Australia (Hybrid)
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/MX/cogsci.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2023-02-01T23:59:59+08:00'
+    timezone_label: UTC+8
+- year: 2024
+  url: https://cognitivesciencesociety.org/cogsci-2024/
+  location: Rotterdam, Netherlands (Hybrid)
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/MX/cogsci.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2024-02-01T23:59:59+08:00'
+    timezone_label: UTC+8
+- year: 2025
+  url: https://cognitivesciencesociety.org/cogsci-2025/
+  location: San Francisco, USA (Hybrid)
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/MX/cogsci.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2025-02-01T23:59:59+08:00'
+    timezone_label: UTC+8
+- year: 2026
+  url: https://cognitivesciencesociety.org/cogsci-2026/
+  location: Rio de Janeiro, Brazil (Hybrid)
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/MX/cogsci.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2026-02-02T23:59:59-12:00'
+    timezone_label: AoE
 - year: 2027
   url: https://cognitivesciencesociety.org/cogsci-2027/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/MX/cogsci.yml
@@ -24,3 +60,4 @@ editions:
     due: '2027-02-02T23:59:59-12:00'
     timezone_label: AoE
     estimated: true
+  location: Euskalduna Bilbao Convention Centre, Bilbao, Spain

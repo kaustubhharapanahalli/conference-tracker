@@ -26,6 +26,55 @@ ranks:
   raw: Unranked
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://2021.corl.org/
+  location: London, UK (Hybrid)
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/corl.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2021-06-18T23:59:59-07:00'
+    timezone_label: UTC-7
+- year: 2023
+  url: https://www.corl2023.org/
+  location: Atlanta, Georgia, USA (Hybrid)
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/corl.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2023-06-08T23:59:59-07:00'
+    timezone_label: UTC-7
+- year: 2024
+  url: https://2024.corl.org/
+  location: Munich, Germany (Hybrid)
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/corl.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2024-06-06T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 693
+    accepted: 264
+    source_url: https://www.youtube.com/watch?v=Use5M-nfFlI&t=9740s
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/corl.yml
+- year: 2025
+  url: https://2025.corl.org/
+  location: Seoul, Korea
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/corl.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2025-04-23T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2025-04-30T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 737
+    accepted: 263
+    source_url: https://www.youtube.com/watch?v=Use5M-nfFlI&t=9740s
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/corl.yml
 - year: 2026
   url: https://www.corl.org/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/corl.yml
@@ -43,6 +92,12 @@ editions:
   - kind: notification
     due: '2026-09-04T23:59:59-12:00'
     timezone_label: AoE
+  location: Austin, Texas, USA
+  acceptance:
+    submitted: 2094
+    accepted: 687
+    source_url: https://www.linkedin.com/posts/guanya_corl-2026-decisions-are-out-congrats-to-activity-7501745165179691010-aPb6
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/corl.yml
 - year: 2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/corl.yml
   verified: '2026-12-10'

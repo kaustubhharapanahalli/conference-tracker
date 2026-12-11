@@ -28,6 +28,85 @@ ranks:
   raw: B
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://clouds.cis.unimelb.edu.au/ccgrid2021/
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/ccgrid.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2020-12-08T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2020-12-15T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 230
+    accepted: 60
+    source_url: https://clouds.cis.unimelb.edu.au/ccgrid2021/CCGrid%202021-Proceeding-FrontMatter.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/DS/ccgrid.yml
+- year: 2022
+  url: https://fcrlab.unime.it/ccgrid22/
+  location: Taormina, Sicily, Italy
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/ccgrid.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2021-12-19T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2021-12-19T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2023
+  url: https://ccgrid2023.iisc.ac.in/
+  location: Bangalore, India
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/ccgrid.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2022-12-05T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2022-12-12T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2024
+  url: https://2024.ccgrid-conference.org/
+  location: Philadelphia, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/ccgrid.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2023-12-04T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2023-12-11T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2025
+  url: https://site.uit.no/ccgrid2025/
+  location: Tromsø, Norway
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/ccgrid.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    label: Abstract optional; full required
+    due: '2024-12-09T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Abstract optional; full required
+    due: '2024-12-23T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2026
+  url: https://www.ccgrid2026.org/
+  location: Sydney, Australia
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/ccgrid.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2025-12-21T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2025-12-21T23:59:59-12:00'
+    timezone_label: AoE
 - year: 2027
   url: https://hpcclab.org/ccgrid27/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/ccgrid.yml
@@ -42,6 +121,7 @@ editions:
   - kind: notification
     due: '2027-02-01T23:59:59-12:00'
     timezone_label: AoE
+  location: Dallas-Fort Worth, Texas, USA
 - year: 2028
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/ccgrid.yml
   verified: '2026-12-10'

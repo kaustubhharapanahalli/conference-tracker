@@ -15,6 +15,90 @@ ranks:
   raw: A
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://conf.researchr.org/home/issta-2021
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/issta.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2021-01-29T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 219
+    accepted: 51
+    source_url: https://issta2021.hotcrp.com/
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/issta.yml
+- year: 2022
+  url: https://conf.researchr.org/home/issta-2022
+  location: Daejeon, South Korea
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/issta.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2022-01-28T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 250
+    accepted: 61
+    source_url: https://github.com/emeryberger/csconferences
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/issta.yml
+- year: 2023
+  url: https://conf.researchr.org/home/issta-2023
+  location: Seattle, United States
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/issta.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: Round 1
+    due: '2022-11-10T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Round 2
+    due: '2023-02-16T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2024
+  url: https://conf.researchr.org/home/issta-2024
+  location: Vienna, Austria
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/issta.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: Round 1
+    due: '2023-12-15T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Round 2
+    due: '2024-04-12T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 694
+    accepted: 143
+    source_url: https://mariachris.github.io/ISSTA2024/stats.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/issta.yml
+- year: 2025
+  url: https://conf.researchr.org/home/issta-2025
+  location: Trondheim, Norway
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/issta.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2024-10-31T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2026
+  url: https://conf.researchr.org/home/issta-2026
+  location: Oakland, California, United States
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/issta.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2026-01-29T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 888
+    accepted: 210
+    source_url: https://www.linkedin.com/posts/marcelboehme1_issta-issta-issta-activity-7477276219525386240-Tt3s
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/issta.yml
 - year: 2027
   url: https://conf.researchr.org/home/issta-2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/issta.yml
@@ -40,3 +124,4 @@ editions:
     timezone_label: AoE
     source_url: https://conf.researchr.org/home/issta-2027
     verified: '2026-12-10'
+  location: Singapore

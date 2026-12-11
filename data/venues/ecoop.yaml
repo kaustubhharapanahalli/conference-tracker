@@ -15,6 +15,110 @@ ranks:
   raw: A
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://2021.ecoop.org/
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/ecoop.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2021-01-11T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 57
+    accepted: 22
+    source_url: https://doi.org/10.4230/LIPIcs.ECOOP.2021.0
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/ecoop.yml
+- year: 2022
+  url: https://2022.ecoop.org/
+  location: Berlin, Germany and Online
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/ecoop.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: Round 1
+    due: '2021-12-01T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Round 2
+    due: '2022-03-01T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2023
+  url: https://2023.ecoop.org/
+  location: Seattle, Washington, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/ecoop.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: Round 1
+    due: '2022-12-01T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Round 2
+    due: '2023-03-01T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 97
+    accepted: 44
+    source_url: https://github.com/emeryberger/csconferences
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/ecoop.yml
+- year: 2024
+  url: https://2024.ecoop.org/
+  location: Vienna, Austria
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/ecoop.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: Round 1
+    due: '2024-01-17T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Round 2
+    due: '2024-04-17T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 112
+    accepted: 47
+    source_url: https://doi.org/10.4230/LIPIcs.ECOOP.2024.0
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/ecoop.yml
+- year: 2025
+  url: https://2025.ecoop.org/
+  location: Bergen, Norway
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/ecoop.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: Round 1
+    due: '2025-01-06T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Round 2
+    due: '2025-03-05T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 102
+    accepted: 42
+    source_url: https://doi.org/10.4230/LIPIcs.ECOOP.2025.0
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/ecoop.yml
+- year: 2026
+  url: https://2026.ecoop.org/
+  location: Brussels, Belgium
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/ecoop.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: Round 1
+    due: '2025-11-27T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Round 2
+    due: '2026-02-12T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 98
+    accepted: 30
+    source_url: https://doi.org/10.4230/LIPIcs.ECOOP.2026.0
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/ecoop.yml
 - year: 2027
   url: https://2027.ecoop.org/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/ecoop.yml
@@ -52,3 +156,4 @@ editions:
     label: Submission R2
     due: '2027-04-08T23:59:59-12:00'
     timezone_label: AoE
+  location: Turin, Italy

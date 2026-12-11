@@ -19,6 +19,80 @@ ranks:
   raw: A*
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://pldi21.sigplan.org/
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/pldi.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2020-11-20T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 320
+    accepted: 87
+    source_url: https://slideslive.com/38962620/pldi-business-meeting
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/pldi.yml
+- year: 2022
+  url: https://pldi22.sigplan.org/
+  location: San Diego, California, United States
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/pldi.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2021-11-19T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 326
+    accepted: 68
+    source_url: https://pldi2022.hotcrp.com/
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/pldi.yml
+- year: 2023
+  url: https://pldi23.sigplan.org/
+  location: Orlando, Florida, United States
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/pldi.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2022-11-10T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 281
+    accepted: 83
+    source_url: https://github.com/emeryberger/csconferences
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/pldi.yml
+- year: 2024
+  url: https://pldi24.sigplan.org/
+  location: Copenhagen, Denmark
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/pldi.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2023-11-16T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2025
+  url: https://pldi25.sigplan.org/
+  location: Seoul, South Korea
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/pldi.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2024-11-14T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 316
+    accepted: 90
+    source_url: https://pldi25.hotcrp.com/
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/pldi.yml
+- year: 2026
+  url: https://pldi26.sigplan.org/
+  location: Boulder, Colorado, United States
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/pldi.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2025-11-13T23:59:59-12:00'
+    timezone_label: AoE
 - year: 2027
   url: https://pldi27.sigplan.org/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/pldi.yml
@@ -37,6 +111,7 @@ editions:
     timezone_label: AoE
     source_url: https://pldi27.sigplan.org/
     verified: '2026-12-10'
+  location: Atlanta, Georgia, USA
 - year: 2028
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/pldi.yml
   verified: '2026-12-10'

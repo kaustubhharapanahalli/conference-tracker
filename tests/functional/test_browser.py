@@ -7,6 +7,9 @@
   the deadlines out by month.
 - Card #10: import -> categories -> build-site -> ``site/watchlist.js`` saves a
   watchlist, shares it in a link, and filters the built venues by it.
+- Card #12: import -> categories -> seed-deadlines -> seed-history -> build-site
+  -> ``site/resubmit.js`` lists where to resubmit after a rejection, and
+  ``site/venuepage.js`` lists a venue's editions.
 """
 
 import json
@@ -207,3 +210,72 @@ def test_seeded_deadlines_lay_out_by_month_in_the_browser_code(tmp_path):
     assert (got["total"], got["later"]) == (1, 0)
     # A window that opens after it has closed holds nothing and counts nothing.
     assert json.loads(run("2025-12-01T12:00:00Z"))["total"] == 0
+
+
+RESUBMIT = """
+import { readFileSync } from "node:fs";
+import { buildTree } from "%s";
+import { notificationOf, nearbyNodes, resubmitNext } from "%s";
+import { editionRows, rateText } from "%s";
+const data = JSON.parse(readFileSync(process.argv[2], "utf8"));
+const tree = buildTree(data.taxonomy);
+const byId = new Map(data.venues.map((v) => [v.id, v]));
+const now = Date.parse("2025-10-01T00:00:00Z");
+const rejected = byId.get("edw-r");
+const note = notificationOf(rejected, now);
+const near = nearbyNodes(tree, rejected.categories.map((c) => c.node));
+const ids = (from, months) => resubmitNext(data.venues, { from, now, nodes: near, months, exclude: rejected.id }).map((r) => `${r.venue.id}:${r.kind}`);
+console.log(JSON.stringify({
+  note: note.due, near: [...near].sort(),
+  three: ids(note.ms, 3), short: ids(note.ms, 1),
+  history: editionRows(byId.get("espd")).map((r) => [r.year, r.location, r.dates.map((d) => d.kind), r.acceptance && rateText(r.acceptance)]),
+}));
+"""
+
+
+@pytest.mark.skipif(NODE is None, reason="Node.js is needed to run the page's own code")
+def test_built_venues_give_resubmit_choices_and_a_history_page(tmp_path):
+    data = tmp_path / "data"
+    venues = data / "venues"
+    venues.mkdir(parents=True)
+    (data / "taxonomy.yaml").write_text(TAXONOMY + """  - id: operating-systems
+    name: Operating Systems
+    parent: systems
+""")
+    assert main(["import-core", str(FIX), str(venues)]) == 0
+    categorise(venues, "espd", "computer-architecture")
+    categorise(venues, "edw-r", "operating-systems")  # a sibling node of espd's
+    p = venues / "espd.yaml"
+    v = yaml.safe_load(p.read_text())
+    v["editions"] = [{"year": 2026, "source_url": f"{CCF_BLOB}/conference/AI/espd.yml", "verified": "2025-10-01"}]
+    p.write_text(yaml.safe_dump(v, sort_keys=False))
+    # The rejecting venue: its notification, 10 October AoE, is the date to plan from.
+    p = venues / "edw-r.yaml"
+    v = yaml.safe_load(p.read_text())
+    v["editions"] = [{"year": 2025, "source_url": "https://edw-r.example.org/", "verified": "2025-10-01", "deadlines": [
+        {"kind": "notification", "due": "2025-10-10T23:59:00-12:00", "timezone_label": "AoE"}]}]
+    p.write_text(yaml.safe_dump(v, sort_keys=False))
+    ccf = tmp_path / "ccfddl"
+    shutil.copytree(ROOT / "tests/fixtures/ccfddl", ccf)
+    (ccf / "accept_rates/AI").mkdir(parents=True)
+    (ccf / "accept_rates/AI/espd.yml").write_text(yaml.safe_dump([{"title": "ESPD", "accept_rates": [
+        {"year": 2025, "submitted": 200, "accepted": 50, "source": "https://espd.example.org/statistics"}]}]))
+    assert main(["seed-deadlines", str(venues), str(ccf), "--today", "2025-10-01"]) == 0
+    assert main(["seed-history", str(venues), str(ccf), "--today", "2025-10-01"]) == 0
+    out = tmp_path / "venues.json"
+    assert main(["build-site", str(venues), str(out), "--generated", "2025-10-01"]) == 0
+
+    script = tmp_path / "resubmit.mjs"
+    script.write_text(RESUBMIT % tuple((ROOT / f"site/{m}.js").as_uri() for m in ("filters", "resubmit", "venuepage")))
+    runs = [subprocess.run([NODE, str(script), str(out)], capture_output=True, text=True, check=True).stdout for _ in range(2)]
+    assert runs[0] == runs[1]  # same data, same choices
+    got = json.loads(runs[0])
+    assert got["note"] == "2025-10-10T23:59:00-12:00"
+    # Its own node, the sibling under Systems, and nothing from Data.
+    assert got["near"] == ["computer-architecture", "operating-systems"]
+    # espd's paper deadline, 14 November AoE, is within three months of the notification...
+    assert got["three"] == ["espd:paper"]
+    # ...but not within one month (10 October to 10 November).
+    assert got["short"] == []
+    # The 2025 edition, all passed, came from seed-history with its acceptance counts.
+    assert got["history"] == [[2026, None, ["paper"], None], [2025, None, ["paper"], "25.0% (50 of 200)"]]

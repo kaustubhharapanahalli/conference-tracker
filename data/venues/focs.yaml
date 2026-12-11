@@ -19,6 +19,77 @@ ranks:
   raw: A*
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://focs2021.cs.colorado.edu/
+  location: Online
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CT/focs.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2021-05-31T17:00:00-04:00'
+    timezone_label: UTC-4
+  - kind: paper
+    due: '2021-06-03T17:00:00-04:00'
+    timezone_label: UTC-4
+  acceptance:
+    submitted: 340
+    accepted: 117
+    source_url: https://ieee-focs.org/FOCS-2021-Papers/pdfs/FOCS2021-5stbVHiOp5jRHWlSl41FkR/205500z017/205500z017.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/CT/focs.yml
+- year: 2022
+  url: https://ieee-focs.org/focs2022/
+  location: Denver, Colorado, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CT/focs.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2022-04-04T16:59:00-07:00'
+    timezone_label: UTC-7
+  acceptance:
+    submitted: 296
+    accepted: 110
+    source_url: https://ieee-focs.org/FOCS-2022-Papers/pdfs/FOCS2022-4Bu7jGV9xIcveUWYj3oWoi/551900z017/551900z017.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/CT/focs.yml
+- year: 2023
+  url: https://focs.computer.org/2023/call-for-papers/
+  location: Santa Cruz, California, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CT/focs.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2023-03-28T16:59:00-07:00'
+    timezone_label: UTC-7
+  - kind: paper
+    due: '2023-04-03T16:59:00-07:00'
+    timezone_label: UTC-7
+- year: 2024
+  url: https://focs.computer.org/2024/
+  location: Chicago, IL, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CT/focs.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2024-04-04T20:00:00-04:00'
+    timezone_label: UTC-4
+  acceptance:
+    submitted: 463
+    accepted: 133
+    source_url: https://focs24.hotcrp.com/
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/CT/focs.yml
+- year: 2025
+  url: https://focs.computer.org/2025/
+  location: Sydney, Australia
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CT/focs.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2025-04-03T20:00:00-04:00'
+    timezone_label: UTC-4
+  acceptance:
+    submitted: 546
+    accepted: 137
+    source_url: https://ieee-focs.org/FOCS-2025-Papers/pdfs/FOCS2025-4pLZMZRP5BPG9n0GSua5T9/713200z017/713200z017.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/CT/focs.yml
 - year: 2026
   url: https://sanjeevkhanna.org/FOCS2026_CFP.html
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CT/focs.yml
@@ -32,6 +103,7 @@ editions:
   - kind: notification
     due: '2026-07-04T11:59:59+00:00'
     timezone_label: UTC
+  location: New York City, NY, USA
 - year: 2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CT/focs.yml
   verified: '2026-12-10'

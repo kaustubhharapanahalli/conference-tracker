@@ -16,6 +16,76 @@ ranks:
   raw: C
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://www.cloud-conf.net/ksem21/index.html
+  location: Online
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/ksem.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2021-04-30T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 492
+    accepted: 164
+    source_url: https://link.springer.com/content/pdf/bfm:978-3-030-82136-4/1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/ksem.yml
+- year: 2022
+  url: https://ksem22.smart-conf.net/
+  location: Online
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/ksem.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2022-04-25T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 498
+    accepted: 169
+    source_url: https://link.springer.com/content/pdf/bfm:978-3-031-10983-6/1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/ksem.yml
+- year: 2023
+  url: https://www.ksem2023.conferences.academy/
+  location: Guangzhou, China
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/ksem.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2023-05-05T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 395
+    accepted: 144
+    source_url: https://link.springer.com/content/pdf/bfm:978-3-031-40283-8/1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/ksem.yml
+- year: 2024
+  url: https://ksem24.ai-edge.net/
+  location: Birmingham, UK
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/ksem.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2024-04-15T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 495
+    accepted: 160
+    source_url: https://link.springer.com/content/pdf/bfm:978-981-97-5492-2/1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/ksem.yml
+- year: 2025
+  url: https://ksem2025.scimeeting.cn/
+  location: Macao SAR, China
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/ksem.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2025-03-20T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 354
+    accepted: 172
+    source_url: https://link.springer.com/book/10.1007/978-981-95-3001-4
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/ksem.yml
 - year: 2026
   url: https://ksem2026.rosc.org.cn/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/ksem.yml
@@ -24,6 +94,12 @@ editions:
   - kind: paper
     due: '2026-02-28T23:59:59-12:00'
     timezone_label: AoE
+  location: Beijing, China
+  acceptance:
+    submitted: 695
+    accepted: 285
+    source_url: https://link.springer.com/content/pdf/bfm:978-981-92-2856-0/1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/ksem.yml
 - year: 2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/ksem.yml
   verified: '2026-12-10'

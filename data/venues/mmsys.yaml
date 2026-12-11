@@ -22,6 +22,152 @@ ranks:
   raw: A
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://2021.acmmmsys.org/
+  location: Istanbul, Turkey (Hybrid)
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/mmsys.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    label: Round 1
+    due: '2020-12-11T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Round 1
+    due: '2020-12-14T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: abstract
+    label: Round 2; CFP gates (later portal upload close)
+    due: '2021-03-05T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Round 2; CFP gates (later portal upload close)
+    due: '2021-03-08T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 55
+    accepted: 18
+    source_url: https://acmmmsys.org/
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/NW/mmsys.yml
+- year: 2022
+  url: https://2022.acmmmsys.org/
+  location: Athlone, Ireland (Hybrid)
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/mmsys.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    label: Portal registration; CFP full cutoff (portal later)
+    due: '2022-01-20T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Portal registration; CFP full cutoff (portal later)
+    due: '2022-01-21T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 46
+    accepted: 16
+    source_url: https://acmmmsys.org/
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/NW/mmsys.yml
+- year: 2023
+  url: https://2023.acmmmsys.org/
+  location: Vancouver, Canada
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/mmsys.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: Round 1
+    due: '2022-11-18T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Round 2
+    due: '2023-01-27T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 112
+    accepted: 27
+    source_url: https://acmmmsys.org/
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/NW/mmsys.yml
+- year: 2024
+  url: https://2024.acmmmsys.org/
+  location: Bari, Italy
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/mmsys.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    label: Round 1
+    due: '2023-09-15T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Round 1
+    due: '2023-09-22T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: abstract
+    label: Round 2
+    due: '2023-11-24T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Round 2
+    due: '2023-11-30T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 56
+    accepted: 22
+    source_url: https://acmmmsys.org/
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/NW/mmsys.yml
+- year: 2025
+  url: https://2025.acmmmsys.org/
+  location: Stellenbosch, South Africa
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/mmsys.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    label: Round 1; portal registration, CFP full cutoff (portal later)
+    due: '2024-09-20T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Round 1; portal registration, CFP full cutoff (portal later)
+    due: '2024-09-27T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: abstract
+    label: Round 2; portal registration, CFP full cutoff (portal later)
+    due: '2024-11-16T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Round 2; portal registration, CFP full cutoff (portal later)
+    due: '2024-11-22T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 79
+    accepted: 19
+    source_url: https://dl.acm.org/doi/proceedings/10.1145/3712676#acceptance-rates
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/NW/mmsys.yml
+- year: 2026
+  url: https://2026.acmmmsys.org
+  location: Hong Kong SAR
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/mmsys.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    label: Round 1
+    due: '2025-09-19T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Round 1
+    due: '2025-09-26T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: abstract
+    label: Round 2
+    due: '2025-11-14T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Round 2
+    due: '2025-11-21T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 94
+    accepted: 24
+    source_url: https://acmmmsys.org/
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/NW/mmsys.yml
 - year: 2027
   url: https://2027.acmmmsys.org
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/mmsys.yml
@@ -63,6 +209,7 @@ editions:
     timezone_label: AoE
     source_url: https://2027.acmmmsys.org/research-track.html
     verified: '2026-12-10'
+  location: Ghent, Belgium
 - year: 2028
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/mmsys.yml
   verified: '2026-12-10'

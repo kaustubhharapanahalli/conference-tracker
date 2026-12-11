@@ -25,6 +25,97 @@ ranks:
   raw: B
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2019
+  url: https://aft.ifca.ai/aft19/index.html
+  location: Zurich, Switzerland
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/MX/aft.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2019-05-24T23:59:59-12:00'
+    timezone_label: UTC-12
+- year: 2020
+  url: https://aft.ifca.ai/aft20/index.html
+  location: Online
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/MX/aft.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2020-06-11T23:59:59-12:00'
+    timezone_label: UTC-12
+- year: 2021
+  url: https://aft.ifca.ai/aft21/index.html
+  location: Online
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/MX/aft.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2021-05-27T23:59:59-12:00'
+    timezone_label: UTC-12
+  acceptance:
+    submitted: 80
+    accepted: 16
+    source_url: https://aft21.hotcrp.com/
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/MX/aft.yml
+- year: 2022
+  url: https://aft.ifca.ai/aft22/index.html
+  location: Cambridge, MA, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/MX/aft.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2022-05-13T23:59:59-07:00'
+    timezone_label: UTC-7
+  acceptance:
+    submitted: 79
+    accepted: 22
+    source_url: https://aft22.hotcrp.com/
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/MX/aft.yml
+- year: 2023
+  url: https://aft.ifca.ai/aft23/index.html
+  location: Princeton, NJ, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/MX/aft.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2023-06-15T23:59:59-12:00'
+    timezone_label: UTC-12
+  acceptance:
+    submitted: 100
+    accepted: 31
+    source_url: https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.AFT.2023.0
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/MX/aft.yml
+- year: 2024
+  url: https://aft.ifca.ai/aft24/index.html
+  location: Vienna, Austria
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/MX/aft.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2024-05-15T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    due: '2024-05-22T23:59:59-12:00'
+    timezone_label: UTC-12
+  acceptance:
+    submitted: 106
+    accepted: 30
+    source_url: https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.AFT.2024.0
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/MX/aft.yml
+- year: 2025
+  url: https://aft.ifca.ai/aft25/index.html
+  location: Pittsburgh, PA, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/MX/aft.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2025-05-28T23:59:59-12:00'
+    timezone_label: UTC-12
+  acceptance:
+    submitted: 135
+    accepted: 35
+    source_url: https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.AFT.2025.0
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/MX/aft.yml
 - year: 2026
   url: https://aft.ifca.ai/aft26/index.html
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/MX/aft.yml
@@ -36,6 +127,7 @@ editions:
   - kind: paper
     due: '2026-05-27T23:59:59-12:00'
     timezone_label: UTC-12
+  location: London, UK
 - year: 2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/MX/aft.yml
   verified: '2026-12-10'

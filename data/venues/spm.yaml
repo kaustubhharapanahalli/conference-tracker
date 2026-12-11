@@ -16,6 +16,88 @@ ranks:
   raw: C
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://www.siam.org/conferences-events/past-event-archive/gdspm21/
+  location: Online
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/spm.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2021-03-05T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2021-03-12T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2022
+  url: https://spm2022.sciencesconf.org/
+  location: Online
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/spm.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2022-02-11T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2022-02-17T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2023
+  url: https://sites.google.com/view/spm-2023/home
+  location: Genoa, Italy
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/spm.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2023-02-17T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2023-02-17T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 54
+    accepted: 16
+    source_url: https://cris.unibo.it/bitstream/11585/939193/4/spm-2023-final%20%281%29.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/CG/spm.yml
+- year: 2024
+  url: https://spmconf.github.io/SPM2024/
+  location: Montreal, Quebec, Canada
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/spm.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2024-02-17T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2024-02-17T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 48
+    accepted: 13
+    source_url: https://cris.unibo.it/bitstream/11585/980481/1/spm-2024_editorial_july15.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/CG/spm.yml
+- year: 2025
+  url: https://spmconf2025.github.io/SPM2025/
+  location: Hangzhou, Zhejiang, P.R. China
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/spm.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2025-03-08T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2025-03-15T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2026
+  url: https://spmconf2026.github.io/
+  location: Istanbul, Türkiye
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/spm.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2026-02-08T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2026-02-15T23:59:59-12:00'
+    timezone_label: AoE
 - year: 2027
   url: https://spmconf2027.github.io/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/spm.yml
@@ -33,3 +115,4 @@ editions:
     label: 'First review notification: Mar 26, 2027; revised paper due: Apr 23, 2027'
     due: '2027-05-10T23:59:59-12:00'
     timezone_label: AoE
+  location: Singapore

@@ -28,6 +28,103 @@ ranks:
   raw: A*
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://lics.siglog.org/lics21/
+  location: Online
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CT/lics.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2021-01-20T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2021-01-25T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 227
+    accepted: 91
+    source_url: https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=9470530
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/CT/lics.yml
+- year: 2022
+  url: https://lics.siglog.org/lics22/
+  location: Haifa, Israel
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CT/lics.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2022-01-17T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2022-01-21T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 181
+    accepted: 63
+    source_url: https://github.com/emeryberger/csconferences
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/CT/lics.yml
+- year: 2023
+  url: https://lics.siglog.org/lics23/
+  location: Boston University, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CT/lics.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2023-01-18T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2023-01-23T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 192
+    accepted: 63
+    source_url: https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10175826
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/CT/lics.yml
+- year: 2024
+  url: https://lics.siglog.org/lics24/
+  location: Tallinn, Estonia
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CT/lics.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2024-01-21T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2024-01-26T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2025
+  url: https://lics.siglog.org/lics25/
+  location: Singapore
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CT/lics.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2025-01-16T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2025-01-23T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 215
+    accepted: 66
+    source_url: https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11186295
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/CT/lics.yml
+- year: 2026
+  url: https://lics.siglog.org/lics26/
+  location: Lisbon, Portugal
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CT/lics.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2026-01-15T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2026-01-22T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 293
+    accepted: 82
+    source_url: https://drops.dagstuhl.de/storage/00lipics/lipics-vol380-lics2026/LIPIcs.LICS.2026.0/LIPIcs.LICS.2026.0.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/CT/lics.yml
 - year: 2027
   url: https://lics.siglog.org/lics27/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CT/lics.yml
@@ -53,3 +150,4 @@ editions:
     timezone_label: AoE
     source_url: https://lics.siglog.org/lics27/cfp.php
     verified: '2026-12-10'
+  location: Montréal, Canada

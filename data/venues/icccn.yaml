@@ -15,6 +15,68 @@ ranks:
   raw: B
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: http://www.icccn.org/icccn21/
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/icccn.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    label: Registration / full paper
+    due: '2021-03-05T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Registration / full paper
+    due: '2021-03-05T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2022
+  url: http://www.icccn.org/icccn22/
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/icccn.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2022-03-20T23:59:59-04:00'
+    timezone_label: UTC-4
+- year: 2023
+  url: http://www.icccn.org/icccn23/
+  location: Honolulu, Hawaii, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/icccn.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2023-03-17T23:59:59-07:00'
+    timezone_label: PT
+- year: 2024
+  url: http://www.icccn.org/icccn24/
+  location: Big Island, Hawaii, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/icccn.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2024-03-25T23:59:59-04:00'
+    timezone_label: UTC-4
+- year: 2025
+  url: http://www.icccn.org/icccn25/
+  location: Tokyo, Japan
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/icccn.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2025-03-23T23:59:59-10:00'
+    timezone_label: UTC-10
+- year: 2026
+  url: http://www.icccn.org/ICCCN26/
+  location: Honolulu, Hawaii, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/icccn.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2026-03-07T23:59:59-10:00'
+    timezone_label: UTC-10
+  - kind: paper
+    due: '2026-03-13T23:59:59-10:00'
+    timezone_label: UTC-10
 - year: 2027
   url: http://www.icccn.org/ICCCN27/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/icccn.yml
@@ -29,3 +91,4 @@ editions:
   - kind: notification
     due: '2027-04-16T23:59:59-12:00'
     timezone_label: AoE
+  location: Rome, Italy

@@ -20,6 +20,71 @@ ranks:
   raw: B
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2022
+  url: https://noms2022.ieee-noms.org/
+  location: Budapest, Hungary / Hybrid
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/noms.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2021-11-01T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 173
+    accepted: 43
+    source_url: https://drive.google.com/file/d/1EHq0iVYR6eH2GWHXoJJbxywHuoJQ_5y7/view
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SC/noms.yml
+- year: 2023
+  url: https://noms2023.ieee-noms.org/
+  location: Miami, FL, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/noms.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2022-10-21T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 197
+    accepted: 44
+    source_url: https://drive.google.com/file/d/1rkQ988Tn1wkSUg3CsK-1jmE5W04Z6_9d/view
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SC/noms.yml
+- year: 2024
+  url: https://noms2024.ieee-noms.org/
+  location: Seoul, South Korea
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/noms.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2023-10-27T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 170
+    accepted: 50
+    source_url: https://gcn.comsoc.org/highlights-ieeeifip-network-operations-and-management-symposium-noms-2024-seoul-korea
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SC/noms.yml
+- year: 2025
+  url: https://noms2025.ieee-noms.org/
+  location: Honolulu, HI, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/noms.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2024-10-25T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 177
+    accepted: 48
+    source_url: https://drive.google.com/file/d/11IGgwJRxw__4N8_Vwg_HGCdl6ksD62HN/view
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SC/noms.yml
+- year: 2026
+  url: https://noms2026.ieee-noms.org/
+  location: Rome, Italy
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/noms.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2025-11-10T23:59:59-12:00'
+    timezone_label: AoE
 - year: 2027
   url: https://noms2027.ieee-noms.org/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/noms.yml
@@ -31,6 +96,7 @@ editions:
   - kind: notification
     due: '2027-02-15T23:59:59-12:00'
     timezone_label: AoE
+  location: Montreal, Canada
 - year: 2028
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/noms.yml
   verified: '2026-12-10'

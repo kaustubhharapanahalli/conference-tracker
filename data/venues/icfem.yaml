@@ -15,6 +15,68 @@ ranks:
   raw: C
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2022
+  url: https://maude.ucm.es/ICFEM22/
+  location: Madrid, Spain
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/icfem.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2022-05-07T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 61
+    accepted: 23
+    source_url: https://link.springer.com/content/pdf/bfm:978-3-031-17244-1/1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/icfem.yml
+- year: 2023
+  url: https://formal-analysis.com/icfem/2023/
+  location: Brisbane, Australia
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/icfem.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2023-05-21T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2023-05-28T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 34
+    accepted: 13
+    source_url: https://link.springer.com/content/pdf/bfm:978-981-99-7584-6/1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/icfem.yml
+- year: 2024
+  url: https://icfem2024.info/
+  location: Hiroshima, Japan
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/icfem.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2024-07-08T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 50
+    accepted: 22
+    source_url: https://link.springer.com/book/10.1007/978-981-96-0617-7
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/icfem.yml
+- year: 2025
+  url: https://icfem2025.github.io/
+  location: Hangzhou, China
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/icfem.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2025-06-11T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2025-06-15T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 47
+    accepted: 20
+    source_url: https://link.springer.com/book/10.1007/978-981-95-4213-0
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/icfem.yml
 - year: 2026
   url: https://icfem2026.github.io/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/icfem.yml
@@ -26,6 +88,7 @@ editions:
   - kind: paper
     due: '2026-06-22T23:59:59-12:00'
     timezone_label: AoE
+  location: Southampton, UK
 - year: 2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/icfem.yml
   verified: '2026-12-10'

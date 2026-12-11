@@ -28,6 +28,90 @@ ranks:
   raw: A
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://www.interspeech2021.org/
+  location: Brno, Czech Republic and Online
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/interspeech.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2021-03-26T23:59:59-12:00'
+    timezone_label: UTC-12
+  acceptance:
+    submitted: 1990
+    accepted: 963
+    source_url: https://www.interspeech2021.org/download/interspeech2021-abstract-book.pdf?v2=
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/CG/interspeech.yml
+- year: 2022
+  url: https://www.interspeech2022.org/
+  location: Incheon, South Korea and Online
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/interspeech.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2022-03-21T23:59:59-12:00'
+    timezone_label: UTC-12
+  acceptance:
+    submitted: 2140
+    accepted: 1102
+    source_url: https://www.isca-archive.org/interspeech_2022/interspeech_2022.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/CG/interspeech.yml
+- year: 2023
+  url: https://www.interspeech2023.org/
+  location: Dublin, Ireland
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/interspeech.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2023-03-01T23:59:59-12:00'
+    timezone_label: UTC-12
+  acceptance:
+    submitted: 2207
+    accepted: 1097
+    source_url: https://www.isca-archive.org/interspeech_2023/intro.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/CG/interspeech.yml
+- year: 2024
+  url: https://www.interspeech2024.org/
+  location: Greece
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/interspeech.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2024-03-02T23:59:59-12:00'
+    timezone_label: UTC-12
+  acceptance:
+    submitted: 2138
+    accepted: 1029
+    source_url: https://www.isca-archive.org/interspeech_2024/booklet.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/CG/interspeech.yml
+- year: 2025
+  url: https://www.interspeech2025.org/home
+  location: Rotterdam, Netherlands
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/interspeech.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2025-02-12T23:59:59-12:00'
+    timezone_label: UTC-12
+  acceptance:
+    submitted: 2333
+    accepted: 1164
+    source_url: https://www.isca-archive.org/interspeech_2025/booklet.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/CG/interspeech.yml
+- year: 2026
+  url: https://interspeech2026.org/
+  location: Sydney, Australia
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/interspeech.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2026-02-25T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 3028
+    accepted: 1360
+    source_url: https://www.isca-archive.org/interspeech_2026/booklet.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/CG/interspeech.yml
 - year: 2027
   url: https://interspeech2027.org/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/interspeech.yml
@@ -48,3 +132,4 @@ editions:
       to UTC.
     due: '2027-06-03T11:59:59+00:00'
     timezone_label: UTC+0
+  location: São Paulo, Brazil

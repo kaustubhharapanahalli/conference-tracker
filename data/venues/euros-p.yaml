@@ -15,6 +15,99 @@ ranks:
   raw: A
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://www.ieee-security.org/TC/EuroSP2021/
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/eurosp.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2020-11-05T23:59:59-12:00'
+    timezone_label: UTC-12
+  acceptance:
+    submitted: 124
+    accepted: 40
+    source_url: https://doi.org/10.1109/EuroSP51992.2021.00006
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SC/eurosp.yml
+- year: 2022
+  url: https://www.ieee-security.org/TC/EuroSP2022/
+  location: Genoa, Italy
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/eurosp.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2021-09-22T23:59:59-12:00'
+    timezone_label: UTC-12
+  acceptance:
+    submitted: 141
+    accepted: 42
+    source_url: https://doi.org/10.1109/EuroSP57164.2023.00006
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SC/eurosp.yml
+- year: 2023
+  url: https://eurosp2023.ieee-security.org/
+  location: Delft, Netherlands
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/eurosp.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2022-10-26T23:59:59-12:00'
+    timezone_label: UTC-12
+  acceptance:
+    submitted: 180
+    accepted: 63
+    source_url: https://doi.org/10.1109/EuroSP57164.2023.00006
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SC/eurosp.yml
+- year: 2024
+  url: https://eurosp2024.ieee-security.org/
+  location: Vienna, Austria
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/eurosp.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2023-10-30T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    due: '2023-11-02T23:59:59-12:00'
+    timezone_label: UTC-12
+  acceptance:
+    submitted: 208
+    accepted: 45
+    source_url: https://doi.org/10.1109/EuroSP60621.2024.00005
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SC/eurosp.yml
+- year: 2025
+  url: https://eurosp2025.ieee-security.org/
+  location: Venice, Italy
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/eurosp.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2024-10-21T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    due: '2024-10-24T23:59:59-12:00'
+    timezone_label: UTC-12
+  acceptance:
+    submitted: 300
+    accepted: 60
+    source_url: https://doi.org/10.1109/EuroSP63326.2025.00006
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SC/eurosp.yml
+- year: 2026
+  url: https://eurosp2026.ieee-security.org/
+  location: Lisbon, Portugal
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/eurosp.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2025-11-13T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    due: '2025-11-20T23:59:59-12:00'
+    timezone_label: UTC-12
+  acceptance:
+    submitted: 460
+    accepted: 82
+    source_url: https://doi.org/10.1109/EuroSP68448.2026.00006
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SC/eurosp.yml
 - year: 2027
   url: https://eurosp2027.ieee-security.org/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/eurosp.yml
@@ -32,6 +125,7 @@ editions:
   - kind: notification
     due: '2027-03-18T23:59:59-12:00'
     timezone_label: UTC-12
+  location: Madrid, Spain
 - year: 2028
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/eurosp.yml
   verified: '2026-12-10'

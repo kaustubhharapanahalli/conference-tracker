@@ -16,6 +16,67 @@ ranks:
   country: China
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://cst.qd.sdu.edu.cn/inscrypt_2021/
+  location: Online
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/inscrypt.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2021-06-10T23:59:59-04:00'
+    timezone_label: UTC-4
+  acceptance:
+    submitted: 81
+    accepted: 28
+    source_url: https://link.springer.com/book/10.1007/978-3-030-88323-2
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SC/inscrypt.yml
+- year: 2022
+  url: https://www.sklois.cn/inscrypt2022/
+  location: Online
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/inscrypt.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2022-09-01T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 68
+    accepted: 26
+    source_url: https://link.springer.com/book/10.1007/978-3-031-26553-2
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SC/inscrypt.yml
+- year: 2024
+  url: https://inscrypt2024.github.io/
+  location: Kunming, China
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/inscrypt.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2024-09-05T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 156
+    accepted: 46
+    source_url: https://link.springer.com/content/pdf/bfm:978-981-96-4731-6/1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SC/inscrypt.yml
+- year: 2025
+  url: https://inscrypt2025.xidian.edu.cn/
+  location: Xi'an, China
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/inscrypt.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: 1st Round
+    due: '2025-04-15T23:59:59-08:00'
+    timezone_label: UTC-8
+  - kind: paper
+    label: 2nd Round
+    due: '2025-06-30T23:59:59-08:00'
+    timezone_label: UTC-8
+  acceptance:
+    submitted: 315
+    accepted: 79
+    source_url: https://link.springer.com/content/pdf/bfm:978-981-95-6203-9/1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SC/inscrypt.yml
 - year: 2026
   url: https://inscrypt2026.comp.polyu.edu.hk
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/inscrypt.yml
@@ -25,6 +86,7 @@ editions:
     label: 1st Round
     due: '2026-05-08T23:59:59-12:00'
     timezone_label: AoE
+  location: Hong Kong SAR, China
 - year: 2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/inscrypt.yml
   verified: '2026-12-10'

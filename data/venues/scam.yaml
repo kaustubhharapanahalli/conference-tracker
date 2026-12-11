@@ -15,6 +15,79 @@ ranks:
   raw: C
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://www.ieee-scam.org/2021/
+  location: Online
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/scam.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2021-06-24T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2021-06-30T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 48
+    accepted: 14
+    source_url: https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=9610665
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/scam.yml
+- year: 2022
+  url: https://www.ieee-scam.org/2022/
+  location: Limassol, Cyprus
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/scam.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2022-06-17T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2022-06-23T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 45
+    accepted: 17
+    source_url: https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10006856
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/scam.yml
+- year: 2023
+  url: https://www.ieee-scam.org/2023/
+  location: Bogota, Colombia
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/scam.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2023-06-29T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2023-07-06T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 52
+    accepted: 21
+    source_url: https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10356679
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/scam.yml
+- year: 2024
+  url: https://conf.researchr.org/home/scam-2024
+  location: Flagstaff, Arizona, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/scam.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    label: June 23 grace-period eligibility unclear
+    due: '2024-06-17T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2025
+  url: https://conf.researchr.org/home/scam-2025
+  location: Auckland, New Zealand
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/scam.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2025-06-05T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2025-06-09T23:59:59-12:00'
+    timezone_label: AoE
 - year: 2026
   url: https://conf.researchr.org/home/scam-2026
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/scam.yml
@@ -23,6 +96,7 @@ editions:
   - kind: paper
     due: '2026-06-11T23:59:59-12:00'
     timezone_label: AoE
+  location: Benevento, Italy
 - year: 2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/scam.yml
   verified: '2026-12-10'

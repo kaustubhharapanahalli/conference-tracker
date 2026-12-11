@@ -24,6 +24,165 @@ ranks:
   raw: A*
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: http://2021.sigmod.org/
+  location: Online / Xi'an, China (local event)
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/sigmod.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: first round
+    due: '2020-07-07T17:00:00-07:00'
+    timezone_label: PT
+  - kind: paper
+    label: second round
+    due: '2020-09-22T17:00:00-07:00'
+    timezone_label: PT
+- year: 2022
+  url: http://2022.sigmod.org/
+  location: Philadelphia, PA, USA / Online
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/sigmod.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: first round
+    due: '2021-07-02T17:00:00-07:00'
+    timezone_label: PT
+  - kind: paper
+    label: second round
+    due: '2021-09-15T17:00:00-07:00'
+    timezone_label: PT
+- year: 2023
+  url: http://2023.sigmod.org/
+  location: Seattle, WA, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/sigmod.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: first round
+    due: '2022-04-15T23:59:59-07:00'
+    timezone_label: PT
+  - kind: paper
+    label: second round
+    due: '2022-07-15T23:59:59-07:00'
+    timezone_label: PT
+  - kind: paper
+    label: third round
+    due: '2022-10-15T23:59:59-07:00'
+    timezone_label: PT
+  acceptance:
+    submitted: 660
+    accepted: 186
+    source_url: https://github.com/emeryberger/csconferences
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/DB/sigmod.yml
+- year: 2024
+  url: http://2024.sigmod.org/
+  location: Santiago, Chile
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/sigmod.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: round 1
+    due: '2023-01-15T23:59:59-08:00'
+    timezone_label: PT
+  - kind: paper
+    label: round 2
+    due: '2023-04-15T23:59:59-07:00'
+    timezone_label: PT
+  - kind: paper
+    label: round 3
+    due: '2023-07-15T23:59:59-07:00'
+    timezone_label: PT
+  - kind: paper
+    label: round 4
+    due: '2023-10-15T23:59:59-07:00'
+    timezone_label: PT
+  acceptance:
+    submitted: 768
+    accepted: 213
+    source_url: https://dl.acm.org/doi/10.1145/3654917
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/DB/sigmod.yml
+- year: 2025
+  url: https://2025.sigmod.org/
+  location: Berlin, Germany
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/sigmod.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    label: round 1
+    due: '2024-01-10T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: round 1
+    due: '2024-01-17T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: abstract
+    label: round 2
+    due: '2024-04-10T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: round 2
+    due: '2024-04-17T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: abstract
+    label: round 3
+    due: '2024-07-10T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: round 3
+    due: '2024-07-17T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: abstract
+    label: round 4
+    due: '2024-10-10T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: round 4
+    due: '2024-10-17T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 1008
+    accepted: 250
+    source_url: https://2025.sigmod.org/SigmodPods25-welcome.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/DB/sigmod.yml
+- year: 2026
+  url: https://2026.sigmod.org/
+  location: Bangalore, India
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/sigmod.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    label: round 1
+    due: '2025-01-10T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: round 1
+    due: '2025-01-17T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: abstract
+    label: round 2
+    due: '2025-04-10T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: round 2
+    due: '2025-04-17T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: abstract
+    label: round 3
+    due: '2025-07-10T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: round 3
+    due: '2025-07-17T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: abstract
+    label: round 4
+    due: '2025-10-10T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: round 4
+    due: '2025-10-17T23:59:59-12:00'
+    timezone_label: AoE
 - year: 2027
   url: https://2027.sigmod.org/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/sigmod.yml
@@ -117,6 +276,7 @@ editions:
     timezone_label: AoE
     source_url: https://2027.sigmod.org/calls_papers_sigmod_research.shtml
     verified: '2026-12-10'
+  location: Huntington Beach, CA, USA
 - year: 2028
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/sigmod.yml
   verified: '2026-12-10'

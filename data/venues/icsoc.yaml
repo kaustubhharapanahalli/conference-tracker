@@ -28,6 +28,117 @@ ranks:
   raw: A
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://icsoc2021.servtech.info/icsoc2021.josueonline.com/index.html
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/icsoc.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    label: Early round
+    due: '2021-06-04T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Early round
+    due: '2021-06-06T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Regular round
+    due: '2021-08-22T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 189
+    accepted: 60
+    source_url: https://link.springer.com/book/10.1007/978-3-030-91431-8
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/icsoc.yml
+- year: 2022
+  url: https://icsoc2022.servtech.info/index.html
+  location: Sevilla, Spain
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/icsoc.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: Early round
+    due: '2022-05-05T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Regular round
+    due: '2022-07-07T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 221
+    accepted: 44
+    source_url: https://link.springer.com/content/pdf/bfm:978-3-031-20984-0/1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/icsoc.yml
+- year: 2023
+  url: https://icsoc2023.diag.uniroma1.it/
+  location: Rome, Italy
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/icsoc.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: Early round
+    due: '2023-05-02T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: abstract
+    label: Regular round
+    due: '2023-07-10T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Regular round
+    due: '2023-07-24T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 208
+    accepted: 45
+    source_url: https://link.springer.com/book/10.1007/978-3-031-48421-6
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/icsoc.yml
+- year: 2024
+  url: https://icsoc2024.redcad.tn/
+  location: Tunis, Tunisia
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/icsoc.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: Early round
+    due: '2024-05-09T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: abstract
+    label: Regular round
+    due: '2024-07-10T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Regular round
+    due: '2024-07-24T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 255
+    accepted: 57
+    source_url: https://link.springer.com/book/10.1007/978-981-96-0805-8
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/icsoc.yml
+- year: 2025
+  url: https://icsoc2025.hit.edu.cn/main.htm
+  location: Shenzhen, China
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/icsoc.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: Early round
+    due: '2025-05-09T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: abstract
+    label: Regular round
+    due: '2025-07-14T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Regular round
+    due: '2025-07-21T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 219
+    accepted: 63
+    source_url: https://link.springer.com/book/10.1007/978-981-95-5012-8
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/icsoc.yml
 - year: 2026
   url: https://icsoc2026.it.p.lodz.pl/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/icsoc.yml
@@ -51,6 +162,7 @@ editions:
     timezone_label: AoE
     source_url: https://icsoc2026.it.p.lodz.pl/call-research-papers.html
     verified: '2026-12-10'
+  location: Lodz, Poland
 - year: 2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/icsoc.yml
   verified: '2026-12-10'

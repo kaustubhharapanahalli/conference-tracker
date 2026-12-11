@@ -24,6 +24,81 @@ ranks:
   raw: B
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://sites.nyuad.nyu.edu/wisec21/
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/wisec.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2021-03-25T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 121
+    accepted: 34
+    source_url: https://sites.nyuad.nyu.edu/wisec21/PC%2BGeneralChairs-Report_ACM_WiSec_2021.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SC/wisec.yml
+- year: 2022
+  url: https://wisec2022.cs.utsa.edu/
+  location: San Antonio, Texas, United States
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/wisec.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2022-02-12T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2023
+  url: https://wisec2023.surrey.ac.uk/
+  location: Guildford, United Kingdom
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/wisec.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: Round 1
+    due: '2022-11-17T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Round 2
+    due: '2023-02-17T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2024
+  url: https://wisec2024.kaist.ac.kr/
+  location: Seoul, Korea
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/wisec.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: Round 1
+    due: '2023-11-09T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Round 2
+    due: '2024-02-12T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 144
+    accepted: 29
+    source_url: https://dl.acm.org/action/showFmPdf?doi=10.1145%2F3643833
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SC/wisec.yml
+- year: 2025
+  url: https://wisec2025.gmu.edu/
+  location: Arlington, Virginia, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/wisec.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: Round 1
+    due: '2024-11-21T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Round 2
+    due: '2025-03-16T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 123
+    accepted: 28
+    source_url: https://dl.acm.org/action/showFmPdf?doi=10.1145%2F3734477
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SC/wisec.yml
 - year: 2026
   url: https://wisec26.events.cispa.de/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/wisec.yml
@@ -37,6 +112,12 @@ editions:
     label: Round 2
     due: '2026-03-03T23:59:59-12:00'
     timezone_label: AoE
+  location: Saarbrücken, Germany
+  acceptance:
+    submitted: 121
+    accepted: 23
+    source_url: https://dl.acm.org/action/showFmPdf?doi=10.1145%2F3765613
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SC/wisec.yml
 - year: 2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/wisec.yml
   verified: '2026-12-10'

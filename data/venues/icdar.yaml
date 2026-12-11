@@ -24,6 +24,113 @@ ranks:
   raw: A
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://iapr.org/archives/icdar2021/index.html
+  location: Lausanne, Switzerland and Online
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/icdar.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: Journal track (soft deadline)
+    due: '2020-11-19T03:59:00-08:00'
+    timezone_label: UTC-8
+  - kind: paper
+    label: Conference track
+    due: '2021-02-24T23:59:59-08:00'
+    timezone_label: UTC-8
+  acceptance:
+    submitted: 340
+    accepted: 182
+    source_url: https://link.springer.com/content/pdf/bfm:978-3-030-86549-8/1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/icdar.yml
+- year: 2023
+  url: https://iapr.org/archives/icdar2023/index.html
+  location: San Jose, California, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/icdar.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: Journal track
+    due: '2022-11-14T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: abstract
+    label: Conference track
+    due: '2023-02-03T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Conference track
+    due: '2023-02-10T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 316
+    accepted: 154
+    source_url: https://link.springer.com/content/pdf/bfm:978-3-031-41676-7/1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/icdar.yml
+- year: 2024
+  url: https://icdar2024.net/
+  location: Athens, Greece
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/icdar.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: Journal track
+    due: '2023-11-14T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: abstract
+    label: Conference track
+    due: '2024-02-01T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Conference track
+    due: '2024-02-12T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 263
+    accepted: 144
+    source_url: https://link.springer.com/content/pdf/bfm:978-3-031-70533-5/1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/icdar.yml
+- year: 2025
+  url: https://www.icdar2025.com/
+  location: Wuhan, China
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/icdar.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: Journal track
+    due: '2024-11-16T03:59:00-08:00'
+    timezone_label: UTC-8
+  - kind: paper
+    label: Conference track; abstract February 28, 11:59 PST, AM/PM unclear
+    due: '2025-03-14T23:59:59-08:00'
+    timezone_label: UTC-8
+  acceptance:
+    submitted: 314
+    accepted: 142
+    source_url: https://link.springer.com/content/pdf/bfm:978-3-032-04614-7/1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/icdar.yml
+- year: 2026
+  url: https://icdar2026.org/
+  location: Vienna, Austria
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/icdar.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: Journal track
+    due: '2025-11-14T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: abstract
+    label: Conference track
+    due: '2026-02-13T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    label: Conference track
+    due: '2026-02-27T23:59:59-12:00'
+    timezone_label: UTC-12
+  acceptance:
+    submitted: 295
+    accepted: 140
+    source_url: https://link.springer.com/content/pdf/bfm:978-3-032-36023-6/1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/icdar.yml
 - year: 2027
   url: https://icdar2027.org/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/icdar.yml
@@ -53,3 +160,4 @@ editions:
     label: Conference track
     due: '2027-05-15T23:59:59-12:00'
     timezone_label: AoE
+  location: Kuala Lumpur, Malaysia

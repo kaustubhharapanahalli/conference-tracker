@@ -25,6 +25,75 @@ ranks:
   raw: B
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://icmr2021.org/
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/icmr.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2021-03-03T23:59:59-08:00'
+    timezone_label: UTC-8
+- year: 2022
+  url: https://www.icmr2022.org/
+  location: Newark, NJ, USA and Online
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/icmr.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2022-01-30T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 157
+    accepted: 54
+    source_url: https://www.cs.is.i.nagoya-u.ac.jp/users/ide/res/paper/E22-article-whcheng-1pub.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/CG/icmr.yml
+- year: 2023
+  url: https://icmr2023.org/
+  location: Thessaloniki, Greece
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/icmr.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2023-02-12T23:59:59-12:00'
+    timezone_label: UTC-12
+- year: 2024
+  url: https://icmr2024.org/index.html
+  location: Phuket, Thailand
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/icmr.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2024-02-16T23:59:59-12:00'
+    timezone_label: UTC-12
+  acceptance:
+    submitted: 281
+    accepted: 117
+    source_url: https://csconfstats.xoveexu.com/
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/CG/icmr.yml
+- year: 2025
+  url: https://www.icmr-2025.org/
+  location: Chicago, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/icmr.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2025-02-23T23:59:59-12:00'
+    timezone_label: UTC-12
+- year: 2026
+  url: https://icmr2026.org/calls.html
+  location: Amsterdam, Netherlands
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/icmr.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2026-02-13T23:59:59-12:00'
+    timezone_label: UTC-12
+  acceptance:
+    submitted: 788
+    accepted: 277
+    source_url: https://iris.cnr.it/retrieve/8dccbf71-e470-43fd-b45f-a1c5e1b08150/Vadicamo%20et%20al_IMCR%202026.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/CG/icmr.yml
 - year: 2027
   url: https://www.icmr2027.org/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/icmr.yml
@@ -36,3 +105,4 @@ editions:
   - kind: notification
     due: '2027-04-01T23:59:59-12:00'
     timezone_label: UTC-12
+  location: Singapore

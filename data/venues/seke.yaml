@@ -16,6 +16,68 @@ ranks:
   raw: C
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://ksiresearch.org/seke/seke21.html
+  location: Online
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/seke.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2021-03-15T23:59:59-05:00'
+    timezone_label: UTC-5
+  acceptance:
+    submitted: 196
+    accepted: 67
+    source_url: https://ksiresearchorg.ipage.com/seke/Proceedings/seke/SEKE2021_Proceedings.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/seke.yml
+- year: 2022
+  url: https://ksiresearch.org/seke/seke22.html
+  location: Online
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/seke.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2022-03-15T23:59:59-05:00'
+    timezone_label: UTC-5
+  acceptance:
+    submitted: 170
+    accepted: 67
+    source_url: https://ksiresearch.org/seke/seke22paper/seke22for.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/seke.yml
+- year: 2023
+  url: https://ksiresearch.org/seke/seke23.html
+  location: San Francisco Bay, USA and KSIR Virtual Conference Center, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/seke.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2023-03-15T23:59:59-05:00'
+    timezone_label: UTC-5
+  acceptance:
+    submitted: 218
+    accepted: 84
+    source_url: https://ksiresearchorg.ipage.com/seke/Proceedings/seke/SEKE2023_Proceedings.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/seke.yml
+- year: 2024
+  url: https://ksiresearch.org/seke/seke24.html
+  location: South San Francisco, California, USA and Online
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/seke.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: CFP and proceedings event dates conflict
+    due: '2024-06-07T23:59:59-05:00'
+    timezone_label: UTC-5
+- year: 2025
+  url: https://ksiresearch.org/seke/seke25.html
+  location: Pompeii, Italy & Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/seke.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: CFP and proceedings event dates conflict
+    due: '2025-05-15T23:59:59-05:00'
+    timezone_label: UTC-5
 - year: 2026
   url: https://ksiresearch.org/seke/seke26.html
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/seke.yml
@@ -25,6 +87,7 @@ editions:
     label: CFP and proceedings event dates conflict
     due: '2026-05-10T23:59:59-05:00'
     timezone_label: UTC-5
+  location: Toronto, Canada & Virtual
 - year: 2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/seke.yml
   verified: '2026-12-10'

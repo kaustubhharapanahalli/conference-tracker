@@ -15,6 +15,60 @@ ranks:
   raw: B
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://web.archive.org/web/20210902042345/https://eusipco2021.org/
+  location: Online
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/eusipco.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2021-03-01T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2022
+  url: https://2022.eusipco.org/
+  location: Belgrade, Serbia (Hybrid)
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/eusipco.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2022-03-07T23:59:59-10:00'
+    timezone_label: UTC-10
+- year: 2023
+  url: https://eusipco2023.org/
+  location: Helsinki, Finland
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/eusipco.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2023-03-10T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2024
+  url: https://eusipcolyon.sciencesconf.org/
+  location: LYON, FRANCE
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/eusipco.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2024-03-14T18:00:00-08:00'
+    timezone_label: UTC-8
+- year: 2025
+  url: https://eusipco2025.org/
+  location: Isola delle Femmine, Palermo, Italy
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/eusipco.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2025-03-13T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2026
+  url: https://eusipco2026.org/
+  location: Bruges, Belgium
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/eusipco.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2026-02-13T23:59:59-12:00'
+    timezone_label: AoE
 - year: 2027
   url: https://eusipco2027.de/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/eusipco.yml
@@ -23,3 +77,4 @@ editions:
   - kind: paper
     due: '2027-02-06T23:59:59-12:00'
     timezone_label: AoE
+  location: Darmstadt, Germany

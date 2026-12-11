@@ -25,6 +25,64 @@ ranks:
   raw: A*
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://ucl-pplv.github.io/CAV21/
+  location: Online
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CT/cav.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: February 4 was updates only
+    due: '2021-01-28T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 290
+    accepted: 79
+    source_url: https://link.springer.com/book/10.1007/978-3-030-81685-8
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/CT/cav.yml
+- year: 2022
+  url: http://i-cav.org/2022/
+  location: Technion, Haifa, Israel
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CT/cav.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2022-01-21T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 209
+    accepted: 51
+    source_url: https://link.springer.com/book/10.1007/978-3-031-13185-1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/CT/cav.yml
+- year: 2024
+  url: http://www.i-cav.org/2024/
+  location: Montreal, Canada
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CT/cav.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: January 26 was updates only
+    due: '2024-01-19T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 317
+    accepted: 69
+    source_url: https://link.springer.com/content/pdf/bfm:978-3-031-65633-0/1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/CT/cav.yml
+- year: 2026
+  url: https://conferences.i-cav.org/2026/
+  location: Lisbon, Portugal
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CT/cav.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2026-01-28T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 319
+    accepted: 81
+    source_url: https://link.springer.com/book/10.1007/978-3-032-32519-8
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/CT/cav.yml
 - year: 2027
   url: https://conferences.i-cav.org/2027/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CT/cav.yml
@@ -45,3 +103,4 @@ editions:
     timezone_label: AoE
     source_url: https://conferences.i-cav.org/2027/cfp/
     verified: '2026-12-10'
+  location: KIT, Amsterdam, The Netherlands

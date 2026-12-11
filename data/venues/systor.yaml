@@ -30,6 +30,62 @@ ranks:
   country: Israel
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2022
+  url: https://www.systor.org/2022/
+  location: Haifa, Israel
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/systor.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2022-03-01T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 41
+    accepted: 12
+    source_url: https://systor22.hotcrp.com/
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/DS/systor.yml
+- year: 2023
+  url: https://www.systor.org/2023/
+  location: Haifa, Israel
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/systor.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2023-03-02T23:59:59+01:00'
+    timezone_label: UTC+1
+  acceptance:
+    submitted: 30
+    accepted: 12
+    source_url: https://systor23.hotcrp.com/
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/DS/systor.yml
+- year: 2024
+  url: https://www.systor.org/2024/
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/systor.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2024-06-24T23:59:59+02:00'
+    timezone_label: UTC+2
+  acceptance:
+    submitted: 38
+    accepted: 14
+    source_url: https://systor24.hotcrp.com/
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/DS/systor.yml
+- year: 2025
+  url: https://www.systor.org/2025/
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/systor.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2025-05-26T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 43
+    accepted: 16
+    source_url: https://systor25.hotcrp.com/
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/DS/systor.yml
 - year: 2026
   url: https://www.systor.org/2026/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/systor.yml
@@ -38,6 +94,7 @@ editions:
   - kind: paper
     due: '2026-05-25T23:59:59-12:00'
     timezone_label: AoE
+  location: Virtual
 - year: 2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/systor.yml
   verified: '2026-12-10'

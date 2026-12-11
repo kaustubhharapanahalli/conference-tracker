@@ -19,6 +19,86 @@ ranks:
   raw: B
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://formal-analysis.com/atva/2021/
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/atva.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2021-04-26T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 75
+    accepted: 23
+    source_url: https://link.springer.com/book/10.1007/978-3-030-88885-5
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/atva.yml
+- year: 2022
+  url: https://atva-conference.org/2022/
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/atva.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2022-05-08T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2022-05-15T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 81
+    accepted: 26
+    source_url: https://link.springer.com/book/10.1007/978-3-031-19992-9
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/atva.yml
+- year: 2023
+  url: https://atva-conference.org/2023/
+  location: Singapore
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/atva.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2023-05-11T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2023-05-11T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 115
+    accepted: 37
+    source_url: https://link.springer.com/content/pdf/bfm:978-3-031-45329-8/1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/atva.yml
+- year: 2024
+  url: https://atva-conference.org/2024/
+  location: Kyoto, Japan
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/atva.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: April 28 updates only
+    due: '2024-04-25T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 73
+    accepted: 24
+    source_url: https://link.springer.com/book/10.1007/978-3-031-78709-6
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/atva.yml
+- year: 2025
+  url: https://conf.researchr.org/home/atva-2025
+  location: Bengaluru, India
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/atva.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2025-04-25T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2025-04-25T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 59
+    accepted: 21
+    source_url: https://link.springer.com/book/10.1007/978-3-032-08707-2
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/atva.yml
 - year: 2026
   url: https://conf.researchr.org/track/aplas-atva-2026/atva-2026
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/atva.yml
@@ -30,6 +110,7 @@ editions:
   - kind: paper
     due: '2026-05-21T23:59:59-12:00'
     timezone_label: AoE
+  location: Hong Kong SAR, China
 - year: 2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/atva.yml
   verified: '2026-12-10'

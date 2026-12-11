@@ -28,6 +28,133 @@ ranks:
   raw: A*
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://www.ieee-security.org/TC/SP2021/
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/sp.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: Spring
+    due: '2020-03-05T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    label: Summer
+    due: '2020-06-04T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    label: Fall
+    due: '2020-09-03T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    label: Winter
+    due: '2020-12-03T23:59:59-12:00'
+    timezone_label: UTC-12
+- year: 2022
+  url: https://www.ieee-security.org/TC/SP2022/
+  location: SAN FRANCISCO, CA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/sp.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: Cycle 1
+    due: '2021-04-15T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    label: Cycle 2
+    due: '2021-08-19T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    label: Cycle 3
+    due: '2021-12-02T23:59:59-12:00'
+    timezone_label: UTC-12
+  acceptance:
+    submitted: 1012
+    accepted: 147
+    source_url: https://www.ieee-security.org/TC/Reports/2022/SP22_PC_Chairs-Welcome.pptx
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SC/sp.yml
+- year: 2023
+  url: https://www.ieee-security.org/TC/SP2023/
+  location: SAN FRANCISCO, CA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/sp.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: Cycle 1
+    due: '2022-04-01T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    label: Cycle 2
+    due: '2022-08-19T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    label: Cycle 3
+    due: '2022-12-02T23:59:59-12:00'
+    timezone_label: UTC-12
+- year: 2024
+  url: https://www.ieee-security.org/TC/SP2024/
+  location: SAN FRANCISCO, CA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/sp.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: Cycle 1
+    due: '2023-04-13T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    label: Cycle 2
+    due: '2023-08-03T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    label: Cycle 3
+    due: '2023-12-06T23:59:59-12:00'
+    timezone_label: UTC-12
+- year: 2025
+  url: https://www.ieee-security.org/TC/SP2025/
+  location: SAN FRANCISCO, CA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/sp.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: Cycle 1
+    due: '2024-06-06T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    label: Cycle 2
+    due: '2024-11-14T23:59:59-12:00'
+    timezone_label: UTC-12
+  acceptance:
+    submitted: 1740
+    accepted: 257
+    source_url: https://doi.org/10.1109/SP61157.2025.00261
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SC/sp.yml
+- year: 2026
+  url: https://www.ieee-security.org/TC/SP2026/
+  location: SAN FRANCISCO, CA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/sp.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    label: Cycle 1
+    due: '2025-05-29T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    label: Cycle 1
+    due: '2025-06-05T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: abstract
+    label: Cycle 2
+    due: '2025-11-06T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    label: Cycle 2
+    due: '2025-11-13T23:59:59-12:00'
+    timezone_label: UTC-12
+  acceptance:
+    submitted: 1995
+    accepted: 253
+    source_url: https://doi.org/10.1109/SP63933.2026.00248
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SC/sp.yml
 - year: 2027
   url: https://sp2027.ieee-security.org/index.html
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/sp.yml
@@ -81,6 +208,7 @@ editions:
     timezone_label: UTC-12
     source_url: https://sp2027.ieee-security.org/cfpapers.html
     verified: '2026-12-10'
+  location: MONTREAL, CANADA
 - year: 2028
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/sp.yml
   verified: '2026-12-10'

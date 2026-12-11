@@ -24,6 +24,143 @@ ranks:
   raw: A*
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://2021.sigmod.org/
+  location: Online (with a local event in Xi'an, China)
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/pods.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    label: First submission cycle
+    due: '2020-07-02T17:00:00-07:00'
+    timezone_label: PT
+  - kind: paper
+    label: First submission cycle
+    due: '2020-07-07T17:00:00-07:00'
+    timezone_label: PT
+  - kind: abstract
+    label: Second submission cycle
+    due: '2020-12-13T17:00:00-08:00'
+    timezone_label: PT
+  - kind: paper
+    label: Second submission cycle
+    due: '2020-12-20T17:00:00-08:00'
+    timezone_label: PT
+- year: 2022
+  url: https://2022.sigmod.org/
+  location: Philadelphia, PA, USA / Online
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/pods.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    label: First submission cycle
+    due: '2021-06-11T17:00:00-07:00'
+    timezone_label: PT
+  - kind: paper
+    label: First submission cycle
+    due: '2021-06-18T17:00:00-07:00'
+    timezone_label: PT
+  - kind: abstract
+    label: Second submission cycle
+    due: '2021-12-10T17:00:00-08:00'
+    timezone_label: PT
+  - kind: paper
+    label: Second submission cycle
+    due: '2021-12-17T17:00:00-08:00'
+    timezone_label: PT
+- year: 2023
+  url: https://2023.sigmod.org/
+  location: Seattle, WA, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/pods.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    label: First submission cycle
+    due: '2022-05-30T17:00:00-07:00'
+    timezone_label: PT
+  - kind: paper
+    label: First submission cycle
+    due: '2022-06-06T17:00:00-07:00'
+    timezone_label: PT
+  - kind: abstract
+    label: Second submission cycle
+    due: '2022-11-28T17:00:00-08:00'
+    timezone_label: PT
+  - kind: paper
+    label: Second submission cycle
+    due: '2022-12-05T17:00:00-08:00'
+    timezone_label: PT
+- year: 2024
+  url: https://2024.sigmod.org/
+  location: Santiago, Chile
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/pods.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    label: First submission cycle
+    due: '2023-06-06T17:00:00-07:00'
+    timezone_label: PT
+  - kind: paper
+    label: First submission cycle
+    due: '2023-06-12T17:00:00-07:00'
+    timezone_label: PT
+  - kind: abstract
+    label: Second submission cycle
+    due: '2023-12-04T17:00:00-08:00'
+    timezone_label: PT
+  - kind: paper
+    label: Second submission cycle
+    due: '2023-12-11T17:00:00-08:00'
+    timezone_label: PT
+- year: 2025
+  url: https://2025.sigmod.org/
+  location: Berlin, Germany
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/pods.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    label: FIRST SUBMISSION CYCLE
+    due: '2024-05-31T17:00:00-07:00'
+    timezone_label: PT
+  - kind: paper
+    label: FIRST SUBMISSION CYCLE
+    due: '2024-06-07T17:00:00-07:00'
+    timezone_label: PT
+  - kind: abstract
+    label: SECOND SUBMISSION CYCLE
+    due: '2024-12-02T17:00:00-08:00'
+    timezone_label: PT
+  - kind: paper
+    label: SECOND SUBMISSION CYCLE
+    due: '2024-12-09T17:00:00-08:00'
+    timezone_label: PT
+  acceptance:
+    submitted: 127
+    accepted: 45
+    source_url: https://2025.sigmod.org/pods-welcome.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/DB/pods.yml
+- year: 2026
+  url: https://2026.sigmod.org/
+  location: Bengaluru, India
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/pods.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    label: First submission cycle
+    due: '2025-06-03T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: First submission cycle
+    due: '2025-06-10T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: abstract
+    label: Second submission cycle
+    due: '2025-12-03T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Second submission cycle
+    due: '2025-12-10T23:59:59-12:00'
+    timezone_label: AoE
 - year: 2027
   url: https://2027.sigmod.org/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/pods.yml
@@ -63,6 +200,7 @@ editions:
     label: Second Submission Cycle
     due: '2027-03-01T23:59:59-12:00'
     timezone_label: AoE
+  location: Huntington Beach, California, USA
 - year: 2028
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/pods.yml
   verified: '2026-12-11'

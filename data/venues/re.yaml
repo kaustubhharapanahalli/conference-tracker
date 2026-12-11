@@ -15,6 +15,112 @@ ranks:
   raw: A
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://conf.researchr.org/home/RE-2021
+  location: Online
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/re.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2021-03-12T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2021-03-19T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 79
+    accepted: 23
+    source_url: https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=9604616
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/re.yml
+- year: 2022
+  url: https://conf.researchr.org/home/RE-2022
+  location: Melbourne, Australia
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/re.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    label: Regular research papers
+    due: '2022-02-17T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Regular research papers
+    due: '2022-02-24T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 62
+    accepted: 16
+    source_url: https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=9920104
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/re.yml
+- year: 2023
+  url: https://conf.researchr.org/dates/RE-2023
+  location: Hannover, Germany
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/re.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2023-03-10T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2023-03-17T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 71
+    accepted: 15
+    source_url: https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10260769
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/re.yml
+- year: 2024
+  url: https://conf.researchr.org/home/RE-2024
+  location: Reykjavik, Iceland
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/re.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2024-01-19T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2024-01-26T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 89
+    accepted: 17
+    source_url: https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10628477
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/re.yml
+- year: 2025
+  url: https://conf.researchr.org/home/RE-2025
+  location: Valencia, Spain
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/re.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2025-03-03T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2025-03-10T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 108
+    accepted: 23
+    source_url: https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11190368
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/re.yml
+- year: 2026
+  url: https://conf.researchr.org/home/RE-2026
+  location: Montreal, Canada
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/re.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    label: Research Papers
+    due: '2026-02-16T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Research Papers
+    due: '2026-02-23T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 100
+    accepted: 24
+    source_url: https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11676809
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/re.yml
 - year: 2027
   url: https://conf.researchr.org/home/RE-2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/re.yml
@@ -36,3 +142,4 @@ editions:
     label: Research Papers
     due: '2027-05-14T23:59:59-12:00'
     timezone_label: AoE
+  location: Milan, Italy

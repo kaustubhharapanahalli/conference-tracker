@@ -15,6 +15,104 @@ ranks:
   raw: B
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://www.aspdac.com/aspdac2021/
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/aspdac.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: Initial paper registration/submission; later PDF update excluded
+    due: '2020-07-26T17:00:00-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 327
+    accepted: 111
+    source_url: https://www.aspdac.com/aspdac2021/welcome/
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/DS/aspdac.yml
+- year: 2022
+  url: https://www.aspdac.com/aspdac2022/
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/aspdac.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: Initial manuscript required; later PDF update excluded
+    due: '2021-07-21T17:00:00-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 310
+    accepted: 95
+    source_url: https://www.aspdac.com/aspdac2022/welcome/index.html
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/DS/aspdac.yml
+- year: 2023
+  url: https://www.aspdac.com/aspdac2023/
+  location: Tokyo Odaiba Miraikan, Japan
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/aspdac.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2022-07-24T17:00:00-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2022-07-29T17:00:00-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 328
+    accepted: 102
+    source_url: https://www.aspdac.com/aspdac2023/pdf/final_v2.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/DS/aspdac.yml
+- year: 2024
+  url: https://www.aspdac.com/aspdac2024/
+  location: Songdo Convensia, Incheon, South Korea
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/aspdac.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2023-07-28T17:00:00-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2023-08-04T17:00:00-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 482
+    accepted: 139
+    source_url: https://www.aspdac.com/aspdac2024/welcome/index.html
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/DS/aspdac.yml
+- year: 2025
+  url: https://www.aspdac.com/aspdac2025/
+  location: Tokyo Odaiba Miraikan, Japan
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/aspdac.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2024-07-05T17:00:00-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2024-07-12T17:00:00-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 537
+    accepted: 168
+    source_url: https://www.aspdac.com/aspdac2025/pdf/final_program.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/DS/aspdac.yml
+- year: 2026
+  url: https://www.aspdac.com/aspdac2026/
+  location: Hong Kong Disneyland
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/aspdac.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2025-07-04T17:00:00-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2025-07-11T17:00:00-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 612
+    accepted: 176
+    source_url: https://www.aspdac.com/aspdac2026/pdf/ASP-DAC_2026_Full_Program.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/DS/aspdac.yml
 - year: 2027
   url: https://www.aspdac.com/aspdac2027/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/aspdac.yml
@@ -29,6 +127,7 @@ editions:
   - kind: notification
     due: '2026-09-04T23:59:59-12:00'
     timezone_label: AoE
+  location: Hitotsubashi Hall, Tokyo, Japan
 - year: 2028
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/aspdac.yml
   verified: '2026-12-10'

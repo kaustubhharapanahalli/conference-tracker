@@ -32,6 +32,92 @@ ranks:
   raw: C
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://securecomm.eai-conferences.org/2021/
+  location: Canterbury, Great Britain(online)
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/securecomm.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: Main Track Full Paper Submission deadline
+    due: '2021-03-31T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 126
+    accepted: 43
+    source_url: https://link.springer.com/content/pdf/bfm:978-3-030-90019-9/1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SC/securecomm.yml
+- year: 2022
+  url: https://securecomm.eai-conferences.org/2022/
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/securecomm.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2022-04-17T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 126
+    accepted: 40
+    source_url: https://link.springer.com/content/pdf/bfm:978-3-031-25538-0/1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SC/securecomm.yml
+- year: 2023
+  url: https://securecomm.eai-conferences.org/2023/
+  location: Hong Kong SAR, Hong Kong
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/securecomm.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2023-05-20T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2024
+  url: https://securecomm.eai-conferences.org/2024/
+  location: Dubai, United Arab Emirates
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/securecomm.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2024-05-10T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 225
+    accepted: 81
+    source_url: https://link.springer.com/content/pdf/bfm:978-3-031-94445-1/1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SC/securecomm.yml
+- year: 2025
+  url: https://securecomm.eai-conferences.org/2025/
+  location: Xiangtan, China
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/securecomm.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: Main track
+    due: '2025-03-01T23:59:59+00:00'
+    timezone_label: UTC
+  acceptance:
+    submitted: 341
+    accepted: 119
+    source_url: https://link.springer.com/content/pdf/bfm:978-3-032-23447-6/1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SC/securecomm.yml
+- year: 2026
+  url: https://securecomm.eai-conferences.org/2026/
+  location: Lancaster, UK and hybrid
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/securecomm.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: Cycle 1
+    due: '2026-01-15T23:59:59+00:00'
+    timezone_label: UTC
+  - kind: paper
+    label: Cycle 2
+    due: '2026-02-15T23:59:59+00:00'
+    timezone_label: UTC
+  acceptance:
+    submitted: 143
+    accepted: 45
+    source_url: https://link.springer.com/content/pdf/bfm:978-3-032-32764-2/1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SC/securecomm.yml
 - year: 2027
   url: https://securecomm.eai-conferences.org/2027/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/securecomm.yml
@@ -53,3 +139,4 @@ editions:
     label: Full Paper Submission deadline (Cycle 2)
     due: '2027-06-01T23:59:59-12:00'
     timezone_label: AoE
+  location: Hefei, China

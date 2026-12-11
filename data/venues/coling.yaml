@@ -24,6 +24,61 @@ ranks:
   raw: B
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2022
+  url: https://coling2022.org/
+  location: Gyeongju, Republic of Korea (Hybrid)
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/coling.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2022-05-17T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 2253
+    accepted: 632
+    source_url: https://aclanthology.org/2022.coling-1.0.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/coling.yml
+- year: 2024
+  url: https://lrec-coling-2024.lrec-conf.org/
+  location: Torino, Italy (Hybrid)
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/coling.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2023-10-20T23:59:59-12:00'
+    timezone_label: UTC-12
+  acceptance:
+    submitted: 3471
+    accepted: 1556
+    source_url: https://iris.unife.it/retrieve/4b9c00a1-45e3-448b-87b5-17a85e8470e1/2561851.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/coling.yml
+- year: 2025
+  url: https://coling2025.org/
+  location: Abu Dhabi, UAE / Online
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/coling.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: ARR June cycle
+    due: '2024-06-15T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    label: ARR August cycle
+    due: '2024-08-15T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    label: Direct submission
+    due: '2024-09-16T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    label: Commitment deadline for papers reviewed by ARR
+    due: '2024-10-20T23:59:59-12:00'
+    timezone_label: UTC-12
+  acceptance:
+    submitted: 2723
+    accepted: 760
+    source_url: https://aclanthology.org/2025.coling-main.0.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/coling.yml
 - year: 2027
   url: https://2027.coling-iccl.org/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/coling.yml
@@ -42,3 +97,4 @@ editions:
   - kind: notification
     due: '2027-02-10T23:59:59-12:00'
     timezone_label: UTC-12
+  location: Macau SAR, China / Online

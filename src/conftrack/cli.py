@@ -14,6 +14,7 @@ import yaml
 from conftrack.build import build_site_data
 from conftrack.ics import build_feeds, write_feeds
 from conftrack.categories import apply_categories, extract_categories, review_rows, write_review
+from conftrack.history import seed_history
 from conftrack.deadlines import apply_checks, check_deadlines, seed_deadlines
 from conftrack.catalog import add_links, catalog_rows, read_catalog, write_catalog
 from conftrack.core_import import CURRENT_EDITION, import_core
@@ -93,6 +94,11 @@ def main(argv: list[str] | None = None) -> int:
     sd.add_argument("venues_dir", type=Path)
     sd.add_argument("ccf_root", type=Path, help="checkout of github.com/ccfddl/ccf-deadlines")
     sd.add_argument("--today", default=None, help="date written as verified (default: today)")
+
+    sh = sub.add_parser("seed-history", help="add past editions, locations and acceptance counts from a ccf-deadlines checkout")
+    sh.add_argument("venues_dir", type=Path)
+    sh.add_argument("ccf_root", type=Path, help="checkout of github.com/ccfddl/ccf-deadlines")
+    sh.add_argument("--today", default=None, help="date written as verified (default: today)")
 
     cd = sub.add_parser("check-deadlines", help="look for each seeded deadline on the venue's own pages")
     cd.add_argument("venues_dir", type=Path)
@@ -243,6 +249,16 @@ def main(argv: list[str] | None = None) -> int:
             for key in ("missing", "no_dates", "dropped"):
                 for vid in report[key]:
                     print(f"  {key.replace('_', ' ')}: {vid}")
+        elif args.command == "seed-history":
+            venues = load_venues(args.venues_dir)
+            today = date.fromisoformat(args.today) if args.today else date.today()
+            updated, report = seed_history(venues, args.ccf_root, today)
+            validate_collection(updated)
+            write_changed(venues, updated)
+            print(f"wrote {len(updated)} venues; " + ", ".join(f"{k.replace('_', ' ')} {len(v)}" for k, v in report.items()))
+            for key in ("no_dates", "bad_timezone", "acceptance_unplaced", "acceptance_unsourced", "acceptance_invalid"):
+                for item in report[key]:
+                    print(f"  {key.replace('_', ' ')}: {item}")
         elif args.command == "check-deadlines":
             venues = load_venues(args.venues_dir)
             ranks = {r for r in args.ranks.split(",") if r}

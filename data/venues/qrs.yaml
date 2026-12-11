@@ -21,6 +21,91 @@ ranks:
   raw: C
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://qrs21.techconf.org/
+  location: Hainan Island, China (Hybrid)
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/qrs.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2021-08-15T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2021-09-01T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 243
+    accepted: 61
+    source_url: https://qrs26.techconf.org/
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/qrs.yml
+- year: 2022
+  url: https://qrs22.techconf.org/
+  location: Online
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/qrs.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2022-08-31T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2022-09-10T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 273
+    accepted: 75
+    source_url: https://qrs26.techconf.org/
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/qrs.yml
+- year: 2023
+  url: https://qrs23.techconf.org/
+  location: Chiang Mai, Thailand
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/qrs.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2023-07-31T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2023-08-07T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 230
+    accepted: 54
+    source_url: https://qrs26.techconf.org/
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/qrs.yml
+- year: 2024
+  url: https://qrs24.techconf.org/
+  location: Cambridge, UK (Hybrid)
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/qrs.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2024-03-18T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2024-03-25T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 189
+    accepted: 50
+    source_url: https://qrs26.techconf.org/
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/qrs.yml
+- year: 2025
+  url: https://qrs25.techconf.org/
+  location: Hangzhou, China
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/qrs.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2025-04-05T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2025-04-15T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 269
+    accepted: 65
+    source_url: https://qrs26.techconf.org/
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/qrs.yml
 - year: 2026
   url: https://qrs26.techconf.org/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/qrs.yml
@@ -32,6 +117,12 @@ editions:
   - kind: paper
     due: '2026-04-22T23:59:59-12:00'
     timezone_label: AoE
+  location: University of Florence, Florence, Italy
+  acceptance:
+    submitted: 278
+    accepted: 71
+    source_url: https://qrs26.techconf.org/
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/qrs.yml
 - year: 2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/qrs.yml
   verified: '2026-12-10'

@@ -15,6 +15,110 @@ ranks:
   raw: Journal Published
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://www.performance2021.deib.polimi.it/
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/performance.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2021-05-17T23:59:59-04:00'
+    timezone_label: UTC-4
+  - kind: paper
+    due: '2021-05-24T23:59:59-04:00'
+    timezone_label: UTC-4
+  acceptance:
+    submitted: 82
+    accepted: 22
+    source_url: https://www.performance2021.deib.polimi.it/www.performance2021.deib.polimi.it/wp-content/uploads/2021/11/Performance2021-Opening.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/DS/performance.yml
+- year: 2022
+  url: https://www.sigmetrics.org/sigmetrics2022/
+  location: Mumbai, India / Hybrid
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/performance.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    label: Summer cycle
+    due: '2021-08-04T15:59:00+00:00'
+    timezone_label: UTC+0
+  - kind: paper
+    label: Summer cycle
+    due: '2021-08-11T15:59:00+00:00'
+    timezone_label: UTC+0
+  - kind: abstract
+    label: Fall cycle
+    due: '2021-10-13T15:59:00+00:00'
+    timezone_label: UTC+0
+  - kind: paper
+    label: Fall cycle
+    due: '2021-10-20T15:59:00+00:00'
+    timezone_label: UTC+0
+  - kind: abstract
+    label: Winter cycle
+    due: '2022-01-26T16:59:00+00:00'
+    timezone_label: UTC+0
+  - kind: paper
+    label: Winter cycle
+    due: '2022-02-03T16:59:00+00:00'
+    timezone_label: UTC+0
+- year: 2023
+  url: https://performance2023.sciencesconf.org/
+  location: Chicago, Illinois, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/performance.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    label: Abstract required; full cutoff conflict
+    due: '2023-06-03T23:59:59-04:00'
+    timezone_label: UTC-4
+  acceptance:
+    submitted: 52
+    accepted: 14
+    source_url: https://pure.tue.nl/ws/files/327130654/3649477.3649480.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/DS/performance.yml
+- year: 2024
+  url: https://www.sigmetrics.org/sigmetrics2024/
+  location: Venice, Italy
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/performance.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    label: Summer cycle
+    due: '2023-08-02T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Summer cycle
+    due: '2023-08-09T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: abstract
+    label: Fall cycle
+    due: '2023-10-04T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Fall cycle
+    due: '2023-10-11T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: abstract
+    label: Winter cycle
+    due: '2024-01-24T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Winter cycle
+    due: '2024-01-31T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2025
+  url: https://performance2025.sciencesconf.org/
+  location: Amsterdam, Netherlands
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/performance.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2025-06-08T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2025-06-15T23:59:59-12:00'
+    timezone_label: AoE
 - year: 2026
   url: https://performance2026.github.io/call/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/performance.yml
@@ -26,6 +130,7 @@ editions:
   - kind: paper
     due: '2026-05-22T23:59:59-12:00'
     timezone_label: AoE
+  location: Ghent, Belgium
 - year: 2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/performance.yml
   verified: '2026-12-10'

@@ -24,6 +24,86 @@ ranks:
   raw: A
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://ieeevis.org/year/2021/welcome
+  location: Online
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/vis.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2021-03-21T17:00:00-07:00'
+    timezone_label: UTC-7
+  - kind: paper
+    due: '2021-03-31T17:00:00-07:00'
+    timezone_label: UTC-7
+- year: 2022
+  url: https://ieeevis.org/year/2022/welcome
+  location: Oklahoma City, USA (Hybrid)
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/vis.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2022-03-21T17:00:00-07:00'
+    timezone_label: UTC-7
+  - kind: paper
+    due: '2022-03-31T17:00:00-07:00'
+    timezone_label: UTC-7
+  acceptance:
+    submitted: 460
+    accepted: 119
+    source_url: https://ieeexplore.ieee.org/document/9991004
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/CG/vis.yml
+- year: 2023
+  url: https://ieeevis.org/year/2023/welcome
+  location: Melbourne, Australia
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/vis.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2023-03-21T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2023-03-31T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 539
+    accepted: 133
+    source_url: https://ieeexplore.ieee.org/document/10373681
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/CG/vis.yml
+- year: 2024
+  url: https://ieeevis.org/year/2024/welcome
+  location: Online
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/vis.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2024-03-21T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2024-03-31T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 557
+    accepted: 124
+    source_url: https://ieeevis.org/year/2024/blog/vis-2024-OPC-blog-decisions_2
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/CG/vis.yml
+- year: 2025
+  url: https://ieeevis.org/year/2025/welcome
+  location: Vienna, Austria
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/vis.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2025-03-21T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2025-03-31T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 537
+    accepted: 131
+    source_url: https://ieeexplore.ieee.org/document/11382181
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/CG/vis.yml
 - year: 2026
   url: https://ieeevis.org/year/2026/welcome
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/vis.yml
@@ -44,6 +124,7 @@ editions:
     timezone_label: AoE
     source_url: https://ieeevis.org/year/2026/info/call-participation/call-for-participation
     verified: '2026-12-10'
+  location: Boston, Massachusetts, USA
 - year: 2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/vis.yml
   verified: '2026-12-10'

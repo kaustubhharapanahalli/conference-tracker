@@ -32,6 +32,84 @@ ranks:
   raw: B
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://www.sigmobile.org/mobihoc/2021/
+  location: Shanghai, China
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/mobihoc.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2020-12-12T23:59:59-05:00'
+    timezone_label: UTC-5
+  - kind: paper
+    due: '2020-12-19T23:59:59-05:00'
+    timezone_label: UTC-5
+- year: 2022
+  url: https://www.sigmobile.org/mobihoc/2022/
+  location: Seoul, South Korea
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/mobihoc.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    label: Registration verified; full cutoff unresolved
+    due: '2022-03-05T06:59:59-05:00'
+    timezone_label: UTC-5
+  acceptance:
+    submitted: 121
+    accepted: 24
+    source_url: https://mobihoc22.hotcrp.com/
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/NW/mobihoc.yml
+- year: 2023
+  url: https://www.sigmobile.org/mobihoc/2023/
+  location: Washington, DC, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/mobihoc.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2023-03-10T23:59:59-05:00'
+    timezone_label: UTC-5
+  - kind: paper
+    due: '2023-03-10T23:59:59-05:00'
+    timezone_label: UTC-5
+  acceptance:
+    submitted: 136
+    accepted: 30
+    source_url: https://mobihoc23.hotcrp.com/
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/NW/mobihoc.yml
+- year: 2024
+  url: https://www.sigmobile.org/mobihoc/2024/
+  location: Athens, Greece
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/mobihoc.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2024-04-14T23:59:59-04:00'
+    timezone_label: UTC-4
+  - kind: paper
+    due: '2024-04-14T23:59:59-04:00'
+    timezone_label: UTC-4
+  acceptance:
+    submitted: 155
+    accepted: 38
+    source_url: https://dlnext.acm.org/doi/proceedings/10.1145/3641512
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/NW/mobihoc.yml
+- year: 2025
+  url: https://www.sigmobile.org/mobihoc/2025/
+  location: Houston, Texas, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/mobihoc.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2025-03-30T23:59:59-04:00'
+    timezone_label: UTC-4
+  - kind: paper
+    due: '2025-04-06T23:59:59-04:00'
+    timezone_label: UTC-4
+  acceptance:
+    submitted: 169
+    accepted: 39
+    source_url: https://dlnext.acm.org/doi/proceedings/10.1145/3704413
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/NW/mobihoc.yml
 - year: 2026
   url: https://www.sigmobile.org/mobihoc/2026/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/mobihoc.yml
@@ -41,6 +119,7 @@ editions:
     label: Registration per CFP; full cutoff unresolved
     due: '2026-04-13T23:59:59-12:00'
     timezone_label: AoE
+  location: Tokyo, Japan
 - year: 2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/mobihoc.yml
   verified: '2026-12-10'

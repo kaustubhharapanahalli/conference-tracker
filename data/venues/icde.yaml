@@ -15,6 +15,117 @@ ranks:
   raw: A*
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://icde2021.gr/
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/icde.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    label: first round
+    due: '2020-06-10T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: first round
+    due: '2020-06-17T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: abstract
+    label: second round
+    due: '2020-10-07T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: second round
+    due: '2020-10-14T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2022
+  url: https://icde2022.ieeecomputer.my/important-dates/
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/icde.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: first round
+    due: '2021-07-21T23:59:59-08:00'
+    timezone_label: UTC-8
+  - kind: paper
+    label: second round
+    due: '2021-11-19T23:59:59-08:00'
+    timezone_label: UTC-8
+  acceptance:
+    submitted: 780
+    accepted: 211
+    source_url: https://icde2022.ieeecomputer.my/message-chairs-icde2022/
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/DB/icde.yml
+- year: 2023
+  url: https://icde2023.ics.uci.edu/
+  location: Anaheim, California, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/icde.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: first round
+    due: '2022-04-25T23:59:59-07:00'
+    timezone_label: PT
+  - kind: paper
+    label: second round
+    due: '2022-07-08T23:59:59-07:00'
+    timezone_label: PT
+  - kind: paper
+    label: third round
+    due: '2022-10-08T23:59:59-07:00'
+    timezone_label: PT
+  acceptance:
+    submitted: 748
+    accepted: 229
+    source_url: https://ir.cwi.nl/pub/33313/33313.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/DB/icde.yml
+- year: 2024
+  url: https://icde2024.github.io/
+  location: Utrecht, Netherlands
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/icde.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: first round
+    due: '2023-07-28T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: second round
+    due: '2023-12-03T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 1481
+    accepted: 376
+    source_url: https://csconfstats.xoveexu.com/
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/DB/icde.yml
+- year: 2025
+  url: https://ieee-icde.org/2025/
+  location: Hong Kong, China
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/icde.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: first round
+    due: '2024-08-02T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: second round
+    due: '2024-11-25T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2026
+  url: https://icde2026.github.io/
+  location: Montréal, Canada
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/icde.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: first round
+    due: '2025-06-18T17:00:00-07:00'
+    timezone_label: UTC-7
+  - kind: paper
+    label: second round
+    due: '2025-10-27T17:00:00-07:00'
+    timezone_label: UTC-7
 - year: 2027
   url: https://icde2027.github.io/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/icde.yml
@@ -48,6 +159,7 @@ editions:
     label: second round; notification date is approximate
     due: '2027-02-10T17:00:00-08:00'
     timezone_label: PT
+  location: Copenhagen, Denmark
 - year: 2028
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/icde.yml
   verified: '2026-12-10'

@@ -24,6 +24,42 @@ ranks:
   raw: C
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2022
+  url: https://iscc2022.unipi.gr/
+  location: Rhodes, Greece (Hybrid)
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/iscc.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2022-03-14T23:59:59+03:00'
+    timezone_label: UTC+3
+- year: 2023
+  url: https://2023.ieee-iscc.org/
+  location: Tunis, Tunisia (Hybrid)
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/iscc.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2023-04-09T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2024
+  url: https://2024.ieee-iscc.org/
+  location: Paris, France
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/iscc.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2024-03-07T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2025
+  url: https://ieee-iscc.computer.org/2025/
+  location: Bologna, Italy
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/iscc.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2025-02-17T23:59:59-12:00'
+    timezone_label: AoE
 - year: 2026
   url: https://ieee-iscc.computer.org/2026/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/iscc.yml
@@ -32,6 +68,7 @@ editions:
   - kind: paper
     due: '2026-02-27T23:59:59-12:00'
     timezone_label: AoE
+  location: Vilamoura, Algarve, Portugal
 - year: 2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/iscc.yml
   verified: '2026-12-10'

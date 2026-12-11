@@ -20,6 +20,71 @@ ranks:
   raw: C
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://nsclab.org/ica3pp2021/
+  location: Online
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/ica3pp.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2021-09-29T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 403
+    accepted: 145
+    source_url: https://link.springer.com/content/pdf/bfm:978-3-030-95384-3/1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/DS/ica3pp.yml
+- year: 2022
+  url: https://ica3pp2022.compute.dtu.dk/
+  location: Copenhagen, Denmark (Online)
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/ica3pp.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2022-06-30T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 91
+    accepted: 43
+    source_url: https://link.springer.com/content/pdf/bfm:978-3-031-22677-9/1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/DS/ica3pp.yml
+- year: 2023
+  url: http://tjutanklab.com/ica3pp2023/
+  location: Tianjin, China
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/ica3pp.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2023-05-30T23:59:59-08:00'
+    timezone_label: UTC-8
+- year: 2024
+  url: https://ica3pp2024.scimeeting.cn/en/web/index/21666
+  location: Macau, China
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/ica3pp.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2024-06-09T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 265
+    accepted: 131
+    source_url: https://link.springer.com/content/pdf/bfm:978-981-96-1525-4/1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/DS/ica3pp.yml
+- year: 2025
+  url: https://ieee-cybermatics.org/2025/ica3pp/
+  location: Zhengzhou, Henan, China
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/ica3pp.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2025-08-10T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 543
+    accepted: 310
+    source_url: https://link.springer.com/content/pdf/bfm:978-981-95-8399-7/1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/DS/ica3pp.yml
 - year: 2026
   url: https://hpcn.exeter.ac.uk/ica3pp2026/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/ica3pp.yml
@@ -28,6 +93,7 @@ editions:
   - kind: paper
     due: '2026-07-25T23:59:59-12:00'
     timezone_label: AoE
+  location: Exeter, UK
 - year: 2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/ica3pp.yml
   verified: '2026-12-10'

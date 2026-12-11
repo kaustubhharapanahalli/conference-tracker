@@ -24,6 +24,90 @@ ranks:
   raw: B
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://pkc.iacr.org/2021/
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/pkc.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2020-11-13T23:59:59-12:00'
+    timezone_label: UTC-12
+  acceptance:
+    submitted: 156
+    accepted: 52
+    source_url: https://link.springer.com/book/10.1007/978-3-030-75245-3
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SC/pkc.yml
+- year: 2022
+  url: https://pkc.iacr.org/2022/
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/pkc.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2021-09-16T21:00:00+00:00'
+    timezone_label: UTC
+  acceptance:
+    submitted: 137
+    accepted: 40
+    source_url: https://link.springer.com/book/10.1007/978-3-030-97121-2
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SC/pkc.yml
+- year: 2023
+  url: https://pkc.iacr.org/2023/
+  location: Atlanta, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/pkc.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2022-11-01T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 183
+    accepted: 49
+    source_url: https://link.springer.com/book/10.1007/978-3-031-31368-4
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SC/pkc.yml
+- year: 2024
+  url: https://pkc.iacr.org/2024/
+  location: Sydney, Australia
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/pkc.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2023-10-15T23:59:59-12:00'
+    timezone_label: UTC-12
+  acceptance:
+    submitted: 176
+    accepted: 54
+    source_url: https://link.springer.com/book/10.1007/978-3-031-57718-5
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SC/pkc.yml
+- year: 2025
+  url: https://pkc.iacr.org/2025/
+  location: Røros, Norway
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/pkc.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2024-10-16T23:59:59-12:00'
+    timezone_label: UTC-12
+  acceptance:
+    submitted: 199
+    accepted: 60
+    source_url: https://link.springer.com/book/10.1007/978-3-031-91820-9
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SC/pkc.yml
+- year: 2026
+  url: https://pkc.iacr.org/2026/
+  location: West Palm Beach, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/pkc.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2025-10-24T23:59:59-12:00'
+    timezone_label: UTC-12
+  acceptance:
+    submitted: 259
+    accepted: 65
+    source_url: https://link.springer.com/book/10.1007/978-3-032-26731-3
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SC/pkc.yml
 - year: 2027
   url: https://pkc.iacr.org/2027/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/pkc.yml
@@ -32,6 +116,7 @@ editions:
   - kind: paper
     due: '2026-08-16T23:59:59-12:00'
     timezone_label: UTC-12
+  location: Taipei, Taiwan
 - year: 2028
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/pkc.yml
   verified: '2026-12-10'

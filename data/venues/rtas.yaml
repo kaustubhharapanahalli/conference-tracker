@@ -20,6 +20,75 @@ ranks:
   raw: A
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://2021.rtas.org/
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/rtas.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2020-10-26T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2022
+  url: https://2022.rtas.org/
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/rtas.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2021-10-29T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 91
+    accepted: 22
+    source_url: https://rtas2022.hotcrp.com/
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/DS/rtas.yml
+- year: 2023
+  url: https://2023.rtas.org/
+  location: San Antonio, Texas, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/rtas.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2022-10-31T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 85
+    accepted: 25
+    source_url: https://rtas2023.hotcrp.com/
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/DS/rtas.yml
+- year: 2024
+  url: https://2024.rtas.org/
+  location: Hong Kong, China
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/rtas.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2023-10-31T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 116
+    accepted: 29
+    source_url: https://rtas2024.hotcrp.com/
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/DS/rtas.yml
+- year: 2025
+  url: https://2025.rtas.org/
+  location: Irvine, CA, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/rtas.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2024-11-14T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2026
+  url: https://2026.rtas.org/
+  location: Saint Malo, France
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/rtas.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2025-11-13T23:59:59-12:00'
+    timezone_label: AoE
 - year: 2027
   url: https://2027.rtas.org/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/rtas.yml
@@ -43,6 +112,7 @@ editions:
     timezone_label: AoE
     source_url: https://2027.rtas.org/cfp
     verified: '2026-12-10'
+  location: Boulder, Colorado
 - year: 2028
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/rtas.yml
   verified: '2026-12-10'

@@ -24,6 +24,91 @@ ranks:
   raw: A*
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://www.microarch.org/micro54/
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/micro.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2021-04-09T23:59:59-07:00'
+    timezone_label: UTC-7
+  - kind: paper
+    due: '2021-04-16T23:59:59-07:00'
+    timezone_label: UTC-7
+  acceptance:
+    submitted: 430
+    accepted: 94
+    source_url: https://microarch.org/micro54/papers/pcchairs.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/DS/micro.yml
+- year: 2022
+  url: https://www.microarch.org/micro55/
+  location: Chicago, Illinois, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/micro.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2022-04-14T23:59:59-07:00'
+    timezone_label: UTC-7
+  - kind: paper
+    due: '2022-04-21T23:59:59-07:00'
+    timezone_label: UTC-7
+  acceptance:
+    submitted: 348
+    accepted: 83
+    source_url: https://github.com/emeryberger/csconferences
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/DS/micro.yml
+- year: 2023
+  url: https://www.microarch.org/micro56/
+  location: Toronto, Canada
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/micro.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2023-04-21T23:59:59-07:00'
+    timezone_label: UTC-7
+  - kind: paper
+    due: '2023-04-28T23:59:59-07:00'
+    timezone_label: UTC-7
+  acceptance:
+    submitted: 434
+    accepted: 101
+    source_url: https://github.com/emeryberger/csconferences
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/DS/micro.yml
+- year: 2024
+  url: https://microarch.org/micro57/
+  location: Austin, Texas, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/micro.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2024-04-11T23:59:59-05:00'
+    timezone_label: UTC-5
+  - kind: paper
+    due: '2024-04-18T23:59:59-05:00'
+    timezone_label: UTC-5
+  acceptance:
+    submitted: 497
+    accepted: 113
+    source_url: https://engineering.tamu.edu/news/2024/12/texas-am-leads-record-breaking-symposium-showcasing-global-advances-in-microarchitecture-research.html
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/DS/micro.yml
+- year: 2025
+  url: https://microarch.org/micro58/
+  location: Seoul, Korea
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/micro.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2025-04-04T23:59:59-04:00'
+    timezone_label: UTC-4
+  - kind: paper
+    due: '2025-04-11T23:59:59-04:00'
+    timezone_label: UTC-4
+  acceptance:
+    submitted: 597
+    accepted: 124
+    source_url: https://micro2025.hotcrp.com/
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/DS/micro.yml
 - year: 2026
   url: https://microarch.org/micro59/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/micro.yml
@@ -39,6 +124,7 @@ editions:
     timezone_label: UTC-4
     source_url: https://microarch.org/micro59/submit/papers.php
     verified: '2026-12-10'
+  location: Athens, Greece
 - year: 2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/micro.yml
   verified: '2026-12-10'

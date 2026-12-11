@@ -20,6 +20,33 @@ ranks:
   raw: A
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://sigops.org/s/conferences/hotos/2021/
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/hotos.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2021-02-03T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2023
+  url: https://sigops.org/s/conferences/hotos/2023/
+  location: Providence, Rhode Island, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/hotos.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2023-02-02T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2025
+  url: https://sigops.org/s/conferences/hotos/2025/
+  location: Banff, Alberta, Canada
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/hotos.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2025-01-15T23:59:59-12:00'
+    timezone_label: AoE
 - year: 2027
   url: https://sigops.org/s/conferences/hotos/2027/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/hotos.yml
@@ -35,3 +62,4 @@ editions:
     timezone_label: AoE
     source_url: https://sigops.org/s/conferences/hotos/2027/cfp.html
     verified: '2026-12-10'
+  location: Burghausen, Bavaria, Germany

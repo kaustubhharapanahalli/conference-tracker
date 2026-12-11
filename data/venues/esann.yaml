@@ -20,6 +20,60 @@ ranks:
   raw: B
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://www.esann.org/
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/esann.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2021-05-17T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2022
+  url: https://www.esann.org/
+  location: Bruges, Belgium and Online
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/esann.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2022-05-09T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2023
+  url: https://www.esann.org/
+  location: Bruges, Belgium and Online
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/esann.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2023-05-05T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2024
+  url: https://www.esann.org/
+  location: Bruges, Belgium and Online
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/esann.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2024-05-06T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2025
+  url: https://www.esann.org/
+  location: Bruges, Belgium and Online
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/esann.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2024-11-27T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2026
+  url: https://www.esann.org/
+  location: Bruges, Belgium and Online
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/esann.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2025-11-26T23:59:59-12:00'
+    timezone_label: AoE
 - year: 2027
   url: https://www.esann.org/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/esann.yml
@@ -31,6 +85,7 @@ editions:
   - kind: notification
     due: '2027-01-23T03:59:59-08:00'
     timezone_label: UTC-8
+  location: Bruges, Belgium and Online
 - year: 2028
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/esann.yml
   verified: '2026-12-10'

@@ -20,6 +20,90 @@ ranks:
   raw: A
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2020
+  url: https://icdcs2020.sg/
+  location: Singapore
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/icdcs.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2020-01-06T23:59:59-07:00'
+    timezone_label: UTC-7
+  - kind: paper
+    due: '2020-01-13T23:59:59-07:00'
+    timezone_label: UTC-7
+- year: 2021
+  url: https://icdcs2021.us/
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/icdcs.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2021-01-06T23:59:59-05:00'
+    timezone_label: UTC-5
+  - kind: paper
+    due: '2021-01-13T23:59:59-05:00'
+    timezone_label: UTC-5
+- year: 2022
+  url: https://icdcs2022.icdcs.org/
+  location: Bologna, Italy
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/icdcs.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2022-01-24T23:59:59-05:00'
+    timezone_label: UTC-5
+  - kind: paper
+    due: '2022-01-31T23:59:59-05:00'
+    timezone_label: UTC-5
+- year: 2023
+  url: https://icdcs2023.icdcs.org/
+  location: Hong Kong, China
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/icdcs.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2023-01-14T23:59:59-05:00'
+    timezone_label: UTC-5
+  - kind: paper
+    due: '2023-01-21T23:59:59-05:00'
+    timezone_label: UTC-5
+- year: 2024
+  url: https://icdcs2024.icdcs.org/
+  location: Jersey City, New Jersey, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/icdcs.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2024-01-12T23:59:59-05:00'
+    timezone_label: UTC-5
+  - kind: paper
+    due: '2024-01-26T23:59:59-05:00'
+    timezone_label: UTC-5
+- year: 2025
+  url: https://icdcs2025.icdcs.org/
+  location: Glasgow, Scotland, UK
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/icdcs.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2024-12-11T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    due: '2024-12-18T23:59:59-12:00'
+    timezone_label: UTC-12
+- year: 2026
+  url: http://icdcs2026.icdcs.org/
+  location: Seoul, South Korea
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/icdcs.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2026-01-21T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2026-01-21T23:59:59-12:00'
+    timezone_label: AoE
 - year: 2027
   url: https://icdcs2027.icdcs.org/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/icdcs.yml
@@ -40,3 +124,4 @@ editions:
     timezone_label: AoE
     source_url: https://icdcs2027.icdcs.org/calls/call-for-research-papers/
     verified: '2026-12-10'
+  location: Melbourne, Australia

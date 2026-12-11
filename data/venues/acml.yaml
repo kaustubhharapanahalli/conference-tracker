@@ -24,6 +24,112 @@ ranks:
   raw: C
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: http://www.acml-conf.org/2021/
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/acml.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    label: Journal Track
+    due: '2021-05-14T23:59:59-07:00'
+    timezone_label: UTC-7
+  - kind: paper
+    label: Journal Track
+    due: '2021-05-14T23:59:59-07:00'
+    timezone_label: UTC-7
+  - kind: paper
+    label: Conference Track
+    due: '2021-07-02T23:59:59-07:00'
+    timezone_label: UTC-7
+  acceptance:
+    submitted: 378
+    accepted: 115
+    source_url: https://www.acml-conf.org/
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/acml.yml
+- year: 2022
+  url: https://www.acml-conf.org/2022/
+  location: Hyderabad, India (Hybrid)
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/acml.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    label: Journal Track
+    due: '2022-05-26T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    label: Journal Track
+    due: '2022-05-26T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    label: Conference Track
+    due: '2022-06-23T23:59:59-12:00'
+    timezone_label: UTC-12
+  acceptance:
+    submitted: 248
+    accepted: 83
+    source_url: https://www.acml-conf.org/
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/acml.yml
+- year: 2023
+  url: https://www.acml-conf.org/2023/index.html
+  location: İstanbul, Turkey
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/acml.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    label: Journal Track
+    due: '2023-06-02T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    label: Journal Track
+    due: '2023-06-02T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    label: Conference Track
+    due: '2023-06-30T23:59:59-12:00'
+    timezone_label: UTC-12
+- year: 2024
+  url: https://www.acml-conf.org/2024/index.html
+  location: Hanoi, Vietnam
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/acml.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    label: Journal Track
+    due: '2024-05-29T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    label: Journal Track
+    due: '2024-05-29T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    label: Conference Track
+    due: '2024-07-03T23:59:59-12:00'
+    timezone_label: UTC-12
+  acceptance:
+    submitted: 353
+    accepted: 92
+    source_url: https://www.acml-conf.org/
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/acml.yml
+- year: 2025
+  url: https://www.acml-conf.org/2025/
+  location: Taipei, Taiwan
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/acml.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: Journal Track
+    due: '2025-05-30T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Conference Track
+    due: '2025-06-26T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 272
+    accepted: 79
+    source_url: https://www.acml-conf.org/
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/acml.yml
 - year: 2026
   url: https://www.acml-conf.org/2026/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/acml.yml
@@ -49,6 +155,7 @@ editions:
     label: Journal Track
     due: '2026-09-30T23:59:59-12:00'
     timezone_label: AoE
+  location: Melbourne, Australia
 - year: 2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/acml.yml
   verified: '2026-12-10'

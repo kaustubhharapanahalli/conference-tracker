@@ -25,6 +25,108 @@ ranks:
   raw: A
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://iiia.csic.es/sat2021/
+  location: Barcelona, Spain (hybrid)
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CT/sat.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2021-03-15T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2021-03-19T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 73
+    accepted: 37
+    source_url: https://link.springer.com/content/pdf/bfm:978-3-030-80223-3/1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/CT/sat.yml
+- year: 2022
+  url: https://satisfiability.org/SAT22/
+  location: Haifa, Israel
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CT/sat.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2022-02-21T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2022-02-28T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 70
+    accepted: 31
+    source_url: https://drops.dagstuhl.de/storage/00lipics/lipics-vol236-sat2022/LIPIcs.SAT.2022.0/LIPIcs.SAT.2022.0.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/CT/sat.yml
+- year: 2023
+  url: https://satisfiability.org/SAT23/
+  location: Alghero, Italy
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CT/sat.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2023-03-10T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2023-03-17T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 67
+    accepted: 30
+    source_url: https://drops.dagstuhl.de/storage/00lipics/lipics-vol271-sat2023/LIPIcs.SAT.2023.0/LIPIcs.SAT.2023.0.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/CT/sat.yml
+- year: 2024
+  url: https://satisfiability.org/SAT24/
+  location: Pune, India
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CT/sat.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2024-03-08T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2024-03-17T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 70
+    accepted: 28
+    source_url: https://drops.dagstuhl.de/storage/00lipics/lipics-vol305-sat2024/LIPIcs.SAT.2024.0/LIPIcs.SAT.2024.0.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/CT/sat.yml
+- year: 2025
+  url: https://satisfiability.org/SAT25/
+  location: Glasgow, Scotland
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CT/sat.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2025-03-24T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2025-04-03T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 77
+    accepted: 30
+    source_url: https://drops.dagstuhl.de/storage/00lipics/lipics-vol341-sat2025/LIPIcs.SAT.2025.0/LIPIcs.SAT.2025.0.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/CT/sat.yml
+- year: 2026
+  url: https://satisfiability.org/SAT26/
+  location: Lisbon, Portugal
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CT/sat.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2026-03-02T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2026-03-10T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 95
+    accepted: 41
+    source_url: https://drops.dagstuhl.de/storage/00lipics/lipics-vol377-sat2026/LIPIcs.SAT.2026.0/LIPIcs.SAT.2026.0.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/CT/sat.yml
 - year: 2027
   url: https://satisfiability.org/SAT27/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CT/sat.yml
@@ -48,3 +150,4 @@ editions:
     timezone_label: AoE
     source_url: https://satisfiability.org/SAT27/pages/cfp.html
     verified: '2026-12-10'
+  location: Barcelona, Spain

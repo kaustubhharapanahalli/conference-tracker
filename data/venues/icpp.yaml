@@ -28,6 +28,63 @@ ranks:
   raw: B
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://oaciss.uoregon.edu/icpp21/
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/icpp.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2021-04-23T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2021-04-23T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2022
+  url: https://icpp22.gitlabpages.inria.fr/
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/icpp.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2022-04-14T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2022-04-22T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2023
+  url: https://icpp23.sci.utah.edu/
+  location: Salt Lake City, UTAH, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/icpp.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2023-04-14T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2023-04-22T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2024
+  url: https://icpp2024.org/
+  location: Gotland, Sweden
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/icpp.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2024-04-22T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2024-04-29T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2025
+  url: https://icpp2025.sdsc.edu
+  location: San Diego, CA, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/icpp.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2025-05-01T23:59:59-12:00'
+    timezone_label: AoE
 - year: 2026
   url: https://icpp2026.github.io/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/icpp.yml
@@ -39,6 +96,7 @@ editions:
   - kind: paper
     due: '2026-05-01T23:59:59-12:00'
     timezone_label: AoE
+  location: Singapore
 - year: 2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/icpp.yml
   verified: '2026-12-10'

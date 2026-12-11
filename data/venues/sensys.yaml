@@ -29,6 +29,115 @@ ranks:
   note: merged
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://sensys.acm.org/2021/
+  location: Coimbra, Portugal
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/sensys.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2021-05-28T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2021-06-04T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 139
+    accepted: 25
+    source_url: https://sensys21.hotcrp.com/
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/NW/sensys.yml
+- year: 2022
+  url: https://sensys.acm.org/2022/
+  location: Boston, MA, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/sensys.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2022-06-14T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2022-06-21T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 209
+    accepted: 52
+    source_url: https://ruidera.uclm.es/server/api/core/bitstreams/bdbd6639-64da-414b-9378-0b1003a4774d/content
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/NW/sensys.yml
+- year: 2023
+  url: https://sensys.acm.org/2023/
+  location: Istanbul, Turkiye
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/sensys.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2023-06-22T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2023-06-29T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 179
+    accepted: 34
+    source_url: https://sensys23.hotcrp.com/
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/NW/sensys.yml
+- year: 2024
+  url: https://sensys.acm.org/2024/
+  location: Hangzhou, China
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/sensys.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2024-06-24T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2024-07-01T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 313
+    accepted: 58
+    source_url: https://www.linkedin.com/posts/yuanchao_sensys-n2women-sensys24-activity-7260659360119369728-VLXU
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/NW/sensys.yml
+- year: 2025
+  url: https://sensys.acm.org/2025/
+  location: Irvine, CA, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/sensys.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    label: Registration optional; full required
+    due: '2024-11-14T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Registration optional; full required
+    due: '2024-11-14T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 235
+    accepted: 45
+    source_url: https://dl.acm.org/doi/proceedings/10.1145/3715014
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/NW/sensys.yml
+- year: 2026
+  url: https://sensys.acm.org/2026/
+  location: Saint-Malo, France
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/sensys.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    label: 1st deadline
+    due: '2025-07-01T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: 1st deadline
+    due: '2025-07-01T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: abstract
+    label: 2nd deadline
+    due: '2025-11-06T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: 2nd deadline
+    due: '2025-11-13T23:59:59-12:00'
+    timezone_label: AoE
 - year: 2027
   url: https://sensys.acm.org/2027/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/sensys.yml
@@ -58,6 +167,7 @@ editions:
     label: 2nd deadline
     due: '2027-01-28T23:59:59-12:00'
     timezone_label: AoE
+  location: Boulder, CO, USA
 - year: 2028
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/sensys.yml
   verified: '2026-12-10'

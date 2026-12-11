@@ -20,6 +20,52 @@ ranks:
   raw: B
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://ictai.computer.org/2021/
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/ictai.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2021-07-26T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 545
+    accepted: 235
+    source_url: https://doi.org/10.1142/S0218213023020037
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/ictai.yml
+- year: 2022
+  url: https://ictai.computer.org/2022/
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/ictai.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2022-08-08T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2024
+  url: https://ictai.computer.org/2024/
+  location: Herndon, VA, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/ictai.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2024-07-21T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2025
+  url: https://easyconferences.eu/ictai2025/
+  location: Athens, Greece
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/ictai.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2025-07-15T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 633
+    accepted: 209
+    source_url: https://ieeexplore.ieee.org/document/11272841/
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/ictai.yml
 - year: 2026
   url: https://ictai.computer.org/2026/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/ictai.yml
@@ -31,6 +77,7 @@ editions:
   - kind: notification
     due: '2026-09-06T23:59:59-12:00'
     timezone_label: AoE
+  location: Boca Raton FL, USA
 - year: 2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/ictai.yml
   verified: '2026-12-10'

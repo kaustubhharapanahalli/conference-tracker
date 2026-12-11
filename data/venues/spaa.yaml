@@ -36,6 +36,78 @@ ranks:
   raw: B
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://spaa.acm.org/spaa-2021/
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/spaa.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2021-02-08T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2021-02-11T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2022
+  url: https://spaa.acm.org/spaa-2022/
+  location: Philadelphia, PA, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/spaa.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2022-02-21T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2022-02-28T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2023
+  url: https://spaa.acm.org/spaa-2023/
+  location: Orlando, FL, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/spaa.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2023-01-12T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2023-01-17T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2024
+  url: https://spaa.acm.org/spaa-2024-2/
+  location: Nantes, France
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/spaa.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2024-01-19T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2024-01-24T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2025
+  url: https://spaa.acm.org/call-for-papers/
+  location: Portland, Oregon
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/spaa.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2025-02-27T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2025-02-28T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2026
+  url: https://spaa.acm.org/spaa-2026/
+  location: Egham, England
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/spaa.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2026-02-20T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2026-02-27T23:59:59-12:00'
+    timezone_label: AoE
 - year: 2027
   url: https://spaa.acm.org/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/spaa.yml
@@ -73,3 +145,4 @@ editions:
     label: Cycle 2
     due: '2027-04-10T23:59:59-12:00'
     timezone_label: AoE
+  location: Atlanta, GA, USA

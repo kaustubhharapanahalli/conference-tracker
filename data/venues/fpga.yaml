@@ -24,6 +24,88 @@ ranks:
   raw: A
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://isfpga.org/past/fpga2021/
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/fpga.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2020-09-07T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2020-09-14T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2022
+  url: https://www.isfpga.org/past/fpga2022/
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/fpga.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2021-09-06T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2021-09-13T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 72
+    accepted: 18
+    source_url: https://www.epfl.ch/labs/lap/wp-content/uploads/2022/06/AdlerFeb22_ChairsWelcome_FPGA22.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/DS/fpga.yml
+- year: 2023
+  url: https://www.isfpga.org/
+  location: Monterey, California, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/fpga.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2022-09-16T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2022-09-23T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 82
+    accepted: 23
+    source_url: https://www.epfl.ch/labs/lap/wp-content/uploads/2024/02/IenneFeb23-FPGA-2023-Chairs-Welcome-FPGA.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/DS/fpga.yml
+- year: 2024
+  url: https://www.isfpga.org/
+  location: Monterey, California, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/fpga.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2023-10-06T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2023-10-13T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2025
+  url: https://www.isfpga.org/
+  location: Monterey, California, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/fpga.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2024-10-01T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    due: '2024-10-08T23:59:59-12:00'
+    timezone_label: UTC-12
+- year: 2026
+  url: https://www.isfpga.org/
+  location: Seaside, California, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/fpga.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2025-09-24T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    due: '2025-10-01T23:59:59-12:00'
+    timezone_label: UTC-12
 - year: 2027
   url: https://www.isfpga.org/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/fpga.yml
@@ -47,6 +129,7 @@ editions:
     timezone_label: UTC-12
     source_url: https://www.isfpga.org/call-for-papers/
     verified: '2026-12-10'
+  location: Monterey, California, USA
 - year: 2028
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/fpga.yml
   verified: '2026-12-10'

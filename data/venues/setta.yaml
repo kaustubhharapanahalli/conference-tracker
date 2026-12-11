@@ -30,6 +30,92 @@ ranks:
   country: China
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://lcs.ios.ac.cn/setta2021/
+  location: Online
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CT/setta.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2021-07-30T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2021-07-30T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 39
+    accepted: 16
+    source_url: https://link.springer.com/content/pdf/bfm:978-3-030-91265-9/1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/CT/setta.yml
+- year: 2022
+  url: https://lcs.ios.ac.cn/setta2022/
+  location: Online
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CT/setta.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2022-08-06T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2022-08-13T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 29
+    accepted: 14
+    source_url: https://link.springer.com/content/pdf/bfm:978-3-031-21213-0/1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/CT/setta.yml
+- year: 2023
+  url: https://lcs.ios.ac.cn/setta2023/
+  location: Nanjing, China
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CT/setta.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    label: Abstract submission is optional
+    due: '2023-08-21T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Abstract submission is optional
+    due: '2023-08-28T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2024
+  url: https://setta2024.cs.cityu.edu.hk
+  location: Hong Kong, China
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CT/setta.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    label: Optional abstract; full deadline extended from Aug. 23
+    due: '2024-08-16T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Optional abstract; full deadline extended from Aug. 23
+    due: '2024-08-28T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 47
+    accepted: 21
+    source_url: https://link.springer.com/content/pdf/bfm:978-981-96-0602-3/1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/CT/setta.yml
+- year: 2025
+  url: https://www.setta2025.uk
+  location: Oxford, UK
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CT/setta.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: Round 1 Paper Submission
+    due: '2025-04-30T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Round 2 Paper Submission
+    due: '2025-08-30T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 46
+    accepted: 18
+    source_url: https://link.springer.com/content/pdf/bfm:978-981-95-7826-9/1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/CT/setta.yml
 - year: 2026
   url: https://www.setta2026.sg/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CT/setta.yml
@@ -51,6 +137,7 @@ editions:
     label: Round 2 (extended)
     due: '2026-10-13T23:59:59-12:00'
     timezone_label: AoE
+  location: Singapore
 - year: 2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CT/setta.yml
   verified: '2026-12-10'

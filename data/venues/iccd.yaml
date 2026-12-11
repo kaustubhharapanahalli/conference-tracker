@@ -15,6 +15,66 @@ ranks:
   raw: C
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://iccd-conf.com/2021/Home.html
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/iccd.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2021-06-11T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2021-06-11T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2022
+  url: https://iccd-conf.com/2022/Home.html
+  location: Lake Tahoe, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/iccd.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2022-06-18T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2022-06-18T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2023
+  url: https://iccd-conf.com/2023/Home.html
+  location: Washington DC, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/iccd.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2023-06-25T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2023-06-27T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2024
+  url: https://iccd-conf.com/2024/Home.html
+  location: Milan, Italy
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/iccd.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2024-05-20T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2024-05-20T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2025
+  url: https://iccd-conf.com/2025/home.html
+  location: Richardson, Texas, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/iccd.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2025-05-25T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2025-05-25T23:59:59-12:00'
+    timezone_label: AoE
 - year: 2026
   url: https://www.iccd-conf.com/2026/home.html
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/iccd.yml
@@ -26,6 +86,7 @@ editions:
   - kind: paper
     due: '2026-06-10T23:59:59-12:00'
     timezone_label: AoE
+  location: Hong Kong SAR, China
 - year: 2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/iccd.yml
   verified: '2026-12-10'

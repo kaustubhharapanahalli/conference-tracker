@@ -20,6 +20,90 @@ ranks:
   raw: A
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2020
+  url: https://www.cikm2020.org/
+  location: Virtual Event, Ireland
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/cikm.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2020-05-01T23:59:59-12:00'
+    timezone_label: UTC-12
+- year: 2021
+  url: https://www.cikm2021.org/
+  location: Online
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/cikm.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2021-05-19T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2021-05-26T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2022
+  url: https://www.cikm2022.org/
+  location: Atlanta, Georgia, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/cikm.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2022-05-12T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2022-05-19T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2023
+  url: https://uobevents.eventsair.com/cikm2023/
+  location: Birmingham, UK
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/cikm.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2023-05-26T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2023-06-02T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 1472
+    accepted: 354
+    source_url: https://dl.acm.org/action/showFmPdf?doi=10.1145%2F3583780
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/DB/cikm.yml
+- year: 2024
+  url: https://web.archive.org/web/20241108001720/https://cikm2024.org/
+  location: Boise, Idaho, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/cikm.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2024-05-13T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2024-05-20T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 1496
+    accepted: 347
+    source_url: https://repository.tudelft.nl/file/File_5367be80-6576-4b11-bcdd-b2d81dcec39c
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/DB/cikm.yml
+- year: 2025
+  url: https://cikm2025.org
+  location: Coex, Seoul, Korea
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/cikm.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2025-05-16T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2025-05-23T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 1627
+    accepted: 443
+    source_url: https://www.sigir.org/wp-content/uploads/2026/02/p18.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/DB/cikm.yml
 - year: 2026
   url: https://cikm2026.diag.uniroma1.it/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/cikm.yml
@@ -40,6 +124,7 @@ editions:
     timezone_label: AoE
     source_url: https://cikm2026.diag.uniroma1.it/
     verified: '2026-12-10'
+  location: Rome, Italy
 - year: 2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/cikm.yml
   verified: '2026-12-10'

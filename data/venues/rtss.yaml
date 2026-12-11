@@ -20,6 +20,61 @@ ranks:
   raw: A
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://2021.rtss.org/
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/MX/rtss.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2021-05-27T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 133
+    accepted: 39
+    source_url: https://iris.unito.it/retrieve/f52c0a67-c097-4736-a2eb-d0e87ca1182c/Message_from_the_Program_Track_and_General_Chairs.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/MX/rtss.yml
+- year: 2022
+  url: http://2022.rtss.org/
+  location: Houston, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/MX/rtss.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2022-05-26T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 128
+    accepted: 37
+    source_url: https://github.com/emeryberger/csconferences
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/MX/rtss.yml
+- year: 2023
+  url: https://2023.rtss.org/
+  location: Taipei
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/MX/rtss.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2023-05-25T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2024
+  url: https://2024.rtss.org/
+  location: York, United Kingdom
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/MX/rtss.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2024-05-23T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2025
+  url: http://2025.rtss.org/
+  location: Boston, MA, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/MX/rtss.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2025-05-22T23:59:59-12:00'
+    timezone_label: AoE
 - year: 2026
   url: http://2026.rtss.org/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/MX/rtss.yml
@@ -35,6 +90,7 @@ editions:
     timezone_label: AoE
     source_url: http://2026.rtss.org/
     verified: '2026-12-10'
+  location: Yokohama, Japan
 - year: 2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/MX/rtss.yml
   verified: '2026-12-10'

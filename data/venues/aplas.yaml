@@ -15,6 +15,79 @@ ranks:
   raw: B
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://conf.researchr.org/home/aplas-2021
+  location: Chicago, Illinois, United States (Hybrid)
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/aplas.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2021-06-16T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2021-06-19T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 43
+    accepted: 17
+    source_url: https://link.springer.com/book/10.1007/978-3-030-89051-3
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/aplas.yml
+- year: 2022
+  url: https://conf.researchr.org/home/aplas-2022
+  location: Auckland, New Zealand
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/aplas.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2022-06-16T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 22
+    accepted: 10
+    source_url: https://link.springer.com/book/10.1007/978-3-031-21037-2
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/aplas.yml
+- year: 2023
+  url: https://conf.researchr.org/home/aplas-2023
+  location: Taipei, China
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/aplas.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2023-06-18T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 32
+    accepted: 15
+    source_url: https://link.springer.com/book/10.1007/978-981-99-8311-7
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/aplas.yml
+- year: 2024
+  url: https://conf.researchr.org/home/aplas-2024
+  location: Kyoto, Japan
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/aplas.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2024-05-31T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 37
+    accepted: 18
+    source_url: https://link.springer.com/book/10.1007/978-981-97-8943-6
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/aplas.yml
+- year: 2025
+  url: https://conf.researchr.org/home/aplas-2025
+  location: Bengaluru, India
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/aplas.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2025-06-07T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 28
+    accepted: 13
+    source_url: https://link.springer.com/book/10.1007/978-981-95-3585-9
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/aplas.yml
 - year: 2026
   url: https://conf.researchr.org/track/aplas-atva-2026/aplas-2026
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/aplas.yml
@@ -23,6 +96,12 @@ editions:
   - kind: paper
     due: '2026-06-22T23:59:59-12:00'
     timezone_label: AoE
+  location: Hong Kong SAR, China
+  acceptance:
+    submitted: 34
+    accepted: 15
+    source_url: https://aplas26.hotcrp.com/
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/aplas.yml
 - year: 2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/aplas.yml
   verified: '2026-12-10'

@@ -28,6 +28,98 @@ ranks:
   raw: A
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://fc21.ifca.ai/
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/fc.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    label: Registration / full paper
+    due: '2020-09-17T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    label: Registration / full paper
+    due: '2020-09-24T23:59:59-12:00'
+    timezone_label: UTC-12
+  acceptance:
+    submitted: 223
+    accepted: 54
+    source_url: https://link.springer.com/content/pdf/bfm:978-3-662-64322-8/1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SC/fc.yml
+- year: 2022
+  url: https://fc22.ifca.ai/
+  location: Radisson Grenada Beach Resort Grenada
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/fc.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2021-09-02T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    due: '2021-09-13T23:59:59-12:00'
+    timezone_label: UTC-12
+  acceptance:
+    submitted: 159
+    accepted: 36
+    source_url: https://link.springer.com/content/pdf/bfm:978-3-031-18283-9/1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SC/fc.yml
+- year: 2023
+  url: https://fc23.ifca.ai/
+  location: Bol, Brac, Croatia
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/fc.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2022-10-19T23:59:59-12:00'
+    timezone_label: UTC-12
+  acceptance:
+    submitted: 182
+    accepted: 41
+    source_url: https://link.springer.com/content/pdf/bfm:978-3-031-47754-6/1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SC/fc.yml
+- year: 2024
+  url: https://fc24.ifca.ai/
+  location: Willemstad, Curaçao
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/fc.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2023-09-20T23:59:59-12:00'
+    timezone_label: UTC-12
+  acceptance:
+    submitted: 199
+    accepted: 42
+    source_url: https://link.springer.com/content/pdf/bfm:978-3-031-78676-1/1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SC/fc.yml
+- year: 2025
+  url: https://fc25.ifca.ai/
+  location: Miyakojima, Japan
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/fc.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2024-10-11T23:59:59-12:00'
+    timezone_label: UTC-12
+  acceptance:
+    submitted: 300
+    accepted: 46
+    source_url: https://link.springer.com/content/pdf/bfm:978-3-032-07024-1/1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SC/fc.yml
+- year: 2026
+  url: https://fc26.ifca.ai/
+  location: St. Kitts
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/fc.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2025-09-20T23:59:59-12:00'
+    timezone_label: UTC-12
+  acceptance:
+    submitted: 246
+    accepted: 46
+    source_url: https://link.springer.com/book/9783032366948
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SC/fc.yml
 - year: 2027
   url: https://fc27.ifca.ai/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/fc.yml
@@ -45,6 +137,7 @@ editions:
     timezone_label: UTC-12
     source_url: https://fc27.ifca.ai/cfp.html
     verified: '2026-12-10'
+  location: Barbados
 - year: 2028
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/fc.yml
   verified: '2026-12-10'

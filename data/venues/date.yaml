@@ -21,6 +21,103 @@ ranks:
   raw: A
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://date21.date-conference.com/
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/date.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2020-09-14T23:59:59+01:00'
+    timezone_label: UTC+1
+  - kind: paper
+    due: '2020-09-21T23:59:59+01:00'
+    timezone_label: UTC+1
+  acceptance:
+    submitted: 766
+    accepted: 183
+    source_url: https://past.date-conference.com/proceedings-archive/2021/html/wel.html
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/DS/date.yml
+- year: 2022
+  url: https://date22.date-conference.com/
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/date.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2021-09-12T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2021-09-19T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2023
+  url: https://www.date-conference.com/
+  location: Antwerp, BE
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/date.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2022-09-18T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2022-09-25T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 834
+    accepted: 205
+    source_url: https://past.date-conference.com/proceedings-archive/2023/DATA/frontmatter.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/DS/date.yml
+- year: 2024
+  url: https://www.date-conference.com/
+  location: Valencia, Spain
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/date.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2023-09-10T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2023-09-17T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 996
+    accepted: 244
+    source_url: https://past.date-conference.com/proceedings-archive/2024/DATA/frontmatter.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/DS/date.yml
+- year: 2025
+  url: https://www.date-conference.com/date-2025-call-papers
+  location: Palais des congrès de Lyon, Lyon, France
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/date.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2024-09-15T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2024-09-22T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 1213
+    accepted: 302
+    source_url: https://past.date-conference.com/proceedings-archive/2025/START.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/DS/date.yml
+- year: 2026
+  url: https://www.date-conference.com/call-for-papers
+  location: Verona, Italy
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/date.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2025-09-07T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2025-09-14T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 1310
+    accepted: 325
+    source_url: https://www.linkedin.com/posts/date-conference_author-notification-for-d-a-t-and-e-tracks-activity-7391795205781499904-JE32
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/DS/date.yml
 - year: 2027
   url: https://www.date-conference.com/call-for-papers
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/date.yml
@@ -41,6 +138,7 @@ editions:
     timezone_label: AoE
     source_url: https://www.date-conference.com/call-for-papers
     verified: '2026-12-10'
+  location: Dresden, Germany
 - year: 2028
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/date.yml
   verified: '2026-12-10'

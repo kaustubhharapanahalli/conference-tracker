@@ -32,6 +32,80 @@ ranks:
   raw: B
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: http://2021.ieee-isit.org/
+  location: Online
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CT/isit.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    label: Paper registration
+    due: '2021-01-27T23:59:59-10:00'
+    timezone_label: UTC-10
+  - kind: paper
+    label: Paper registration
+    due: '2021-02-03T23:59:59-10:00'
+    timezone_label: UTC-10
+- year: 2022
+  url: https://www.isit2022.org/
+  location: Espoo, Finland
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CT/isit.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2022-02-06T23:59:59-05:00'
+    timezone_label: UTC-5
+  acceptance:
+    submitted: 822
+    accepted: 566
+    source_url: https://www.itsoc.org/sites/default/files/2026-01/Short_Conf_Document.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/CT/isit.yml
+- year: 2023
+  url: https://isit2023.org/
+  location: Taipei, Taiwan
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CT/isit.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: Virtual track
+    due: '2023-01-03T23:59:59+08:00'
+    timezone_label: UTC+8
+  - kind: paper
+    label: In-person track
+    due: '2023-02-05T23:59:59+08:00'
+    timezone_label: UTC+8
+  acceptance:
+    submitted: 717
+    accepted: 463
+    source_url: https://www.itsoc.org/sites/default/files/2023-09/BoG_minutes_June_2023.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/CT/isit.yml
+- year: 2024
+  url: https://2024.ieee-isit.org/
+  location: Athens, Greece
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CT/isit.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2024-01-29T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2025
+  url: https://2025.ieee-isit.org/
+  location: Ann Arbor, Michigan, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CT/isit.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2025-01-22T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2026
+  url: https://2026.ieee-isit.org/
+  location: Guangzhou, China
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CT/isit.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2026-01-16T23:59:59-12:00'
+    timezone_label: AoE
 - year: 2027
   url: https://2027.ieee-isit.org/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CT/isit.yml
@@ -43,3 +117,4 @@ editions:
   - kind: notification
     due: '2027-03-27T23:59:59-12:00'
     timezone_label: AoE
+  location: Sorrento, Italy

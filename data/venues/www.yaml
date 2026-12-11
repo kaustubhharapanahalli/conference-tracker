@@ -16,6 +16,98 @@ ranks:
   raw: A*
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://www2021.thewebconf.org/
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/MX/www.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2020-10-12T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2020-10-19T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2022
+  url: https://www2022.thewebconf.org/
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/MX/www.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2021-10-14T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2021-10-21T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2023
+  url: https://www2023.thewebconf.org/
+  location: Austin, Texas, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/MX/www.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2022-10-06T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2022-10-13T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 1900
+    accepted: 365
+    source_url: https://github.com/emeryberger/csconferences
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/MX/www.yml
+- year: 2024
+  url: https://www2024.thewebconf.org/
+  location: Singapore
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/MX/www.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2023-10-05T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2023-10-12T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 2008
+    accepted: 405
+    source_url: https://www2024.thewebconf.org/about/newsletters/
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/MX/www.yml
+- year: 2025
+  url: https://www2025.thewebconf.org/
+  location: Sydney, Australia
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/MX/www.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2024-10-07T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2024-10-14T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 2500
+    accepted: 409
+    source_url: https://archives.iw3c2.org/www2025/www2025-proceedings.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/MX/www.yml
+- year: 2026
+  url: https://www2026.thewebconf.org/
+  location: Dubaï, UAE
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/MX/www.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2025-09-30T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2025-10-07T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 3370
+    accepted: 676
+    source_url: https://publications.hse.ru/pubs/share/direct/1152301113.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/MX/www.yml
 - year: 2027
   url: https://www2027.thewebconf.org/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/MX/www.yml
@@ -37,6 +129,7 @@ editions:
   - kind: notification
     due: '2027-01-04T23:59:59-12:00'
     timezone_label: AoE
+  location: Dublin, Ireland
 - year: 2028
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/MX/www.yml
   verified: '2026-12-10'

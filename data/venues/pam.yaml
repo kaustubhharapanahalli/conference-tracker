@@ -24,6 +24,88 @@ ranks:
   raw: B
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://www.pam2021.b-tu.de/
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/pam.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2020-10-16T23:59:59-04:00'
+    timezone_label: UTC-4
+  - kind: paper
+    due: '2020-10-23T23:59:59-04:00'
+    timezone_label: UTC-4
+  acceptance:
+    submitted: 75
+    accepted: 33
+    source_url: https://link.springer.com/content/pdf/bfm:978-3-030-72582-2/1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SC/pam.yml
+- year: 2022
+  url: https://pam2022.nl/
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/pam.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2021-10-20T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2021-10-27T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 62
+    accepted: 30
+    source_url: https://link.springer.com/content/pdf/bfm:978-3-030-98785-5/1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SC/pam.yml
+- year: 2023
+  url: https://pam2023.networks.imdea.org/
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/pam.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2022-11-01T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 80
+    accepted: 27
+    source_url: https://link.springer.com/content/pdf/bfm:978-3-031-28486-1/1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SC/pam.yml
+- year: 2024
+  url: https://pam2024.cs.northwestern.edu/
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/pam.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2023-10-28T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2023-11-02T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 64
+    accepted: 27
+    source_url: https://link.springer.com/content/pdf/bfm:978-3-031-56249-5/1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SC/pam.yml
+- year: 2025
+  url: https://udesa.edu.ar/pam25
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/pam.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2024-10-01T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2024-10-08T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 67
+    accepted: 20
+    source_url: https://link.springer.com/content/pdf/bfm:978-3-031-85960-1/1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SC/pam.yml
 - year: 2026
   url: https://pam2026.at/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/pam.yml
@@ -35,6 +117,12 @@ editions:
   - kind: paper
     due: '2025-10-15T23:59:59-12:00'
     timezone_label: AoE
+  location: Virtual
+  acceptance:
+    submitted: 57
+    accepted: 18
+    source_url: https://link.springer.com/content/pdf/bfm:978-3-032-18268-5/1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SC/pam.yml
 - year: 2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/pam.yml
   verified: '2026-12-10'

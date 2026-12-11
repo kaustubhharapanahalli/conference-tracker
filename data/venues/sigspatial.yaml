@@ -26,6 +26,76 @@ ranks:
   raw: A
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://sigspatial2021.sigspatial.org/
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/MX/sigspatial.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2021-05-27T23:59:59-07:00'
+    timezone_label: UTC-7
+  - kind: paper
+    due: '2021-06-10T23:59:59-07:00'
+    timezone_label: UTC-7
+- year: 2022
+  url: https://sigspatial2022.sigspatial.org/
+  location: Seattle, Washington, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/MX/sigspatial.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2022-06-10T23:59:59-07:00'
+    timezone_label: UTC-7
+  - kind: paper
+    due: '2022-06-17T23:59:59-07:00'
+    timezone_label: UTC-7
+  acceptance:
+    submitted: 192
+    accepted: 49
+    source_url: https://www.acm.org/binaries/content/assets/about/annual-reports/appendix-d-fy23-sgb-annual-report-.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/MX/sigspatial.yml
+- year: 2023
+  url: http://sigspatial2023.sigspatial.org/
+  location: Hamburg, Germany
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/MX/sigspatial.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2023-06-09T23:59:59-07:00'
+    timezone_label: UTC-7
+  - kind: paper
+    due: '2023-06-23T23:59:59-07:00'
+    timezone_label: UTC-7
+  acceptance:
+    submitted: 189
+    accepted: 38
+    source_url: https://www.acm.org/binaries/content/assets/about/annual-reports/appendix-d-fy24-sig-annual-reports.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/MX/sigspatial.yml
+- year: 2024
+  url: https://sigspatial2024.sigspatial.org/
+  location: Atlanta, Georgia, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/MX/sigspatial.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2024-05-31T23:59:59-07:00'
+    timezone_label: UTC-7
+  - kind: paper
+    due: '2024-06-07T23:59:59-07:00'
+    timezone_label: UTC-7
+- year: 2025
+  url: https://sigspatial2025.sigspatial.org/
+  location: Minneapolis, MN, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/MX/sigspatial.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2025-05-30T23:59:59-07:00'
+    timezone_label: UTC-7
+  - kind: paper
+    due: '2025-06-06T23:59:59-07:00'
+    timezone_label: UTC-7
 - year: 2026
   url: https://sigspatial2026.sigspatial.org/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/MX/sigspatial.yml
@@ -41,6 +111,7 @@ editions:
     timezone_label: UTC-7
     source_url: https://sigspatial2026.sigspatial.org/research-submission.html
     verified: '2026-12-10'
+  location: Riverside, CA, USA
 - year: 2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/MX/sigspatial.yml
   verified: '2026-12-10'

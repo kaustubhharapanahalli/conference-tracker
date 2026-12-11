@@ -20,6 +20,93 @@ ranks:
   raw: A
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://iui.acm.org/2021/
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/HI/iui.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2020-10-02T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2020-10-09T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 241
+    accepted: 64
+    source_url: https://engineering.tamu.edu/news/2021/05/csce-texas-am-hosts-26th-annual-association-of-computer-machinery-conference.html
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/HI/iui.yml
+- year: 2022
+  url: https://iui.acm.org/2022/
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/HI/iui.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2021-10-01T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2021-10-08T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2023
+  url: https://iui.acm.org/2023/
+  location: Sydney, Australia
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/HI/iui.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2022-10-07T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2022-10-14T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2024
+  url: https://iui.acm.org/2024/
+  location: Greenville, South Carolina USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/HI/iui.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2023-10-02T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2023-10-09T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 250
+    accepted: 61
+    source_url: https://sigai.acm.org/static/aimatters/10-3/AIMatters-10-3-02-Dennis.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/HI/iui.yml
+- year: 2025
+  url: https://iui.acm.org/2025/
+  location: Cagliari, Italy
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/HI/iui.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2024-10-03T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2024-10-10T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 387
+    accepted: 97
+    source_url: https://iris.cnr.it/retrieve/4929f139-134f-4da2-b39e-0346f1fd3a6b/chair%20welcome.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/HI/iui.yml
+- year: 2026
+  url: https://iui.hosting.acm.org/2026/
+  location: Limassol, Cyprus
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/HI/iui.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2025-10-03T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2025-10-10T23:59:59-12:00'
+    timezone_label: AoE
 - year: 2027
   url: https://iui.hosting.acm.org/2027/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/HI/iui.yml
@@ -45,6 +132,7 @@ editions:
     timezone_label: AoE
     source_url: https://iui.acm.org/2027/call-for-papers/
     verified: '2026-12-10'
+  location: Helsinki, Finland
 - year: 2028
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/HI/iui.yml
   verified: '2026-12-10'

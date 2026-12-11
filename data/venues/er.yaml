@@ -47,6 +47,12 @@ editions:
     timezone_label: AoE
     source_url: https://www.er2026.org/cfp.html
     verified: '2026-12-10'
+  location: St. John's, NL, Canada
+  acceptance:
+    submitted: 104
+    accepted: 33
+    source_url: https://link.springer.com/book/10.1007/978-3-032-40795-5
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/DB/er.yml
 - year: 2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/er.yml
   verified: '2026-12-10'

@@ -8,7 +8,7 @@
 const KEY = "conftrack.watchlist";
 const KINDS = ["venues", "areas"];
 const PARAM = { venues: "v", areas: "a" };
-const VIEWS = ["venues", "deadlines", "timeline"];
+const VIEWS = ["venues", "deadlines", "timeline", "resubmit"];
 
 /** The empty watchlist. Frozen, so no caller can change it for everyone. */
 export const EMPTY = Object.freeze({ venues: Object.freeze([]), areas: Object.freeze([]) });
@@ -66,20 +66,26 @@ export function decode(params, known) {
 }
 
 /**
- * The view and any shared watchlist named in the address hash. A bare view
- * name ("#deadlines", the form used before card #10, or "#timeline") opens
- * that view; an unknown view opens the venues view.
+ * The view, any shared watchlist, and any venue named in the address hash.
+ * A bare view name ("#deadlines", the form used before card #10, "#timeline"
+ * or "#resubmit") opens that view; "#venue=<id>" opens that venue's page, and
+ * "#view=resubmit&venue=<id>" the resubmit view from that venue. An unknown
+ * view, or a venue this build does not publish, opens the venues view.
  *
- * @returns {{view: "venues"|"deadlines"|"timeline", shared: object|null}}
+ * @returns {{view: "venues"|"deadlines"|"timeline"|"resubmit"|"venue",
+ *   shared: object|null, venue: string|null}}
  */
 export function parseHash(hash, known) {
   const raw = hash.replace(/^#/, "");
-  if (VIEWS.includes(raw)) return { view: raw, shared: null };
+  if (VIEWS.includes(raw)) return { view: raw, shared: null, venue: null };
   const p = new URLSearchParams(raw);
+  const venue = known.venues.has(p.get("venue")) ? p.get("venue") : null;
+  if (p.has("venue") && !p.has("view")) return { view: venue ? "venue" : "venues", shared: null, venue };
   const shared = decode(raw, known);
   return {
     view: VIEWS.includes(p.get("view")) ? p.get("view") : "venues",
     shared: shared.venues.length || shared.areas.length ? shared : null,
+    venue,
   };
 }
 

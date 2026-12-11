@@ -15,6 +15,51 @@ ranks:
   raw: C
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2022
+  url: https://www.hpc.is.tohoku.ac.jp/pdcat2022/
+  location: Sendai, Japan (Hybrid)
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/pdcat.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2022-09-20T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2022-09-30T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 95
+    accepted: 24
+    source_url: https://link.springer.com/content/pdf/bfm:978-3-031-29927-8/1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/DS/pdcat.yml
+- year: 2024
+  url: https://hpcc.siat.ac.cn/meeting/pdcat2024/index.html
+  location: Hong Kong, China
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/pdcat.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2024-09-30T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 114
+    accepted: 47
+    source_url: https://link.springer.com/content/pdf/bfm:978-981-96-4207-6/1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/DS/pdcat.yml
+- year: 2025
+  url: https://www.pd-cat.org/2025/
+  location: Gold Coast, Australia (Hybrid)
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/pdcat.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2025-08-15T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 158
+    accepted: 47
+    source_url: https://link.springer.com/content/pdf/bfm:978-981-95-9846-5/1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/DS/pdcat.yml
 - year: 2026
   url: https://www.pd-cat.org/2026/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/pdcat.yml
@@ -28,6 +73,7 @@ editions:
     label: Second Cycle
     due: '2026-10-20T23:59:59-12:00'
     timezone_label: AoE
+  location: Changsha, China
 - year: 2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/pdcat.yml
   verified: '2026-12-10'

@@ -15,6 +15,87 @@ ranks:
   raw: A
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://conf.researchr.org/home/ease-2021
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/ease.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2021-03-05T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2021-03-12T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2022
+  url: https://conf.researchr.org/home/ease-2022
+  location: Gothenburg, Sweden (Hybrid)
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/ease.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2022-01-24T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2022-01-31T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2023
+  url: https://conf.researchr.org/home/ease-2023
+  location: Oulu, Finland
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/ease.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2023-01-13T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2023-01-20T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2024
+  url: https://conf.researchr.org/home/ease-2024
+  location: Salerno, Italy
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/ease.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2024-01-11T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2024-01-18T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2025
+  url: https://conf.researchr.org/home/ease-2025
+  location: Istanbul, Turkey
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/ease.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    label: Research Papers
+    due: '2025-01-24T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Research Papers
+    due: '2025-01-31T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2026
+  url: https://conf.researchr.org/home/ease-2026
+  location: Glasgow, United Kingdom
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/ease.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    label: Research Papers
+    due: '2026-01-16T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Research Papers
+    due: '2026-01-23T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 241
+    accepted: 63
+    source_url: https://www.linkedin.com/posts/silvia-abrah%C3%A3o-7b68202_ease2026-softwareengineering-empiricalsoftwareengineering-activity-7470960650257821696-JgWu
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/ease.yml
 - year: 2027
   url: https://conf.researchr.org/home/ease-2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/ease.yml
@@ -36,3 +117,4 @@ editions:
     label: Research Papers
     due: '2027-03-12T23:59:59-12:00'
     timezone_label: AoE
+  location: Hanoi, Vietnam

@@ -15,6 +15,54 @@ ranks:
   raw: B
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://www.ieee-ets.org/past_events/ets21/
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/ets.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2020-12-10T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2020-12-17T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2024
+  url: https://ets24.ewi.tudelft.nl/
+  location: The Hague, Netherlands
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/ets.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2023-12-15T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2023-12-23T00:00:00-12:00'
+    timezone_label: AoE
+- year: 2025
+  url: https://ets2025.taltech.ee/
+  location: Tallinn, Estonia
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/ets.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2024-12-09T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2024-12-15T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2026
+  url: https://ets2026.uniwa.gr/
+  location: Chania, Greece
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/ets.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2025-12-15T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2026-01-14T23:59:59-12:00'
+    timezone_label: AoE
 - year: 2027
   url: https://www.ets2027.co.uk/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/ets.yml
@@ -35,3 +83,4 @@ editions:
       not published cutoff precision.
     due: '2027-02-19T23:59:59-12:00'
     timezone_label: AoE
+  location: London, UK

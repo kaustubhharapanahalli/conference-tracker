@@ -19,6 +19,103 @@ ranks:
   raw: B
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://fscd2021.dc.uba.ar/
+  location: Online
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CT/fscd.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2021-02-16T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2021-02-22T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 72
+    accepted: 28
+    source_url: https://drops.dagstuhl.de/storage/00lipics/lipics-vol195-fscd2021/LIPIcs.FSCD.2021.0/LIPIcs.FSCD.2021.0.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/CT/fscd.yml
+- year: 2022
+  url: https://fscd2022.github.io/
+  location: Haifa, Israel
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CT/fscd.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2022-02-12T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2022-02-18T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 59
+    accepted: 31
+    source_url: https://lmcs.episciences.org/volume/view/id/682
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/CT/fscd.yml
+- year: 2023
+  url: https://easyconferences.eu/fscd2023/
+  location: Rome, Italy
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CT/fscd.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2023-02-04T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2023-02-09T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2024
+  url: https://cs.ioc.ee/fscd24/
+  location: Tallinn, Estonia
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CT/fscd.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2024-02-12T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2024-02-19T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 57
+    accepted: 30
+    source_url: https://drops.dagstuhl.de/storage/00lipics/lipics-vol299-fscd2024/LIPIcs.FSCD.2024.0/LIPIcs.FSCD.2024.0.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/CT/fscd.yml
+- year: 2025
+  url: https://fscd2025.github.io/
+  location: Birmingham, United Kingdom
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CT/fscd.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2025-02-17T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2025-02-22T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 77
+    accepted: 31
+    source_url: https://drops.dagstuhl.de/storage/00lipics/lipics-vol337-fscd2025/LIPIcs.FSCD.2025.0/LIPIcs.FSCD.2025.0.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/CT/fscd.yml
+- year: 2026
+  url: https://fscd2026.github.io/
+  location: Lisbon, Portugal
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CT/fscd.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2026-01-23T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2026-01-30T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 76
+    accepted: 32
+    source_url: https://drops.dagstuhl.de/storage/00lipics/lipics-vol378-fscd2026/LIPIcs.FSCD.2026.0/LIPIcs.FSCD.2026.0.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/CT/fscd.yml
 - year: 2027
   url: https://fscd-cade.science.ru.nl/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CT/fscd.yml
@@ -36,3 +133,4 @@ editions:
   - kind: notification
     due: '2027-06-28T23:59:59-12:00'
     timezone_label: AoE
+  location: Nijmegen, Netherlands

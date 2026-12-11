@@ -19,6 +19,80 @@ ranks:
   raw: A*
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://popl21.sigplan.org/
+  location: Online
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/popl.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2020-07-09T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2022
+  url: https://popl22.sigplan.org/
+  location: Westin Philadelphia
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/popl.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2021-07-08T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 286
+    accepted: 65
+    source_url: https://popl22.hotcrp.com/
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/popl.yml
+- year: 2023
+  url: https://popl23.sigplan.org/
+  location: Boston, Massachusetts, United States
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/popl.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2022-07-07T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 275
+    accepted: 74
+    source_url: https://github.com/emeryberger/csconferences
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/popl.yml
+- year: 2024
+  url: https://popl24.sigplan.org/
+  location: London, United Kingdom
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/popl.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2023-07-11T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2025
+  url: https://conf.researchr.org/home/POPL-2025
+  location: Denver, Colorado, United States
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/popl.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2024-07-11T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 288
+    accepted: 79
+    source_url: https://popl2025.hotcrp.com/
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/popl.yml
+- year: 2026
+  url: https://popl26.sigplan.org/
+  location: Rennes, France
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/popl.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2025-07-10T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 371
+    accepted: 91
+    source_url: https://popl26.hotcrp.com/
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/popl.yml
 - year: 2027
   url: https://popl27.sigplan.org/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/popl.yml
@@ -36,6 +110,7 @@ editions:
     label: Submission Deadline
     due: '2026-11-09T23:59:59-12:00'
     timezone_label: AoE
+  location: Mexico City
 - year: 2028
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/popl.yml
   verified: '2026-12-10'

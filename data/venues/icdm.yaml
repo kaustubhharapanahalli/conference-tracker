@@ -25,6 +25,88 @@ ranks:
   raw: A*
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://icdm2021.auckland.ac.nz/
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/icdm.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2021-06-12T14:59:00+08:00'
+    timezone_label: UTC+8
+  acceptance:
+    submitted: 990
+    accepted: 98
+    source_url: https://icdm2021.auckland.ac.nz/files/2020/06/ICDM2021_Handbook_modified.pdf
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/DB/icdm.yml
+- year: 2022
+  url: https://icdm22.cse.usf.edu/key-dates.html
+  location: Orlando, FL, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/icdm.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2022-06-10T23:59:59-07:00'
+    timezone_label: UTC-7
+  acceptance:
+    submitted: 870
+    accepted: 85
+    source_url: https://icdm.zhonghuapu.com/ICDMAcceptanceRates.shtml
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/DB/icdm.yml
+- year: 2023
+  url: http://cloud-conf.net/icdm2023/index.html
+  location: Shanghai, China
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/icdm.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2023-07-01T23:59:59+08:00'
+    timezone_label: UTC+8
+  acceptance:
+    submitted: 1003
+    accepted: 200
+    source_url: https://icdm.zhonghuapu.com/ICDMAcceptanceRates.shtml
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/DB/icdm.yml
+- year: 2024
+  url: https://icdm2024.org/dates/
+  location: Abu Dhabi, UAE
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/icdm.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2024-06-14T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 604
+    accepted: 67
+    source_url: https://icdm.zhonghuapu.com/ICDMAcceptanceRates.shtml
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/DB/icdm.yml
+- year: 2025
+  url: https://www3.cs.stonybrook.edu/~icdm2025/cfp.html
+  location: Washington DC, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/icdm.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2025-06-06T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 785
+    accepted: 106
+    source_url: https://icdm.zhonghuapu.com/ICDMAcceptanceRates.shtml
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/DB/icdm.yml
+- year: 2026
+  url: http://icdm2026.neu.edu.cn/
+  location: Shenyang, China
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/icdm.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2026-06-06T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: notification
+    due: '2026-08-16T23:59:59-12:00'
+    timezone_label: AoE
 - year: 2027
   url: https://icdm2027-website.onrender.com/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/icdm.yml
@@ -42,3 +124,4 @@ editions:
     timezone_label: AoE
     source_url: https://icdm2027-website.onrender.com/
     verified: '2026-12-10'
+  location: Brisbane, Australia

@@ -26,6 +26,101 @@ ranks:
   raw: B
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://declarativeai2021.net/conference/
+  location: Leuven, Belgium (Online)
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/rulemlrr.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    label: Regular papers
+    due: '2021-06-27T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Regular papers
+    due: '2021-07-02T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 39
+    accepted: 19
+    source_url: https://link.springer.com/content/pdf/bfm:978-3-030-91167-6/1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/rulemlrr.yml
+- year: 2022
+  url: https://2022.declarativeai.net/events/ruleml-rr/ruleml-rr-cfp
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/rulemlrr.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    label: Regular papers
+    due: '2022-06-19T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Regular papers
+    due: '2022-06-23T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 52
+    accepted: 19
+    source_url: https://link.springer.com/content/pdf/bfm:978-3-031-21541-4/1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/rulemlrr.yml
+- year: 2023
+  url: https://2023.declarativeai.net/events/ruleml-rr/ruleml-rr-cfp
+  location: Oslo, Norway
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/rulemlrr.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    label: Regular papers
+    due: '2023-06-17T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Regular papers
+    due: '2023-06-17T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 46
+    accepted: 16
+    source_url: https://link.springer.com/content/pdf/bfm:978-3-031-45072-3/1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/rulemlrr.yml
+- year: 2024
+  url: https://2024.declarativeai.net/events/ruleml-rr/cfp
+  location: Bucharest, Romania
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/rulemlrr.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    label: Regular papers
+    due: '2024-06-15T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Regular papers
+    due: '2024-06-15T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 35
+    accepted: 16
+    source_url: https://link.springer.com/content/pdf/bfm:978-3-031-72407-7/1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/rulemlrr.yml
+- year: 2025
+  url: https://2025.declarativeai.net/events/ruleml-rr/cfp
+  location: Istanbul, Turkey
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/rulemlrr.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    label: Regular papers
+    due: '2025-06-20T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Regular papers
+    due: '2025-06-20T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 34
+    accepted: 14
+    source_url: https://link.springer.com/content/pdf/bfm:978-3-032-08887-1/1
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/rulemlrr.yml
 - year: 2026
   url: https://2026.declarativeai.net/ruleml-rr
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/rulemlrr.yml
@@ -37,6 +132,7 @@ editions:
   - kind: paper
     due: '2026-05-22T23:59:59-12:00'
     timezone_label: AoE
+  location: Vilnius, Lithuania
 - year: 2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/rulemlrr.yml
   verified: '2026-12-10'

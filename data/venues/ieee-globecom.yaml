@@ -19,6 +19,61 @@ ranks:
   raw: B
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://globecom2021.ieee-globecom.org/
+  location: Madrid, Spain / Hybrid
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/globecom.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2021-05-28T23:59:59-05:00'
+    timezone_label: UTC-5
+- year: 2022
+  url: https://globecom2022.ieee-globecom.org/
+  location: Rio de Janeiro, Brazil / Hybrid
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/globecom.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2022-05-22T23:59:59-04:00'
+    timezone_label: UTC-4
+- year: 2023
+  url: https://globecom2023.ieee-globecom.org/
+  location: Kuala Lumpur, Malaysia
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/globecom.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2023-05-21T23:59:59-04:00'
+    timezone_label: UTC-4
+  acceptance:
+    submitted: 3217
+    accepted: 1262
+    source_url: https://www.comsoc.org/media/22581/download?attachment=
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/NW/globecom.yml
+- year: 2024
+  url: https://globecom2024.ieee-globecom.org/
+  location: Cape Town, South Africa
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/globecom.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2024-04-30T23:59:59-04:00'
+    timezone_label: UTC-4
+  acceptance:
+    submitted: 2295
+    accepted: 911
+    source_url: https://ieeexplore.ieee.org/abstract/document/10901143
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/NW/globecom.yml
+- year: 2025
+  url: https://globecom2025.ieee-globecom.org/
+  location: Taipei, Taiwan
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/globecom.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2025-05-02T23:59:59-12:00'
+    timezone_label: AoE
 - year: 2026
   url: https://globecom2026.ieee-globecom.org/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/globecom.yml
@@ -27,6 +82,7 @@ editions:
   - kind: paper
     due: '2026-05-03T23:59:59-04:00'
     timezone_label: UTC-4
+  location: Macao, China
 - year: 2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/globecom.yml
   verified: '2026-12-10'

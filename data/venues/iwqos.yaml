@@ -24,6 +24,91 @@ ranks:
   raw: B
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
 editions:
+- year: 2021
+  url: https://iwqos2021.ieee-iwqos.org/
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/iwqos.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    label: Registration / full paper
+    due: '2021-02-15T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Registration / full paper
+    due: '2021-03-01T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2022
+  url: https://iwqos2022.ieee-iwqos.org/
+  location: Virtual
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/iwqos.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    label: Registration / full paper
+    due: '2022-02-07T23:59:59-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    label: Registration / full paper
+    due: '2022-02-16T23:59:59-12:00'
+    timezone_label: UTC-12
+- year: 2023
+  url: https://iwqos2023.ieee-iwqos.org/
+  location: Orlando, FL, USA
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/iwqos.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    label: Registration / full paper
+    due: '2023-02-07T00:00:00-12:00'
+    timezone_label: UTC-12
+  - kind: paper
+    label: Registration / full paper
+    due: '2023-02-12T23:59:59-12:00'
+    timezone_label: UTC-12
+- year: 2024
+  url: https://iwqos2024.ieee-iwqos.org/
+  location: Guangzhou, China
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/iwqos.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    label: Registration / full paper
+    due: '2024-02-19T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Registration / full paper
+    due: '2024-02-24T23:59:59-12:00'
+    timezone_label: AoE
+- year: 2025
+  url: https://iwqos2025.ieee-iwqos.org/
+  location: Gold Coast, Australia
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/iwqos.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2025-02-16T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2025-02-23T23:59:59-12:00'
+    timezone_label: AoE
+  acceptance:
+    submitted: 428
+    accepted: 124
+    source_url: https://iwqos2025.hotcrp.com/
+    via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/NW/iwqos.yml
+- year: 2026
+  url: https://iwqos2026.ieee-iwqos.org/
+  location: Istanbul, Türkiye
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/iwqos.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2026-02-16T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2026-02-23T23:59:59-12:00'
+    timezone_label: AoE
 - year: 2027
   url: https://iwqos2027.ieee-iwqos.org/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/iwqos.yml
@@ -38,3 +123,4 @@ editions:
   - kind: notification
     due: '2027-04-02T06:59:59-05:00'
     timezone_label: UTC-5
+  location: Atlanta, Georgia, United States
