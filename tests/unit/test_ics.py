@@ -97,7 +97,7 @@ def test_event_text_says_how_the_date_is_known_and_where_it_came_from():
     assert "As stated: Fri 22 Jan 2027\\, 23:59 AoE" in abstract
     assert "From ccf-deadlines" in abstract and CCF in abstract
     assert "Found on the venue's own page" in paper and "icml.cc/Conferences/2027" in paper
-    assert "Estimated from last year" in notification
+    assert "Estimated from the previous edition" in notification
 
 
 def test_estimated_dates_are_tentative_and_say_so():

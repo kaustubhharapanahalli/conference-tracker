@@ -63,3 +63,47 @@ editions:
     label: Second Submission Cycle
     due: '2027-03-01T23:59:59-12:00'
     timezone_label: AoE
+- year: 2028
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/pods.yml
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    label: First Submission Cycle
+    due: '2027-05-23T23:59:59-12:00'
+    timezone_label: AoE
+    estimated: true
+  - kind: paper
+    label: First Submission Cycle
+    due: '2027-05-30T23:59:59-12:00'
+    timezone_label: AoE
+    estimated: true
+  - kind: rebuttal-end
+    label: First Submission Cycle
+    due: '2027-08-01T23:59:59-12:00'
+    timezone_label: AoE
+    estimated: true
+  - kind: notification
+    label: First Submission Cycle
+    due: '2027-09-01T23:59:59-12:00'
+    timezone_label: AoE
+    estimated: true
+  - kind: abstract
+    label: Second Submission Cycle
+    due: '2027-12-03T23:59:59-12:00'
+    timezone_label: AoE
+    estimated: true
+  - kind: paper
+    label: Second Submission Cycle
+    due: '2027-12-10T23:59:59-12:00'
+    timezone_label: AoE
+    estimated: true
+  - kind: rebuttal-end
+    label: Second Submission Cycle
+    due: '2028-01-29T23:59:59-12:00'
+    timezone_label: AoE
+    estimated: true
+  - kind: notification
+    label: Second Submission Cycle
+    due: '2028-03-01T23:59:59-12:00'
+    timezone_label: AoE
+    estimated: true

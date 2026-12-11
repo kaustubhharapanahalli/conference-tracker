@@ -240,7 +240,7 @@ def main(argv: list[str] | None = None) -> int:
             updated, report = seed_deadlines(venues, args.ccf_root, today)
             write_changed(venues, updated)
             print(f"wrote {len(updated)} venues; " + ", ".join(f"{k.replace('_', ' ')} {len(v)}" for k, v in report.items()))
-            for key in ("missing", "no_dates"):
+            for key in ("missing", "no_dates", "dropped"):
                 for vid in report[key]:
                     print(f"  {key.replace('_', ' ')}: {vid}")
         elif args.command == "check-deadlines":

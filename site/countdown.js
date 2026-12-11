@@ -122,7 +122,7 @@ export function countdown(ms, now) {
  *
  * @param {object} [opts]
  * @param {Set<string>} [opts.kinds] Kinds to keep; all when omitted.
- * @param {boolean} [opts.estimated=true] Keep dates estimated from last year.
+ * @param {boolean} [opts.estimated=true] Keep dates estimated from the previous edition.
  * @returns {Array<{venue: object, kind: string, label?: string, due: string,
  *   timezone_label?: string, ms: number, year: number, estimated: boolean,
  *   checked: boolean, source: string}>}

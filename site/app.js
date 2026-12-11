@@ -147,7 +147,7 @@ function row(v, tree, now) {
     const cell = tr.children[4];
     if (next.estimated) cell.classList.add("estimated");
     const how = next.estimated
-      ? "Estimated from last year's date; not announced yet."
+      ? "Estimated from the previous edition's date; not announced yet."
       : next.checked
         ? "Found on the venue's own page."
         : "From ccf-deadlines; not yet found on the venue's own page.";
@@ -180,7 +180,7 @@ const KIND_LABEL = new Map(KINDS.map((k) => [k.id, k.label]));
 
 function provenance(d) {
   const how = d.estimated
-    ? "Estimated from last year's date; not announced yet."
+    ? "Estimated from the previous edition's date; not announced yet."
     : d.checked
       ? "Found on the venue's own page."
       : "From ccf-deadlines; not yet found on the venue's own page.";

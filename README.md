@@ -30,7 +30,8 @@ watchlist exist.
   offsets, and shows each venue's next abstract or paper deadline. For current
   A\* and A venues each date is looked for on the venue's own call for papers;
   a date found there cites that page. Dates not yet announced are estimated
-  from last year and marked so (see `docs/data-sources/deadlines.md`).
+  from the previous edition (two years back for a venue held every other
+  year) and marked so (see `docs/data-sources/deadlines.md`).
 - Lists every upcoming deadline in time order (the "Upcoming deadlines" view,
   or `#deadlines` in the address), with a countdown, the time as the venue
   states it (Anywhere on Earth, AoE, unless the venue says otherwise) and the

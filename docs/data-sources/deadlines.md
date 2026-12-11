@@ -4,7 +4,7 @@ title: Deadline sources and how they are checked
 description: Where each venue's deadlines come from, how a date is checked against the venue's own page, what "estimated" means, and how to refresh them.
 resource: docs/data-sources/deadlines.md
 tags: [conference-tracker, data-sources, deadlines, provenance]
-timestamp: 2026-12-10T18:00:00+00:00
+timestamp: 2026-12-11T12:00:00+00:00
 ---
 
 # Deadline sources and how they are checked
@@ -17,7 +17,7 @@ standings, and the site shows which one in each date's tooltip.
 | ------------------ | ------------------------------------- | ----------------------------------------------------------------------------------------- |
 | Checked            | the deadline has its own `source_url` | The date was found on that page, the venue's own, on its `verified` day                   |
 | From ccf-deadlines | no `source_url` on the deadline       | Copied from ccf-deadlines (the edition's `source_url`), not yet found on the venue's page |
-| Estimated          | `estimated: true`                     | Last year's date moved forward one year; the venue has not announced it                   |
+| Estimated          | `estimated: true`                     | The previous edition's date moved forward to this one; the venue has not announced it     |
 
 ## Where the dates come from
 
@@ -40,11 +40,24 @@ The conversion rules, from `src/conftrack/deadlines.py`:
   `timezone_label`. Any other zone name stops the run with an error rather than
   guessing an offset.
 - Dates given as `TBD` are skipped. If an edition has no dated deadline at all,
-  its dates are estimated from the year before.
+  its dates are estimated from the previous edition.
 - Once every abstract and paper deadline of the newest edition has passed, the
-  next year's edition is added: with ccf-deadlines' own dates if it has them,
+  next edition is added: with ccf-deadlines' own dates if it has them,
   otherwise estimated. An estimate is never projected again, and real dates
   replace an estimate on the next run.
+- Some venues are held every other year: ECCV in even years, ICCV in odd
+  ones (card #21, "Estimate deadlines for conferences held every other year").
+  A venue counts as one when ccf-deadlines lists at least three of its
+  editions and every one is two years after the last (`edition_gap`). Its
+  estimates come from two years before and are projected two years on. Any
+  other history, including a single skipped year, is treated as yearly, since
+  a skipped year is more often a cancellation than a change of rhythm.
+- An edition this module projected earlier (every deadline estimated, and no
+  ccf-deadlines entry for its year) is projected again on each run. If the
+  result is the same, the edition and its `verified` date are kept. If its
+  year no longer follows the venue's cadence, it is removed and the run
+  prints `dropped: <venue> <year>`. An edition with any date that is not
+  estimated is never removed.
 - A venue with any checked deadline is not re-seeded, so a refresh never
   overwrites a date found on the venue's own page.
 
@@ -82,10 +95,16 @@ ccf-deadlines was read at commit `e5d1c0dce0da707a70843ca1f4fa9bacd21d4588`
 | Step                                    | Result                                                                   |
 | --------------------------------------- | ------------------------------------------------------------------------ |
 | Venues with a ccf-deadlines edition     | 290                                                                      |
-| Venues seeded with deadlines            | 289; ICCV has only `TBD` dates and no earlier edition to estimate from   |
+| Venues seeded with deadlines            | 290                                                                      |
 | Of those, current CORE A\* or A         | 51 A\*, 80 A                                                             |
 | A\* and A venues checked on their pages | 123: all dates found 60, some found 29, none found 34; every page loaded |
-| Deadlines in total                      | 1,293: checked 279, from ccf-deadlines only 508, estimated 506           |
+| Deadlines in total                      | 1,303: checked 279, from ccf-deadlines only 508, estimated 516           |
+
+Re-seeded on 2026-12-11 with the every-other-year rule, at the same
+ccf-deadlines commit. It removed the invented 2027 editions of ECCV, ACCV and
+PPSN and projected their 2028 editions instead, and estimated ICCV 2027 from
+ICCV 2025. PODS 2028 was added in the same run, because PODS 2027's last
+paper deadline had passed.
 
 The scope of the check is all current A\* and A venues, not only the core areas
 the card names (architecture, electronic design automation, embedded systems,

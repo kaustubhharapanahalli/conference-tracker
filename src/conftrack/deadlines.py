@@ -141,26 +141,65 @@ def _ccf_path(root: Path, source_url: str) -> Path | None:
     return root / source_url[len(CCF_BLOB) + 1 :]
 
 
-def _conf_for(series: list[dict[str, Any]], year: int, link: str | None) -> tuple[dict | None, dict | None]:
-    """The edition for ``year`` (preferring the one whose link matches) and the year before."""
+def edition_gap(series: dict[str, Any]) -> int:
+    """Years between a series' editions: 2 for a steady every-other-year history, else 1.
+
+    Some venues run every other year (ECCV in even years, ICCV in odd ones).
+    Estimating such a venue from "last year" invents an edition that will not
+    happen and leaves the real one without dates. Only an unbroken history of
+    at least three editions two years apart counts; anything else (two
+    editions, or gaps of one and two mixed) is treated as yearly, since a
+    single skipped year is more often a cancellation than a change of rhythm.
+
+    Args:
+        series: One series of a ccf-deadlines file, with its ``confs`` list.
+
+    Returns:
+        1 or 2.
+
+    Examples:
+        >>> edition_gap({"confs": [{"year": 2022}, {"year": 2024}, {"year": 2026}]})
+        2
+        >>> edition_gap({"confs": [{"year": 2025}, {"year": 2026}]})
+        1
+    """
+    years = sorted({c.get("year") for c in series.get("confs") or [] if isinstance(c.get("year"), int)})
+    gaps = {b - a for a, b in zip(years, years[1:])}
+    return 2 if len(years) >= 3 and gaps == {2} else 1
+
+
+def _series_for(series: list[dict[str, Any]], year: int, link: str | None) -> dict[str, Any] | None:
+    """The series holding ``year``, preferring the one whose edition link matches."""
     for s in series:
         confs = {c.get("year"): c for c in s.get("confs") or []}
         if year in confs and (link is None or confs[year].get("link") == link or len(series) == 1):
-            return confs[year], confs.get(year - 1)
-    return None, None
+            return s
+    return None
 
 
-def _shift_year(due: str) -> str:
+def _conf_for(series: list[dict[str, Any]], year: int, link: str | None) -> tuple[dict | None, dict | None]:
+    """The edition for ``year`` (preferring the one whose link matches) and the one before it.
+
+    "Before" is one series gap back: two years for a venue held every other year.
+    """
+    s = _series_for(series, year, link)
+    if s is None:
+        return None, None
+    confs = {c.get("year"): c for c in s.get("confs") or []}
+    return confs[year], confs.get(year - edition_gap(s))
+
+
+def _shift_year(due: str, years: int = 1) -> str:
     t = datetime.fromisoformat(due)
     try:
-        t2 = t.replace(year=t.year + 1)
+        t2 = t.replace(year=t.year + years)
     except ValueError:  # 29 February
-        t2 = t.replace(year=t.year + 1, day=28)
+        t2 = t.replace(year=t.year + years, day=28)
     return t2.isoformat(timespec="seconds")
 
 
-def _estimate(prev: list[dict[str, Any]]) -> list[dict[str, Any]]:
-    return [{**d, "due": _shift_year(d["due"]), "estimated": True} for d in prev]
+def _estimate(prev: list[dict[str, Any]], years: int = 1) -> list[dict[str, Any]]:
+    return [{**d, "due": _shift_year(d["due"], years), "estimated": True} for d in prev]
 
 
 def _passed(deadlines: list[dict[str, Any]], today: date) -> bool:
@@ -178,6 +217,11 @@ def _checked(deadlines: Iterable[dict[str, Any]]) -> bool:
     return any("source_url" in d for d in deadlines)
 
 
+def _projected(ed: dict[str, Any]) -> bool:
+    own = ed.get("deadlines") or []
+    return bool(own) and all(d.get("estimated") for d in own)
+
+
 def seed_deadlines(
     venues: list[dict[str, Any]], ccf_root: Path, today: date
 ) -> tuple[list[dict[str, Any]], dict[str, list[str]]]:
@@ -186,6 +230,12 @@ def seed_deadlines(
     Only editions whose ``source_url`` points into ccf-deadlines are touched.
     An edition with a checked deadline (one carrying its own ``source_url``)
     is never overwritten. An estimate never replaces an edition that exists.
+
+    Estimates step by the series' gap (:func:`edition_gap`): a venue held
+    every other year is estimated from two years before and projected two
+    years on. An edition this module projected earlier (every deadline
+    estimated, and no ccf-deadlines entry for its year) is projected afresh on
+    each run; if it no longer falls on the venue's cadence it is dropped.
 
     Args:
         venues: Venue records; not modified.
@@ -197,9 +247,12 @@ def seed_deadlines(
         ``(updated, report)``. ``updated`` holds changed venues only. ``report``
         lists venue ids under ``seeded``, ``estimated``, ``unchanged``,
         ``kept_checked``, ``missing`` (file or edition year not found) and
-        ``no_dates`` (only TBD, and no year before to estimate from).
+        ``no_dates`` (only TBD, and nothing earlier to estimate from), and
+        under ``dropped`` each projected edition removed, as ``"<id> <year>"``
+        (reported beside the venue's status, not instead of it).
     """
-    report: dict[str, list[str]] = {k: [] for k in ("seeded", "estimated", "unchanged", "kept_checked", "missing", "no_dates")}
+    keys = ("seeded", "estimated", "unchanged", "kept_checked", "missing", "no_dates", "dropped")
+    report: dict[str, list[str]] = {k: [] for k in keys}
     updated = []
     for v in sorted(venues, key=lambda v: v["id"]):
         eds = v.get("editions") or []
@@ -207,26 +260,35 @@ def seed_deadlines(
         if not ccf_eds:
             continue
         new = copy.deepcopy(v)
-        new_eds = new["editions"]
         status = "unchanged"
+        gap = 1
+        # Set aside this module's own projections; they are rebuilt below.
+        old_projections: dict[int, dict[str, Any]] = {}
+        for ed in [e for e in new["editions"] if _ccf_path(ccf_root, e.get("source_url", ""))]:
+            path = _ccf_path(ccf_root, ed["source_url"])
+            series = _load(path) if path and path.exists() else []
+            if _projected(ed) and _series_for(series, ed["year"], None) is None:
+                old_projections[ed["year"]] = ed
+        new["editions"] = [e for e in new["editions"] if all(e is not o for o in old_projections.values())]
+        new_eds = new["editions"]
         for ed in [e for e in new_eds if _ccf_path(ccf_root, e.get("source_url", ""))]:
-            if _checked(ed.get("deadlines") or []):
-                status = "kept_checked"
-                continue
             path = _ccf_path(ccf_root, ed["source_url"])
             if not path or not path.exists():
                 status = "missing"
                 continue
+            s = _series_for(_load(path), ed["year"], ed.get("url"))
+            if s is not None:
+                gap = edition_gap(s)
+            if _checked(ed.get("deadlines") or []):
+                status = "kept_checked"
+                continue
             conf, prev = _conf_for(_load(path), ed["year"], ed.get("url"))
             if conf is None:
-                # An edition this module projected has no ccf-deadlines entry yet; that is expected.
-                own = ed.get("deadlines") or []
-                if not (own and all(d.get("estimated") for d in own)):
-                    status = "missing"
+                status = "missing"
                 continue
             dl, _ = timeline_deadlines(conf)
             if not dl:
-                dl = _estimate(timeline_deadlines(prev)[0]) if prev else []
+                dl = _estimate(timeline_deadlines(prev)[0], ed["year"] - prev["year"]) if prev else []
                 if not dl:
                     status = "no_dates"
                     continue
@@ -234,28 +296,34 @@ def seed_deadlines(
                 ed["deadlines"] = dl
                 ed["verified"] = today.isoformat()
                 status = "estimated" if any(d.get("estimated") for d in dl) else "seeded"
-        # Project the next edition when the newest one is over.
-        newest = max(new_eds, key=lambda e: e["year"])
-        years = {e["year"] for e in new_eds}
+        # Project the next edition, one gap on, when the newest one is over.
+        newest = max(new_eds, key=lambda e: e["year"]) if new_eds else None
+        target = newest["year"] + gap if newest else None
         if (
-            _ccf_path(ccf_root, newest.get("source_url", ""))
+            newest
+            and _ccf_path(ccf_root, newest.get("source_url", ""))
             and _passed(newest.get("deadlines") or [], today)
-            and newest["year"] + 1 not in years
+            and target not in {e["year"] for e in new_eds}
         ):
-            # Prefer ccf-deadlines' own entry for next year; estimate only if it has no dates.
+            # Prefer ccf-deadlines' own entry for that year; estimate only if it has no dates.
             path = _ccf_path(ccf_root, newest["source_url"])
-            conf, _ = _conf_for(_load(path), newest["year"] + 1, None) if path and path.exists() else (None, None)
+            conf, _ = _conf_for(_load(path), target, None) if path and path.exists() else (None, None)
             dl = timeline_deadlines(conf)[0] if conf else []
             if not dl:
                 base = [{k: x for k, x in d.items() if k not in ("source_url", "verified")} for d in newest["deadlines"]]
-                dl = _estimate(base)
-            nxt: dict[str, Any] = {"year": newest["year"] + 1}
+                dl = _estimate(base, gap)
+            nxt: dict[str, Any] = {"year": target}
             if conf and conf.get("link"):
                 nxt["url"] = str(conf["link"])
             nxt.update(source_url=newest["source_url"], verified=today.isoformat(), deadlines=dl)
+            old = old_projections.pop(target, None)
+            if old is not None and {**old, "verified": None} == {**nxt, "verified": None}:
+                nxt = old  # the same projection: keep the date it was first made
+            else:
+                status = "estimated" if any(d.get("estimated") for d in dl) else "seeded"
             new_eds.append(nxt)
-            new_eds.sort(key=lambda e: e["year"])
-            status = "estimated" if any(d.get("estimated") for d in dl) else "seeded"
+        report["dropped"] += [f"{v['id']} {year}" for year in sorted(old_projections)]
+        new_eds.sort(key=lambda e: e["year"])
         report[status].append(v["id"])
         if new != v:
             updated.append(new)

@@ -164,7 +164,7 @@ def venue_events(venue: dict[str, Any], generated: str, kinds: tuple[str, ...] |
                 title += f" ({d['label']})"
             if d.get("estimated"):
                 title += " (estimated)"
-                how = "Estimated from last year's date; not announced yet."
+                how = "Estimated from the previous edition's date; not announced yet."
             elif d.get("source_url"):
                 how = "Found on the venue's own page."
             else:

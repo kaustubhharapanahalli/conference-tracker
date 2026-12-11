@@ -39,15 +39,15 @@ editions:
     timezone_label: UTC-8
     source_url: https://eccv.ecva.net/Conferences/2026/CallForPapers
     verified: '2026-12-10'
-- year: 2027
+- year: 2028
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/eccv.yml
-  verified: '2026-12-10'
+  verified: '2026-12-11'
   deadlines:
   - kind: abstract
-    due: '2027-02-26T14:00:00-08:00'
+    due: '2028-02-26T14:00:00-08:00'
     timezone_label: UTC-8
     estimated: true
   - kind: paper
-    due: '2027-03-05T14:00:00-08:00'
+    due: '2028-03-05T14:00:00-08:00'
     timezone_label: UTC-8
     estimated: true

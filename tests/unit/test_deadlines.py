@@ -10,6 +10,7 @@ from conftrack.deadlines import (
     UnknownTimezone,
     apply_checks,
     date_on_page,
+    edition_gap,
     seed_deadlines,
     timeline_deadlines,
     utc_offset,
@@ -300,3 +301,116 @@ def test_ccf_dates_replace_an_earlier_estimate(tmp_path):
         {"kind": "paper", "due": "2027-03-01T23:59:59-12:00", "timezone_label": "AoE"}
     ]
     assert report["seeded"] == ["espd"]
+
+
+# --- venues held every other year (card #21) ---------------------------------
+
+BIENNIAL = """
+- title: EBCV
+  description: Example Biennial Conference on Vision
+  confs:
+    - year: 2022
+      id: ebcv22
+      link: https://ebcv2022.example.org/
+      timeline:
+        - deadline: '2022-03-07 23:59:59'
+      timezone: AoE
+    - year: 2024
+      id: ebcv24
+      link: https://ebcv2024.example.org/
+      timeline:
+        - abstract_deadline: '2024-02-29 23:59:59'
+          deadline: '2024-03-07 23:59:59'
+      timezone: AoE
+    - year: 2026
+      id: ebcv26
+      link: https://ebcv2026.example.org/
+      timeline:
+        - abstract_deadline: '{a26}'
+          deadline: '{d26}'
+      timezone: AoE
+"""
+
+
+def biennial_root(tmp_path: Path, a26: str = "2026-02-26 23:59:59", d26: str = "2026-03-05 23:59:59") -> Path:
+    f = tmp_path / "ccf/conference/AI/ebcv.yml"
+    f.parent.mkdir(parents=True)
+    f.write_text(BIENNIAL.format(a26=a26, d26=d26))
+    return tmp_path / "ccf"
+
+
+def bvenue(*eds: dict) -> dict:
+    v = venue()
+    v.update(id="ebcv", name="Example Biennial Conference on Vision", acronym="EBCV")
+    src = f"{CCF_BLOB}/conference/AI/ebcv.yml"
+    v["editions"] = [{"source_url": src, "verified": "2026-12-01", **e} for e in eds]
+    return v
+
+
+@pytest.mark.parametrize(
+    ("years", "gap"),
+    [
+        ([2022, 2024, 2026], 2),
+        ([2026, 2022, 2024, 2024], 2),  # order and repeats do not matter
+        ([2021, 2022, 2023], 1),
+        ([2024, 2026], 1),  # two editions are not a pattern
+        ([2019, 2021, 2022, 2024], 1),  # mixed gaps: treated as yearly
+        ([2025], 1),
+    ],
+)
+def test_edition_gap_is_two_only_for_a_steady_every_other_year_history(years, gap):
+    assert edition_gap({"confs": [{"year": y} for y in years]}) == gap
+
+
+def test_every_other_year_venue_is_projected_two_years_on_not_one(tmp_path):
+    updated, report = seed_deadlines([bvenue({"year": 2026, "url": "https://ebcv2026.example.org/"})], biennial_root(tmp_path), TODAY)
+    eds = {e["year"]: e for e in updated[0]["editions"]}
+    assert sorted(eds) == [2026, 2028]
+    assert [(d["kind"], d["due"], d["estimated"]) for d in eds[2028]["deadlines"]] == [
+        ("abstract", "2028-02-26T23:59:59-12:00", True),
+        ("paper", "2028-03-05T23:59:59-12:00", True),
+    ]
+    assert report["estimated"] == ["ebcv"]
+    validate_venue(updated[0])
+
+
+def test_undated_every_other_year_edition_is_estimated_from_two_years_before(tmp_path):
+    # Like ICCV 2027: listed without dates; the edition before it is 2025, not 2026.
+    root = biennial_root(tmp_path, a26="TBD", d26="TBD")
+    updated, report = seed_deadlines([bvenue({"year": 2026, "url": "https://ebcv2026.example.org/"})], root, TODAY)
+    ds = updated[0]["editions"][0]["deadlines"]
+    # 29 February 2024 has no 2026 counterpart, so it moves to the 28th.
+    assert [(d["due"], d["estimated"]) for d in ds] == [("2026-02-28T23:59:59-12:00", True), ("2026-03-07T23:59:59-12:00", True)]
+    assert report["estimated"] == ["ebcv"]
+
+
+def test_an_estimated_edition_off_the_cadence_is_dropped_and_reported(tmp_path):
+    # Like ECCV 2027: projected by an earlier run that assumed a yearly venue.
+    real = {"year": 2026, "url": "https://ebcv2026.example.org/"}
+    stale = {"year": 2027, "deadlines": [{"kind": "paper", "due": "2027-03-05T23:59:59-12:00", "timezone_label": "AoE", "estimated": True}]}
+    updated, report = seed_deadlines([bvenue(real, stale)], biennial_root(tmp_path), TODAY)
+    assert [e["year"] for e in updated[0]["editions"]] == [2026, 2028]
+    assert report["dropped"] == ["ebcv 2027"]
+
+
+def test_every_other_year_seeding_is_idempotent_and_keeps_the_checked_date(tmp_path):
+    root = biennial_root(tmp_path)
+    first, _ = seed_deadlines([bvenue({"year": 2026, "url": "https://ebcv2026.example.org/"})], root, TODAY)
+    later = date(2026, 12, 20)
+    again, report = seed_deadlines(first, root, later)
+    assert again == [] and report["unchanged"] == ["ebcv"] and report["dropped"] == []
+
+
+def test_guard_an_off_cadence_edition_with_any_real_date_is_kept(tmp_path):
+    real = {"year": 2026, "url": "https://ebcv2026.example.org/"}
+    typed = {"year": 2027, "deadlines": [{"kind": "paper", "due": "2027-03-05T23:59:59-12:00", "timezone_label": "AoE"}]}
+    updated, report = seed_deadlines([bvenue(real, typed)], biennial_root(tmp_path), TODAY)
+    out = updated[0] if updated else bvenue(real, typed)
+    assert typed in [{k: e[k] for k in typed} for e in out["editions"]]
+    assert report["dropped"] == []
+
+
+def test_a_yearly_venue_still_projects_one_year_on(tmp_path):
+    # The ESPD fixture lists 2026 and 2027 only: no every-other-year pattern.
+    updated, _ = seed_deadlines([venue(2026, "https://espd2026.example.org/")], ccf_root(tmp_path, d27="TBD"), TODAY)
+    assert [e["year"] for e in updated[0]["editions"]] == [2026, 2027]
