@@ -19,6 +19,19 @@ ranks:
   current: true
   raw: A
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
+tracks:
+- kind: tool-demo
+  name: Posters and Demonstrations
+  url: https://assets26.sigaccess.org/posters_and_demos.html
+  accepts_software: true
+  source_url: https://assets26.sigaccess.org/posters_and_demos.html
+  verified: '2026-12-11'
+- kind: other
+  name: Experience Reports
+  url: https://assets26.sigaccess.org/experience_reports.html
+  accepts_software: false
+  source_url: https://assets26.sigaccess.org/experience_reports.html
+  verified: '2026-12-11'
 editions:
 - year: 2021
   url: https://assets21.sigaccess.org/

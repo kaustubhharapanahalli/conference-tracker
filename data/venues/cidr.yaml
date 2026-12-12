@@ -19,6 +19,13 @@ ranks:
   current: true
   raw: A
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
+tracks:
+- kind: tool-demo
+  name: Demos
+  url: https://www.cidrdb.org/cidr2027/cfp.html
+  accepts_software: true
+  source_url: https://www.cidrdb.org/cidr2027/cfp.html
+  verified: '2026-12-11'
 editions:
 - year: 2021
   url: https://www.cidrdb.org/cidr2021/

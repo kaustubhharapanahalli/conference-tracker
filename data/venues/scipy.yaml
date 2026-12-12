@@ -1,0 +1,13 @@
+id: scipy
+name: SciPy Conference
+acronym: SciPy
+type: conference
+homepage:
+  url: https://conference.scipy.org/
+  source_url: https://conference.scipy.org/
+  verified: '2026-12-11'
+categories:
+- node: computational-science
+  source_url: https://conference.scipy.org/
+  verified: '2026-12-11'
+  basis: hand

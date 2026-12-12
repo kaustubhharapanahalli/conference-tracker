@@ -19,3 +19,28 @@ ranks:
   current: true
   raw: A*
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
+tracks:
+- kind: datasets-benchmarks
+  name: Datasets and Benchmarks Track
+  url: https://kdd2027.kdd.org/datasets-and-benchmarks-track-call-for-papers/
+  accepts_software: true
+  source_url: https://kdd2027.kdd.org/datasets-and-benchmarks-track-call-for-papers/
+  verified: '2026-12-11'
+- kind: industry
+  name: Applied Data Science (ADS) Track
+  url: https://kdd2027.kdd.org/applied-data-science-ads-track-call-for-papers/
+  accepts_software: false
+  source_url: https://kdd2027.kdd.org/applied-data-science-ads-track-call-for-papers/
+  verified: '2026-12-11'
+- kind: artifact-evaluation
+  name: Artifacts Available badge (artifact evaluation committee, ACM Digital Library)
+  url: https://kdd2027.kdd.org/datasets-and-benchmarks-track-call-for-papers/
+  accepts_software: false
+  source_url: https://kdd2027.kdd.org/datasets-and-benchmarks-track-call-for-papers/
+  verified: '2026-12-11'
+- kind: other
+  name: AI for Sciences Track
+  url: https://kdd2027.kdd.org/ai4sciences-track-call-for-papers/
+  accepts_software: false
+  source_url: https://kdd2027.kdd.org/
+  verified: '2026-12-11'

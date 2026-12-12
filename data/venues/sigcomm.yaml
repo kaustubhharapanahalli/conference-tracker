@@ -19,6 +19,19 @@ ranks:
   current: true
   raw: A*
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
+tracks:
+- kind: artifact-evaluation
+  name: Call for Artifacts
+  url: https://conferences.sigcomm.org/sigcomm/2026/artifacts/
+  accepts_software: false
+  source_url: https://conferences.sigcomm.org/sigcomm/2026/artifacts/
+  verified: '2026-12-11'
+- kind: tool-demo
+  name: Posters & Demos
+  url: https://conferences.sigcomm.org/sigcomm/2026/posters/
+  accepts_software: true
+  source_url: https://conferences.sigcomm.org/sigcomm/2026/posters/
+  verified: '2026-12-11'
 editions:
 - year: 2021
   url: http://conferences.sigcomm.org/sigcomm/2021/

@@ -15,6 +15,49 @@ ranks:
   current: true
   raw: A
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
+tracks:
+- kind: tool-demo
+  name: Tool Demonstration Track
+  url: https://conf.researchr.org/track/icsme-2027/icsme-2027-tool-demonstration
+  accepts_software: true
+  source_url: https://conf.researchr.org/track/icsme-2027/icsme-2027-tool-demonstration
+  verified: '2026-12-11'
+- kind: datasets-benchmarks
+  name: Benchmark & Dataset Track
+  url: https://conf.researchr.org/track/icsme-2027/icsme-2027-benchmark---dataset-track
+  accepts_software: true
+  source_url: https://conf.researchr.org/track/icsme-2027/icsme-2027-benchmark---dataset-track
+  verified: '2026-12-11'
+- kind: artifact-evaluation
+  name: Artifact Evaluation
+  url: https://conf.researchr.org/track/icsme-2027/icsme-2027-artifact
+  accepts_software: false
+  source_url: https://conf.researchr.org/track/icsme-2027/icsme-2027-artifact
+  verified: '2026-12-11'
+- kind: industry
+  name: Industry Track
+  url: https://conf.researchr.org/track/icsme-2027/icsme-2027-industry-track
+  accepts_software: false
+  source_url: https://conf.researchr.org/home/icsme-2027
+  verified: '2026-12-11'
+- kind: short-paper
+  name: Visions and Emerging Results Track
+  url: https://conf.researchr.org/track/icsme-2027/icsme-2027-nier
+  accepts_software: false
+  source_url: https://conf.researchr.org/home/icsme-2027
+  verified: '2026-12-11'
+- kind: doctoral
+  name: Doctoral Symposium
+  url: https://conf.researchr.org/track/icsme-2027/icsme-2027-doctoral-symposium
+  accepts_software: false
+  source_url: https://conf.researchr.org/home/icsme-2027
+  verified: '2026-12-11'
+- kind: other
+  name: Registered Reports
+  url: https://conf.researchr.org/track/icsme-2027/icsme-2027-registered-reports
+  accepts_software: false
+  source_url: https://conf.researchr.org/home/icsme-2027
+  verified: '2026-12-11'
 editions:
 - year: 2021
   url: https://icsme2021.github.io/

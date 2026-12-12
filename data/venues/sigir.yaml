@@ -14,6 +14,43 @@ ranks:
   current: true
   raw: A*
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
+tracks:
+- kind: datasets-benchmarks
+  name: Resources Track
+  url: https://sigir2027.org/pages/submit-resource.html
+  accepts_software: true
+  source_url: https://sigir2027.org/pages/submit-resource.html
+  verified: '2026-12-11'
+- kind: other
+  name: Reproducibility and Replicability Track
+  url: https://sigir2027.org/pages/submit-reproducibility.html
+  accepts_software: false
+  source_url: https://sigir2027.org/pages/submit-reproducibility.html
+  verified: '2026-12-11'
+- kind: tool-demo
+  name: Demonstrations Track
+  url: https://sigir2027.org/pages/submit-demo.html
+  accepts_software: true
+  source_url: https://sigir2027.org/pages/submit-demo.html
+  verified: '2026-12-11'
+- kind: industry
+  name: Industry Track
+  url: https://sigir2027.org/pages/submit-industry.html
+  accepts_software: true
+  source_url: https://sigir2027.org/pages/submit-industry.html
+  verified: '2026-12-11'
+- kind: short-paper
+  name: Short Papers Track
+  url: https://sigir2027.org/pages/submit-short.html
+  accepts_software: false
+  source_url: https://sigir2027.org/pages/submit-tracks.html
+  verified: '2026-12-11'
+- kind: doctoral
+  name: Doctoral Colloquium
+  url: https://sigir2027.org/pages/submit-dc.html
+  accepts_software: false
+  source_url: https://sigir2027.org/pages/submit-tracks.html
+  verified: '2026-12-11'
 editions:
 - year: 2021
   url: http://sigir.org/sigir2021/

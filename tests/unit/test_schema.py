@@ -22,7 +22,8 @@ FULL = {
          "raw": "A*", "source": "CORE portal export"},
         {"system": "h5-index", "value": 371, "year": 2025, "source": "https://scholar.google.com"},
     ],
-    "tracks": [{"kind": "datasets-benchmarks", "name": "Datasets and Benchmarks", "accepts_software": True}],
+    "tracks": [{"kind": "datasets-benchmarks", "name": "Datasets and Benchmarks", "accepts_software": True,
+                "source_url": "https://neurips.cc/Conferences/2026/CallForDatasetsBenchmarks", "verified": "2026-12-11"}],
     "editions": [
         {
             "year": 2026,
@@ -266,6 +267,13 @@ def test_possible_acceptance_counts_are_valid():
 
 
 # Card #14, #15, #16: tracks, journals and workshops carry their own evidence.
+
+@pytest.mark.parametrize("missing", ["source_url", "verified"])
+def test_track_requires_its_source(missing):
+    v = copy.deepcopy(FULL)
+    del v["tracks"][0][missing]
+    with pytest.raises(VenueInvalid, match="tracks"):
+        validate_venue(v)
 
 
 JOURNAL = {

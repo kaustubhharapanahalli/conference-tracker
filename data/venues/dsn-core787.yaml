@@ -36,6 +36,25 @@ ranks:
   current: true
   raw: A
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
+tracks:
+- kind: artifact-evaluation
+  name: Artifacts Track
+  url: https://dsn2027-berlin.github.io/call-for-artifacts/
+  accepts_software: false
+  source_url: https://dsn2027-berlin.github.io/call-for-artifacts/
+  verified: '2026-12-11'
+- kind: industry
+  name: Industry Track
+  url: https://dsn2027-berlin.github.io/industry-track/
+  accepts_software: true
+  source_url: https://dsn2027-berlin.github.io/industry-track/
+  verified: '2026-12-11'
+- kind: short-paper
+  name: 'Disrupt 27: Disruptive Ideas and New Interdisciplinary Results'
+  url: https://dsn2027-berlin.github.io/disrupt/
+  accepts_software: false
+  source_url: https://dsn2027-berlin.github.io/disrupt/
+  verified: '2026-12-11'
 editions:
 - year: 2021
   url: https://www.dependability.org/dsn2021/

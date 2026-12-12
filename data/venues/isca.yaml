@@ -21,6 +21,19 @@ ranks:
   current: true
   raw: A*
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
+tracks:
+- kind: artifact-evaluation
+  name: Artifact Evaluation
+  url: https://iscaconf.org/isca2026/submit/artifactevaluation.php
+  accepts_software: false
+  source_url: https://iscaconf.org/isca2026/submit/artifactevaluation.php
+  verified: '2026-12-11'
+- kind: industry
+  name: Industry Track
+  url: https://iscaconf.org/isca2026/submit/industry.php
+  accepts_software: false
+  source_url: https://iscaconf.org/isca2026/submit/industry.php
+  verified: '2026-12-11'
 editions:
 - year: 2021
   url: https://www.iscaconf.org/isca2021/

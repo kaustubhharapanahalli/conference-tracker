@@ -15,6 +15,31 @@ ranks:
   current: true
   raw: A
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
+tracks:
+- kind: datasets-benchmarks
+  name: Data and Tool Showcase Track
+  url: https://2027.msrconf.org/track/msr-2027-data-and-tool-showcase-track
+  accepts_software: true
+  source_url: https://2027.msrconf.org/track/msr-2027-data-and-tool-showcase-track
+  verified: '2026-12-11'
+- kind: industry
+  name: Industry Track
+  url: https://2027.msrconf.org/track/msr-2027-industry-track
+  accepts_software: false
+  source_url: https://conf.researchr.org/home/msr-2027
+  verified: '2026-12-11'
+- kind: other
+  name: Mining Challenge
+  url: https://2027.msrconf.org/track/msr-2027-mining-challenge
+  accepts_software: false
+  source_url: https://conf.researchr.org/home/msr-2027
+  verified: '2026-12-11'
+- kind: other
+  name: Registered Reports
+  url: https://2027.msrconf.org/track/msr-2027-registered-reports
+  accepts_software: false
+  source_url: https://conf.researchr.org/home/msr-2027
+  verified: '2026-12-11'
 editions:
 - year: 2021
   url: https://2021.msrconf.org/

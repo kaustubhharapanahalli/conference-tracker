@@ -23,6 +23,25 @@ ranks:
   current: true
   raw: A*
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
+tracks:
+- kind: tool-demo
+  name: System Demonstrations
+  url: https://2026.aclweb.org/calls/system_demonstration/
+  accepts_software: true
+  source_url: https://2026.aclweb.org/calls/system_demonstration/
+  verified: '2026-12-11'
+- kind: industry
+  name: Industry Track
+  url: https://2026.aclweb.org/calls/industry_track/
+  accepts_software: false
+  source_url: https://2026.aclweb.org/calls/industry_track/
+  verified: '2026-12-11'
+- kind: doctoral
+  name: Student Research Workshop
+  url: https://2026.aclweb.org/calls/student_research_workshop/
+  accepts_software: false
+  source_url: https://2026.aclweb.org/calls/system_demonstration/
+  verified: '2026-12-11'
 editions:
 - year: 2021
   url: https://2021.aclweb.org/

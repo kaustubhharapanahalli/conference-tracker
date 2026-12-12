@@ -19,6 +19,43 @@ ranks:
   current: true
   raw: A
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
+tracks:
+- kind: industry
+  name: Applied Research Papers
+  url: https://cikm2026.diag.uniroma1.it/applied-research-papers/
+  accepts_software: true
+  source_url: https://cikm2026.diag.uniroma1.it/applied-research-papers/
+  verified: '2026-12-11'
+- kind: datasets-benchmarks
+  name: Resource Papers
+  url: https://cikm2026.diag.uniroma1.it/resource-papers/
+  accepts_software: true
+  source_url: https://cikm2026.diag.uniroma1.it/resource-papers/
+  verified: '2026-12-11'
+- kind: tool-demo
+  name: Demonstration Papers
+  url: https://cikm2026.diag.uniroma1.it/demonstration-papers/
+  accepts_software: true
+  source_url: https://cikm2026.diag.uniroma1.it/demonstration-papers/
+  verified: '2026-12-11'
+- kind: industry
+  name: Industry Day Talks
+  url: https://cikm2026.diag.uniroma1.it/industry-day-talks/
+  accepts_software: false
+  source_url: https://cikm2026.diag.uniroma1.it/resource-papers/
+  verified: '2026-12-11'
+- kind: short-paper
+  name: Short Research Papers
+  url: https://cikm2026.diag.uniroma1.it/short-research-papers/
+  accepts_software: false
+  source_url: https://cikm2026.diag.uniroma1.it/resource-papers/
+  verified: '2026-12-11'
+- kind: doctoral
+  name: PhD Symposium
+  url: https://cikm2026.diag.uniroma1.it/phd-symposium/
+  accepts_software: false
+  source_url: https://cikm2026.diag.uniroma1.it/resource-papers/
+  verified: '2026-12-11'
 editions:
 - year: 2020
   url: https://www.cikm2020.org/

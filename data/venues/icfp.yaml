@@ -18,6 +18,13 @@ ranks:
   current: true
   raw: A
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
+tracks:
+- kind: artifact-evaluation
+  name: ICFP Artifacts
+  url: https://icfp26.sigplan.org/track/icfp-2026-icfp-artifacts
+  accepts_software: false
+  source_url: https://icfp26.sigplan.org/track/icfp-2026-icfp-artifacts
+  verified: '2026-12-11'
 editions:
 - year: 2021
   url: https://icfp21.sigplan.org/

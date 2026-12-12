@@ -18,6 +18,25 @@ ranks:
   current: true
   raw: A*
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
+tracks:
+- kind: tool-demo
+  name: University Demonstration at DAC (UDDAC)
+  url: https://dac.com/2027/program/uddac-2027-37th-acm-sigda-ieee-ceda-university-demonstration-at-dac-the-chips-to-systems-conference
+  accepts_software: true
+  source_url: https://dac.com/2027/program/uddac-2027-37th-acm-sigda-ieee-ceda-university-demonstration-at-dac-the-chips-to-systems-conference
+  verified: '2026-12-11'
+- kind: industry
+  name: Engineering Track Presentations
+  url: https://dac.com/2027/program/engineering-track-presentations
+  accepts_software: false
+  source_url: https://dac.com/2027/program/engineering-track-presentations
+  verified: '2026-12-11'
+- kind: doctoral
+  name: Ph.D. Forum
+  url: https://dac.com/2027/phd-forum
+  accepts_software: false
+  source_url: https://dac.com/2027/phd-forum
+  verified: '2026-12-11'
 editions:
 - year: 2021
   url: https://dac.com/58th-dac

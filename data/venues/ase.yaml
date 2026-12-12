@@ -18,6 +18,37 @@ ranks:
   current: true
   raw: A*
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
+tracks:
+- kind: tool-demo
+  name: Tools and Datasets
+  url: https://conf.researchr.org/track/ase-2026/ase-2026-tools-and-data-sets
+  accepts_software: true
+  source_url: https://conf.researchr.org/track/ase-2026/ase-2026-tools-and-data-sets
+  verified: '2026-12-11'
+- kind: artifact-evaluation
+  name: Artifact Evaluation
+  url: https://conf.researchr.org/track/ase-2026/ase-2026-artifact-evaluation
+  accepts_software: false
+  source_url: https://conf.researchr.org/track/ase-2026/ase-2026-artifact-evaluation
+  verified: '2026-12-11'
+- kind: industry
+  name: Industry Showcase
+  url: https://conf.researchr.org/track/ase-2026/ase-2026-industry-showcase
+  accepts_software: false
+  source_url: https://conf.researchr.org/home/ase-2026
+  verified: '2026-12-11'
+- kind: short-paper
+  name: NIER
+  url: https://conf.researchr.org/track/ase-2026/ase-2026-nier
+  accepts_software: false
+  source_url: https://conf.researchr.org/home/ase-2026
+  verified: '2026-12-11'
+- kind: doctoral
+  name: Doctoral Symposium
+  url: https://conf.researchr.org/track/ase-2026/ase-2026-doctoral-symposium
+  accepts_software: false
+  source_url: https://conf.researchr.org/home/ase-2026
+  verified: '2026-12-11'
 editions:
 - year: 2021
   url: https://conf.researchr.org/home/ase-2021

@@ -14,6 +14,31 @@ ranks:
   current: true
   raw: A*
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
+tracks:
+- kind: tool-demo
+  name: Demonstrations Track
+  url: https://icde2027.github.io/cf-demonstrations.html
+  accepts_software: true
+  source_url: https://icde2027.github.io/cf-demonstrations.html
+  verified: '2026-12-11'
+- kind: industry
+  name: Industry and Application Track
+  url: https://icde2027.github.io/cf-industry-track.html
+  accepts_software: true
+  source_url: https://icde2027.github.io/cf-industry-track.html
+  verified: '2026-12-11'
+- kind: datasets-benchmarks
+  name: Experimental, Analysis, and Benchmark (EAB)
+  url: https://icde2027.github.io/cf-research-papers.html
+  accepts_software: true
+  source_url: https://icde2027.github.io/cf-research-papers.html
+  verified: '2026-12-11'
+- kind: doctoral
+  name: Ph.D. Symposium
+  url: https://icde2027.github.io/cf-phd-symposium.html
+  accepts_software: false
+  source_url: https://icde2027.github.io/
+  verified: '2026-12-11'
 editions:
 - year: 2021
   url: https://icde2021.gr/

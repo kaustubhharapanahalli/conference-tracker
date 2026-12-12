@@ -24,6 +24,13 @@ ranks:
   current: true
   raw: A*
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
+tracks:
+- kind: other
+  name: Late Breaking Results
+  url: https://2026.ieee-icra.org/contribute/call-for-late-breaking-results/
+  accepts_software: false
+  source_url: https://2026.ieee-icra.org/contribute/call-for-late-breaking-results/
+  verified: '2026-12-11'
 editions:
 - year: 2021
   url: https://web.archive.org/web/20210615211913/http://ieee-icra.org/

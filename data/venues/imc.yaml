@@ -23,6 +23,13 @@ ranks:
   current: true
   raw: A
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
+tracks:
+- kind: other
+  name: Replicability Track
+  url: https://conferences.sigcomm.org/imc/2027/cfp/
+  accepts_software: false
+  source_url: https://conferences.sigcomm.org/imc/2027/cfp/
+  verified: '2026-12-11'
 editions:
 - year: 2021
   url: https://conferences.sigcomm.org/imc/2021/

@@ -1,0 +1,24 @@
+id: joss
+name: Journal of Open Source Software
+acronym: JOSS
+type: journal
+publisher: Open Journals
+homepage:
+  url: https://joss.theoj.org/
+  source_url: https://joss.theoj.org/about
+  verified: '2026-12-11'
+categories:
+- node: software-engineering
+  source_url: https://joss.theoj.org/about
+  verified: '2026-12-11'
+  basis: hand
+tracks:
+- kind: main
+  name: Software papers
+  accepts_software: true
+  source_url: https://joss.theoj.org/about
+  verified: '2026-12-11'
+journal:
+  rolling: true
+  source_url: https://joss.theoj.org/about
+  verified: '2026-12-11'

@@ -14,6 +14,31 @@ ranks:
   current: true
   raw: A
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
+tracks:
+- kind: tool-demo
+  name: SPLASH/ISSTA Tool Demonstrations
+  url: https://conf.researchr.org/track/issta-2026/splash-issta-2026-posters-and-tool-demonstrations
+  accepts_software: true
+  source_url: https://conf.researchr.org/track/issta-2026/splash-issta-2026-posters-and-tool-demonstrations
+  verified: '2026-12-11'
+- kind: artifact-evaluation
+  name: Artifact evaluation
+  url: https://conf.researchr.org/track/issta-2026/issta-2026-artifact-evaluation
+  accepts_software: false
+  source_url: https://conf.researchr.org/track/issta-2026/issta-2026-artifact-evaluation
+  verified: '2026-12-11'
+- kind: industry
+  name: REBASE industry track
+  url: https://conf.researchr.org/track/issta-2026/splash-issta-2026-rebase-industry-track
+  accepts_software: false
+  source_url: https://conf.researchr.org/home/issta-2026
+  verified: '2026-12-11'
+- kind: doctoral
+  name: Doctoral symposium
+  url: https://conf.researchr.org/track/issta-2026/splash-issta-2026-doctoral-symposium
+  accepts_software: false
+  source_url: https://conf.researchr.org/home/issta-2026
+  verified: '2026-12-11'
 editions:
 - year: 2021
   url: https://conf.researchr.org/home/issta-2021

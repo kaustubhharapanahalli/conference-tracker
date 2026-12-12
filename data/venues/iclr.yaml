@@ -31,6 +31,13 @@ ranks:
   current: true
   raw: A*
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
+tracks:
+- kind: other
+  name: Blogposts Track
+  url: https://iclr.cc/Conferences/2027/CallForBlogPosts
+  accepts_software: false
+  source_url: https://iclr.cc/Conferences/2027/CallForBlogPosts
+  verified: '2026-12-11'
 editions:
 - year: 2021
   url: https://iclr.cc/Conferences/2021

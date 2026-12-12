@@ -14,6 +14,13 @@ ranks:
   current: true
   raw: A
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
+tracks:
+- kind: artifact-evaluation
+  name: Artifact Evaluation (ACM reproducibility badges)
+  url: https://conferences.sigcomm.org/co-next/2026/#!/artifact-submission
+  accepts_software: false
+  source_url: https://conferences2.sigcomm.org/co-next/2026/partials/cfp.html
+  verified: '2026-12-11'
 editions:
 - year: 2021
   url: https://conferences2.sigcomm.org/co-next/2021/#!/home

@@ -19,6 +19,19 @@ ranks:
   current: true
   raw: A*
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
+tracks:
+- kind: datasets-benchmarks
+  name: Datasets, Evaluations and Benchmarks (main-track contribution type)
+  url: https://icml.cc/Conferences/2027/ContributionTypes
+  accepts_software: true
+  source_url: https://icml.cc/Conferences/2027/ContributionTypes
+  verified: '2026-12-11'
+- kind: other
+  name: Position Papers
+  url: https://icml.cc/Conferences/2027/CallForPositionPapers
+  accepts_software: false
+  source_url: https://icml.cc/Conferences/2027/CallForPositionPapers
+  verified: '2026-12-11'
 editions:
 - year: 2021
   url: https://icml.cc/Conferences/2021

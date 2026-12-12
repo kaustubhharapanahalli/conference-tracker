@@ -18,6 +18,25 @@ ranks:
   current: true
   raw: A*
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
+tracks:
+- kind: tool-demo
+  name: Demos
+  url: https://uist.acm.org/2026/cfp
+  accepts_software: true
+  source_url: https://uist.acm.org/2026/cfp
+  verified: '2026-12-11'
+- kind: short-paper
+  name: Posters
+  url: https://uist.acm.org/2026/cfp
+  accepts_software: false
+  source_url: https://uist.acm.org/2026/cfp
+  verified: '2026-12-11'
+- kind: doctoral
+  name: Doctoral Symposium
+  url: https://uist.acm.org/2026/cfp
+  accepts_software: false
+  source_url: https://uist.acm.org/2026/cfp
+  verified: '2026-12-11'
 editions:
 - year: 2021
   url: https://uist.acm.org/uist2021/

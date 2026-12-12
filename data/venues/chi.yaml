@@ -14,6 +14,25 @@ ranks:
   current: true
   raw: A*
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
+tracks:
+- kind: tool-demo
+  name: Interactive Demos
+  url: https://chi2027.acm.org/authors/interactive-demos/
+  accepts_software: true
+  source_url: https://chi2027.acm.org/?p=145
+  verified: '2026-12-11'
+- kind: short-paper
+  name: Posters
+  url: https://chi2027.acm.org/authors/posters/
+  accepts_software: false
+  source_url: https://chi2027.acm.org/authors/posters/
+  verified: '2026-12-11'
+- kind: doctoral
+  name: 'SMP: Dissertation Research Roundtable'
+  url: https://chi2027.acm.org/authors/student-mentoring-program-dissertation-research-roundtable/
+  accepts_software: false
+  source_url: https://chi2027.acm.org/?p=145
+  verified: '2026-12-11'
 editions:
 - year: 2021
   url: https://chi2021.acm.org/

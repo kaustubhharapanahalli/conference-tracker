@@ -31,6 +31,19 @@ ranks:
   current: true
   raw: A*
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
+tracks:
+- kind: artifact-evaluation
+  name: Artifact Evaluation
+  url: https://www.sigmobile.org/mobicom/2026/artifact_cfp.html
+  accepts_software: false
+  source_url: https://www.sigmobile.org/mobicom/2026/artifact_cfp.html
+  verified: '2026-12-11'
+- kind: tool-demo
+  name: Demos
+  url: https://www.sigmobile.org/mobicom/2026/demos_cfp.html
+  accepts_software: true
+  source_url: https://www.sigmobile.org/mobicom/2026/demos_cfp.html
+  verified: '2026-12-11'
 editions:
 - year: 2021
   url: https://www.sigmobile.org/mobicom/2021/

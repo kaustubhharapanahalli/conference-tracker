@@ -14,6 +14,37 @@ ranks:
   current: true
   raw: A
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
+tracks:
+- kind: tool-demo
+  name: Posters and Tool Demos
+  url: https://conf.researchr.org/track/RE-2027/RE-2027-posters-and-tool-demos
+  accepts_software: true
+  source_url: https://conf.researchr.org/track/RE-2027/RE-2027-posters-and-tool-demos
+  verified: '2026-12-11'
+- kind: datasets-benchmarks
+  name: RE Open Dataset Track
+  url: https://conf.researchr.org/track/RE-2027/RE-2027-re-open-dataset-track
+  accepts_software: true
+  source_url: https://conf.researchr.org/track/RE-2027/RE-2027-re-open-dataset-track
+  verified: '2026-12-11'
+- kind: artifact-evaluation
+  name: Artifacts
+  url: https://conf.researchr.org/track/RE-2027/RE-2027-artifacts
+  accepts_software: false
+  source_url: https://conf.researchr.org/track/RE-2027/RE-2027-artifacts
+  verified: '2026-12-11'
+- kind: industry
+  name: Industry Innovation Track
+  url: https://conf.researchr.org/track/RE-2027/RE-2027-industry-innovation-track
+  accepts_software: false
+  source_url: https://conf.researchr.org/home/RE-2027
+  verified: '2026-12-11'
+- kind: doctoral
+  name: Doctoral Symposium
+  url: https://conf.researchr.org/track/RE-2027/RE-2027-doctoral-symposium
+  accepts_software: false
+  source_url: https://conf.researchr.org/home/RE-2027
+  verified: '2026-12-11'
 editions:
 - year: 2021
   url: https://conf.researchr.org/home/RE-2021

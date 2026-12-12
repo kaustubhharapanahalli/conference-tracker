@@ -40,6 +40,13 @@ ranks:
   current: true
   raw: A
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
+tracks:
+- kind: artifact-evaluation
+  name: Reproducibility Initiative
+  url: https://www.ipdps.org/ipdps2027/2027-reproducibility-initiative.html
+  accepts_software: false
+  source_url: https://www.ipdps.org/ipdps2027/2027-reproducibility-initiative.html
+  verified: '2026-12-11'
 editions:
 - year: 2021
   url: https://www.ipdps.org/ipdps2021/

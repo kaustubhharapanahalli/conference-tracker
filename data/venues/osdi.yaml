@@ -23,6 +23,19 @@ ranks:
   current: true
   raw: A*
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
+tracks:
+- kind: artifact-evaluation
+  name: Artifact Evaluation
+  url: https://www.usenix.org/conference/osdi26/call-for-artifacts
+  accepts_software: false
+  source_url: https://www.usenix.org/conference/osdi26/call-for-artifacts
+  verified: '2026-12-11'
+- kind: industry
+  name: Operational Systems track
+  url: https://www.usenix.org/conference/osdi27/call-for-papers
+  accepts_software: false
+  source_url: https://www.usenix.org/conference/osdi27/call-for-papers
+  verified: '2026-12-11'
 editions:
 - year: 2021
   url: https://www.usenix.org/conference/osdi21

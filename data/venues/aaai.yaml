@@ -29,6 +29,43 @@ ranks:
   current: true
   raw: A*
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
+tracks:
+- kind: tool-demo
+  name: Demonstrations Program
+  url: https://aaai.org/conference/aaai/aaai-27/demonstration-call/
+  accepts_software: true
+  source_url: https://aaai.org/conference/aaai/aaai-27/demonstration-call/
+  verified: '2026-12-11'
+- kind: industry
+  name: IAAI-27 (Innovative Applications of Artificial Intelligence)
+  url: https://aaai.org/conference/aaai/aaai-27/iaai-27-call/
+  accepts_software: true
+  source_url: https://aaai.org/conference/aaai/aaai-27/iaai-27-call/
+  verified: '2026-12-11'
+- kind: other
+  name: Special Track on AI Alignment
+  url: https://aaai.org/conference/aaai/aaai-27/aia-call/
+  accepts_software: false
+  source_url: https://aaai.org/conference/aaai/aaai-27/demonstration-call/
+  verified: '2026-12-11'
+- kind: other
+  name: Special Track on AI for Social Impact
+  url: https://aaai.org/conference/aaai/aaai-27/aisi-call/
+  accepts_software: false
+  source_url: https://aaai.org/conference/aaai/aaai-27/demonstration-call/
+  verified: '2026-12-11'
+- kind: short-paper
+  name: Student Abstract and Poster Program
+  url: https://aaai.org/conference/aaai/aaai-27/student-abstract-and-poster-program-call-for-proposals/
+  accepts_software: false
+  source_url: https://aaai.org/conference/aaai/aaai-27/demonstration-call/
+  verified: '2026-12-11'
+- kind: doctoral
+  name: Doctoral Consortium
+  url: https://aaai.org/conference/aaai/aaai-27/thirty-second-aaai-sigai-doctoral-consortium-call-for-proposals/
+  accepts_software: false
+  source_url: https://aaai.org/conference/aaai/aaai-27/demonstration-call/
+  verified: '2026-12-11'
 editions:
 - year: 2021
   url: https://aaai.org/Conferences/AAAI-21/

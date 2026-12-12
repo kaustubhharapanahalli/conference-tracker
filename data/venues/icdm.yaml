@@ -24,6 +24,25 @@ ranks:
   current: true
   raw: A*
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
+tracks:
+- kind: industry
+  name: Applied Track
+  url: https://icdm2026.neu.edu.cn/_s271/CallforAppliedTrack/list.psp
+  accepts_software: true
+  source_url: https://icdm2026.neu.edu.cn/_s271/CallforAppliedTrack/list.psp
+  verified: '2026-12-11'
+- kind: tool-demo
+  name: Demo Track
+  url: https://icdm2026.neu.edu.cn/CallforDemos/list.htm
+  accepts_software: true
+  source_url: https://icdm2026.neu.edu.cn/CallforDemos/list.htm
+  verified: '2026-12-11'
+- kind: doctoral
+  name: PhD Forum
+  url: https://icdm2026.neu.edu.cn/CallforPhDForum/list.htm
+  accepts_software: false
+  source_url: https://icdm2026.neu.edu.cn/_s271/CallforAppliedTrack/list.psp
+  verified: '2026-12-11'
 editions:
 - year: 2021
   url: https://icdm2021.auckland.ac.nz/

@@ -36,6 +36,31 @@ ranks:
   current: true
   raw: A*
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
+tracks:
+- kind: tool-demo
+  name: Research Demos
+  url: https://ieeevr.org/2027/contribute/demos/
+  accepts_software: true
+  source_url: https://ieeevr.org/2027/contribute/demos/
+  verified: '2026-12-11'
+- kind: short-paper
+  name: Posters
+  url: https://ieeevr.org/2027/contribute/posters/
+  accepts_software: false
+  source_url: https://ieeevr.org/2027/contribute/papers/
+  verified: '2026-12-11'
+- kind: other
+  name: 3DUI Contest
+  url: https://ieeevr.org/2027/contribute/3dui-contest/
+  accepts_software: false
+  source_url: https://ieeevr.org/2027/contribute/papers/
+  verified: '2026-12-11'
+- kind: doctoral
+  name: Doctoral Consortium
+  url: https://ieeevr.org/2027/contribute/doctoral-consortium/
+  accepts_software: false
+  source_url: https://ieeevr.org/2027/contribute/papers/
+  verified: '2026-12-11'
 editions:
 - year: 2021
   url: https://ieeevr.org/2021/

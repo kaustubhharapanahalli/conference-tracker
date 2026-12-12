@@ -14,6 +14,31 @@ ranks:
   current: true
   raw: A
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
+tracks:
+- kind: industry
+  name: ESEM - Software Engineering in Practice Track
+  url: https://conf.researchr.org/track/eseiw-2026/eseiw-2026-esem---seip-track
+  accepts_software: false
+  source_url: https://conf.researchr.org/home/eseiw-2026
+  verified: '2026-12-11'
+- kind: short-paper
+  name: ESEM - Emerging Results, Vision, and Reflection Papers Track
+  url: https://conf.researchr.org/track/eseiw-2026/eseiw-2026-emerging-results-and-vision-track
+  accepts_software: false
+  source_url: https://conf.researchr.org/home/eseiw-2026
+  verified: '2026-12-11'
+- kind: other
+  name: ESEM - Registered Reports Track
+  url: https://conf.researchr.org/track/eseiw-2026/eseiw-2026-esem---registered-reports-track
+  accepts_software: false
+  source_url: https://conf.researchr.org/home/eseiw-2026
+  verified: '2026-12-11'
+- kind: doctoral
+  name: IDoESE - Doctoral Symposium
+  url: https://conf.researchr.org/track/eseiw-2026/eseiw-2026-idoese---doctoral-symposium
+  accepts_software: false
+  source_url: https://conf.researchr.org/home/eseiw-2026
+  verified: '2026-12-11'
 editions:
 - year: 2021
   url: https://conf.researchr.org/home/esem-2021

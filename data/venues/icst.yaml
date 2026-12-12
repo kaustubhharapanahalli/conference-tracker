@@ -14,6 +14,43 @@ ranks:
   current: true
   raw: A
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
+tracks:
+- kind: tool-demo
+  name: Testing Tools and Data Showcase
+  url: https://conf.researchr.org/track/icst-2027/icst-2027-testing-tools-and-data-showcase
+  accepts_software: true
+  source_url: https://conf.researchr.org/track/icst-2027/icst-2027-testing-tools-and-data-showcase
+  verified: '2026-12-11'
+- kind: artifact-evaluation
+  name: Artifact Evaluation
+  url: https://conf.researchr.org/track/icst-2027/icst-2027-artifact-evaluation
+  accepts_software: false
+  source_url: https://conf.researchr.org/track/icst-2027/icst-2027-artifact-evaluation
+  verified: '2026-12-11'
+- kind: industry
+  name: Industry
+  url: https://conf.researchr.org/track/icst-2027/icst-2027-industry
+  accepts_software: false
+  source_url: https://conf.researchr.org/home/icst-2027
+  verified: '2026-12-11'
+- kind: short-paper
+  name: New Ideas and Emerging Results
+  url: https://conf.researchr.org/track/icst-2027/icst-2027-nier
+  accepts_software: false
+  source_url: https://conf.researchr.org/home/icst-2027
+  verified: '2026-12-11'
+- kind: doctoral
+  name: Doctoral Symposium
+  url: https://conf.researchr.org/track/icst-2027/icst-2027-doctoral-symposium
+  accepts_software: false
+  source_url: https://conf.researchr.org/home/icst-2027
+  verified: '2026-12-11'
+- kind: other
+  name: Registered Reports
+  url: https://conf.researchr.org/track/icst-2027/icst-2027-registered-reports
+  accepts_software: false
+  source_url: https://conf.researchr.org/home/icst-2027
+  verified: '2026-12-11'
 editions:
 - year: 2021
   url: https://icst2021.icmc.usp.br/

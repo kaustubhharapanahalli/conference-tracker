@@ -18,6 +18,25 @@ ranks:
   current: true
   raw: A
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
+tracks:
+- kind: tool-demo
+  name: Interactivity & Arts
+  url: https://dis.acm.org/2027/interactivity-arts/
+  accepts_software: true
+  source_url: https://dis.acm.org/2027/interactivity-arts/
+  verified: '2026-12-11'
+- kind: other
+  name: Pictorials
+  url: https://dis.acm.org/2027/pictorials/
+  accepts_software: false
+  source_url: https://dis.acm.org/2027/interactivity-arts/
+  verified: '2026-12-11'
+- kind: doctoral
+  name: Doctoral Consortium
+  url: https://dis.acm.org/2027/dis-doctoral-consortium/
+  accepts_software: false
+  source_url: https://dis.acm.org/2027/interactivity-arts/
+  verified: '2026-12-11'
 editions:
 - year: 2021
   url: https://dis.acm.org/2021/

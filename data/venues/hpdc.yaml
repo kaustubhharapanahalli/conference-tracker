@@ -24,6 +24,19 @@ ranks:
   current: true
   raw: A
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
+tracks:
+- kind: other
+  name: Tools, Data, and Operational Experience Paper
+  url: https://hpdc.sci.utah.edu/2027/calls-cfp.html
+  accepts_software: true
+  source_url: https://hpdc.sci.utah.edu/2027/calls-cfp.html
+  verified: '2026-12-11'
+- kind: artifact-evaluation
+  name: Artifact Description appendix
+  url: https://hpdc.sci.utah.edu/2027/calls-cfp.html
+  accepts_software: false
+  source_url: https://hpdc.sci.utah.edu/2027/calls-cfp.html
+  verified: '2026-12-11'
 editions:
 - year: 2021
   url: https://hpdc.sci.utah.edu/2021/

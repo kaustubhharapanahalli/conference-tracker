@@ -32,6 +32,31 @@ ranks:
   current: true
   raw: A
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
+tracks:
+- kind: tool-demo
+  name: Demonstrations
+  url: https://wsdm-conference.org/2027/cfdemo.html
+  accepts_software: true
+  source_url: https://wsdm-conference.org/2027/cfdemo.html
+  verified: '2026-12-11'
+- kind: industry
+  name: Industry Day Talks
+  url: https://wsdm-conference.org/2027/cfidt.html
+  accepts_software: false
+  source_url: https://wsdm-conference.org/2027/cfidt.html
+  verified: '2026-12-11'
+- kind: short-paper
+  name: Short Papers
+  url: https://wsdm-conference.org/2027/cfsp.html
+  accepts_software: false
+  source_url: https://wsdm-conference.org/2027/cfdemo.html
+  verified: '2026-12-11'
+- kind: doctoral
+  name: Doctoral Consortium
+  url: https://wsdm-conference.org/2027/cfdc.html
+  accepts_software: false
+  source_url: https://wsdm-conference.org/2027/cfdemo.html
+  verified: '2026-12-11'
 editions:
 - year: 2021
   url: https://www.wsdm-conference.org/2021/

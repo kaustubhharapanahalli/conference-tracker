@@ -15,6 +15,19 @@ ranks:
   current: true
   raw: A*
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
+tracks:
+- kind: artifact-evaluation
+  name: Artifact Evaluation
+  url: https://conf.researchr.org/track/hpca-2027/hpca-2027-artifact-evaluation
+  accepts_software: false
+  source_url: https://conf.researchr.org/track/hpca-2027/hpca-2027-artifact-evaluation
+  verified: '2026-12-11'
+- kind: industry
+  name: Industry Track
+  url: https://conf.researchr.org/track/hpca-2027/hpca-2027-industry-track
+  accepts_software: false
+  source_url: https://conf.researchr.org/track/hpca-2027/hpca-2027-industry-track
+  verified: '2026-12-11'
 editions:
 - year: 2021
   url: https://hpca-conf.org/2021/

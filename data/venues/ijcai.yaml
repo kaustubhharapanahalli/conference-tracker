@@ -25,6 +25,31 @@ ranks:
   current: true
   raw: A*
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
+tracks:
+- kind: tool-demo
+  name: Demonstrations Track
+  url: https://2026.ijcai.org/ijcai-ecai-2026-call-for-papers-demos/
+  accepts_software: true
+  source_url: https://2026.ijcai.org/ijcai-ecai-2026-call-for-papers-demos/
+  verified: '2026-12-11'
+- kind: other
+  name: Survey Track
+  url: https://2026.ijcai.org/ijcai-ecai-2026-call-for-papers-survey/
+  accepts_software: false
+  source_url: https://2026.ijcai.org/?p=2117
+  verified: '2026-12-11'
+- kind: other
+  name: AI for Social Good Special Track
+  url: https://2027.ijcai.org/ijcai-2027-call-for-papers-ai-for-social-good/
+  accepts_software: false
+  source_url: https://2027.ijcai.org/ijcai-2027-call-for-papers-ai-for-social-good/
+  verified: '2026-12-11'
+- kind: doctoral
+  name: Doctoral Consortium
+  url: https://2026.ijcai.org/ijcai-ecai-2026-call-for-dc-paprs/
+  accepts_software: false
+  source_url: https://2026.ijcai.org/?p=2117
+  verified: '2026-12-11'
 editions:
 - year: 2021
   url: https://ijcai-21.org/

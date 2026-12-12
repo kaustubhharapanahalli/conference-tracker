@@ -1,0 +1,20 @@
+id: jss
+name: Journal of Statistical Software
+acronym: JSS
+type: journal
+publisher: Foundation for Open Access Statistics
+homepage:
+  url: https://www.jstatsoft.org/
+  source_url: https://www.jstatsoft.org/
+  verified: '2026-12-11'
+categories:
+- node: computational-science
+  source_url: https://www.jstatsoft.org/about
+  verified: '2026-12-11'
+  basis: hand
+tracks:
+- kind: main
+  name: Software papers
+  accepts_software: true
+  source_url: https://www.jstatsoft.org/about
+  verified: '2026-12-11'

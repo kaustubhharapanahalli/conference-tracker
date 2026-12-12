@@ -10,7 +10,7 @@ const TIER_ORDER = Object.fromEntries(TIERS.map((t, i) => [t, i]));
 export const NONE = "none";
 
 /** Filter state when the page opens: everything shown except legacy-only venues. */
-export const DEFAULT_STATE = { q: "", area: "", rank: "", type: "", edition: "", legacy: false };
+export const DEFAULT_STATE = { q: "", area: "", rank: "", type: "", edition: "", legacy: false, software: false };
 
 /**
  * Index the taxonomy list from venues.json.
@@ -62,6 +62,7 @@ export function matches(v, state, tree) {
   // CORE does not rank at all (a journal, a workshop, a non-CS conference) has
   // no stale rank to hide, so it stays.
   if (!state.legacy && r && !r.current) return false;
+  if (state.software && !(v.tracks || []).some((t) => t.accepts_software)) return false;
   if (state.q) {
     const q = state.q.trim().toLowerCase();
     if (!v.name.toLowerCase().includes(q) && !(v.acronym || "").toLowerCase().includes(q)) return false;

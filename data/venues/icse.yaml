@@ -23,6 +23,37 @@ ranks:
   current: true
   raw: A*
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
+tracks:
+- kind: tool-demo
+  name: Tool Demonstration and Data Showcase
+  url: https://conf.researchr.org/track/icse-2027/icse-2027-demonstrations
+  accepts_software: true
+  source_url: https://conf.researchr.org/track/icse-2027/icse-2027-demonstrations
+  verified: '2026-12-11'
+- kind: artifact-evaluation
+  name: Artifact Evaluation
+  url: https://conf.researchr.org/track/icse-2027/icse-2027-artifact-evaluation
+  accepts_software: false
+  source_url: https://conf.researchr.org/track/icse-2027/icse-2027-artifact-evaluation
+  verified: '2026-12-11'
+- kind: industry
+  name: SE in Practice (SEIP)
+  url: https://conf.researchr.org/track/icse-2027/icse-2027-seip
+  accepts_software: false
+  source_url: https://conf.researchr.org/home/icse-2027
+  verified: '2026-12-11'
+- kind: short-paper
+  name: New Ideas and Emerging Results (NIER)
+  url: https://conf.researchr.org/track/icse-2027/icse-2027-new-ideas-and-emerging-results--nier-
+  accepts_software: false
+  source_url: https://conf.researchr.org/home/icse-2027
+  verified: '2026-12-11'
+- kind: doctoral
+  name: Doctoral Symposium
+  url: https://conf.researchr.org/track/icse-2027/icse-2027-doctoral-symposium
+  accepts_software: false
+  source_url: https://conf.researchr.org/home/icse-2027
+  verified: '2026-12-11'
 editions:
 - year: 2021
   url: https://conf.researchr.org/home/icse-2021

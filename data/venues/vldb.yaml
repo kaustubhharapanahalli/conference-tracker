@@ -27,6 +27,31 @@ ranks:
   current: true
   raw: A*
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
+tracks:
+- kind: tool-demo
+  name: Demonstrations
+  url: https://www.vldb.org/2027/call-for-demos.html
+  accepts_software: true
+  source_url: https://www.vldb.org/2027/call-for-demos.html
+  verified: '2026-12-11'
+- kind: industry
+  name: Industrial Track
+  url: https://vldb.org/2027/call-for-industrial-track.html
+  accepts_software: false
+  source_url: https://vldb.org/2027/call-for-industrial-track.html
+  verified: '2026-12-11'
+- kind: datasets-benchmarks
+  name: Experiment, Analysis & Benchmark (EA&B) Papers
+  url: https://vldb.org/2027/call-for-research-track.html
+  accepts_software: true
+  source_url: https://vldb.org/2027/call-for-research-track.html
+  verified: '2026-12-11'
+- kind: other
+  name: Scalable Data Science (SDS) Papers
+  url: https://vldb.org/2027/call-for-research-track.html
+  accepts_software: false
+  source_url: https://vldb.org/2027/call-for-research-track.html
+  verified: '2026-12-11'
 editions:
 - year: 2021
   url: http://www.vldb.org/2021/

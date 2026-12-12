@@ -20,6 +20,13 @@ ranks:
   current: true
   raw: A
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
+tracks:
+- kind: other
+  name: Call for Posters
+  url: https://raid2026.org/call_poster.html
+  accepts_software: false
+  source_url: https://raid2026.org/call_poster.html
+  verified: '2026-12-11'
 editions:
 - year: 2021
   url: https://web.archive.org/web/20211129235053/https://raid2021.org/

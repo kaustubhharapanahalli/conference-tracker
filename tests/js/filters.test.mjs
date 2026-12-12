@@ -173,11 +173,19 @@ import { matches as matches2, DEFAULT_STATE as D2 } from "../../site/filters.js"
 
 const JOURNAL = { id: "tpami", name: "Pattern Analysis", acronym: "TPAMI", type: "journal" };
 const LEGACY = { id: "old", name: "Old Conf", acronym: "OLD", type: "conference", ranks: [{ system: "core", value: "B", edition: "CORE2018" }] };
+const TOOLS = { id: "tools", name: "Tools Conf", acronym: "TC", type: "conference", ranks: [{ system: "core", value: "A", edition: "ICORE2026", current: true }],
+  tracks: [{ kind: "tool-demo", accepts_software: true }] };
 
 test("a venue CORE does not rank at all is shown by default; one with only legacy CORE ranks is not", () => {
   assert.equal(matches2(JOURNAL, D2, TREE), true);
   assert.equal(matches2(LEGACY, D2, TREE), false);
   assert.equal(matches2(LEGACY, { ...D2, legacy: true }, TREE), true);
+});
+
+test("the software filter keeps venues with a track that takes software as the contribution", () => {
+  assert.equal(matches2(TOOLS, { ...D2, software: true }, TREE), true);
+  assert.equal(matches2(JOURNAL, { ...D2, software: true }, TREE), false);
+  assert.equal(matches2(JOURNAL, { ...D2, software: false }, TREE), true);
 });
 
 test("a date read from WikiCFP is not counted as found on the venue's own page (card #18)", () => {

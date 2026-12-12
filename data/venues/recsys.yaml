@@ -23,6 +23,31 @@ ranks:
   current: true
   raw: A
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
+tracks:
+- kind: other
+  name: Reproducibility Papers
+  url: https://recsys.acm.org/recsys26/call/#content-tab-1-2
+  accepts_software: false
+  source_url: https://recsys.acm.org/recsys26/call/
+  verified: '2026-12-11'
+- kind: tool-demo
+  name: Demonstrations
+  url: https://recsys.acm.org/recsys26/call/#content-tab-1-9
+  accepts_software: true
+  source_url: https://recsys.acm.org/recsys26/call/
+  verified: '2026-12-11'
+- kind: industry
+  name: Industry Contributions
+  url: https://recsys.acm.org/recsys26/call/#content-tab-1-3
+  accepts_software: false
+  source_url: https://recsys.acm.org/recsys26/call/
+  verified: '2026-12-11'
+- kind: doctoral
+  name: Doctoral Symposium
+  url: https://recsys.acm.org/recsys26/call/#content-tab-1-6
+  accepts_software: false
+  source_url: https://recsys.acm.org/recsys26/call/
+  verified: '2026-12-11'
 editions:
 - year: 2021
   url: https://recsys.acm.org/recsys21/

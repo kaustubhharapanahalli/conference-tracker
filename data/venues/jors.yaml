@@ -1,0 +1,24 @@
+id: jors
+name: Journal of Open Research Software
+acronym: JORS
+type: journal
+publisher: Ubiquity Press
+homepage:
+  url: https://openresearchsoftware.metajnl.com/
+  source_url: https://openresearchsoftware.metajnl.com/about
+  verified: '2026-12-11'
+categories:
+- node: software-engineering
+  source_url: https://openresearchsoftware.metajnl.com/about
+  verified: '2026-12-11'
+  basis: hand
+tracks:
+- kind: main
+  name: Software papers
+  accepts_software: true
+  source_url: https://openresearchsoftware.metajnl.com/about
+  verified: '2026-12-11'
+journal:
+  rolling: true
+  source_url: https://openresearchsoftware.metajnl.com/about
+  verified: '2026-12-11'

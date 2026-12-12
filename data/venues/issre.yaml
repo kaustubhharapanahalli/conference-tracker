@@ -18,6 +18,37 @@ ranks:
   current: true
   raw: A
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
+tracks:
+- kind: artifact-evaluation
+  name: Call for Artifacts
+  url: https://cyprusconferences.org/issre2026/cfp-artifacts/
+  accepts_software: false
+  source_url: https://cyprusconferences.org/issre2026/cfp-artifacts/
+  verified: '2026-12-11'
+- kind: industry
+  name: Industry track
+  url: https://cyprusconferences.org/issre2026/industry-track/
+  accepts_software: false
+  source_url: https://cyprusconferences.org/issre2026/?p=2796
+  verified: '2026-12-11'
+- kind: short-paper
+  name: Fast Abstracts and Project Highlights Track
+  url: https://cyprusconferences.org/issre2026/fast-abstract-track/
+  accepts_software: false
+  source_url: https://cyprusconferences.org/issre2026/?p=2796
+  verified: '2026-12-11'
+- kind: other
+  name: Replications and Negative Results (RENE) Track
+  url: https://cyprusconferences.org/issre2026/cfp-rene-track/
+  accepts_software: false
+  source_url: https://cyprusconferences.org/issre2026/?p=2796
+  verified: '2026-12-11'
+- kind: doctoral
+  name: Doctoral Symposium
+  url: https://cyprusconferences.org/issre2026/cfp-doctoral-symposium/
+  accepts_software: false
+  source_url: https://cyprusconferences.org/issre2026/?p=2796
+  verified: '2026-12-11'
 editions:
 - year: 2021
   url: https://2021.issre.net/

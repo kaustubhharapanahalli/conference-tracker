@@ -19,6 +19,25 @@ ranks:
   current: true
   raw: A
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
+tracks:
+- kind: artifact-evaluation
+  name: Artifact Evaluation
+  url: https://2026.rtss.org/artifact/artifact/
+  accepts_software: false
+  source_url: https://2026.rtss.org/
+  verified: '2026-12-11'
+- kind: tool-demo
+  name: RTSS@Work
+  url: https://2026.rtss.org/demos/demos/
+  accepts_software: true
+  source_url: https://2026.rtss.org/demos/demos/
+  verified: '2026-12-11'
+- kind: short-paper
+  name: Brief Presentations
+  url: https://2026.rtss.org/brief/presentation/
+  accepts_software: false
+  source_url: https://2026.rtss.org/
+  verified: '2026-12-11'
 editions:
 - year: 2021
   url: https://2021.rtss.org/

@@ -14,6 +14,13 @@ ranks:
   current: true
   raw: A*
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
+tracks:
+- kind: artifact-evaluation
+  name: Call for Artifacts
+  url: https://www.sigsac.org/ccs/CCS2026/call-for/call-for-artifacts.html
+  accepts_software: false
+  source_url: https://www.sigsac.org/ccs/CCS2026/call-for/call-for-artifacts.html
+  verified: '2026-12-11'
 editions:
 - year: 2020
   url: https://www.sigsac.org/ccs/CCS2020/

@@ -21,6 +21,25 @@ ranks:
   current: true
   raw: A
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
+tracks:
+- kind: datasets-benchmarks
+  name: Open Source Software & Datasets Track
+  url: https://2027.acmmmsys.org/open-source-track.html
+  accepts_software: true
+  source_url: https://2027.acmmmsys.org/open-source-track.html
+  verified: '2026-12-11'
+- kind: tool-demo
+  name: Demos & Industry Track
+  url: https://2027.acmmmsys.org/demo-track.html
+  accepts_software: true
+  source_url: https://2027.acmmmsys.org/demo-track.html
+  verified: '2026-12-11'
+- kind: doctoral
+  name: Doctoral Symposium
+  url: https://2027.acmmmsys.org/doctoral-symposium.html
+  accepts_software: false
+  source_url: https://2027.acmmmsys.org/
+  verified: '2026-12-11'
 editions:
 - year: 2021
   url: https://2021.acmmmsys.org/

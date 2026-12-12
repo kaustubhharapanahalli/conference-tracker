@@ -1,0 +1,40 @@
+id: mlsys
+name: Conference on Machine Learning and Systems
+acronym: MLSys
+type: conference
+homepage:
+  url: https://mlsys.org/
+  source_url: https://mlsys.org/
+  verified: '2026-12-11'
+categories:
+- node: machine-learning
+  source_url: https://mlsys.org/
+  verified: '2026-12-11'
+  basis: hand
+- node: distributed-systems
+  source_url: https://mlsys.org/
+  verified: '2026-12-11'
+  basis: hand
+editions:
+- year: 2027
+  url: https://mlsys.org/Conferences/2027
+  location: Bellevue, WA, USA
+  start: '2027-06-21'
+  end: '2027-06-25'
+  source_url: https://mlsys.org/Conferences/2027/Dates
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2026-10-30T14:00:00-07:00'
+    timezone_label: PDT
+  - kind: rebuttal-start
+    label: Author reviews available
+    due: '2027-01-18T12:00:00-08:00'
+    timezone_label: PST
+  - kind: rebuttal-end
+    label: Author responses due
+    due: '2027-01-21T12:00:00-08:00'
+    timezone_label: PST
+  - kind: notification
+    due: '2027-02-28T13:00:00-08:00'
+    timezone_label: PST

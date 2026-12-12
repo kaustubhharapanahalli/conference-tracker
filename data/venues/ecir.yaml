@@ -14,6 +14,49 @@ ranks:
   current: true
   raw: A
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
+tracks:
+- kind: other
+  name: Reproducibility Papers
+  url: https://ecir2026.dryfta.com/calls/call-for-reproducibility-papers
+  accepts_software: false
+  source_url: https://ecir2026.dryfta.com/calls/call-for-reproducibility-papers
+  verified: '2026-12-11'
+- kind: datasets-benchmarks
+  name: Resource Track
+  url: https://ecir2026.dryfta.com/calls/call-for-resource-papers
+  accepts_software: true
+  source_url: https://ecir2026.dryfta.com/calls/call-for-resource-papers
+  verified: '2026-12-11'
+- kind: tool-demo
+  name: Demonstration Paper Track
+  url: https://ecir2026.dryfta.com/calls/call-for-demonstration-papers
+  accepts_software: true
+  source_url: https://ecir2026.dryfta.com/calls/call-for-demonstration-papers
+  verified: '2026-12-11'
+- kind: other
+  name: IR-for-Good
+  url: https://ecir2026.dryfta.com/calls/call-for-ir-for-good-papers
+  accepts_software: true
+  source_url: https://ecir2026.dryfta.com/calls/call-for-ir-for-good-papers
+  verified: '2026-12-11'
+- kind: industry
+  name: Industry Day Presentations
+  url: https://ecir2026.dryfta.com/calls/call-for-industry-day-presentations
+  accepts_software: false
+  source_url: https://ecir2026.dryfta.com/calls/call-for-reproducibility-papers
+  verified: '2026-12-11'
+- kind: short-paper
+  name: Short Papers
+  url: https://ecir2026.dryfta.com/calls/call-for-short-papers
+  accepts_software: false
+  source_url: https://ecir2026.dryfta.com/calls/call-for-reproducibility-papers
+  verified: '2026-12-11'
+- kind: doctoral
+  name: Doctoral Consortium
+  url: https://ecir2026.dryfta.com/calls/call-for-doctoral-consortium-papers
+  accepts_software: false
+  source_url: https://ecir2026.dryfta.com/calls/call-for-reproducibility-papers
+  verified: '2026-12-11'
 editions:
 - year: 2021
   url: https://www.ecir2021.eu/

@@ -23,6 +23,37 @@ ranks:
   current: true
   raw: A*
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
+tracks:
+- kind: tool-demo
+  name: SIGMOD Call for Demonstration Proposals
+  url: https://2027.sigmodconf.hosting.acm.org/calls_sigmod_demos.shtml
+  accepts_software: true
+  source_url: https://2027.sigmodconf.hosting.acm.org/calls_sigmod_demos.shtml
+  verified: '2026-12-11'
+- kind: industry
+  name: Industrial Track
+  url: https://2027.sigmodconf.hosting.acm.org/calls_industrial_track_papers.shtml
+  accepts_software: false
+  source_url: https://2027.sigmodconf.hosting.acm.org/calls_industrial_track_papers.shtml
+  verified: '2026-12-11'
+- kind: datasets-benchmarks
+  name: Experimental Analysis (E&A) Studies
+  url: https://2027.sigmodconf.hosting.acm.org/calls_papers_sigmod_research.shtml
+  accepts_software: true
+  source_url: https://2027.sigmodconf.hosting.acm.org/calls_papers_sigmod_research.shtml
+  verified: '2026-12-11'
+- kind: other
+  name: Data-Intensive & Data Science (DI&DS) Applications
+  url: https://2027.sigmodconf.hosting.acm.org/calls_papers_sigmod_research.shtml
+  accepts_software: false
+  source_url: https://2027.sigmodconf.hosting.acm.org/calls_papers_sigmod_research.shtml
+  verified: '2026-12-11'
+- kind: artifact-evaluation
+  name: ACM SIGMOD ARI (Availability & Reproducibility Initiative)
+  url: https://reproducibility.sigmodconf.hosting.acm.org/
+  accepts_software: false
+  source_url: https://reproducibility.sigmodconf.hosting.acm.org/
+  verified: '2026-12-11'
 editions:
 - year: 2021
   url: http://2021.sigmod.org/

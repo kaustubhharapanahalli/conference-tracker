@@ -19,6 +19,25 @@ ranks:
   current: true
   raw: A
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
+tracks:
+- kind: tool-demo
+  name: Demos
+  url: https://iui.acm.org/2027/call-for-posters-demos/
+  accepts_software: true
+  source_url: https://iui.acm.org/2027/?p=245528
+  verified: '2026-12-11'
+- kind: short-paper
+  name: Posters
+  url: https://iui.acm.org/2027/call-for-posters-demos/
+  accepts_software: false
+  source_url: https://iui.acm.org/2027/?p=245528
+  verified: '2026-12-11'
+- kind: doctoral
+  name: Doctoral Consortium
+  url: https://iui.acm.org/2027/call-for-doctoral-consortium/
+  accepts_software: false
+  source_url: https://iui.acm.org/2027/?p=245528
+  verified: '2026-12-11'
 editions:
 - year: 2021
   url: https://iui.acm.org/2021/

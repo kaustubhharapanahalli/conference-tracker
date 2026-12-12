@@ -15,6 +15,25 @@ ranks:
   current: true
   raw: A*
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
+tracks:
+- kind: tool-demo
+  name: Demonstration Track
+  url: https://www.ieeeismar.net/2026/call-for-demos/
+  accepts_software: true
+  source_url: https://www.ieeeismar.net/2026/call-for-demos/
+  verified: '2026-12-11'
+- kind: short-paper
+  name: Posters
+  url: https://www.ieeeismar.net/2026/call-for-posters/
+  accepts_software: false
+  source_url: https://www.ieeeismar.net/2026/
+  verified: '2026-12-11'
+- kind: doctoral
+  name: Doctoral Consortium
+  url: https://www.ieeeismar.net/2026/call-for-doctoral-consortium/
+  accepts_software: false
+  source_url: https://www.ieeeismar.net/2026/
+  verified: '2026-12-11'
 editions:
 - year: 2021
   url: https://ismar2021.ismar.net/

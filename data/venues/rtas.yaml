@@ -19,6 +19,19 @@ ranks:
   current: true
   raw: A
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
+tracks:
+- kind: artifact-evaluation
+  name: Artifact Evaluation (AE)
+  url: https://2027.rtas.org/cfp
+  accepts_software: false
+  source_url: https://2027.rtas.org/cfp
+  verified: '2026-12-11'
+- kind: short-paper
+  name: Brief Presentation
+  url: https://2027.rtas.org/cfp
+  accepts_software: false
+  source_url: https://2027.rtas.org/cfp
+  verified: '2026-12-11'
 editions:
 - year: 2021
   url: https://2021.rtas.org/

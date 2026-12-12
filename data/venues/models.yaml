@@ -20,6 +20,37 @@ ranks:
   current: true
   raw: A
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
+tracks:
+- kind: tool-demo
+  name: Tools and Demonstrations
+  url: https://conf.researchr.org/track/models-2026/models-2026-tools-and-demonstrations
+  accepts_software: true
+  source_url: https://conf.researchr.org/track/models-2026/models-2026-tools-and-demonstrations
+  verified: '2026-12-11'
+- kind: artifact-evaluation
+  name: Artifact Evaluation
+  url: https://conf.researchr.org/track/models-2026/models-2026-artifact-evaluation
+  accepts_software: false
+  source_url: https://conf.researchr.org/track/models-2026/models-2026-artifact-evaluation
+  verified: '2026-12-11'
+- kind: industry
+  name: Industry Day
+  url: https://conf.researchr.org/track/models-2026/models-2026-industry-day
+  accepts_software: false
+  source_url: https://conf.researchr.org/home/models-2026
+  verified: '2026-12-11'
+- kind: short-paper
+  name: New Ideas and Emerging Results (NIER)
+  url: https://conf.researchr.org/track/models-2026/models-2026-nier
+  accepts_software: false
+  source_url: https://conf.researchr.org/home/models-2026
+  verified: '2026-12-11'
+- kind: doctoral
+  name: Doctoral Symposium
+  url: https://conf.researchr.org/track/models-2026/models-2026-doctoral-symposium
+  accepts_software: false
+  source_url: https://conf.researchr.org/home/models-2026
+  verified: '2026-12-11'
 editions:
 - year: 2022
   url: https://conf.researchr.org/home/models-2022

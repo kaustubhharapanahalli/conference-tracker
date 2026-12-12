@@ -19,6 +19,25 @@ ranks:
   current: true
   raw: A
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
+tracks:
+- kind: tool-demo
+  name: Demos
+  url: https://www.sigmobile.org/mobisys/2027/call_for_demos/
+  accepts_software: true
+  source_url: https://www.sigmobile.org/mobisys/2027/call_for_demos/
+  verified: '2026-12-11'
+- kind: artifact-evaluation
+  name: Artefact Evaluation
+  url: https://sigmobile.org/mobisys/2026/artifact_evaluation/
+  accepts_software: false
+  source_url: https://sigmobile.org/mobisys/2026/artifact_evaluation/
+  verified: '2026-12-11'
+- kind: other
+  name: Posters
+  url: https://www.sigmobile.org/mobisys/2027/call_for_posters/
+  accepts_software: false
+  source_url: https://www.sigmobile.org/mobisys/2027/call_for_posters/
+  verified: '2026-12-11'
 editions:
 - year: 2021
   url: https://www.sigmobile.org/mobisys/2021/

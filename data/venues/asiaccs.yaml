@@ -23,6 +23,13 @@ ranks:
   current: true
   raw: A
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
+tracks:
+- kind: other
+  name: Systemisation of Knowledge (SoK)
+  url: https://asiaccs2027.cityu.edu.mo/call-for-papers/index.html
+  accepts_software: false
+  source_url: https://asiaccs2027.cityu.edu.mo/call-for-papers/index.html
+  verified: '2026-12-11'
 editions:
 - year: 2021
   url: https://asiaccs2021.comp.polyu.edu.hk/

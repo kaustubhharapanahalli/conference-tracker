@@ -14,6 +14,25 @@ ranks:
   current: true
   raw: A
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
+tracks:
+- kind: tool-demo
+  name: Tool Demonstration
+  url: https://conf.researchr.org/track/icpc-2027/icpc-2027-tool-demonstration
+  accepts_software: true
+  source_url: https://conf.researchr.org/track/icpc-2027/icpc-2027-tool-demonstration
+  verified: '2026-12-11'
+- kind: short-paper
+  name: Early Research Achievements (ERA)
+  url: https://conf.researchr.org/track/icpc-2027/icpc-2027-early-research-achievements--era-
+  accepts_software: false
+  source_url: https://conf.researchr.org/home/icpc-2027
+  verified: '2026-12-11'
+- kind: other
+  name: Replications and Negative Results (RENE)
+  url: https://conf.researchr.org/track/icpc-2027/icpc-2027-replications-and-negative-results--rene-
+  accepts_software: false
+  source_url: https://conf.researchr.org/home/icpc-2027
+  verified: '2026-12-11'
 editions:
 - year: 2021
   url: https://conf.researchr.org/home/icpc-2021

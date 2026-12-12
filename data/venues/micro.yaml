@@ -23,6 +23,19 @@ ranks:
   current: true
   raw: A*
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
+tracks:
+- kind: artifact-evaluation
+  name: Artifact Evaluation
+  url: https://www.microarch.org/micro59/submit/artifacts.php
+  accepts_software: false
+  source_url: https://www.microarch.org/micro59/submit/artifacts.php
+  verified: '2026-12-11'
+- kind: industry
+  name: Industry Track
+  url: https://www.microarch.org/micro59/submit/industrial.php
+  accepts_software: false
+  source_url: https://www.microarch.org/micro59/submit/industrial.php
+  verified: '2026-12-11'
 editions:
 - year: 2021
   url: https://www.microarch.org/micro54/

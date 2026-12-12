@@ -23,6 +23,25 @@ ranks:
   current: true
   raw: A
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
+tracks:
+- kind: short-paper
+  name: Short Papers
+  url: https://ieeevis.org/year/2026/info/call-participation/shortpapers
+  accepts_software: false
+  source_url: https://ieeevis.org/year/2026/info/call-participation/shortpapers
+  verified: '2026-12-11'
+- kind: other
+  name: Posters
+  url: https://ieeevis.org/year/2026/info/call-participation/posters
+  accepts_software: false
+  source_url: https://ieeevis.org/year/2026/info/call-participation/shortpapers
+  verified: '2026-12-11'
+- kind: doctoral
+  name: Doctoral Colloquium
+  url: https://ieeevis.org/year/2026/info/call-participation/doctoral-colloquium
+  accepts_software: false
+  source_url: https://ieeevis.org/year/2026/info/call-participation/shortpapers
+  verified: '2026-12-11'
 editions:
 - year: 2021
   url: https://ieeevis.org/year/2021/welcome

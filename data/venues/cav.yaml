@@ -24,6 +24,25 @@ ranks:
   current: true
   raw: A*
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
+tracks:
+- kind: tool-demo
+  name: Tool Papers
+  url: https://conferences.i-cav.org/2027/cfp/
+  accepts_software: true
+  source_url: https://conferences.i-cav.org/2027/cfp/
+  verified: '2026-12-11'
+- kind: industry
+  name: Application/Industrial Experience/Case Study Papers
+  url: https://conferences.i-cav.org/2027/cfp/
+  accepts_software: false
+  source_url: https://conferences.i-cav.org/2027/cfp/
+  verified: '2026-12-11'
+- kind: artifact-evaluation
+  name: Artifact Evaluation
+  url: https://conferences.i-cav.org/2027/artifacts/
+  accepts_software: false
+  source_url: https://conferences.i-cav.org/2027/artifacts/
+  verified: '2026-12-11'
 editions:
 - year: 2021
   url: https://ucl-pplv.github.io/CAV21/

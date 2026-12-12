@@ -14,6 +14,19 @@ ranks:
   current: true
   raw: A
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
+tracks:
+- kind: artifact-evaluation
+  name: Artifact Evaluation
+  url: https://petsymposium.org/artifacts.php
+  accepts_software: false
+  source_url: https://petsymposium.org/artifacts.php
+  verified: '2026-12-11'
+- kind: other
+  name: Systematization of Knowledge (SoK)
+  url: https://petsymposium.org/cfp27.php
+  accepts_software: false
+  source_url: https://petsymposium.org/cfp27.php
+  verified: '2026-12-11'
 editions:
 - year: 2021
   url: https://petsymposium.org/cfp21.php
