@@ -1,0 +1,32 @@
+id: eurosys-2027-cheops
+name: Workshop on Challenges and Opportunities of Efficient and Performant Storage Systems
+acronym: CHEOPS
+type: workshop
+parent: eurosys
+homepage:
+  url: https://cheops-workshop.github.io/2027.html
+  source_url: https://2027.eurosys.org/workshops.html
+  verified: '2026-12-11'
+categories:
+- node: memory-and-storage
+  source_url: https://cheops-workshop.github.io/2027.html
+  verified: '2026-12-11'
+  basis: hand
+editions:
+- year: 2027
+  url: https://cheops-workshop.github.io/2027.html
+  source_url: https://cheops-workshop.github.io/2027.html
+  verified: '2026-12-11'
+  deadlines:
+  - kind: abstract
+    due: '2027-01-29T23:59:00-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2027-02-05T23:59:00-12:00'
+    timezone_label: AoE
+  - kind: notification
+    due: '2027-03-05T23:59:00-12:00'
+    timezone_label: AoE
+  - kind: camera-ready
+    due: '2027-03-19T23:59:00-12:00'
+    timezone_label: AoE

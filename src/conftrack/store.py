@@ -17,6 +17,7 @@ KEY_ORDER = (
     "name",
     "acronym",
     "type",
+    "parent",
     "publisher",
     "homepage",
     "categories",

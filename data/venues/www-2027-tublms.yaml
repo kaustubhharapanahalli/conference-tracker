@@ -1,0 +1,33 @@
+id: www-2027-tublms
+name: 'Trust Under Budget: Reliable, Efficient, and Safe (Vision) Large Language Models for Deployment'
+acronym: TUBLMs
+type: workshop
+parent: www
+homepage:
+  url: https://www-trust-under-budget.github.io/www2027-workshop/
+  source_url: https://www2027.thewebconf.org/workshop/
+  verified: '2026-12-11'
+categories:
+- node: trustworthy-ml
+  source_url: https://www-trust-under-budget.github.io/www2027-workshop/
+  verified: '2026-12-11'
+  basis: hand
+- node: nlp
+  source_url: https://www-trust-under-budget.github.io/www2027-workshop/
+  verified: '2026-12-11'
+  basis: hand
+editions:
+- year: 2027
+  url: https://www-trust-under-budget.github.io/www2027-workshop/
+  source_url: https://www-trust-under-budget.github.io/www2027-workshop/
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2027-01-04T23:59:00-12:00'
+    timezone_label: AoE
+  - kind: notification
+    due: '2027-02-01T23:59:00-12:00'
+    timezone_label: AoE
+  - kind: camera-ready
+    due: '2027-02-16T23:59:00-12:00'
+    timezone_label: AoE

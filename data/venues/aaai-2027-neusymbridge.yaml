@@ -1,0 +1,34 @@
+id: aaai-2027-neusymbridge
+name: The Fourth NeusymBridge Workshop on Bridging Neurons and Symbols for Reasoning over LLMs and Knowledge
+  Graphs
+acronym: NeusymBridge
+type: workshop
+parent: aaai
+homepage:
+  url: https://neusymbridge.github.io/
+  source_url: https://aaai.org/conference/aaai/aaai-27/workshop-program/list/
+  verified: '2026-12-11'
+categories:
+- node: knowledge-reasoning
+  source_url: https://neusymbridge.github.io/
+  verified: '2026-12-11'
+  basis: hand
+- node: nlp
+  source_url: https://neusymbridge.github.io/
+  verified: '2026-12-11'
+  basis: hand
+editions:
+- year: 2027
+  url: https://neusymbridge.github.io/
+  source_url: https://neusymbridge.github.io/call-for-papers.html
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2026-12-27T23:59:00-12:00'
+    timezone_label: AoE
+  - kind: notification
+    due: '2027-01-15T23:59:00-12:00'
+    timezone_label: AoE
+  - kind: camera-ready
+    due: '2027-02-12T23:59:00-12:00'
+    timezone_label: AoE

@@ -1,0 +1,30 @@
+id: aaai-2027-emc2
+name: 'EMC2: The 12th Workshop on Energy Efficient Machine Learning & Cognitive Computing'
+acronym: EMC2
+type: workshop
+parent: aaai
+homepage:
+  url: https://www.emc2-ai.org/aaai-27
+  source_url: https://aaai.org/conference/aaai/aaai-27/workshop-program/list/
+  verified: '2026-12-11'
+categories:
+- node: hardware-accelerators
+  source_url: https://www.emc2-ai.org/aaai-27
+  verified: '2026-12-11'
+  basis: hand
+- node: deep-learning
+  source_url: https://www.emc2-ai.org/aaai-27
+  verified: '2026-12-11'
+  basis: hand
+editions:
+- year: 2027
+  url: https://www.emc2-ai.org/aaai-27
+  source_url: https://www.emc2-ai.org/aaai-27
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2026-12-25T23:59:00-08:00'
+    timezone_label: PST
+  - kind: notification
+    due: '2027-01-15T23:59:00-08:00'
+    timezone_label: PST

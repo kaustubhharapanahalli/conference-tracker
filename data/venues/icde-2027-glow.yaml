@@ -1,0 +1,33 @@
+id: icde-2027-glow
+name: 3rd Workshop on Graph-enhanced LLMs for trustwOrthy Web data management
+acronym: GLOW
+type: workshop
+parent: icde
+homepage:
+  url: https://glow-workshop.github.io/icde2027/
+  source_url: https://icde2027.github.io/workshops.html
+  verified: '2026-12-11'
+categories:
+- node: web-social
+  source_url: https://glow-workshop.github.io/icde2027/
+  verified: '2026-12-11'
+  basis: hand
+- node: nlp
+  source_url: https://glow-workshop.github.io/icde2027/
+  verified: '2026-12-11'
+  basis: hand
+editions:
+- year: 2027
+  url: https://glow-workshop.github.io/icde2027/
+  source_url: https://glow-workshop.github.io/icde2027/
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2027-01-20T23:59:00-12:00'
+    timezone_label: AoE
+  - kind: notification
+    due: '2027-02-24T23:59:00-12:00'
+    timezone_label: AoE
+  - kind: camera-ready
+    due: '2027-03-08T23:59:00-12:00'
+    timezone_label: AoE

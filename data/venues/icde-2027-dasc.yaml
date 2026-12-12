@@ -1,0 +1,33 @@
+id: icde-2027-dasc
+name: The 8th International Workshop on Data-Driven Smart Cities
+acronym: DASC
+type: workshop
+parent: icde
+homepage:
+  url: https://dasc2027.wordpress.com/
+  source_url: https://icde2027.github.io/workshops.html
+  verified: '2026-12-11'
+categories:
+- node: spatial-data
+  source_url: https://dasc2027.wordpress.com/call-for-papers/
+  verified: '2026-12-11'
+  basis: hand
+- node: intelligent-transportation
+  source_url: https://dasc2027.wordpress.com/call-for-papers/
+  verified: '2026-12-11'
+  basis: hand
+editions:
+- year: 2027
+  url: https://dasc2027.wordpress.com/
+  source_url: https://dasc2027.wordpress.com/call-for-papers/
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2027-01-18T23:59:00+02:00'
+    timezone_label: CEST
+  - kind: notification
+    due: '2027-02-16T23:59:00+02:00'
+    timezone_label: CEST
+  - kind: camera-ready
+    due: '2027-03-09T23:59:00-12:00'
+    timezone_label: AoE

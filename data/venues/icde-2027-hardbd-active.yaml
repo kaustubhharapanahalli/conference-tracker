@@ -1,0 +1,34 @@
+id: icde-2027-hardbd-active
+name: Joint International Workshop on Big Data Management on Emerging Hardware and Data Management on
+  Virtualized Active Systems
+acronym: HardBD & Active
+type: workshop
+parent: icde
+homepage:
+  url: https://hardbd-active.github.io/2027/
+  source_url: https://icde2027.github.io/workshops.html
+  verified: '2026-12-11'
+categories:
+- node: databases
+  source_url: https://hardbd-active.github.io/2027/
+  verified: '2026-12-11'
+  basis: hand
+- node: hardware-accelerators
+  source_url: https://hardbd-active.github.io/2027/
+  verified: '2026-12-11'
+  basis: hand
+editions:
+- year: 2027
+  url: https://hardbd-active.github.io/2027/
+  source_url: https://hardbd-active.github.io/2027/
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2027-01-20T23:59:00-08:00'
+    timezone_label: PT
+  - kind: notification
+    due: '2027-02-24T23:59:00-12:00'
+    timezone_label: AoE
+  - kind: camera-ready
+    due: '2027-03-10T23:59:00-12:00'
+    timezone_label: AoE

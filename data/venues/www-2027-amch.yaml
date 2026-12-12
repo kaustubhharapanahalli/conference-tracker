@@ -1,0 +1,29 @@
+id: www-2027-amch
+name: Aging Well with Web and AI Technologies for Maintaining Good Mental and Cognitive Health
+acronym: AMCH
+type: workshop
+parent: www
+homepage:
+  url: https://ic2.sit.kmutt.ac.th/amch2027/
+  source_url: https://www2027.thewebconf.org/workshop/
+  verified: '2026-12-11'
+categories:
+- node: health-informatics
+  source_url: https://ic2.sit.kmutt.ac.th/amch2027/
+  verified: '2026-12-11'
+  basis: hand
+editions:
+- year: 2027
+  url: https://ic2.sit.kmutt.ac.th/amch2027/
+  source_url: https://ic2.sit.kmutt.ac.th/amch2027/
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2027-01-04T00:00:00+00:00'
+    timezone_label: UTC
+  - kind: notification
+    due: '2027-02-01T23:59:00-12:00'
+    timezone_label: AoE
+  - kind: camera-ready
+    due: '2027-02-16T23:59:00-12:00'
+    timezone_label: AoE

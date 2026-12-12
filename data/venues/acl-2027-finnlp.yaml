@@ -1,0 +1,33 @@
+id: acl-2027-finnlp
+name: The 12th Workshop on Financial Technology and Natural Language Processing
+acronym: FinNLP
+type: workshop
+parent: acl
+homepage:
+  url: https://sigfintech.github.io/finnlp2027/
+  source_url: https://www.aclweb.org/portal/node/14693
+  verified: '2026-12-11'
+categories:
+- node: nlp
+  source_url: https://sigfintech.github.io/finnlp2027/
+  verified: '2026-12-11'
+  basis: hand
+editions:
+- year: 2027
+  url: https://sigfintech.github.io/finnlp2027/
+  source_url: https://sigfintech.github.io/finnlp2027/
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2027-04-23T23:59:00-12:00'
+    timezone_label: AoE
+  - kind: other
+    due: '2027-05-21T23:59:00-12:00'
+    timezone_label: AoE
+    label: ARR commitment
+  - kind: notification
+    due: '2027-05-28T23:59:00-12:00'
+    timezone_label: AoE
+  - kind: camera-ready
+    due: '2027-06-11T23:59:00-12:00'
+    timezone_label: AoE

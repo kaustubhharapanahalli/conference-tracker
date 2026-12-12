@@ -1,0 +1,30 @@
+id: cav-2027-crest
+name: Workshop on Formal Reasoning about Causation, Responsibility, and Explanations in Science and Technology
+acronym: CREST
+type: workshop
+parent: cav
+homepage:
+  url: https://crest2027.github.io/
+  source_url: https://conferences.i-cav.org/2027/program/
+  verified: '2026-12-11'
+categories:
+- node: formal-methods
+  source_url: https://crest2027.github.io/
+  verified: '2026-12-11'
+  basis: hand
+- node: logic-semantics
+  source_url: https://crest2027.github.io/
+  verified: '2026-12-11'
+  basis: hand
+editions:
+- year: 2027
+  url: https://crest2027.github.io/
+  source_url: https://crest2027.github.io/
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2027-05-04T23:59:00-12:00'
+    timezone_label: AoE
+  - kind: notification
+    due: '2027-05-14T23:59:00-12:00'
+    timezone_label: AoE

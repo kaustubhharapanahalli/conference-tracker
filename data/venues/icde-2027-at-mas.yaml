@@ -1,0 +1,33 @@
+id: icde-2027-at-mas
+name: 'AT-MAS: Agentic Time Series Data Management and Analytics for Science'
+acronym: AT-MAS
+type: workshop
+parent: icde
+homepage:
+  url: https://at-mas.github.io/
+  source_url: https://icde2027.github.io/workshops.html
+  verified: '2026-12-11'
+categories:
+- node: databases
+  source_url: https://at-mas.github.io/
+  verified: '2026-12-11'
+  basis: hand
+- node: data-mining
+  source_url: https://at-mas.github.io/
+  verified: '2026-12-11'
+  basis: hand
+editions:
+- year: 2027
+  url: https://at-mas.github.io/
+  source_url: https://at-mas.github.io/
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2027-01-18T23:59:00-12:00'
+    timezone_label: AoE
+  - kind: notification
+    due: '2027-02-19T23:59:00-12:00'
+    timezone_label: AoE
+  - kind: camera-ready
+    due: '2027-03-09T23:59:00-12:00'
+    timezone_label: AoE

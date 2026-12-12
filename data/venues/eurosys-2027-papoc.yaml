@@ -1,0 +1,33 @@
+id: eurosys-2027-papoc
+name: 14th Workshop on Principles and Practice of Consistency for Distributed Data
+acronym: PaPoC
+type: workshop
+parent: eurosys
+homepage:
+  url: https://papoc-workshop.github.io/2027/
+  source_url: https://2027.eurosys.org/workshops.html
+  verified: '2026-12-11'
+categories:
+- node: distributed-systems
+  source_url: https://papoc-workshop.github.io/2027/cfp.html
+  verified: '2026-12-11'
+  basis: hand
+- node: databases
+  source_url: https://papoc-workshop.github.io/2027/cfp.html
+  verified: '2026-12-11'
+  basis: hand
+editions:
+- year: 2027
+  url: https://papoc-workshop.github.io/2027/
+  source_url: https://papoc-workshop.github.io/2027/cfp.html
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2027-01-22T23:59:00-12:00'
+    timezone_label: AoE
+  - kind: notification
+    due: '2027-02-26T23:59:00-12:00'
+    timezone_label: AoE
+  - kind: camera-ready
+    due: '2027-03-19T23:59:00-12:00'
+    timezone_label: AoE

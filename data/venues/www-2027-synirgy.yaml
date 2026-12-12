@@ -1,0 +1,29 @@
+id: www-2027-synirgy
+name: 'SynIRgy: Simulation and Synthetic Data for Web-Scale Information Access'
+acronym: SynIRgy
+type: workshop
+parent: www
+homepage:
+  url: https://synirgy-workshop.github.io/
+  source_url: https://www2027.thewebconf.org/workshop/
+  verified: '2026-12-11'
+categories:
+- node: information-retrieval
+  source_url: https://synirgy-workshop.github.io/
+  verified: '2026-12-11'
+  basis: hand
+editions:
+- year: 2027
+  url: https://synirgy-workshop.github.io/
+  source_url: https://synirgy-workshop.github.io/
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2027-01-04T23:59:00-12:00'
+    timezone_label: AoE
+  - kind: notification
+    due: '2027-02-01T23:59:00-12:00'
+    timezone_label: AoE
+  - kind: camera-ready
+    due: '2027-02-16T23:59:00-12:00'
+    timezone_label: AoE

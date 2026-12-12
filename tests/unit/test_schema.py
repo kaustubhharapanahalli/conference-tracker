@@ -305,6 +305,27 @@ def test_special_issue_due_needs_an_offset():
     with pytest.raises(VenueInvalid, match="special_issues"):
         validate_venue(v)
 
+
+WORKSHOP = {"id": "neurips-gld", "name": "Workshop on Graph Learning", "type": "workshop", "parent": "neurips"}
+
+
+def test_workshop_names_an_existing_host():
+    validate_collection([FULL, WORKSHOP])
+    with pytest.raises(VenueInvalid, match="parent"):
+        validate_collection([WORKSHOP])
+
+
+def test_only_a_workshop_has_a_host():
+    with pytest.raises(VenueInvalid, match="parent"):
+        validate_venue({**MINIMAL, "parent": "neurips"})
+
+
+def test_a_host_is_not_itself_a_workshop():
+    other = {**WORKSHOP, "id": "neurips-gld-2", "parent": "neurips-gld"}
+    with pytest.raises(VenueInvalid, match="parent"):
+        validate_collection([FULL, WORKSHOP, other])
+
+
 # --- WikiCFP as a deadline's source (card #18) ---------------------------------
 
 WIKICFP_EVENT = "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=900027"

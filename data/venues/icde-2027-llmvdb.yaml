@@ -1,0 +1,27 @@
+id: icde-2027-llmvdb
+name: 'Third International Workshop on LLMVDB: Data Infrastructure for Agentic AI'
+acronym: LLMVDB
+type: workshop
+parent: icde
+homepage:
+  url: https://llmvdb3.github.io/
+  source_url: https://icde2027.github.io/workshops.html
+  verified: '2026-12-11'
+categories:
+- node: databases
+  source_url: https://llmvdb3.github.io/
+  verified: '2026-12-11'
+  basis: hand
+- node: information-retrieval
+  source_url: https://llmvdb3.github.io/
+  verified: '2026-12-11'
+  basis: hand
+editions:
+- year: 2027
+  url: https://llmvdb3.github.io/
+  source_url: https://llmvdb3.github.io/
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2027-01-15T23:59:00-12:00'
+    timezone_label: AoE

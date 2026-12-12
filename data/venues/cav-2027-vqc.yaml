@@ -1,0 +1,30 @@
+id: cav-2027-vqc
+name: Second Workshop on Verification of Quantum Computing
+acronym: VQC
+type: workshop
+parent: cav
+homepage:
+  url: https://verifiedqc.github.io/2027/
+  source_url: https://conferences.i-cav.org/2027/program/
+  verified: '2026-12-11'
+categories:
+- node: formal-methods
+  source_url: https://verifiedqc.github.io/2027/
+  verified: '2026-12-11'
+  basis: hand
+- node: quantum-computing
+  source_url: https://verifiedqc.github.io/2027/
+  verified: '2026-12-11'
+  basis: hand
+editions:
+- year: 2027
+  url: https://verifiedqc.github.io/2027/
+  source_url: https://verifiedqc.github.io/2027/
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2027-05-01T23:59:00-12:00'
+    timezone_label: AoE
+  - kind: notification
+    due: '2027-06-01T23:59:00-12:00'
+    timezone_label: AoE

@@ -1,0 +1,33 @@
+id: asplos-2027-hcds
+name: 6th Workshop on Heterogeneous Composable and Disaggregated Systems
+acronym: HCDS
+type: workshop
+parent: asplos
+homepage:
+  url: https://hcds-workshop.github.io/edition/2027/
+  source_url: https://www.asplos-conference.org/asplos2027/workshops-and-tutorials/
+  verified: '2026-12-11'
+categories:
+- node: computer-architecture
+  source_url: https://hcds-workshop.github.io/edition/2027/
+  verified: '2026-12-11'
+  basis: hand
+- node: operating-systems
+  source_url: https://hcds-workshop.github.io/edition/2027/
+  verified: '2026-12-11'
+  basis: hand
+editions:
+- year: 2027
+  url: https://hcds-workshop.github.io/edition/2027/
+  source_url: https://hcds-workshop.github.io/edition/2027/
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2027-01-29T23:59:00-12:00'
+    timezone_label: AoE
+  - kind: notification
+    due: '2027-02-19T23:59:00-12:00'
+    timezone_label: AoE
+  - kind: camera-ready
+    due: '2027-02-26T23:59:00-12:00'
+    timezone_label: AoE

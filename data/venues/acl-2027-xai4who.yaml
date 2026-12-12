@@ -1,0 +1,33 @@
+id: acl-2027-xai4who
+name: 'XAI4Who: Audience-Aware Explainability for Language Technologies'
+acronym: XAI4Who
+type: workshop
+parent: acl
+homepage:
+  url: https://xai4who.github.io/
+  source_url: https://www.aclweb.org/portal/node/14655
+  verified: '2026-12-11'
+categories:
+- node: nlp
+  source_url: https://xai4who.github.io/
+  verified: '2026-12-11'
+  basis: hand
+- node: trustworthy-ml
+  source_url: https://xai4who.github.io/
+  verified: '2026-12-11'
+  basis: hand
+editions:
+- year: 2027
+  url: https://xai4who.github.io/
+  source_url: https://xai4who.github.io/dates.html
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2027-04-25T23:59:00-12:00'
+    timezone_label: AoE
+  - kind: notification
+    due: '2027-05-22T23:59:00-12:00'
+    timezone_label: AoE
+  - kind: camera-ready
+    due: '2027-06-12T23:59:00-12:00'
+    timezone_label: AoE

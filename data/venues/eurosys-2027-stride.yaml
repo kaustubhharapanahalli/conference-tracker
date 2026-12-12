@@ -1,0 +1,33 @@
+id: eurosys-2027-stride
+name: STability and Reliability in AI Infrastructure Deployment at ScalE
+acronym: STRIDE
+type: workshop
+parent: eurosys
+homepage:
+  url: https://distributedsystems.berlin/stride2027/
+  source_url: https://2027.eurosys.org/workshops.html
+  verified: '2026-12-11'
+categories:
+- node: distributed-systems
+  source_url: https://distributedsystems.berlin/stride2027/
+  verified: '2026-12-11'
+  basis: hand
+- node: machine-learning
+  source_url: https://distributedsystems.berlin/stride2027/
+  verified: '2026-12-11'
+  basis: hand
+editions:
+- year: 2027
+  url: https://distributedsystems.berlin/stride2027/
+  source_url: https://distributedsystems.berlin/stride2027/
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2027-02-01T23:59:00-12:00'
+    timezone_label: AoE
+  - kind: notification
+    due: '2027-03-01T23:59:00-12:00'
+    timezone_label: AoE
+  - kind: camera-ready
+    due: '2027-03-16T23:59:00-12:00'
+    timezone_label: AoE

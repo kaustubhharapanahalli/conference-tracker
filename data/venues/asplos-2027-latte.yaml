@@ -1,0 +1,30 @@
+id: asplos-2027-latte
+name: 'LATTE ''27: Workshop on Languages, Tools, and Techniques for Accelerator Design'
+acronym: LATTE
+type: workshop
+parent: asplos
+homepage:
+  url: https://capra.cs.cornell.edu/latte27/
+  source_url: https://www.asplos-conference.org/asplos2027/workshops-and-tutorials/
+  verified: '2026-12-11'
+categories:
+- node: hardware-accelerators
+  source_url: https://capra.cs.cornell.edu/latte27/cfp/
+  verified: '2026-12-11'
+  basis: hand
+- node: programming-languages
+  source_url: https://capra.cs.cornell.edu/latte27/cfp/
+  verified: '2026-12-11'
+  basis: hand
+editions:
+- year: 2027
+  url: https://capra.cs.cornell.edu/latte27/
+  source_url: https://capra.cs.cornell.edu/latte27/cfp/
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2027-02-03T23:59:00-12:00'
+    timezone_label: AoE
+  - kind: notification
+    due: '2027-02-28T23:59:00-12:00'
+    timezone_label: AoE

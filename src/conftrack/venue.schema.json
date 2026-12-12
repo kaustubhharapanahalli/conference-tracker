@@ -110,6 +110,10 @@
         }
       }
     },
+    "parent": {
+      "description": "For a workshop: the id of the venue it is co-located with.",
+      "type": "string"
+    },
     "publisher": { "type": "string", "minLength": 1 },
     "journal": {
       "description": "How a journal takes submissions, as its own page states it.",

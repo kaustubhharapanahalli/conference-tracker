@@ -4,8 +4,9 @@ The schema (``venue.schema.json``) fixes field names and types. The checks here
 cover what JSON Schema cannot: deadlines in chronological order (compared in
 absolute time, since they carry different UTC offsets), a deadline citing
 WikiCFP if and only if it is marked ``basis: wikicfp``, an edition ending after
-it starts, at most one *current* CORE rank, one edition per year, and uniqueness of ids across the
-whole collection.
+it starts, at most one *current* CORE rank, one edition per year, a workshop's
+host (``parent``) being a venue that is not itself a workshop, and uniqueness
+of ids across the whole collection.
 """
 
 from __future__ import annotations
@@ -63,6 +64,9 @@ def validate_venue(venue: dict[str, Any]) -> None:
     if len(current) > 1:
         problems.append(f"{len(current)} CORE ranks marked current; at most one allowed")
 
+    if "parent" in venue and venue["type"] != "workshop":
+        problems.append(f"parent is only for workshops, not a {venue['type']}")
+
     nodes = Counter(c["node"] for c in venue.get("categories", []))
     for node, n in sorted(nodes.items()):
         if n > 1:
@@ -104,7 +108,8 @@ def validate_collection(venues: Iterable[dict[str, Any]], taxonomy: Taxonomy | N
 
     Raises:
         VenueInvalid: On the first invalid venue, on duplicate ids or CORE ids,
-            or on a category node the taxonomy does not have.
+            on a workshop whose host is missing or is a workshop, or on a
+            category node the taxonomy does not have.
     """
     venues = list(venues)
     for v in venues:
@@ -113,6 +118,14 @@ def validate_collection(venues: Iterable[dict[str, Any]], taxonomy: Taxonomy | N
             unknown = [c["node"] for c in v.get("categories", []) if c["node"] not in taxonomy]
             if unknown:
                 raise VenueInvalid(f"{v['id']}: unknown category node(s) {', '.join(unknown)}")
+    by_id = {v["id"]: v for v in venues}
+    for v in venues:
+        if "parent" in v:
+            host = by_id.get(v["parent"])
+            if host is None:
+                raise VenueInvalid(f"{v['id']}: parent {v['parent']} is not a venue")
+            if host["type"] == "workshop":
+                raise VenueInvalid(f"{v['id']}: parent {v['parent']} is itself a workshop")
     dup_ids = [k for k, n in Counter(v["id"] for v in venues).items() if n > 1]
     if dup_ids:
         raise VenueInvalid(f"duplicate venue ids: {', '.join(sorted(dup_ids))}")

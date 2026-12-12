@@ -1,0 +1,30 @@
+id: eurosys-2027-greensys
+name: 'GreenSys: 3rd International Workshop on Systems and Methods for Sustainable Large-Scale AI'
+acronym: GreenSys
+type: workshop
+parent: eurosys
+homepage:
+  url: https://greensys-org.github.io/workshop/
+  source_url: https://2027.eurosys.org/workshops.html
+  verified: '2026-12-11'
+categories:
+- node: distributed-systems
+  source_url: https://greensys-org.github.io/workshop/call-for-papers/
+  verified: '2026-12-11'
+  basis: hand
+- node: machine-learning
+  source_url: https://greensys-org.github.io/workshop/call-for-papers/
+  verified: '2026-12-11'
+  basis: hand
+editions:
+- year: 2027
+  url: https://greensys-org.github.io/workshop/
+  source_url: https://greensys-org.github.io/workshop/call-for-papers/
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2027-02-14T23:59:00-12:00'
+    timezone_label: AoE
+  - kind: notification
+    due: '2027-03-12T23:59:00-12:00'
+    timezone_label: AoE

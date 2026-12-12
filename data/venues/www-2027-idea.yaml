@@ -1,0 +1,29 @@
+id: www-2027-idea
+name: The First International Workshop on Item IDentifiers Design, Evaluation, and Adaptation
+acronym: IDEA
+type: workshop
+parent: www
+homepage:
+  url: https://idea2027.github.io/
+  source_url: https://www2027.thewebconf.org/workshop/
+  verified: '2026-12-11'
+categories:
+- node: information-retrieval
+  source_url: https://idea2027.github.io/
+  verified: '2026-12-11'
+  basis: hand
+editions:
+- year: 2027
+  url: https://idea2027.github.io/
+  source_url: https://idea2027.github.io/
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2027-01-04T23:59:00-12:00'
+    timezone_label: AoE
+  - kind: notification
+    due: '2027-02-01T23:59:00-12:00'
+    timezone_label: AoE
+  - kind: camera-ready
+    due: '2027-02-16T23:59:00-12:00'
+    timezone_label: AoE

@@ -1,0 +1,33 @@
+id: www-2027-wasst
+name: 'WASST 2027: The 1st Workshop on Security, Safety, and Trust for Agents on the Web'
+acronym: WASST
+type: workshop
+parent: www
+homepage:
+  url: https://www-agent-sec.github.io/
+  source_url: https://www2027.thewebconf.org/workshop/
+  verified: '2026-12-11'
+categories:
+- node: systems-security
+  source_url: https://www-agent-sec.github.io/
+  verified: '2026-12-11'
+  basis: hand
+- node: multi-agent
+  source_url: https://www-agent-sec.github.io/
+  verified: '2026-12-11'
+  basis: hand
+editions:
+- year: 2027
+  url: https://www-agent-sec.github.io/
+  source_url: https://www-agent-sec.github.io/
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2027-01-04T00:00:00+00:00'
+    timezone_label: UTC
+  - kind: notification
+    due: '2027-02-01T23:59:00-12:00'
+    timezone_label: AoE
+  - kind: camera-ready
+    due: '2027-02-16T23:59:00-12:00'
+    timezone_label: AoE

@@ -1,0 +1,33 @@
+id: icde-2027-urgent
+name: Workshop on Agentic AI for Urban Data Science
+acronym: URGENT
+type: workshop
+parent: icde
+homepage:
+  url: https://www.citymind.top/urgent-2027/
+  source_url: https://icde2027.github.io/workshops.html
+  verified: '2026-12-11'
+categories:
+- node: spatial-data
+  source_url: https://www.citymind.top/urgent-2027/
+  verified: '2026-12-11'
+  basis: hand
+- node: data-mining
+  source_url: https://www.citymind.top/urgent-2027/
+  verified: '2026-12-11'
+  basis: hand
+editions:
+- year: 2027
+  url: https://www.citymind.top/urgent-2027/
+  source_url: https://www.citymind.top/urgent-2027/
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2027-01-22T23:59:00-12:00'
+    timezone_label: AoE
+  - kind: notification
+    due: '2027-02-19T23:59:00-12:00'
+    timezone_label: AoE
+  - kind: camera-ready
+    due: '2027-03-10T23:59:00-12:00'
+    timezone_label: AoE

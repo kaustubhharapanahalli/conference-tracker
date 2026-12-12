@@ -1,0 +1,33 @@
+id: www-2027-nslp-sdp
+name: 'NSLP-SDP 2027: Workshop on AI for the Scholarly Web'
+acronym: NSLP-SDP
+type: workshop
+parent: www
+homepage:
+  url: https://nfdi4ds.github.io/nslp-sdp-2027/
+  source_url: https://www2027.thewebconf.org/workshop/
+  verified: '2026-12-11'
+categories:
+- node: nlp
+  source_url: https://nfdi4ds.github.io/nslp-sdp-2027/
+  verified: '2026-12-11'
+  basis: hand
+- node: information-retrieval
+  source_url: https://nfdi4ds.github.io/nslp-sdp-2027/
+  verified: '2026-12-11'
+  basis: hand
+editions:
+- year: 2027
+  url: https://nfdi4ds.github.io/nslp-sdp-2027/
+  source_url: https://nfdi4ds.github.io/nslp-sdp-2027/
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2027-01-11T23:59:00-12:00'
+    timezone_label: AoE
+  - kind: notification
+    due: '2027-02-08T23:59:00-12:00'
+    timezone_label: AoE
+  - kind: camera-ready
+    due: '2027-02-16T23:59:00-12:00'
+    timezone_label: AoE
