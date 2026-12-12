@@ -4,151 +4,277 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Conference Tracker</title>
+    <meta
+      name="description"
+      content="Submission deadlines, ranks, acceptance rates and review times for computer science conferences, journals and workshops, each with its source."
+    />
+    <meta property="og:title" content="Conference Tracker" />
+    <meta
+      property="og:description"
+      content="Where and when to submit: deadlines, ranks, acceptance rates and review times for CS venues, each with its source."
+    />
+    <meta name="color-scheme" content="light dark" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='3' fill='%23257de0'/%3E%3Cpath d='M4 5h8M4 8h8M4 11h5' stroke='white' stroke-width='1.6' stroke-linecap='round'/%3E%3C/svg%3E"
+    />
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-    <header>
-      <h1>Conference Tracker</h1>
-      <p class="sub">
-        Ranked, categorized computer science conferences, grouped by area.
-        Categories are read by a program from each venue's call for papers and
-        not checked by hand; hover over a venue's categories to see where each
-        came from. Deadlines come from ccf-deadlines and are checked against
-        each venue's own page where possible; hover over a date to see its
-        source. Estimated dates (in italics) are projected from the previous edition. The
-        upcoming deadlines view lists them in time order, in your own time zone, and the year timeline lays them out by month. After a rejection, the resubmit view lists venues in the same subfield whose deadlines come soon after; each venue's page shows its past editions.
-      </p>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="top">
+      <div class="top-inner">
+        <a class="brand" href="#dashboard"><span class="logo" aria-hidden="true"></span>Conference Tracker</a>
+        <nav class="tabs" aria-label="View">
+          <label><input type="radio" name="view" value="dashboard" checked /><span>Dashboard</span></label>
+          <label><input type="radio" name="view" value="venues" /><span>Explore</span></label>
+          <label><input type="radio" name="view" value="deadlines" /><span>Deadlines</span></label>
+          <label><input type="radio" name="view" value="timeline" /><span>Timeline</span></label>
+          <label><input type="radio" name="view" value="resubmit" /><span>Plan</span></label>
+          <label><input type="radio" name="view" value="compare" /><span>Compare</span></label>
+          <label><input type="radio" name="view" value="about" /><span>About</span></label>
+        </nav>
+        <input id="q" type="search" placeholder="Search venues" aria-label="Search venues by title or acronym" />
+      </div>
     </header>
-    <main>
-      <aside class="about-ranks" aria-labelledby="about-ranks-h">
-        <h2 id="about-ranks-h">About these rankings</h2>
-        <p>
-          Conference ranks come from the
-          <a data-attr="portal" href="#">ICORE Conference Rankings portal</a>, run by Computing Research
-          and Education (CORE). Each rank is shown with the edition it comes from. What A*, A, B and C
-          mean is set out in CORE's <a data-attr="rank_descriptions" href="#">rank descriptions</a>.
+    <noscript><p class="notice">This site needs JavaScript to show its data.</p></noscript>
+    <main id="main">
+      <section id="filters" class="filters" aria-label="Filters">
+        <div class="controls">
+          <label>Area <select id="area"><option value="">All areas</option></select></label>
+          <label>Rank <select id="rank"><option value="">All ranks</option></select></label>
+          <label>Type <select id="type"><option value="">All types</option></select></label>
+          <label>Rank edition <select id="edition"><option value="">All editions</option></select></label>
+          <label class="check"><input id="software" type="checkbox" /> Accepts software</label>
+          <label class="check"><input id="legacy" type="checkbox" /> Legacy CORE ranks</label>
+          <label class="check"><input id="watched" type="checkbox" /> <span id="watched-label">My watchlist only</span></label>
+          <button id="watch-area" type="button" hidden></button>
+        </div>
+        <div class="controls" id="deadline-controls" hidden>
+          <fieldset id="kinds"><legend>Kinds</legend></fieldset>
+          <label class="check"><input id="estimated" type="checkbox" checked /> Include estimated dates</label>
+          <label>Times in <select id="zone"></select></label>
+        </div>
+        <div class="controls" id="explore-controls" hidden>
+          <label>Sort by <select id="sort"></select></label>
+          <span class="seg" role="group" aria-label="Layout">
+            <label><input type="radio" name="layout" value="cards" checked /><span>Cards</span></label>
+            <label><input type="radio" name="layout" value="table" /><span>Table by area</span></label>
+          </span>
+        </div>
+        <p class="rank-note small">
+          Ranks are CORE's, shown with their edition. See
+          <a data-attr="rank_descriptions" href="#">what A*, A, B and C mean</a>. A rank applies only to full
+          papers in the main track, and CORE advises against judging a venue
+          <a data-attr="usage" href="#">on its rank alone</a>.
+          <span id="count" aria-live="polite"></span>
         </p>
-        <ul>
-          <li>
-            A rank applies only to full-length papers in the main track. Short, demo, industry,
-            doctoral and workshop papers do not carry the conference's rank
-            (<a data-attr="reporting_guidelines" href="#">CORE's reporting guidelines</a>).
-          </li>
-          <li>
-            Ranks are one input among many. CORE advises against choosing where to submit, or judging
-            a paper or a person, on venue rank alone (<a data-attr="usage" href="#">usage of CORE rankings</a>).
-          </li>
-          <li>Ranks from the ERA 2010 list are marked: CORE advises that list should not be used.</li>
-        </ul>
-        <p class="small">
-          This site is independent and is not endorsed by CORE. Check the portal for the authoritative
-          rank, and report errors in a rank to CORE, not here.
-        </p>
-      </aside>
-      <nav class="views" aria-label="View">
-        <label><input type="radio" name="view" value="venues" checked /> Venues by area</label>
-        <label><input type="radio" name="view" value="deadlines" /> Upcoming deadlines</label>
-        <label><input type="radio" name="view" value="timeline" /> Year timeline</label>
-        <label><input type="radio" name="view" value="resubmit" /> Resubmit after a rejection</label>
-      </nav>
-      <div class="controls">
-        <input id="q" type="search" placeholder="Search title or acronym" aria-label="Search" />
-        <label>Area <select id="area"><option value="">All areas</option></select></label>
-        <label>Rank <select id="rank"><option value="">All ranks</option></select></label>
-        <label>Type <select id="type"><option value="">All types</option></select></label>
-        <label>Rank edition <select id="edition"><option value="">All editions</option></select></label>
-        <label><input id="legacy" type="checkbox" /> Show venues with only a legacy CORE rank</label>
-        <span id="count" aria-live="polite"></span>
-      </div>
-      <div class="controls" id="watch-controls">
-        <label><input id="watched" type="checkbox" /> <span id="watched-label">My watchlist only</span></label>
-        <button id="watch-area" type="button" hidden></button>
-        <button id="share" type="button">Copy a link to my watchlist</button>
-        <span id="share-out" class="small" aria-live="polite"></span>
-      </div>
+      </section>
       <div id="shared" class="notice" hidden>
         <span id="shared-text"></span>
         <button id="shared-add" type="button">Add to my watchlist</button>
         <button id="shared-close" type="button">Back to my watchlist</button>
       </div>
-      <div class="controls" id="deadline-controls" hidden>
-        <fieldset id="kinds"><legend>Kinds</legend></fieldset>
-        <label><input id="estimated" type="checkbox" checked /> Include estimated dates</label>
-        <label>Show times in <select id="zone"></select></label>
-      </div>
-      <p id="feed" class="small"></p>
-      <div id="groups"></div>
-      <div id="timeline" hidden>
+
+      <section id="dashboard" aria-labelledby="db-h">
+        <h1 id="db-h" class="visually-hidden">Dashboard</h1>
+        <div id="db-stats" class="stats"></div>
+        <div class="section-head">
+          <h2>Next submission deadlines</h2>
+          <a href="#deadlines">All upcoming deadlines →</a>
+        </div>
         <p class="small">
-          The next twelve months of deadlines, each in the month the venue states it in. Hover over a
-          deadline's date for the time in the zone chosen above and where the date comes from; a kind marked
-          * has a round label there.
+          Each venue's next abstract or paper deadline in the coming 60 days, soonest first. The figures under each
+          come from the venue's editions; hover over them to see how they are worked out.
+        </p>
+        <div id="db-cards" class="cards"></div>
+        <div id="db-special-wrap" hidden>
+          <div class="section-head"><h2>Open special issues</h2></div>
+          <p class="small">Journal calls with a deadline still ahead, as each journal's own page states it.</p>
+          <div id="db-special" class="cards"></div>
+        </div>
+      </section>
+
+      <section id="explore" hidden aria-label="Explore venues">
+        <div id="explore-cards" class="cards"></div>
+        <div id="groups"></div>
+        <p id="feed" class="small"></p>
+        <div class="share">
+          <button id="share" type="button">Copy a link to my watchlist</button>
+          <span id="share-out" class="small" aria-live="polite"></span>
+        </div>
+      </section>
+
+      <section id="deadlines" hidden aria-label="Upcoming deadlines">
+        <p class="small">
+          Times are shown twice: as the venue states them (AoE is Anywhere on Earth, UTC−12), and in the zone chosen
+          above. Countdowns update every minute. Confirm a date on the venue's own page before you rely on it.
+        </p>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Time left</th><th>Your time</th><th>As stated</th><th>Venue</th><th>Rank</th><th>Kind</th><th>Edition</th>
+              </tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </section>
+
+      <section id="timeline" hidden aria-label="Year timeline">
+        <p class="small">
+          The next twelve months of deadlines, each in the month the venue states it in. Hover over a date for the
+          time in the zone chosen above and where it comes from; a kind marked * has a round label there.
         </p>
         <div id="months"></div>
         <p id="later" class="small"></p>
-      </div>
-      <div id="resubmit" hidden>
-        <div class="controls">
+      </section>
+
+      <section id="resubmit" hidden aria-labelledby="rs-h">
+        <h1 id="rs-h">Plan a submission</h1>
+        <p class="small">
+          Rejected, or about to finish a paper? Name the venue that turned it down, or the date it will be ready.
+          This lists venues in the same subfield whose abstract or paper deadlines fall in the window after it.
+        </p>
+        <div class="controls panel">
           <label>Rejected by <input id="rs-venue" list="rs-venues" placeholder="Acronym, e.g. ICML" autocomplete="off" /></label>
           <datalist id="rs-venues"></datalist>
-          <label>Decision date <input id="rs-date" type="date" /></label>
+          <label>or ready on <input id="rs-date" type="date" /></label>
           <label>Within <select id="rs-months"></select></label>
         </div>
         <p id="rs-note" class="small"></p>
-        <table>
-          <thead>
-            <tr>
-              <th>Time left</th><th>Your time</th><th>As stated</th><th>Venue</th><th>Rank</th><th>Kind</th><th>Categories</th>
-            </tr>
-          </thead>
-          <tbody></tbody>
-        </table>
-      </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Time left</th><th>Your time</th><th>As stated</th><th>Venue</th><th>Rank</th><th>Kind</th><th>Categories</th>
+              </tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </section>
+
+      <section id="compare" hidden aria-labelledby="cmp-h">
+        <h1 id="cmp-h">Compare venues</h1>
+        <p class="small">
+          Up to four venues side by side. Signals are shown next to each other, never blended into one score: a rank,
+          an acceptance rate and a review time answer different questions.
+        </p>
+        <div class="controls panel">
+          <label>Add a venue <input id="cmp-input" list="rs-venues" placeholder="Acronym, e.g. NeurIPS" autocomplete="off" /></label>
+          <button id="cmp-add" type="button">Add</button>
+          <button id="cmp-watch" type="button">Compare my watchlist</button>
+          <span id="cmp-chips" class="chips"></span>
+        </div>
+        <p id="cmp-note" class="small"></p>
+        <div class="table-wrap"><table id="cmp-table" class="compare"></table></div>
+      </section>
+
       <article id="venue-page" hidden>
-        <p><a href="#" id="vp-back">← All venues</a></p>
-        <h2 id="vp-title"></h2>
-        <p id="vp-facts"></p>
-        <p id="vp-links"></p>
-        <h3>Editions</h3>
-        <p class="small">
-          Past editions, places and acceptance counts come from ccf-deadlines. Each acceptance rate links to the
-          page its counts were first published on, and to the ccf-deadlines file they were read from. Counts
-          are as each source states them, and sources count differently, so check them before comparing venues.
-        </p>
-        <table>
-          <thead>
-            <tr><th>Year</th><th>Place</th><th>Abstract</th><th>Paper</th><th>Notification</th><th>Accepted</th></tr>
-          </thead>
-          <tbody></tbody>
-        </table>
+        <p><a href="#" id="vp-back">← Back</a></p>
+        <h1 id="vp-title"></h1>
+        <p id="vp-facts" class="chips"></p>
+        <p id="vp-links" class="links"></p>
+        <div id="vp-stats" class="stats"></div>
+        <section id="vp-chart-wrap" hidden>
+          <h2>Acceptance rate by year</h2>
+          <div id="vp-chart" class="chart"></div>
+          <p class="small">
+            Counts come from ccf-deadlines, each linked below to the page it was first published on. Sources count
+            differently (main track only, or every track), so check them before comparing venues.
+          </p>
+        </section>
+        <section id="vp-journal" hidden></section>
+        <section id="vp-tracks" hidden></section>
+        <section id="vp-workshops" hidden></section>
+        <h2>Editions</h2>
+        <div class="table-wrap">
+          <table id="vp-editions">
+            <thead>
+              <tr><th>Year</th><th>Place</th><th>Abstract</th><th>Paper</th><th>Notification</th><th>Accepted</th></tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
       </article>
-      <div id="deadlines" hidden>
-        <p class="small">
-          Times are shown twice: as the venue states them (AoE is Anywhere on Earth, UTC−12), and in
-          the zone chosen above. Countdowns update every minute. Always confirm a date on the venue's
-          own page before you rely on it.
+
+      <article id="about" hidden aria-labelledby="about-h">
+        <h1 id="about-h">About this site</h1>
+        <p>
+          Conference Tracker helps a researcher decide where and when to submit. For each computer science
+          conference, journal and workshop it lists deadlines, rank, acceptance rate, how long reviewing usually
+          takes and where the next edition is held. Every date, link and count carries the page it was read from.
+          It is a guide, not the authority: confirm a date on the venue's own page before you rely on it.
         </p>
-        <table>
-          <thead>
-            <tr>
-              <th>Time left</th><th>Your time</th><th>As stated</th><th>Venue</th><th>Rank</th><th>Kind</th><th>Edition</th>
-            </tr>
-          </thead>
-          <tbody></tbody>
-        </table>
-      </div>
+        <h2>How a date is marked</h2>
+        <ul>
+          <li><strong>Checked:</strong> found on the venue's own page; hover over it for that page and the date it was checked.</li>
+          <li><strong>From ccf-deadlines or WikiCFP:</strong> copied from that list, not yet found on the venue's own page.</li>
+          <li><strong><em>Estimated</em></strong> (in italics): the previous edition's date moved forward a year. The venue has not announced it.</li>
+          <li>Times are stored with the time zone the venue gives. AoE, Anywhere on Earth, is UTC−12: a deadline is open until that day ends everywhere.</li>
+        </ul>
+        <h2>How the figures are worked out</h2>
+        <ul>
+          <li><strong>Acceptance rate:</strong> papers accepted over papers submitted, as the cited source counts them.</li>
+          <li><strong>Review time:</strong> the median number of days from an edition's paper deadline to its notification, over editions with both dates announced (estimated dates are left out).</li>
+          <li><strong>Deadline usually in:</strong> the month the paper deadline most often falls in, over editions with an announced date; shown only when there are at least two.</li>
+          <li><strong>Accepts software:</strong> the venue has a track where a tool, framework, dataset or other software can itself be the contribution (tool and demo papers, datasets and benchmarks, software journals).</li>
+        </ul>
+        <h2>About the rankings</h2>
+        <p>
+          Conference ranks come from the <a data-attr="portal" href="#">ICORE Conference Rankings portal</a>, run by
+          Computing Research and Education (CORE). Each rank is shown with the edition it comes from. What A*, A, B
+          and C mean is set out in CORE's <a data-attr="rank_descriptions" href="#">rank descriptions</a>.
+        </p>
+        <ul>
+          <li>
+            A rank applies only to full-length papers in the main track. Short, demo, industry, doctoral and workshop
+            papers do not carry the conference's rank (<a data-attr="reporting_guidelines" href="#">CORE's reporting guidelines</a>).
+          </li>
+          <li>
+            Ranks are one input among many. CORE advises against choosing where to submit, or judging a paper or a
+            person, on venue rank alone (<a data-attr="usage" href="#">usage of CORE rankings</a>).
+          </li>
+          <li>Ranks from the ERA 2010 list are marked: CORE advises that list should not be used.</li>
+          <li>Journals, workshops and venues outside computer science have no CORE rank here.</li>
+        </ul>
+        <p class="small">
+          This site is independent and is not endorsed by CORE or any other source below. Check the portal for the
+          authoritative rank, and report errors in a rank to CORE, not here.
+        </p>
+        <h2>Sources and licenses</h2>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Source</th><th>Used for</th><th>License</th></tr></thead>
+            <tbody id="about-sources"></tbody>
+          </table>
+        </div>
+        <p>
+          The deadline data is offered under <a id="data-license" href="#">CC BY-SA 3.0</a>, because part of it is
+          read from WikiCFP. CORE's ranks
+          are not ours to license: they remain CORE's, credited and linked as CORE asks. The code is MIT licensed. Call-for-papers text is never copied: only names,
+          dates, places, counts and links.
+        </p>
+        <h2>Corrections and contributions</h2>
+        <p>
+          Every venue is one YAML file in the project's repository. To fix a date or add a venue, change its file
+          with a link to the page that states the fact; the contribution guide (CONTRIBUTING.md) explains how, and
+          every change is checked before it is merged.
+        </p>
+      </article>
     </main>
     <footer>
       <p>
-        Conference ranks:
-        <a data-attr="portal" href="#">ICORE Conference Rankings portal</a> ·
-        <a data-attr="about" href="#">about the CORE rankings</a> ·
+        Ranks: <a data-attr="portal" href="#">ICORE Conference Rankings</a> ·
         <a data-attr="rank_descriptions" href="#">rank descriptions</a> ·
         <a data-attr="reporting_guidelines" href="#">reporting guidelines</a> ·
-        <a data-attr="usage" href="#">usage of CORE rankings</a> ·
+        <a data-attr="usage" href="#">usage</a> ·
         <a data-attr="for_codes" href="#">Fields of Research codes</a>.
-        Data built <span id="generated"></span>.
+        Deadlines and history: ccf-deadlines (MIT) and WikiCFP (CC BY-SA 3.0). Websites: Wikidata (CC0).
       </p>
+      <p>Deadline data CC BY-SA 3.0 · code MIT · built <span id="generated"></span> · <a href="#about">about and sources</a></p>
     </footer>
     <script type="module" src="app.js"></script>
   </body>

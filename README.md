@@ -1,14 +1,18 @@
 # Conference Tracker
 
-A ranked, categorized tracker of computer science venues (conferences, and in
-time journals and workshops) with submission deadlines. It is a static site
+A tracker of computer science venues (conferences, journals and workshops,
+plus the engineering venues CS researchers often publish at) that helps a
+researcher decide where and when to submit: deadlines, rank, acceptance rate,
+time to decision, where the next edition meets, and whether software can be
+the contribution, each with its source. It is a static site
 built from plain YAML files, one per venue, so every change is a reviewable
 diff.
 
-**Status:** early. The data model, the importer for the CORE conference
-rankings, categories for linked venues, deadlines, a venue browser and a
-deadline countdown view, a year timeline, calendar feeds, a personal
-watchlist, a resubmit view and a history page per venue exist.
+**Status:** working, not yet public. The site has a deadline dashboard, a
+venue explorer, a deadline list, a year timeline, a planner for after a
+rejection, a compare view, a page per venue, calendar feeds and a personal
+watchlist (see `docs/site.md`). Data comes from the CORE rankings,
+ccf-deadlines, WikiCFP, Wikidata and venues' own pages.
 
 ## What it does today
 
@@ -51,6 +55,32 @@ watchlist, a resubmit view and a history page per venue exist.
   Each deadline sits in the month the venue states it in. It follows the same
   filters, kinds and watchlist as the deadline list, and says how many
   deadlines fall after the twelfth month (see `docs/timeline.md`).
+- Opens on a dashboard: how many submission deadlines fall in the next 7, 30
+  and 90 days, and a card per venue due in the next 60 days with its rank,
+  countdown, acceptance rate and trend, typical time to decision, the month
+  its deadline usually falls in, and where its next edition meets. The
+  explorer shows every venue the same way, sorted by rank, next deadline,
+  acceptance rate or name, or as the table by area. Figures are worked out
+  as `docs/site.md` describes; none is blended into a score.
+- Compares up to four venues side by side (`#compare=icml,neurips`).
+- Refreshes deadlines in one command, `conftrack scrape`: it seeds from
+  ccf-deadlines, looks unchecked dates up on venues' own pages, then fills
+  dates still missing or estimated from WikiCFP. A WikiCFP date is written as
+  23:59:59 Anywhere on Earth by assumption and cites its WikiCFP page; it
+  never replaces a date from the venue's page or ccf-deadlines. WikiCFP is
+  read at most once every five seconds and only where its `robots.txt`
+  allows. A weekly GitHub Action (`.github/workflows/scrape.yml`) runs it and
+  opens a pull request for review; it never pushes to `main` (see
+  `docs/data-sources/wikicfp.md`). It has not yet run against the live sites.
+- Covers journals (rolling submission, time to first decision where the
+  journal states it, open special issues), workshops co-located with top
+  conferences (listed on their host's page), engineering venues (circuits,
+  control, signal processing, transportation) and venues where software is
+  the contribution (JOSS, JORS, MLSys). A venue's tracks (tool and demo,
+  artifact evaluation, datasets and benchmarks, industry) are listed with
+  their pages, and "Accepts software" filters for venues where a tool,
+  framework or dataset can itself be the paper (see
+  `docs/data-sources/venues-beyond-core.md`).
 - After a rejection, lists where to resubmit (the "Resubmit after a
   rejection" view, or `#view=resubmit&venue=<id>`): venues in the rejecting
   venue's categories, their sibling categories and the categories below them,
@@ -74,7 +104,10 @@ watchlist, a resubmit view and a history page per venue exist.
 - Categories cover only the 179 linked venues whose call for papers gave a
   proposal. They are read by a program, not checked by hand, and a venue file
   says which method found each one (`basis`).
-- No ranks other than CORE.
+- No ranks other than CORE. CCF ranks stay private until CCF agrees to their
+  reuse, and Google Scholar's h5-index is not collected (see `docs/site.md`).
+- Journals, workshops and engineering venues were researched by hand on
+  2026-12-11 and are a first set, not a complete list.
 
 ## Run it
 
@@ -85,6 +118,8 @@ uv sync
 uv run pytest -q                                   # unit, functional and doctests
 node --test tests/js/*.test.mjs                    # browser filtering, grouping, countdowns and time zones
 uv run conftrack validate data/venues
+uv run conftrack check-sources data/venues --base-ref origin/main   # your venue changes: sources, re-verification, CORE fields
+uv run conftrack scrape data/venues data/sources/ccf-deadlines --report data/work/scrape-report.md   # refresh deadlines; WikiCFP fills gaps
 uv run conftrack build-site data/venues site/data/venues.json --linked-only
 python3 -m http.server 8000 -d site                # open http://localhost:8000
 ```
@@ -167,12 +202,23 @@ uv run conftrack apply-categories data/venues data/work/category-proposals.yaml
 | `docs/calendar-feeds.md` | What the .ics feeds contain and why                        |
 | `docs/watchlist.md`      | How the watchlist is stored and shared                     |
 | `docs/timeline.md`       | Which month a deadline goes in, and where the year starts  |
+| `docs/site.md`           | The views, and how each figure on the site is worked out   |
+| `CONTRIBUTING.md`        | How to add a venue or update a deadline, and the checks    |
 | `docs/resubmit.md`       | Which venues the resubmit view lists, and from which date  |
+
+## Contributing
+
+Corrections and new venues are welcome, as a pull request or through the
+"Add a venue" and "Update a deadline" issue forms. Every date and link needs
+the page it was read on and the day it was read; CI checks this on every pull
+request with `conftrack check-sources`. See `CONTRIBUTING.md`.
 
 ## Data and licensing
 
-The code is MIT licensed (see `LICENSE`). **The data is not covered by that
-license.** Conference ranks come from the ICORE (formerly CORE) Conference
+The code is MIT licensed (see `LICENSE`). The deadline data is published
+under CC BY-SA 3.0, with credit to WikiCFP, because part of it is read from
+WikiCFP, whose content carries that license (decision 6 of the licensing
+record below). **CORE's ranks are not covered by either license.** Conference ranks come from the ICORE (formerly CORE) Conference
 Rankings, which CORE offers as unrestricted downloads but under no published
 license. The site credits CORE as the source, links to its portal and its
 rank descriptions, and publishes ranks derived from the exports, never the

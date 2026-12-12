@@ -66,14 +66,14 @@ test("guard: unknown or malformed ids in a shared link are dropped, not trusted"
 });
 
 test("the hash keeps the old #deadlines form and adds a shared watchlist", () => {
-  assert.deepEqual(parseHash("#deadlines", KNOWN), { view: "deadlines", shared: null, venue: null });
-  assert.deepEqual(parseHash("", KNOWN), { view: "venues", shared: null, venue: null });
+  assert.deepEqual(parseHash("#deadlines", KNOWN), { view: "deadlines", shared: null, venue: null, compare: [] });
+  assert.deepEqual(parseHash("", KNOWN), { view: "dashboard", shared: null, venue: null, compare: [] });
   assert.deepEqual(parseHash("#view=deadlines&v=icml&a=ml", KNOWN), {
     view: "deadlines",
     shared: { venues: ["icml"], areas: ["ml"] },
-    venue: null,
+    venue: null, compare: [],
   });
-  assert.deepEqual(parseHash("#v=nosuch", KNOWN), { view: "venues", shared: null, venue: null });
+  assert.deepEqual(parseHash("#v=nosuch", KNOWN), { view: "dashboard", shared: null, venue: null, compare: [] });
 });
 
 test("a shared watchlist merges into one's own without losing either", () => {
@@ -128,7 +128,27 @@ test("guard: saving after a change keeps stored ids this build does not know", (
 });
 
 test("the hash names the timeline view too, alone or with a shared watchlist", () => {
-  assert.deepEqual(parseHash("#timeline", KNOWN), { view: "timeline", shared: null, venue: null });
-  assert.deepEqual(parseHash("#view=timeline&v=icml", KNOWN), { view: "timeline", shared: { venues: ["icml"], areas: [] }, venue: null });
-  assert.deepEqual(parseHash("#view=nonsense", KNOWN), { view: "venues", shared: null, venue: null });
+  assert.deepEqual(parseHash("#timeline", KNOWN), { view: "timeline", shared: null, venue: null, compare: [] });
+  assert.deepEqual(parseHash("#view=timeline&v=icml", KNOWN), { view: "timeline", shared: { venues: ["icml"], areas: [] }, venue: null, compare: [] });
+  assert.deepEqual(parseHash("#view=nonsense", KNOWN), { view: "dashboard", shared: null, venue: null, compare: [] });
+});
+
+test("the redesign's views: the dashboard by default, the explorer, compare and about", () => {
+  assert.deepEqual(parseHash("", KNOWN).view, "dashboard");
+  for (const v of ["dashboard", "venues", "compare", "about"]) assert.equal(parseHash(`#${v}`, KNOWN).view, v);
+  // The explorer keeps the id "venues", so links made before the redesign still open it.
+  assert.equal(parseHash("#view=venues&v=icml", KNOWN).view, "venues");
+});
+
+test("compare names up to four known venues, in the order given, once each", () => {
+  assert.deepEqual(parseHash("#compare=neurips,icml", KNOWN), { view: "compare", shared: null, venue: null, compare: ["neurips", "icml"] });
+  assert.deepEqual(parseHash("#compare=icml,nosuch,icml,<b>", KNOWN).compare, ["icml"]);
+  const many = parseHash("#compare=icml,osdi,neurips,icml,osdi", KNOWN).compare;
+  assert.deepEqual(many, ["icml", "osdi", "neurips"]);
+  assert.deepEqual(parseHash("#compare=", KNOWN), { view: "compare", shared: null, venue: null, compare: [] });
+});
+
+test("guard: compare keeps at most four venues, the first four given", () => {
+  const six = { venues: new Set(["a", "b", "c", "d", "e", "f"]), areas: new Set() };
+  assert.deepEqual(parseHash("#compare=f,e,d,c,b,a", six).compare, ["f", "e", "d", "c"]);
 });

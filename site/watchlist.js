@@ -8,7 +8,12 @@
 const KEY = "conftrack.watchlist";
 const KINDS = ["venues", "areas"];
 const PARAM = { venues: "v", areas: "a" };
-const VIEWS = ["venues", "deadlines", "timeline", "resubmit"];
+// "venues" is the venue explorer; it keeps that id so links made before the
+// redesign still open it. The dashboard is the default view.
+const VIEWS = ["dashboard", "venues", "deadlines", "timeline", "resubmit", "compare", "about"];
+const DEFAULT_VIEW = "dashboard";
+/** At most this many venues side by side: more no longer fit on a screen. */
+export const COMPARE_MAX = 4;
 
 /** The empty watchlist. Frozen, so no caller can change it for everyone. */
 export const EMPTY = Object.freeze({ venues: Object.freeze([]), areas: Object.freeze([]) });
@@ -66,26 +71,35 @@ export function decode(params, known) {
 }
 
 /**
- * The view, any shared watchlist, and any venue named in the address hash.
- * A bare view name ("#deadlines", the form used before card #10, "#timeline"
- * or "#resubmit") opens that view; "#venue=<id>" opens that venue's page, and
- * "#view=resubmit&venue=<id>" the resubmit view from that venue. An unknown
- * view, or a venue this build does not publish, opens the venues view.
+ * The view, any shared watchlist, any venue, and any venues to compare, named
+ * in the address hash.
  *
- * @returns {{view: "venues"|"deadlines"|"timeline"|"resubmit"|"venue",
- *   shared: object|null, venue: string|null}}
+ * A bare view name ("#deadlines", the form used before card #10, "#timeline",
+ * "#resubmit", "#compare", "#about") opens that view; "#venue=<id>" opens that
+ * venue's page, "#view=resubmit&venue=<id>" the resubmit view from that venue,
+ * and "#compare=<id>,<id>" the compare view with those venues (known ids only,
+ * once each, at most `COMPARE_MAX`). An unknown view, or a venue this build
+ * does not publish, opens the default view, the dashboard.
+ *
+ * @returns {{view: "dashboard"|"venues"|"deadlines"|"timeline"|"resubmit"|"compare"|"about"|"venue",
+ *   shared: object|null, venue: string|null, compare: string[]}}
  */
 export function parseHash(hash, known) {
   const raw = hash.replace(/^#/, "");
-  if (VIEWS.includes(raw)) return { view: raw, shared: null, venue: null };
+  if (VIEWS.includes(raw)) return { view: raw, shared: null, venue: null, compare: [] };
   const p = new URLSearchParams(raw);
+  if (p.has("compare")) {
+    const ids = [...new Set(p.get("compare").split(",").filter((id) => known.venues.has(id)))].slice(0, COMPARE_MAX);
+    return { view: "compare", shared: null, venue: null, compare: ids };
+  }
   const venue = known.venues.has(p.get("venue")) ? p.get("venue") : null;
-  if (p.has("venue") && !p.has("view")) return { view: venue ? "venue" : "venues", shared: null, venue };
+  if (p.has("venue") && !p.has("view")) return { view: venue ? "venue" : DEFAULT_VIEW, shared: null, venue, compare: [] };
   const shared = decode(raw, known);
   return {
-    view: VIEWS.includes(p.get("view")) ? p.get("view") : "venues",
+    view: VIEWS.includes(p.get("view")) ? p.get("view") : DEFAULT_VIEW,
     shared: shared.venues.length || shared.areas.length ? shared : null,
     venue,
+    compare: [],
   };
 }
 

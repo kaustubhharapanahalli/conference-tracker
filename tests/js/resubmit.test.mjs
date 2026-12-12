@@ -135,11 +135,11 @@ test("an acceptance rate reads as a percentage with its counts", () => {
 const KNOWN = { venues: new Set(["icml", "neur"]), areas: new Set(["ml"]) };
 
 test("the address opens a venue page, or the resubmit view from a venue", () => {
-  assert.deepEqual(parseHash("#venue=neur", KNOWN), { view: "venue", shared: null, venue: "neur" });
-  assert.deepEqual(parseHash("#resubmit", KNOWN), { view: "resubmit", shared: null, venue: null });
-  assert.deepEqual(parseHash("#view=resubmit&venue=icml", KNOWN), { view: "resubmit", shared: null, venue: "icml" });
+  assert.deepEqual(parseHash("#venue=neur", KNOWN), { view: "venue", shared: null, venue: "neur", compare: [] });
+  assert.deepEqual(parseHash("#resubmit", KNOWN), { view: "resubmit", shared: null, venue: null, compare: [] });
+  assert.deepEqual(parseHash("#view=resubmit&venue=icml", KNOWN), { view: "resubmit", shared: null, venue: "icml", compare: [] });
 });
 
-test("guard: an unknown venue in the address opens the venues view", () => {
-  assert.deepEqual(parseHash("#venue=nosuch", KNOWN), { view: "venues", shared: null, venue: null });
+test("guard: an unknown venue in the address opens the default view, the dashboard", () => {
+  assert.deepEqual(parseHash("#venue=nosuch", KNOWN), { view: "dashboard", shared: null, venue: null, compare: [] });
 });
