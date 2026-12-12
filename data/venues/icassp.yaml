@@ -2,6 +2,15 @@ id: icassp
 name: IEEE International Conference on Acoustics, Speech and Signal Processing
 acronym: ICASSP
 type: conference
+categories:
+- node: signal-processing
+  source_url: https://2027.ieeeicassp.org/
+  verified: '2026-12-11'
+  basis: hand
+- node: speech
+  source_url: https://2027.ieeeicassp.org/
+  verified: '2026-12-11'
+  basis: hand
 for_codes:
 - '4603'
 core:

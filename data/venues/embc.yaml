@@ -2,6 +2,11 @@ id: embc
 name: The Annual International Conference of the IEEE Engineering in Medicine and Biology Society
 acronym: EMBC
 type: conference
+categories:
+- node: health-informatics
+  source_url: https://embc.embs.org/2027/
+  verified: '2026-12-11'
+  basis: hand
 core:
   id: 2019
 ranks:
@@ -12,3 +17,24 @@ ranks:
   current: false
   raw: C
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
+editions:
+- year: 2027
+  url: https://embc.embs.org/2027/
+  location: Suntec Singapore Convention & Exhibition Centre, Singapore
+  start: '2027-07-11'
+  end: '2027-07-15'
+  source_url: https://embc.embs.org/2027/important-dates/
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: Full contributed papers
+    due: '2027-01-24T23:59:00-12:00'
+    timezone_label: AoE
+  - kind: notification
+    label: Full contributed papers
+    due: '2027-04-16T23:59:00-12:00'
+    timezone_label: AoE
+  - kind: camera-ready
+    label: Full contributed papers
+    due: '2027-04-30T23:59:00-12:00'
+    timezone_label: AoE

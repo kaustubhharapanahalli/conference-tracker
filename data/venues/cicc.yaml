@@ -1,0 +1,28 @@
+id: cicc
+name: IEEE Custom Integrated Circuits Conference
+acronym: CICC
+type: conference
+homepage:
+  url: https://www.ieee-cicc.org/
+  source_url: https://www.ieee-cicc.org/
+  verified: '2026-12-11'
+categories:
+- node: electronics-circuits
+  source_url: https://www.ieee-cicc.org/
+  verified: '2026-12-11'
+  basis: hand
+editions:
+- year: 2027
+  url: https://www.ieee-cicc.org/
+  location: San Diego, CA, USA
+  start: '2027-04-18'
+  end: '2027-04-21'
+  source_url: https://www.ieee-cicc.org/2027-cicc-author-submission-guidelines/
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2026-11-16T23:59:00-08:00'
+    timezone_label: PT
+  - kind: notification
+    due: '2027-01-12T23:59:00-12:00'
+    timezone_label: AoE

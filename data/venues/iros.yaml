@@ -2,6 +2,11 @@ id: iros
 name: IEEE/RSJ International Conference on Intelligent Robots and Systems
 acronym: IROS
 type: conference
+categories:
+- node: robotics
+  source_url: https://2027.ieee-iros.org/
+  verified: '2026-12-11'
+  basis: hand
 for_codes:
 - '4602'
 - CSE

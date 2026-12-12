@@ -2,6 +2,15 @@ id: vlsi
 name: Symposia on VLSI Technology and Circuits
 acronym: VLSI
 type: conference
+homepage:
+  url: https://www.vlsisymposium.org/
+  source_url: https://www.vlsisymposium.org/
+  verified: '2026-12-11'
+categories:
+- node: electronics-circuits
+  source_url: https://www.vlsisymposium.org/
+  verified: '2026-12-11'
+  basis: hand
 for_codes:
 - '1005'
 core:
@@ -14,3 +23,15 @@ ranks:
   current: false
   raw: A
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
+editions:
+- year: 2027
+  url: https://www.vlsisymposium.org/
+  location: Rihga Royal Hotel Kyoto, Kyoto, Japan
+  start: '2027-06-20'
+  end: '2027-06-24'
+  source_url: https://www.vlsisymposium.org/
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2027-01-25T23:59:00+09:00'
+    timezone_label: JST

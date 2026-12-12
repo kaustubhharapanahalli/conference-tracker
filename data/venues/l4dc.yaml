@@ -1,0 +1,35 @@
+id: l4dc
+name: Learning for Dynamics and Control Conference
+acronym: L4DC
+type: conference
+categories:
+- node: control-systems
+  source_url: https://l4dc2027.control.ee.ethz.ch/
+  verified: '2026-12-11'
+  basis: hand
+- node: machine-learning
+  source_url: https://l4dc2027.control.ee.ethz.ch/
+  verified: '2026-12-11'
+  basis: hand
+editions:
+- year: 2027
+  url: https://l4dc2027.control.ee.ethz.ch/
+  location: KTH Royal Institute of Technology, Stockholm, Sweden
+  start: '2027-06-16'
+  end: '2027-06-18'
+  source_url: https://l4dc2027.control.ee.ethz.ch/
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2026-11-13T23:59:00-12:00'
+    timezone_label: AoE
+  - kind: notification
+    due: '2027-01-25T23:59:00-12:00'
+    timezone_label: AoE
+  - kind: other
+    label: Late-breaking results
+    due: '2027-04-05T23:59:00-12:00'
+    timezone_label: AoE
+  - kind: camera-ready
+    due: '2027-04-19T23:59:00-12:00'
+    timezone_label: AoE

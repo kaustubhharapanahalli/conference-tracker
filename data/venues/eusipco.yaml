@@ -2,6 +2,11 @@ id: eusipco
 name: European Signal Processing Conference
 acronym: EUSIPCO
 type: conference
+categories:
+- node: signal-processing
+  source_url: https://eusipco2027.de/
+  verified: '2026-12-11'
+  basis: hand
 for_codes:
 - '1006'
 core:

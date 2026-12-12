@@ -2,6 +2,11 @@ id: trb-core1821
 name: Transportation Research Board (USA) Annual Meeting
 acronym: TRB
 type: conference
+categories:
+- node: intelligent-transportation
+  source_url: https://trb.secure-platform.com/a/page/TRBPaperReview
+  verified: '2026-12-11'
+  basis: hand
 for_codes:
 - '1205'
 core:
@@ -14,3 +19,12 @@ ranks:
   current: false
   raw: A
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
+editions:
+- year: 2027
+  location: Washington, DC, USA
+  source_url: https://trb.secure-platform.com/a/page/TRBPaperReview
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2026-08-01T23:59:00-12:00'
+    timezone_label: AoE

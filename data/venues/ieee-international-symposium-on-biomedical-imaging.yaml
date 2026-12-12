@@ -2,6 +2,11 @@ id: ieee-international-symposium-on-biomedical-imaging
 name: IEEE International Symposium on Biomedical Imaging
 acronym: null
 type: conference
+categories:
+- node: health-informatics
+  source_url: https://biomedicalimaging.org/2027/
+  verified: '2026-12-11'
+  basis: hand
 for_codes:
 - 0903
 core:
@@ -14,3 +19,20 @@ ranks:
   current: false
   raw: A
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
+editions:
+- year: 2027
+  url: https://biomedicalimaging.org/2027/
+  location: SwissTech Convention Center, EPFL, Lausanne, Switzerland
+  start: '2027-05-25'
+  end: '2027-05-28'
+  source_url: https://biomedicalimaging.org/2027/
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: Four-page papers
+    due: '2026-11-02T23:59:00-05:00'
+    timezone_label: ET
+  - kind: camera-ready
+    label: Four-page papers
+    due: '2027-01-26T23:59:00-05:00'
+    timezone_label: ET

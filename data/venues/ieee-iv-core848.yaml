@@ -2,6 +2,11 @@ id: ieee-iv-core848
 name: Intelligent Vehicles Symposium
 acronym: IEEE IV
 type: conference
+categories:
+- node: intelligent-transportation
+  source_url: https://ieee-iv.org/2027/
+  verified: '2026-12-11'
+  basis: hand
 for_codes:
 - 0902
 core:
@@ -14,3 +19,18 @@ ranks:
   current: false
   raw: B
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
+editions:
+- year: 2027
+  url: https://ieee-iv.org/2027/
+  location: Perth, Western Australia, Australia
+  start: '2027-06-15'
+  end: '2027-06-18'
+  source_url: https://ieee-iv.org/2027/
+  verified: '2026-12-11'
+  deadlines:
+  - kind: notification
+    due: '2027-01-15T23:59:00-08:00'
+    timezone_label: Pacific Time (UTC-8)
+  - kind: camera-ready
+    due: '2027-02-01T23:59:00-08:00'
+    timezone_label: Pacific Time (UTC-8)

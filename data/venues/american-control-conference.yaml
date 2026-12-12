@@ -1,0 +1,32 @@
+id: american-control-conference
+name: American Control Conference
+acronym: ACC
+type: conference
+categories:
+- node: control-systems
+  source_url: https://acc2027.a2c2.org/
+  verified: '2026-12-11'
+  basis: hand
+editions:
+- year: 2027
+  url: https://acc2027.a2c2.org/
+  location: Philadelphia, PA, USA
+  start: '2027-07-07'
+  end: '2027-07-09'
+  source_url: https://acc2027.a2c2.org/
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: Joint ACC + L-CSS manuscript submission
+    due: '2026-09-11T23:59:00-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: ACC manuscript submission (extended from 2026-09-25, firm)
+    due: '2026-10-02T23:59:00-12:00'
+    timezone_label: AoE
+  - kind: notification
+    due: '2027-01-22T23:59:00-12:00'
+    timezone_label: AoE
+  - kind: camera-ready
+    due: '2027-03-12T23:59:00-12:00'
+    timezone_label: AoE

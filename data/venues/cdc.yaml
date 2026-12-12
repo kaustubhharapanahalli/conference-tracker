@@ -2,6 +2,11 @@ id: cdc
 name: IEEE Conference on Decision and Control
 acronym: CDC
 type: conference
+categories:
+- node: control-systems
+  source_url: https://cdc2026.ieeecss.org/
+  verified: '2026-12-11'
+  basis: hand
 for_codes:
 - '1005'
 core:
@@ -14,3 +19,27 @@ ranks:
   current: false
   raw: A
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
+editions:
+- year: 2026
+  url: https://cdc2026.ieeecss.org/
+  location: Hilton Hawaiian Village, Honolulu, Hawaii, USA
+  start: '2026-12-15'
+  end: '2026-12-18'
+  source_url: https://cdc2026.ieeecss.org/
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    label: Initial submission, joint L-CSS + CDC (via L-CSS site)
+    due: '2026-03-17T23:59:00-12:00'
+    timezone_label: AoE
+  - kind: paper
+    label: Initial submission, CDC only
+    due: '2026-03-31T23:59:00-12:00'
+    timezone_label: AoE
+  - kind: notification
+    label: Stated as mid July
+    due: '2026-07-15T23:59:00-12:00'
+    timezone_label: AoE
+  - kind: camera-ready
+    due: '2026-09-18T23:59:00-12:00'
+    timezone_label: AoE

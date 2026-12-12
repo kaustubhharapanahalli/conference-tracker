@@ -2,6 +2,15 @@ id: isscc
 name: IEEE International Solid-State Circuits Conference
 acronym: ISSCC
 type: conference
+homepage:
+  url: https://www.isscc.org/
+  source_url: https://www.isscc.org/
+  verified: '2026-12-11'
+categories:
+- node: electronics-circuits
+  source_url: https://www.isscc.org/
+  verified: '2026-12-11'
+  basis: hand
 core:
   id: 2081
 ranks:
@@ -12,3 +21,36 @@ ranks:
   current: false
   raw: A
   source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
+editions:
+- year: 2027
+  url: https://www.isscc.org/
+  location: San Francisco, CA, USA
+  start: '2027-02-14'
+  end: '2027-02-18'
+  source_url: https://www.isscc.org/paper-submission-26
+  verified: '2026-12-11'
+  deadlines:
+  - kind: paper
+    due: '2026-09-09T15:00:00-04:00'
+    timezone_label: EDT
+  - kind: other
+    label: 'Late Breaking News: intent to submit'
+    due: '2026-10-07T23:59:00-12:00'
+    timezone_label: AoE
+    source_url: https://www.isscc.org/late-breaking-news-1
+    verified: '2026-12-11'
+  - kind: notification
+    due: '2026-10-21T23:59:00-12:00'
+    timezone_label: AoE
+  - kind: other
+    label: 'Late Breaking News: final manuscript'
+    due: '2026-12-01T23:59:00-12:00'
+    timezone_label: AoE
+    source_url: https://www.isscc.org/late-breaking-news-1
+    verified: '2026-12-11'
+  - kind: notification
+    label: Late Breaking News
+    due: '2026-12-09T23:59:00-12:00'
+    timezone_label: AoE
+    source_url: https://www.isscc.org/late-breaking-news-1
+    verified: '2026-12-11'
