@@ -4,20 +4,24 @@ title: Deadline sources and how they are checked
 description: Where each venue's deadlines come from, how a date is checked against the venue's own page, what "estimated" means, and how to refresh them.
 resource: docs/data-sources/deadlines.md
 tags: [conference-tracker, data-sources, deadlines, provenance]
-timestamp: 2026-12-11T12:00:00+00:00
+timestamp: 2026-12-12T07:00:00+00:00
 ---
 
 # Deadline sources and how they are checked
 
 Card #7 ("Seed and verify deadlines for A\* and A venues in core areas") fills
-`editions[].deadlines` in the venue files. Every date has one of three
-standings, and the site shows which one in each date's tooltip.
+`editions[].deadlines` in the venue files. Every date has one of four
+standings. The fourth, From WikiCFP, was added by card #18 and is described in
+`docs/data-sources/wikicfp.md`. The site shows the first three in each date's
+tooltip; it does not tell the fourth apart yet, and shows it as Checked. The
+calendar feeds tell all four apart.
 
-| Standing           | How to tell in the file               | Meaning                                                                                   |
-| ------------------ | ------------------------------------- | ----------------------------------------------------------------------------------------- |
-| Checked            | the deadline has its own `source_url` | The date was found on that page, the venue's own, on its `verified` day                   |
-| From ccf-deadlines | no `source_url` on the deadline       | Copied from ccf-deadlines (the edition's `source_url`), not yet found on the venue's page |
-| Estimated          | `estimated: true`                     | The previous edition's date moved forward to this one; the venue has not announced it     |
+| Standing           | How to tell in the file          | Meaning                                                                                   |
+| ------------------ | -------------------------------- | ----------------------------------------------------------------------------------------- |
+| Checked            | its own `source_url`, no `basis` | The date was found on that page, the venue's own, on its `verified` day                   |
+| From ccf-deadlines | no `source_url` on the deadline  | Copied from ccf-deadlines (the edition's `source_url`), not yet found on the venue's page |
+| Estimated          | `estimated: true`                | The previous edition's date moved forward to this one; the venue has not announced it     |
+| From WikiCFP       | `basis: wikicfp`                 | Read from the WikiCFP event page in its `source_url`; not yet found on the venue's page   |
 
 ## Where the dates come from
 
@@ -59,7 +63,8 @@ The conversion rules, from `src/conftrack/deadlines.py`:
   prints `dropped: <venue> <year>`. An edition with any date that is not
   estimated is never removed.
 - A venue with any checked deadline is not re-seeded, so a refresh never
-  overwrites a date found on the venue's own page.
+  overwrites a date found on the venue's own page. A date from WikiCFP does
+  not count as checked: ccf-deadlines still refreshes that edition.
 
 ## How a date is checked
 

@@ -263,3 +263,29 @@ def test_possible_acceptance_counts_are_valid():
         "source_url": "https://example.org/stats", "via_url": "https://example.org/rates.yml",
     }
     validate_venue(v)
+
+
+# --- WikiCFP as a deadline's source (card #18) ---------------------------------
+
+WIKICFP_EVENT = "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=900027"
+
+
+def _with_deadline(d: dict) -> dict:
+    return {**MINIMAL, "editions": [{"year": 2027, "source_url": "https://x.org/", "verified": "2026-12-10", "deadlines": [d]}]}
+
+
+def test_a_wikicfp_deadline_is_valid():
+    validate_venue(_with_deadline({"kind": "paper", "due": "2026-11-20T23:59:59-12:00", "source_url": WIKICFP_EVENT,
+                                   "verified": "2026-12-10", "basis": "wikicfp"}))
+
+
+def test_guard_basis_wikicfp_needs_a_wikicfp_page():
+    with pytest.raises(VenueInvalid, match="wikicfp"):
+        validate_venue(_with_deadline({"kind": "paper", "due": "2026-11-20T23:59:59-12:00",
+                                       "source_url": "https://espd.example.org/cfp", "verified": "2026-12-10", "basis": "wikicfp"}))
+
+
+def test_guard_a_wikicfp_page_must_be_marked_so_it_is_not_read_as_the_venue_page():
+    with pytest.raises(VenueInvalid, match="basis"):
+        validate_venue(_with_deadline({"kind": "paper", "due": "2026-11-20T23:59:59-12:00", "source_url": WIKICFP_EVENT,
+                                       "verified": "2026-12-10"}))

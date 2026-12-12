@@ -110,3 +110,27 @@ def test_build_carries_the_taxonomy_tree_in_file_order_without_keywords():
 
 def test_build_without_a_taxonomy_has_an_empty_tree():
     assert build_site_data(V, generated="x")["taxonomy"] == []
+
+
+def test_attribution_names_every_data_source_with_its_license():
+    """The site's About page credits each source from the data file (cards #12, #18, #20)."""
+    sources = {s["id"]: s for s in ATTRIBUTION["sources"]}
+    assert set(sources) == {"core", "ccf-deadlines", "wikicfp", "wikidata"}
+    assert sources["ccf-deadlines"]["license"] == "MIT"
+    assert sources["wikicfp"]["license"] == "CC BY-SA 3.0"
+    assert sources["wikidata"]["license"] == "CC0"
+    for s in sources.values():
+        assert s["url"].startswith("https://") or s["url"].startswith("http://")
+        assert s["used_for"]
+    # The data the site publishes carries WikiCFP's ShareAlike license.
+    assert ATTRIBUTION["data_license"]["name"] == "CC BY-SA 3.0"
+    # CORE's ranks have no license, so they are excluded from ours.
+    assert "CORE" in ATTRIBUTION["data_license"]["applies_to"]
+
+
+def test_attribution_credits_wikicfp_and_its_license():
+    # Card #18: deadline data partly read from WikiCFP is published under CC BY-SA 3.0, with credit.
+    w = build_site_data([], "2026-12-11")["attribution"]["wikicfp"]
+    assert w["license"] == "CC BY-SA 3.0"
+    assert w["terms"] == "http://www.wikicfp.com/cfp/terms.jsp"
+    assert w["url"] == "http://www.wikicfp.com"

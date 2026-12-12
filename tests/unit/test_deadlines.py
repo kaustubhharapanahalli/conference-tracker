@@ -9,6 +9,7 @@ from conftrack.deadlines import (
     CCF_BLOB,
     UnknownTimezone,
     apply_checks,
+    check_deadlines,
     date_on_page,
     edition_gap,
     seed_deadlines,
@@ -414,3 +415,58 @@ def test_a_yearly_venue_still_projects_one_year_on(tmp_path):
     # The ESPD fixture lists 2026 and 2027 only: no every-other-year pattern.
     updated, _ = seed_deadlines([venue(2026, "https://espd2026.example.org/")], ccf_root(tmp_path, d27="TBD"), TODAY)
     assert [e["year"] for e in updated[0]["editions"]] == [2026, 2027]
+
+
+# --- WikiCFP dates are a fourth standing (card #18) ----------------------------
+
+WIKICFP_EVENT = "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=900027"
+
+
+def wikicfp_date(due: str = "2027-03-03T23:59:59-12:00", kind: str = "paper") -> dict:
+    return {"kind": kind, "due": due, "timezone_label": "AoE (assumed)", "source_url": WIKICFP_EVENT,
+            "verified": "2026-12-09", "basis": "wikicfp"}
+
+
+def test_a_wikicfp_date_does_not_stop_ccf_deadlines_from_reseeding(tmp_path):
+    # Only a date found on the venue's own page blocks a refresh; one from WikiCFP does not.
+    updated, report = seed_deadlines([venue(deadlines=[wikicfp_date()])], ccf_root(tmp_path), TODAY)
+    assert report["seeded"] == ["espd"]
+    assert [d["due"] for d in updated[0]["editions"][0]["deadlines"]] == ["2027-03-01T23:59:59-12:00"]
+
+
+def test_a_wikicfp_date_is_looked_for_on_the_venue_page():
+    from conftrack.linkcheck import Page
+
+    v = venue(deadlines=[wikicfp_date()])
+    cfp = "https://espd2027.example.org/"
+    pages = {"https://espd2027.example.org/robots.txt": Page(404, "", ""), cfp: Page(200, cfp, "Papers due March 3, 2027")}
+    found = check_deadlines([v], pages.__getitem__)
+    assert found["espd"]["found"] == ["2027-03-03T23:59:59-12:00"]
+
+
+def test_a_wikicfp_date_found_on_the_venue_page_becomes_checked():
+    v = venue(deadlines=[wikicfp_date()])
+    checks = {"espd": {"year": 2027, "page": "https://espd2027.example.org/cfp", "found": ["2027-03-03T23:59:59-12:00"]}}
+    updated, _ = apply_checks([v], checks, "2026-12-10")
+    d = updated[0]["editions"][0]["deadlines"][0]
+    assert d["source_url"] == "https://espd2027.example.org/cfp" and "basis" not in d
+    validate_venue(updated[0])
+
+
+def test_a_projection_from_wikicfp_dates_is_plainly_estimated(tmp_path):
+    v = venue(2026, "https://espd2026.example.org/", deadlines=[wikicfp_date("2025-11-14T23:59:59-12:00")])
+    root = tmp_path / "ccf"
+    (root / "conference/AR").mkdir(parents=True)
+    (root / "conference/AR/espd.yml").write_text(CCF.replace("    - year: 2027", "    - year: 2020").format(d27="TBD")
+                                                 .replace("'2025-11-07 23:59:59'", "TBD").replace("'2025-11-14 23:59:59'", "TBD"))
+    updated, _ = seed_deadlines([v], root, TODAY)
+    nxt = {e["year"]: e for e in updated[0]["editions"]}
+    for d in nxt[2027]["deadlines"]:
+        assert d["estimated"] and "basis" not in d and "source_url" not in d
+
+
+def test_a_projection_wikicfp_has_dated_is_left_alone_not_reported_missing(tmp_path):
+    # ccf-deadlines has no 2028 entry; WikiCFP has dated the edition this module projected.
+    v = venue(2028, "https://espd2028.example.org/", deadlines=[wikicfp_date("2028-03-03T23:59:59-12:00")])
+    updated, report = seed_deadlines([v], ccf_root(tmp_path), TODAY)
+    assert updated == [] and report["missing"] == []

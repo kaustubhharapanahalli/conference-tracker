@@ -145,7 +145,9 @@ export function upcoming(venues, now, { kinds = null, estimated = true } = {}) {
           ms,
           year: ed.year,
           estimated: !!d.estimated,
-          checked: !!d.source_url,
+          // A WikiCFP date cites WikiCFP, not the venue's page (card #18).
+          checked: !!d.source_url && d.basis !== "wikicfp",
+          basis: d.basis,
           source: d.source_url || ed.source_url,
         });
       }

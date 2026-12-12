@@ -167,3 +167,15 @@ test("calendar feeds: no link where no feed was built, or for all areas", () => 
   assert.equal(feedFor("venues", "osdi", FEEDS), null);
   assert.equal(feedFor("areas", "ml", undefined), null);
 });
+
+test("a date read from WikiCFP is not counted as found on the venue's own page (card #18)", () => {
+  const v = {
+    id: "w",
+    editions: [{ year: 2027, source_url: "https://w.org/", deadlines: [
+      { kind: "paper", due: "2027-03-01T23:59:59-12:00", basis: "wikicfp",
+        source_url: "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=1" },
+    ] }],
+  };
+  const d = nextDeadline(v, new Date("2027-01-01T00:00:00Z"));
+  assert.deepEqual([d.checked, d.basis, d.source], [false, "wikicfp", "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=1"]);
+});

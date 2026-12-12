@@ -100,6 +100,14 @@ def test_event_text_says_how_the_date_is_known_and_where_it_came_from():
     assert "Estimated from the previous edition" in notification
 
 
+def test_a_wikicfp_date_says_it_came_from_wikicfp_not_the_venue_page():
+    event = "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=900027"
+    d = {"kind": "paper", "due": "2027-01-29T23:59:59-12:00", "timezone_label": "AoE (assumed)", "source_url": event,
+         "verified": GEN, "basis": "wikicfp"}
+    (text,) = (props(e)["DESCRIPTION"] for e in venue_events(venue(deadlines=[d]), GEN))
+    assert "From WikiCFP" in text and "venue's own page" in text and "Found on" not in text and event in text
+
+
 def test_estimated_dates_are_tentative_and_say_so():
     p = props(venue_events(venue(), GEN)[2])
     assert p["STATUS"] == "TENTATIVE" and p["SUMMARY"].endswith("(estimated)")

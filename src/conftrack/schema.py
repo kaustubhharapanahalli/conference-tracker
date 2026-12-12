@@ -2,7 +2,8 @@
 
 The schema (``venue.schema.json``) fixes field names and types. The checks here
 cover what JSON Schema cannot: deadlines in chronological order (compared in
-absolute time, since they carry different UTC offsets), an edition ending after
+absolute time, since they carry different UTC offsets), a deadline citing
+WikiCFP if and only if it is marked ``basis: wikicfp``, an edition ending after
 it starts, at most one *current* CORE rank, one edition per year, and uniqueness of ids across the
 whole collection.
 """
@@ -15,10 +16,14 @@ from datetime import date, datetime
 from functools import cache
 from importlib import resources
 from typing import Any, Iterable
+from urllib.parse import urlsplit
 
 from jsonschema import Draft202012Validator
 
 from conftrack.taxonomy import Taxonomy
+
+
+_WIKICFP_HOSTS = {"www.wikicfp.com", "wikicfp.com"}
 
 
 class VenueInvalid(ValueError):
@@ -75,6 +80,12 @@ def validate_venue(venue: dict[str, Any]) -> None:
         acc = ed.get("acceptance")
         if acc and acc["accepted"] > acc["submitted"]:
             problems.append(f"edition {year}: {acc['accepted']} accepted is more than {acc['submitted']} submitted")
+        for d in ed.get("deadlines", []):
+            on_wikicfp = urlsplit(d.get("source_url", "")).hostname in _WIKICFP_HOSTS
+            if d.get("basis") == "wikicfp" and not on_wikicfp:
+                problems.append(f"edition {year}: {d['kind']} has basis wikicfp but its source_url is not a wikicfp.com page")
+            elif on_wikicfp and d.get("basis") != "wikicfp":
+                problems.append(f"edition {year}: {d['kind']} cites wikicfp.com without basis: wikicfp, so it would read as the venue's own page")
         dues = [(d["kind"], _parse_due(d["due"])) for d in ed.get("deadlines", [])]
         for (k1, t1), (k2, t2) in zip(dues, dues[1:]):
             if t2 < t1:

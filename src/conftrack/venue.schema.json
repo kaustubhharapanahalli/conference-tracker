@@ -143,7 +143,7 @@
               "type": "object",
               "additionalProperties": false,
               "required": ["kind", "due"],
-              "dependentRequired": { "source_url": ["verified"], "verified": ["source_url"] },
+              "dependentRequired": { "source_url": ["verified"], "verified": ["source_url"], "basis": ["source_url"] },
               "properties": {
                 "kind": {
                   "enum": [
@@ -168,7 +168,7 @@
                   "type": "boolean"
                 },
                 "source_url": {
-                  "description": "The venue's own page this date was found on. Without it, the edition's source_url applies.",
+                  "description": "The venue's own page this date was found on, or, with basis wikicfp, the WikiCFP event page it was read from. Without it, the edition's source_url applies.",
                   "type": "string",
                   "pattern": "^https?://"
                 },
@@ -176,6 +176,10 @@
                   "description": "When the date was found on source_url.",
                   "type": "string",
                   "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+                },
+                "basis": {
+                  "description": "wikicfp: read from the WikiCFP event page in source_url (CC BY-SA 3.0), not from the venue's own page. WikiCFP gives dates only, so the time is 23:59:59 Anywhere on Earth by assumption.",
+                  "enum": ["wikicfp"]
                 }
               }
             }

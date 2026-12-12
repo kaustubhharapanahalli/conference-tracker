@@ -160,3 +160,15 @@ test("the list is the same whatever order the venues arrive in", () => {
   const b = upcoming([...VENUES].reverse(), NOW).map((r) => `${r.venue.id} ${r.kind} ${r.due}`);
   assert.deepEqual(a, b);
 });
+
+test("a WikiCFP row is not counted as checked on the venue's page (card #18)", () => {
+  const v = {
+    id: "w",
+    editions: [{ year: 2027, source_url: "https://w.org/", deadlines: [
+      { kind: "paper", due: "2027-03-01T23:59:59-12:00", basis: "wikicfp",
+        source_url: "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=1" },
+    ] }],
+  };
+  const [row] = upcoming([v], new Date("2027-01-01T00:00:00Z").getTime());
+  assert.deepEqual([row.checked, row.basis], [false, "wikicfp"]);
+});

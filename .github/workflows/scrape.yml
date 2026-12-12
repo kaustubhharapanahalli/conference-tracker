@@ -1,0 +1,85 @@
+# Weekly deadline refresh (card #18). Seeds from ccf-deadlines, checks the
+# venues' own pages, fills gaps from WikiCFP, and opens a pull request for a
+# person to review. It never pushes to the default branch: changes go to a new
+# branch scrape/<date> only. See docs/data-sources/wikicfp.md.
+name: scrape
+on:
+  schedule:
+    - cron: "17 5 * * 1" # Mondays, 05:17 UTC
+  workflow_dispatch:
+permissions:
+  contents: write # push the scrape/<date> branch
+  pull-requests: write # open the pull request
+concurrency:
+  group: scrape
+  cancel-in-progress: false
+jobs:
+  scrape:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+      - uses: astral-sh/setup-uv@v6
+      - run: uv sync --locked
+      # The newest commit of ccf-deadlines, not a pinned one: a weekly refresh
+      # exists to pick up new dates. The commit read goes into the PR body.
+      - name: Fetch ccf-deadlines (latest commit)
+        run: git clone --depth 1 https://github.com/ccfddl/ccf-deadlines data/sources/ccf-deadlines
+      - name: Refresh deadlines
+        run: uv run conftrack scrape data/venues data/sources/ccf-deadlines --report "$RUNNER_TEMP/scrape-report.md"
+      # A pull request opened with GITHUB_TOKEN does not start other workflows,
+      # so ci.yml will not run on it: the same checks run here instead.
+      - name: Tests (unit, functional, doctests)
+        run: uv run pytest -q
+      - name: Browser logic tests (Node's built-in runner)
+        run: node --test tests/js/*.test.mjs
+      - name: Validate venue data
+        run: uv run conftrack validate data/venues
+      - name: Build site data
+        run: uv run conftrack build-site data/venues site/data/venues.json --linked-only
+      - name: Keep the full report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: scrape-report
+          path: ${{ runner.temp }}/scrape-report.md
+          if-no-files-found: ignore
+      - name: Open a pull request if any venue file changed
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BASE: ${{ github.event.repository.default_branch }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          if [ -z "$(git status --porcelain -- data/venues)" ]; then
+            echo "No venue file changed; no pull request."
+            exit 0
+          fi
+          day="$(date -u +%Y-%m-%d)"
+          branch="scrape/$day"
+          case "$branch" in
+            scrape/*) ;;
+            *) echo "::error::refusing to push to $branch"; exit 1 ;;
+          esac
+          if git ls-remote --exit-code --heads origin "$branch" >/dev/null; then
+            echo "::error::branch $branch already exists; delete it or wait a day"
+            exit 1
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch -c "$branch"
+          git add -- data/venues
+          git commit -m "Refresh deadlines from ccf-deadlines, venue pages and WikiCFP ($day, #18)"
+          # Explicit refspec: this push can only create refs/heads/scrape/<date>.
+          git push origin "HEAD:refs/heads/$branch"
+          # A pull request body holds at most 65,536 characters; a longer report is cut
+          # and the full one is the run's scrape-report artifact.
+          body="$RUNNER_TEMP/pr-body.md"
+          if [ "$(wc -c < "$RUNNER_TEMP/scrape-report.md")" -gt 60000 ]; then
+            head -c 60000 "$RUNNER_TEMP/scrape-report.md" > "$body"
+            printf '\n\n(Report cut. Full report: the scrape-report artifact of %s)\n' "$RUN_URL" >> "$body"
+          else
+            cp "$RUNNER_TEMP/scrape-report.md" "$body"
+          fi
+          gh pr create --base "$BASE" --head "$branch" --title "Deadline refresh, $day" --body-file "$body"

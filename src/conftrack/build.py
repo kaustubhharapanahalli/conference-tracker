@@ -18,7 +18,7 @@ from conftrack.taxonomy import Taxonomy
 # Links as CORE itself gives them on its portal and website (read 2026-11-19).
 # CORE's reporting guidelines ask that a reported rank be preceded by a link to
 # the rank descriptions; its DORA discussion document adds a link to the portal.
-ATTRIBUTION: dict[str, dict[str, str]] = {
+ATTRIBUTION: dict[str, Any] = {
     "core": {
         "name": "ICORE (formerly CORE) Conference Rankings",
         "portal": "http://portal.core.edu.au/conf-ranks",
@@ -27,7 +27,58 @@ ATTRIBUTION: dict[str, dict[str, str]] = {
         "reporting_guidelines": "https://drive.google.com/file/d/1P0dvw7DIo14z9om2OvSI1U_uFScx8eiQ",
         "usage": "https://drive.google.com/file/d/1Wsn_rKeQeAxBJj-Y9IWPNwDNv1J0cuK1",
         "for_codes": "https://drive.google.com/file/d/1bxFw3pTd-G5bMqcHr9XPoVtuZJa68zua",
-    }
+    },
+    # Every source the published data draws on, with the license each one's own
+    # pages state (read 2026-11-19; see 'Context' in
+    # docs/adr/0001-data-sources-and-licensing.md). The site's About page lists them.
+    "sources": [
+        {
+            "id": "core",
+            "name": "ICORE (formerly CORE) Conference Rankings",
+            "url": "http://portal.core.edu.au/conf-ranks",
+            "license": "No license stated; offered as unrestricted downloads",
+            "used_for": "Conference ranks and Fields of Research codes",
+        },
+        {
+            "id": "ccf-deadlines",
+            "name": "ccf-deadlines",
+            "url": "https://github.com/ccfddl/ccf-deadlines",
+            "license": "MIT",
+            "used_for": "Deadlines, past editions, places, edition links and acceptance counts",
+        },
+        {
+            "id": "wikicfp",
+            "name": "WikiCFP",
+            "url": "http://www.wikicfp.com/cfp/",
+            "license": "CC BY-SA 3.0",
+            "used_for": "Deadlines not yet in ccf-deadlines or on a venue's own page",
+        },
+        {
+            "id": "wikidata",
+            "name": "Wikidata",
+            "url": "https://www.wikidata.org/",
+            "license": "CC0",
+            "used_for": "Venue websites",
+        },
+    ],
+    # WikiCFP's ShareAlike terms carry over to deadline data derived from it,
+    # so the deadline data is offered under the same license (ADR 0001,
+    # decision 6). CORE's ranks carry no license and are not ours to
+    # relicense; they stay CORE's, credited as CORE asks.
+    "data_license": {
+        "name": "CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "applies_to": "Deadline data; not CORE's ranks",
+    },
+    # Deadlines with basis: wikicfp were read from WikiCFP, whose content is
+    # CC BY-SA 3.0 (card #18; see docs/data-sources/wikicfp.md).
+    "wikicfp": {
+        "name": "WikiCFP",
+        "url": "http://www.wikicfp.com",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "terms": "http://www.wikicfp.com/cfp/terms.jsp",
+    },
 }
 
 # From https://www.core.edu.au/conference-portal/About-the-db, which says the

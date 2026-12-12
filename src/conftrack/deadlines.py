@@ -213,8 +213,13 @@ def _passed(deadlines: list[dict[str, Any]], today: date) -> bool:
     return all(datetime.fromisoformat(d["due"]).date() < today for d in subs)
 
 
+def _on_venue_page(d: dict[str, Any]) -> bool:
+    """Found on the venue's own page: a ``source_url`` that is not a WikiCFP event page."""
+    return "source_url" in d and d.get("basis") != "wikicfp"
+
+
 def _checked(deadlines: Iterable[dict[str, Any]]) -> bool:
-    return any("source_url" in d for d in deadlines)
+    return any(_on_venue_page(d) for d in deadlines)
 
 
 def _projected(ed: dict[str, Any]) -> bool:
@@ -283,6 +288,8 @@ def seed_deadlines(
                 status = "kept_checked"
                 continue
             conf, prev = _conf_for(_load(path), ed["year"], ed.get("url"))
+            if conf is None and any(d.get("basis") == "wikicfp" for d in ed.get("deadlines") or []):
+                continue  # a projection WikiCFP has since dated: not ccf-deadlines' to refresh
             if conf is None:
                 status = "missing"
                 continue
@@ -310,7 +317,7 @@ def seed_deadlines(
             conf, _ = _conf_for(_load(path), target, None) if path and path.exists() else (None, None)
             dl = timeline_deadlines(conf)[0] if conf else []
             if not dl:
-                base = [{k: x for k, x in d.items() if k not in ("source_url", "verified")} for d in newest["deadlines"]]
+                base = [{k: x for k, x in d.items() if k not in ("source_url", "verified", "basis")} for d in newest["deadlines"]]
                 dl = _estimate(base, gap)
             nxt: dict[str, Any] = {"year": target}
             if conf and conf.get("link"):
@@ -379,9 +386,9 @@ def _visible_text(html: str) -> str:
 
 
 def _to_check(v: dict[str, Any]) -> tuple[int, list[str]] | None:
-    """The newest edition with unchecked, non-estimated deadlines, and those dues."""
+    """The newest edition with unchecked, non-estimated deadlines (WikiCFP's included), and those dues."""
     for ed in sorted(v.get("editions") or [], key=lambda e: -e["year"]):
-        dues = [d["due"] for d in ed.get("deadlines") or [] if not d.get("estimated") and "source_url" not in d]
+        dues = [d["due"] for d in ed.get("deadlines") or [] if not d.get("estimated") and not _on_venue_page(d)]
         if dues:
             return ed["year"], dues
     return None
@@ -505,6 +512,7 @@ def apply_checks(
             for d in ed.get("deadlines") or []:
                 if d["due"] in c["found"] and not d.get("estimated"):
                     d["source_url"], d["verified"] = c["page"], when
+                    d.pop("basis", None)  # a WikiCFP date now found on the venue's own page
                     hit = True
         if hit:
             report["checked"].append(v["id"])

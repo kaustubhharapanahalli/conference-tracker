@@ -156,9 +156,10 @@ const SUBMISSION = new Set(["abstract", "paper"]);
  * time: 23:59 Anywhere on Earth stays open until 11:59 UTC the next day.
  *
  * @returns {{kind: string, due: string, label?: string, year: number,
- *   estimated: boolean, checked: boolean, source: string}|null} `checked` is
- *   true when the date was found on the venue's own page; `source` is that
- *   page, else the edition's source.
+ *   estimated: boolean, checked: boolean, basis?: string, source: string}|null}
+ *   `checked` is true when the date was found on the venue's own page;
+ *   `basis` is "wikicfp" for a date read from WikiCFP; `source` is the page
+ *   the date was read on, else the edition's source.
  */
 export function nextDeadline(v, now) {
   let best = null;
@@ -175,7 +176,9 @@ export function nextDeadline(v, now) {
         label: d.label,
         year: ed.year,
         estimated: !!d.estimated,
-        checked: !!d.source_url,
+        // A WikiCFP date cites WikiCFP, not the venue's page (card #18).
+        checked: !!d.source_url && d.basis !== "wikicfp",
+        basis: d.basis,
         source: d.source_url || ed.source_url,
       };
     }

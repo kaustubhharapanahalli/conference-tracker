@@ -4,7 +4,7 @@ title: "ADR 0001: Data sources and licensing"
 description: Which upstream datasets may seed the tracker, under what terms, and what stays private until reuse is cleared.
 resource: docs/adr/0001-data-sources-and-licensing.md
 tags: [conference-tracker, licensing, data-sources]
-timestamp: 2026-12-11T12:00:00+00:00
+timestamp: 2026-12-12T07:00:00+00:00
 status: accepted
 ---
 
@@ -55,7 +55,7 @@ All pages were read on 2026-11-19 (2026-11-20 UTC), unless noted.
 | net-deadlines                         | URL not recorded                                                                                                                                           |
 | CCF list                              | <https://www.ccf.org.cn/Academic_Evaluation/By_category/2024-06-28/825349.shtml> and CCF's robots.txt                                                      |
 | Google Scholar Metrics                | <https://scholar.google.com/intl/en/scholar/metrics.html>, the Scholar about and help pages, and <https://policies.google.com/terms>                       |
-| WikiCFP                               | <http://www.wikicfp.com/cfp/terms.jsp>                                                                                                                     |
+| WikiCFP                               | <http://www.wikicfp.com/cfp/terms.jsp>; its robots.txt on 2026-12-11                                                                                       |
 | lixin4ever/Conference-Acceptance-Rate | <https://github.com/lixin4ever/Conference-Acceptance-Rate>                                                                                                 |
 
 ## Decision
@@ -71,11 +71,18 @@ All pages were read on 2026-11-19 (2026-11-20 UTC), unless noted.
 3. CCF rank data stays private until CCF agrees. A courtesy note to CORE
    before the site goes public (card #20) is recommended, not required.
 4. Deadline seeds come only from MIT-licensed repositories, with each upstream
-   notice kept in a `THIRD_PARTY_LICENSES` file.
+   notice kept in a `THIRD_PARTY_LICENSES` file. WikiCFP fills gaps under
+   decision 6.
 5. Google Scholar h5-index values are not collected. Unlicensed deadline
    repositories are not copied.
-6. WikiCFP is not used unless we decide to publish the derived data under
-   CC BY-SA.
+6. WikiCFP (changed 2026-12-11). WikiCFP is used from 2026-12-11, to fill
+   deadlines that ccf-deadlines and the venues' own pages leave missing or
+   estimated. Because WikiCFP's content is licensed CC BY-SA 3.0, the
+   deadline data this project publishes is licensed CC BY-SA 3.0, with
+   attribution to WikiCFP (in `THIRD_PARTY_LICENSES.md` and in the site's data
+   file). Each date read there cites its WikiCFP event page. Requests follow
+   WikiCFP's terms (at most one every five seconds) and its robots.txt. See
+   `docs/data-sources/wikicfp.md`.
 7. Categories and websites (added 2026-12-10). A venue's categories are read
    from its own call for papers. Its website is looked up in ccf-deadlines (MIT,
    covered by decision 4) and Wikidata (CC0, whose licensing page says all
@@ -127,4 +134,8 @@ one for a year that has no edition in the venue's file.
 - Acceptance rates are only as good as the page each one cites. A wrong
   count is fixed upstream in ccf-deadlines, or by hand in the venue file with
   a better `source_url`.
+- Deadline data is published under CC BY-SA 3.0 (decision 6): whoever reuses
+  it must credit WikiCFP and share it under the same license. The code stays
+  MIT. Before going public (card #20), the site must show the WikiCFP credit
+  and the CC BY-SA 3.0 license next to the deadlines.
 - This is a reading of public terms, not legal advice.

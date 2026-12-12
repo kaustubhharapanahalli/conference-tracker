@@ -21,9 +21,26 @@ from conftrack.core_import import CURRENT_EDITION, import_core
 from conftrack.linkcheck import apply_links, check_candidates, http_fetcher
 from conftrack.schema import validate_collection
 from conftrack.sourcecheck import check_sources, load_ref, load_tree
+from conftrack.scrape import render_report, scrape
 from conftrack.sites import candidates_document, find_sites, load_ccfddl, load_wikidata
 from conftrack.store import load_venues, write_venue
 from conftrack.taxonomy import load_taxonomy
+from conftrack.wikicfp import MIN_INTERVAL, WikiCFP
+
+
+def ccf_commit(root: Path) -> str | None:
+    """The commit and commit date of a ccf-deadlines git checkout, or ``None`` if it is not one.
+
+    Examples:
+        >>> ccf_commit(Path("/no/such/checkout")) is None
+        True
+    """
+    if not (root / ".git").exists():
+        return None
+    import subprocess
+
+    r = subprocess.run(["git", "-C", str(root), "log", "-1", "--format=%H %cI"], capture_output=True, text=True)
+    return r.stdout.strip() or None if r.returncode == 0 else None
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -118,6 +135,20 @@ def main(argv: list[str] | None = None) -> int:
     base = cs.add_mutually_exclusive_group(required=True)
     base.add_argument("--base-ref", help="git revision holding the base version of venues_dir (CI uses HEAD^1)")
     base.add_argument("--base-dir", type=Path, help="a directory holding the base version of the venue files")
+    sc = sub.add_parser(
+        "scrape",
+        help="refresh deadlines: seed from ccf-deadlines, check venue pages, fill gaps from WikiCFP; write a report",
+    )
+    sc.add_argument("venues_dir", type=Path)
+    sc.add_argument("ccf_root", type=Path, help="checkout of github.com/ccfddl/ccf-deadlines")
+    sc.add_argument("--today", default=None, help="date written as verified (default: today)")
+    sc.add_argument("--report", type=Path, help="write the change report (Markdown) here, e.g. for a pull request body")
+    sc.add_argument("--ranks", default="A*,A", help="current CORE ranks checked on their pages and on WikiCFP ('' for all)")
+    sc.add_argument("--only", default="", help="comma-separated venue ids to refresh (default: all)")
+    sc.add_argument("--workers", type=int, default=8, help="venue hosts read in parallel")
+    sc.add_argument("--delay", type=float, default=2.0, help="seconds between requests to one venue host")
+    sc.add_argument("--wikicfp-interval", type=float, default=MIN_INTERVAL,
+                    help=f"seconds between WikiCFP requests (at least {MIN_INTERVAL:g}, as its terms ask)")
 
     args = p.parse_args(argv)
 
@@ -300,6 +331,27 @@ def main(argv: list[str] | None = None) -> int:
                 print(f"{len(problems)} problems in {changed} changed venue files; see CONTRIBUTING.md", file=sys.stderr)
                 return 1
             print(f"{changed} changed venue files, no problems")
+        elif args.command == "scrape":
+            reader = WikiCFP(http_fetcher(), args.wikicfp_interval)  # refuses a gap under five seconds
+            venues = load_venues(args.venues_dir)
+            today = date.fromisoformat(args.today) if args.today else date.today()
+            only = [x for x in args.only.split(",") if x]
+            unknown = sorted(set(only) - {v["id"] for v in venues})
+            if unknown:
+                raise ValueError(f"unknown venue id(s): {', '.join(unknown)}")
+            chosen = [v for v in venues if not only or v["id"] in only]
+            ranks = {r for r in args.ranks.split(",") if r}
+            updated, summary = scrape(chosen, args.ccf_root, today, http_fetcher(), reader.lookup,
+                                      ranks=ranks, workers=args.workers, delay=args.delay)  # fmt: skip
+            write_changed(venues, updated)
+            if args.report:
+                args.report.parent.mkdir(parents=True, exist_ok=True)
+                before = {v["id"]: v for v in chosen}
+                args.report.write_text(render_report(before, updated, summary, today, ccf_commit(args.ccf_root)), encoding="utf-8")
+            wiki: dict[str, int] = {}
+            for w in summary["wikicfp"].values():
+                wiki[w["status"]] = wiki.get(w["status"], 0) + 1
+            print(f"wrote {len(updated)} venues; WikiCFP: " + (", ".join(f"{k} {wiki[k]}" for k in sorted(wiki)) or "nothing to look up"))
     except ValueError as e:  # every conftrack error (CoreImportError, VenueInvalid, ...) is a ValueError
         print(f"error: {e}", file=sys.stderr)
         return 1

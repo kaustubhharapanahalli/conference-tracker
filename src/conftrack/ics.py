@@ -178,6 +178,8 @@ def venue_events(venue: dict[str, Any], generated: str, kinds: tuple[str, ...] |
             if d.get("estimated"):
                 title += " (estimated)"
                 how = "Estimated from the previous edition's date; not announced yet."
+            elif d.get("basis") == "wikicfp":
+                how = "From WikiCFP (CC BY-SA 3.0); not yet found on the venue's own page."
             elif d.get("source_url"):
                 how = "Found on the venue's own page."
             else:

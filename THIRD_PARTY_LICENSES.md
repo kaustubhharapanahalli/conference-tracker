@@ -44,3 +44,20 @@ Source: <https://www.wikidata.org>. Used for: each venue's series website
 is released under Creative Commons CC0 1.0
 (<https://www.wikidata.org/wiki/Wikidata:Licensing>); no notice is required,
 and the source is credited here anyway.
+
+## WikiCFP
+
+Source: <http://www.wikicfp.com>. Used for: deadline dates (abstract
+registration, submission and notification) that ccf-deadlines and the
+venue's own pages leave missing or estimated. Each such date is an
+`editions[].deadlines` entry with `basis: wikicfp`, and its `source_url` is
+the WikiCFP event page it was read from (see `docs/data-sources/wikicfp.md`).
+Only dates and event page addresses are used; no call-for-papers text is
+copied.
+
+WikiCFP's content is licensed under the Creative Commons
+Attribution-ShareAlike 3.0 license (CC BY-SA 3.0,
+<https://creativecommons.org/licenses/by-sa/3.0/>), as its terms of use state
+(<http://www.wikicfp.com/cfp/terms.jsp>). The deadline data published from
+this repository is therefore licensed CC BY-SA 3.0, with credit to WikiCFP
+(see decision 6 in `docs/adr/0001-data-sources-and-licensing.md`).
