@@ -1,0 +1,14 @@
+id: jssc
+name: IEEE Journal of Solid-State Circuits
+acronym: JSSC
+type: journal
+publisher: IEEE
+homepage:
+  url: https://sscs.ieee.org/publications/ieee-journal-of-solid-state-circuits-jssc/
+  source_url: https://sscs.ieee.org/publications/ieee-journal-of-solid-state-circuits-jssc/
+  verified: '2026-12-11'
+categories:
+- node: electronics-circuits
+  source_url: https://sscs.ieee.org/publications/ieee-journal-of-solid-state-circuits-jssc/
+  verified: '2026-12-11'
+  basis: hand

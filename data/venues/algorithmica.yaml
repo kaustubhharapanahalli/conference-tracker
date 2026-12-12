@@ -1,0 +1,14 @@
+id: algorithmica
+name: Algorithmica
+acronym: null
+type: journal
+publisher: Springer
+homepage:
+  url: https://link.springer.com/journal/453
+  source_url: https://link.springer.com/journal/453
+  verified: '2026-12-11'
+categories:
+- node: algorithms
+  source_url: https://link.springer.com/journal/453/aims-and-scope
+  verified: '2026-12-11'
+  basis: hand

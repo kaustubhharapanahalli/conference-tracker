@@ -110,6 +110,43 @@
         }
       }
     },
+    "publisher": { "type": "string", "minLength": 1 },
+    "journal": {
+      "description": "How a journal takes submissions, as its own page states it.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["rolling", "source_url", "verified"],
+      "properties": {
+        "rolling": { "description": "True when papers are accepted at any time.", "type": "boolean" },
+        "first_decision_weeks": {
+          "description": "Typical time from submission to first decision, in weeks, as the source states it.",
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "source_url": { "type": "string", "pattern": "^https?://" },
+        "verified": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" }
+      }
+    },
+    "special_issues": {
+      "description": "A journal's open calls for special issues.",
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["title", "due", "source_url", "verified"],
+        "properties": {
+          "title": { "type": "string", "minLength": 1 },
+          "url": { "type": "string", "pattern": "^https?://" },
+          "due": {
+            "type": "string",
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}(:\\d{2})?([+-]\\d{2}:\\d{2}|Z)$"
+          },
+          "timezone_label": { "type": "string" },
+          "source_url": { "type": "string", "pattern": "^https?://" },
+          "verified": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" }
+        }
+      }
+    },
     "editions": {
       "type": "array",
       "items": {

@@ -1,0 +1,14 @@
+id: tcad
+name: IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems
+acronym: TCAD
+type: journal
+publisher: IEEE
+homepage:
+  url: https://ieee-ceda.org/publications/tcad
+  source_url: https://ieee-ceda.org/publications/tcad
+  verified: '2026-12-11'
+categories:
+- node: eda
+  source_url: https://ieee-ceda.org/publications/tcad
+  verified: '2026-12-11'
+  basis: hand

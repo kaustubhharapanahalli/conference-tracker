@@ -1,0 +1,14 @@
+id: computational-complexity
+name: computational complexity
+acronym: null
+type: journal
+publisher: Springer
+homepage:
+  url: https://link.springer.com/journal/37
+  source_url: https://link.springer.com/journal/37
+  verified: '2026-12-11'
+categories:
+- node: complexity
+  source_url: https://link.springer.com/journal/37/aims-and-scope
+  verified: '2026-12-11'
+  basis: hand

@@ -1,0 +1,29 @@
+id: tkde
+name: IEEE Transactions on Knowledge and Data Engineering
+acronym: TKDE
+type: journal
+publisher: IEEE
+homepage:
+  url: https://www.computer.org/csdl/journal/tk
+  source_url: https://www.computer.org/digital-library/journals/tk/cfp-ieee-transactions-on-knowledge-data-engineering
+  verified: '2026-12-11'
+categories:
+- node: databases
+  source_url: https://www.computer.org/digital-library/journals/tk/cfp-ieee-transactions-on-knowledge-data-engineering
+  verified: '2026-12-11'
+  basis: hand
+- node: data-mining
+  source_url: https://www.computer.org/digital-library/journals/tk/cfp-ieee-transactions-on-knowledge-data-engineering
+  verified: '2026-12-11'
+  basis: hand
+journal:
+  rolling: true
+  source_url: https://www.computer.org/publications/author-resources/calls-for-papers
+  verified: '2026-12-11'
+special_issues:
+- title: 'Special Issue on Agentic Data Engineering: Foundations, Systems, and Applications'
+  url: https://www.computer.org/digital-library/journals/tk/cfp-agentic-data-engineering
+  due: '2026-12-28T23:59:00-12:00'
+  timezone_label: AoE
+  source_url: https://www.computer.org/digital-library/journals/tk/cfp-agentic-data-engineering
+  verified: '2026-12-11'

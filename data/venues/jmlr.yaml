@@ -1,0 +1,13 @@
+id: jmlr
+name: Journal of Machine Learning Research
+acronym: JMLR
+type: journal
+homepage:
+  url: https://www.jmlr.org/
+  source_url: https://www.jmlr.org/
+  verified: '2026-12-11'
+categories:
+- node: machine-learning
+  source_url: https://www.jmlr.org/author-info.html
+  verified: '2026-12-11'
+  basis: hand

@@ -1,0 +1,14 @@
+id: tac
+name: IEEE Transactions on Automatic Control
+acronym: TAC
+type: journal
+publisher: IEEE
+homepage:
+  url: https://ieeecss.org/publication/transactions-automatic-control
+  source_url: https://ieeecss.org/publication/transactions-automatic-control
+  verified: '2026-12-11'
+categories:
+- node: control-systems
+  source_url: https://ieeecss.org/publication/transactions-automatic-control
+  verified: '2026-12-11'
+  basis: hand

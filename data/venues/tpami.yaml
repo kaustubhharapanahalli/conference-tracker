@@ -1,0 +1,30 @@
+id: tpami
+name: IEEE Transactions on Pattern Analysis and Machine Intelligence
+acronym: TPAMI
+type: journal
+publisher: IEEE
+homepage:
+  url: https://www.computer.org/csdl/journal/tp
+  source_url: https://www.computer.org/digital-library/journals/tp/cfp-ieee-pattern-analysis-machine-intelligence
+  verified: '2026-12-11'
+categories:
+- node: computer-vision
+  source_url: https://www.computer.org/digital-library/journals/tp/cfp-ieee-pattern-analysis-machine-intelligence
+  verified: '2026-12-11'
+  basis: hand
+- node: machine-learning
+  source_url: https://www.computer.org/digital-library/journals/tp/cfp-ieee-pattern-analysis-machine-intelligence
+  verified: '2026-12-11'
+  basis: hand
+journal:
+  rolling: true
+  source_url: https://www.computer.org/publications/author-resources/calls-for-papers
+  verified: '2026-12-11'
+special_issues:
+- title: 'Special Issue on Trustworthy AI in Pattern Recognition and Computer Vision: Attacks, Robustness,
+    Safety, and Beyond'
+  url: https://www.computer.org/digital-library/journals/tp/cfp-ai-pattern-recognition-safety
+  due: '2027-03-01T23:59:00-12:00'
+  timezone_label: AoE
+  source_url: https://www.computer.org/digital-library/journals/tp/cfp-ai-pattern-recognition-safety
+  verified: '2026-12-11'

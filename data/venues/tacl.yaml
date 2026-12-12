@@ -1,0 +1,18 @@
+id: tacl
+name: Transactions of the Association for Computational Linguistics
+acronym: TACL
+type: journal
+publisher: MIT Press (for the ACL)
+homepage:
+  url: https://transacl.org/
+  source_url: https://transacl.org/
+  verified: '2026-12-11'
+categories:
+- node: nlp
+  source_url: https://transacl.org/index.php/tacl/about/submissions
+  verified: '2026-12-11'
+  basis: hand
+journal:
+  rolling: false
+  source_url: https://transacl.org/index.php/tacl/about/submissions
+  verified: '2026-12-11'

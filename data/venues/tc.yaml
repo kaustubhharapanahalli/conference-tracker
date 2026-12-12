@@ -1,0 +1,18 @@
+id: tc
+name: IEEE Transactions on Computers
+acronym: TC
+type: journal
+publisher: IEEE
+homepage:
+  url: https://www.computer.org/csdl/journal/tc
+  source_url: https://www.computer.org/digital-library/journals/tc/call-for-papers-general-submissions
+  verified: '2026-12-11'
+categories:
+- node: computer-architecture
+  source_url: https://www.computer.org/digital-library/journals/tc/call-for-papers-general-submissions
+  verified: '2026-12-11'
+  basis: hand
+journal:
+  rolling: true
+  source_url: https://www.computer.org/publications/author-resources/calls-for-papers
+  verified: '2026-12-11'

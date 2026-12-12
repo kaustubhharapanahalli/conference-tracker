@@ -1,0 +1,18 @@
+id: joc
+name: Journal of Cryptology
+acronym: null
+type: journal
+publisher: Springer
+homepage:
+  url: https://link.springer.com/journal/145
+  source_url: https://link.springer.com/journal/145
+  verified: '2026-12-11'
+categories:
+- node: cryptography-theory
+  source_url: https://link.springer.com/journal/145/aims-and-scope
+  verified: '2026-12-11'
+  basis: hand
+- node: applied-cryptography
+  source_url: https://link.springer.com/journal/145/aims-and-scope
+  verified: '2026-12-11'
+  basis: hand

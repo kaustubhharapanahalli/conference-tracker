@@ -1,0 +1,14 @@
+id: tits
+name: IEEE Transactions on Intelligent Transportation Systems
+acronym: T-ITS
+type: journal
+publisher: IEEE
+homepage:
+  url: https://ieee-itss.org/pub/t-its/
+  source_url: https://ieee-itss.org/pub/t-its/
+  verified: '2026-12-11'
+categories:
+- node: intelligent-transportation
+  source_url: https://ieee-itss.org/pub/t-its/
+  verified: '2026-12-11'
+  basis: hand

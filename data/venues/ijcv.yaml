@@ -1,0 +1,39 @@
+id: ijcv
+name: International Journal of Computer Vision
+acronym: IJCV
+type: journal
+publisher: Springer
+homepage:
+  url: https://link.springer.com/journal/11263
+  source_url: https://link.springer.com/journal/11263
+  verified: '2026-12-11'
+categories:
+- node: computer-vision
+  source_url: https://link.springer.com/journal/11263/aims-and-scope
+  verified: '2026-12-11'
+  basis: hand
+special_issues:
+- title: 'Generative AI in the Real World: Fairness, Privacy, and Safety'
+  url: https://link.springer.com/collections/dahdaeecji
+  due: '2027-05-01T23:59:00-12:00'
+  timezone_label: AoE
+  source_url: https://link.springer.com/collections/dahdaeecji
+  verified: '2026-12-11'
+- title: Social, Emotional, and Cognitive Visual Intelligence
+  url: https://link.springer.com/collections/fdhgfjgaae
+  due: '2026-12-15T23:59:00-12:00'
+  timezone_label: AoE
+  source_url: https://link.springer.com/collections/fdhgfjgaae
+  verified: '2026-12-11'
+- title: Special Issue on Multimodal Large Language Models for Unified Comprehension and Generation
+  url: https://link.springer.com/collections/haeajgifcb
+  due: '2027-01-01T23:59:00-12:00'
+  timezone_label: AoE
+  source_url: https://link.springer.com/collections/haeajgifcb
+  verified: '2026-12-11'
+- title: Special Issue on Audio-Visual Generation
+  url: https://link.springer.com/collections/iehbibaiea
+  due: '2027-02-01T23:59:00-12:00'
+  timezone_label: AoE
+  source_url: https://link.springer.com/collections/iehbibaiea
+  verified: '2026-12-11'

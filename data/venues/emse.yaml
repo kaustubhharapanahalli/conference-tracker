@@ -1,0 +1,21 @@
+id: emse
+name: Empirical Software Engineering
+acronym: EMSE
+type: journal
+publisher: Springer
+homepage:
+  url: https://link.springer.com/journal/10664
+  source_url: https://link.springer.com/journal/10664
+  verified: '2026-12-11'
+categories:
+- node: software-engineering
+  source_url: https://link.springer.com/journal/10664/aims-and-scope
+  verified: '2026-12-11'
+  basis: hand
+special_issues:
+- title: Human-Centered AI Transformation for Software Engineering
+  url: https://link.springer.com/collections/jicahjcieb
+  due: '2027-01-31T23:59:00-12:00'
+  timezone_label: AoE
+  source_url: https://link.springer.com/collections/jicahjcieb
+  verified: '2026-12-11'

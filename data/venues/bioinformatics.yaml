@@ -1,0 +1,14 @@
+id: bioinformatics
+name: Bioinformatics
+acronym: null
+type: journal
+publisher: Oxford University Press
+homepage:
+  url: https://academic.oup.com/bioinformatics
+  source_url: https://academic.oup.com/bioinformatics/pages/about
+  verified: '2026-12-11'
+categories:
+- node: bioinformatics
+  source_url: https://academic.oup.com/bioinformatics/pages/about
+  verified: '2026-12-11'
+  basis: hand

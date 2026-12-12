@@ -1,0 +1,39 @@
+id: ase-journal
+name: Automated Software Engineering
+acronym: null
+type: journal
+publisher: Springer
+homepage:
+  url: https://link.springer.com/journal/10515
+  source_url: https://link.springer.com/journal/10515
+  verified: '2026-12-11'
+categories:
+- node: software-engineering
+  source_url: https://link.springer.com/journal/10515/aims-and-scope
+  verified: '2026-12-11'
+  basis: hand
+special_issues:
+- title: Large Language Model Supply Chain Analysis (LLMSC)
+  url: https://link.springer.com/collections/fhhfbbfjdf
+  due: '2027-02-28T23:59:00-12:00'
+  timezone_label: AoE
+  source_url: https://link.springer.com/collections/fhhfbbfjdf
+  verified: '2026-12-11'
+- title: Sustainable Software Development and Operations
+  url: https://link.springer.com/collections/bhceaihgda
+  due: '2027-04-30T23:59:00-12:00'
+  timezone_label: AoE
+  source_url: https://link.springer.com/collections/bhceaihgda
+  verified: '2026-12-11'
+- title: Search-Based Software Engineering in the Era of LLMs and Agentic Systems
+  url: https://link.springer.com/collections/jjcfecffai
+  due: '2027-01-30T23:59:00-12:00'
+  timezone_label: AoE
+  source_url: https://link.springer.com/collections/jjcfecffai
+  verified: '2026-12-11'
+- title: Special Issue on Software Engineering for and with Trustworthy Large Language Models
+  url: https://link.springer.com/collections/bhgdidaibi
+  due: '2026-12-31T23:59:00-12:00'
+  timezone_label: AoE
+  source_url: https://link.springer.com/collections/bhgdidaibi
+  verified: '2026-12-11'

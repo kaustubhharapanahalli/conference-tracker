@@ -17,12 +17,15 @@ KEY_ORDER = (
     "name",
     "acronym",
     "type",
+    "publisher",
     "homepage",
     "categories",
     "for_codes",
     "core",
     "ranks",
     "tracks",
+    "journal",
+    "special_issues",
     "editions",
 )
 

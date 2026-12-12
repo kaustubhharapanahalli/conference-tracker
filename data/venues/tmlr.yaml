@@ -1,0 +1,17 @@
+id: tmlr
+name: Transactions on Machine Learning Research
+acronym: TMLR
+type: journal
+homepage:
+  url: https://www.jmlr.org/tmlr/
+  source_url: https://www.jmlr.org/tmlr/
+  verified: '2026-12-11'
+categories:
+- node: machine-learning
+  source_url: https://jmlr.org/tmlr/editorial-policies.html
+  verified: '2026-12-11'
+  basis: hand
+journal:
+  rolling: true
+  source_url: https://www.jmlr.org/tmlr/
+  verified: '2026-12-11'

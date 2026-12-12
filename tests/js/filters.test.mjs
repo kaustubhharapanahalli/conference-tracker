@@ -168,6 +168,18 @@ test("calendar feeds: no link where no feed was built, or for all areas", () => 
   assert.equal(feedFor("areas", "ml", undefined), null);
 });
 
+// Cards #14, #15, #16, #17: venues CORE does not rank, and the software filter.
+import { matches as matches2, DEFAULT_STATE as D2 } from "../../site/filters.js";
+
+const JOURNAL = { id: "tpami", name: "Pattern Analysis", acronym: "TPAMI", type: "journal" };
+const LEGACY = { id: "old", name: "Old Conf", acronym: "OLD", type: "conference", ranks: [{ system: "core", value: "B", edition: "CORE2018" }] };
+
+test("a venue CORE does not rank at all is shown by default; one with only legacy CORE ranks is not", () => {
+  assert.equal(matches2(JOURNAL, D2, TREE), true);
+  assert.equal(matches2(LEGACY, D2, TREE), false);
+  assert.equal(matches2(LEGACY, { ...D2, legacy: true }, TREE), true);
+});
+
 test("a date read from WikiCFP is not counted as found on the venue's own page (card #18)", () => {
   const v = {
     id: "w",

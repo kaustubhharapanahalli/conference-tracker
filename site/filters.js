@@ -58,7 +58,10 @@ const nodesOf = (v) => (v.categories || []).map((c) => c.node);
  */
 export function matches(v, state, tree) {
   const r = coreRank(v);
-  if (!state.legacy && !(r && r.current)) return false;
+  // "Legacy" hides venues whose CORE ranks are all from old editions. A venue
+  // CORE does not rank at all (a journal, a workshop, a non-CS conference) has
+  // no stale rank to hide, so it stays.
+  if (!state.legacy && r && !r.current) return false;
   if (state.q) {
     const q = state.q.trim().toLowerCase();
     if (!v.name.toLowerCase().includes(q) && !(v.acronym || "").toLowerCase().includes(q)) return false;

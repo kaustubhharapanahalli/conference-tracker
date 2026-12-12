@@ -265,6 +265,46 @@ def test_possible_acceptance_counts_are_valid():
     validate_venue(v)
 
 
+# Card #14, #15, #16: tracks, journals and workshops carry their own evidence.
+
+
+JOURNAL = {
+    "id": "tpami", "name": "IEEE Transactions on Pattern Analysis and Machine Intelligence", "acronym": "TPAMI",
+    "type": "journal", "publisher": "IEEE",
+    "journal": {"rolling": True, "first_decision_weeks": 10.5,
+                "source_url": "https://www.computer.org/csdl/journal/tp", "verified": "2026-12-11"},
+    "special_issues": [{"title": "Special issue on graph learning", "url": "https://example.org/si",
+                        "due": "2027-03-31T23:59:00-12:00", "timezone_label": "AoE",
+                        "source_url": "https://example.org/si", "verified": "2026-12-11"}],
+}
+
+
+def test_journal_with_review_time_and_special_issue_is_valid():
+    validate_venue(JOURNAL)
+
+
+@pytest.mark.parametrize("bad", [0, -2, "ten"])
+def test_first_decision_time_must_be_positive(bad):
+    v = copy.deepcopy(JOURNAL)
+    v["journal"]["first_decision_weeks"] = bad
+    with pytest.raises(VenueInvalid, match="journal"):
+        validate_venue(v)
+
+
+@pytest.mark.parametrize("missing", ["source_url", "verified"])
+def test_journal_facts_require_a_source(missing):
+    v = copy.deepcopy(JOURNAL)
+    del v["journal"][missing]
+    with pytest.raises(VenueInvalid, match="journal"):
+        validate_venue(v)
+
+
+def test_special_issue_due_needs_an_offset():
+    v = copy.deepcopy(JOURNAL)
+    v["special_issues"][0]["due"] = "2027-03-31T23:59:00"
+    with pytest.raises(VenueInvalid, match="special_issues"):
+        validate_venue(v)
+
 # --- WikiCFP as a deadline's source (card #18) ---------------------------------
 
 WIKICFP_EVENT = "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=900027"

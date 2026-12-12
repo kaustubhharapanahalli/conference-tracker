@@ -1,0 +1,14 @@
+id: jamia
+name: Journal of the American Medical Informatics Association
+acronym: JAMIA
+type: journal
+publisher: Oxford University Press
+homepage:
+  url: https://academic.oup.com/jamia
+  source_url: https://academic.oup.com/jamia/pages/About
+  verified: '2026-12-11'
+categories:
+- node: health-informatics
+  source_url: https://academic.oup.com/jamia/pages/About
+  verified: '2026-12-11'
+  basis: hand

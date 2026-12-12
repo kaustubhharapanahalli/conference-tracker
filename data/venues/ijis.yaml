@@ -1,0 +1,26 @@
+id: ijis
+name: International Journal of Information Security
+acronym: null
+type: journal
+publisher: Springer
+homepage:
+  url: https://link.springer.com/journal/10207
+  source_url: https://link.springer.com/journal/10207
+  verified: '2026-12-11'
+categories:
+- node: systems-security
+  source_url: https://link.springer.com/journal/10207/aims-and-scope
+  verified: '2026-12-11'
+  basis: hand
+- node: applied-cryptography
+  source_url: https://link.springer.com/journal/10207/aims-and-scope
+  verified: '2026-12-11'
+  basis: hand
+special_issues:
+- title: 'The Convergence of Artificial Intelligence and Cybersecurity: Securing AI and Securing with
+    AI'
+  url: https://link.springer.com/collections/iedbiijhbd
+  due: '2027-01-31T23:59:00-12:00'
+  timezone_label: AoE
+  source_url: https://link.springer.com/collections/iedbiijhbd
+  verified: '2026-12-11'

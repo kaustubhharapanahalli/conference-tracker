@@ -1,0 +1,21 @@
+id: dami
+name: Data Mining and Knowledge Discovery
+acronym: null
+type: journal
+publisher: Springer
+homepage:
+  url: https://link.springer.com/journal/10618
+  source_url: https://link.springer.com/journal/10618
+  verified: '2026-12-11'
+categories:
+- node: data-mining
+  source_url: https://link.springer.com/journal/10618/aims-and-scope
+  verified: '2026-12-11'
+  basis: hand
+special_issues:
+- title: ECML PKDD 2027
+  url: https://link.springer.com/collections/ifhhchfebi
+  due: '2027-01-31T23:59:00-12:00'
+  timezone_label: AoE
+  source_url: https://link.springer.com/collections/ifhhchfebi
+  verified: '2026-12-11'

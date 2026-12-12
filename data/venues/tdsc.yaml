@@ -1,0 +1,37 @@
+id: tdsc
+name: IEEE Transactions on Dependable and Secure Computing
+acronym: TDSC
+type: journal
+publisher: IEEE
+homepage:
+  url: https://www.computer.org/csdl/journal/tq
+  source_url: https://www.computer.org/digital-library/journals/tq/cfp-dependable-secure-computing
+  verified: '2026-12-11'
+categories:
+- node: systems-security
+  source_url: https://www.computer.org/digital-library/journals/tq/cfp-dependable-secure-computing
+  verified: '2026-12-11'
+  basis: hand
+journal:
+  rolling: true
+  source_url: https://www.computer.org/publications/author-resources/calls-for-papers
+  verified: '2026-12-11'
+special_issues:
+- title: Special Issue on Trust, Privacy, and Security in Intelligent and Agentic Systems
+  url: https://www.computer.org/digital-library/journals/tq/cfp-trust-privacy-security-agentic-systems
+  due: '2027-01-15T23:59:00-12:00'
+  timezone_label: AoE
+  source_url: https://www.computer.org/digital-library/journals/tq/cfp-trust-privacy-security-agentic-systems
+  verified: '2026-12-11'
+- title: Special Issue on Safety, Alignment, and Responsibility of Large Language Models
+  url: https://www.computer.org/digital-library/journals/tq/cfp-safety-alignment-responsibility-language
+  due: '2027-02-28T23:59:00-12:00'
+  timezone_label: AoE
+  source_url: https://www.computer.org/digital-library/journals/tq/cfp-safety-alignment-responsibility-language
+  verified: '2026-12-11'
+- title: Special Issue on Observability for Dependable and Secure Agent Systems
+  url: https://www.computer.org/digital-library/journals/tq/cfp-observability-dependable-secure-agent
+  due: '2027-09-30T23:59:00-12:00'
+  timezone_label: AoE
+  source_url: https://www.computer.org/digital-library/journals/tq/cfp-observability-dependable-secure-agent
+  verified: '2026-12-11'

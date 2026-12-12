@@ -1,0 +1,14 @@
+id: vldbj
+name: The VLDB Journal
+acronym: null
+type: journal
+publisher: Springer
+homepage:
+  url: https://link.springer.com/journal/778
+  source_url: https://link.springer.com/journal/778
+  verified: '2026-12-11'
+categories:
+- node: databases
+  source_url: https://link.springer.com/journal/778/aims-and-scope
+  verified: '2026-12-11'
+  basis: hand

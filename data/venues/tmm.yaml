@@ -1,0 +1,14 @@
+id: tmm
+name: IEEE Transactions on Multimedia
+acronym: TMM
+type: journal
+publisher: IEEE
+homepage:
+  url: https://signalprocessingsociety.org/publications-resources/ieee-transactions-multimedia
+  source_url: https://signalprocessingsociety.org/publications-resources/ieee-transactions-multimedia
+  verified: '2026-12-11'
+categories:
+- node: multimedia
+  source_url: https://signalprocessingsociety.org/publications-resources/ieee-transactions-multimedia
+  verified: '2026-12-11'
+  basis: hand

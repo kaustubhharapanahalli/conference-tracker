@@ -1,0 +1,14 @@
+id: jcscw
+name: Computer Supported Cooperative Work (CSCW)
+acronym: CSCW
+type: journal
+publisher: Springer
+homepage:
+  url: https://link.springer.com/journal/10606
+  source_url: https://link.springer.com/journal/10606
+  verified: '2026-12-11'
+categories:
+- node: cscw
+  source_url: https://link.springer.com/journal/10606/aims-and-scope
+  verified: '2026-12-11'
+  basis: hand

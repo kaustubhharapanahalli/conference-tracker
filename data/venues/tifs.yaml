@@ -1,0 +1,18 @@
+id: tifs
+name: IEEE Transactions on Information Forensics and Security
+acronym: TIFS
+type: journal
+publisher: IEEE
+homepage:
+  url: https://signalprocessingsociety.org/publications-resources/ieee-transactions-information-forensics-and-security
+  source_url: https://signalprocessingsociety.org/publications-resources/ieee-transactions-information-forensics-and-security
+  verified: '2026-12-11'
+categories:
+- node: systems-security
+  source_url: https://signalprocessingsociety.org/publications-resources/ieee-transactions-information-forensics-and-security
+  verified: '2026-12-11'
+  basis: hand
+- node: biometrics
+  source_url: https://signalprocessingsociety.org/publications-resources/ieee-transactions-information-forensics-and-security
+  verified: '2026-12-11'
+  basis: hand

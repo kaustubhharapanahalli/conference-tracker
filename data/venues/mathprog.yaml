@@ -1,0 +1,14 @@
+id: mathprog
+name: Mathematical Programming
+acronym: null
+type: journal
+publisher: Springer
+homepage:
+  url: https://link.springer.com/journal/10107
+  source_url: https://link.springer.com/journal/10107
+  verified: '2026-12-11'
+categories:
+- node: operations-research
+  source_url: https://link.springer.com/journal/10107
+  verified: '2026-12-11'
+  basis: hand

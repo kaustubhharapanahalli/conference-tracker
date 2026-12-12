@@ -1,0 +1,14 @@
+id: ton
+name: IEEE Transactions on Networking
+acronym: ToN
+type: journal
+publisher: IEEE
+homepage:
+  url: https://www.comsoc.org/publications/journals/ieee-tnet
+  source_url: https://www.comsoc.org/publications/journals/ieee-tnet
+  verified: '2026-12-11'
+categories:
+- node: networking
+  source_url: https://www.comsoc.org/publications/journals/ieee-tnet
+  verified: '2026-12-11'
+  basis: hand

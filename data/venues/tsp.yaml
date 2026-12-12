@@ -1,0 +1,14 @@
+id: tsp
+name: IEEE Transactions on Signal Processing
+acronym: TSP
+type: journal
+publisher: IEEE
+homepage:
+  url: https://signalprocessingsociety.org/publications-resources/ieee-transactions-signal-processing
+  source_url: https://signalprocessingsociety.org/publications-resources/ieee-transactions-signal-processing
+  verified: '2026-12-11'
+categories:
+- node: signal-processing
+  source_url: https://signalprocessingsociety.org/publications-resources/ieee-transactions-signal-processing
+  verified: '2026-12-11'
+  basis: hand
