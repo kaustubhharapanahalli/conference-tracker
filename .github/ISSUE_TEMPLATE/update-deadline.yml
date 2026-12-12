@@ -1,0 +1,75 @@
+name: Update a deadline
+description: Report a deadline that is wrong, has moved, or has been announced.
+title: "Update deadline: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please link the page that shows the new date. A change without a source cannot be merged.
+  - type: input
+    id: venue
+    attributes:
+      label: Venue
+      description: Its acronym, or the id from the site's address (`#venue=<id>`).
+      placeholder: icml
+    validations:
+      required: true
+  - type: input
+    id: year
+    attributes:
+      label: Edition year
+      placeholder: "2027"
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Which deadline
+      options:
+        - abstract
+        - paper
+        - supplementary
+        - rebuttal-start
+        - rebuttal-end
+        - notification
+        - camera-ready
+        - other
+    validations:
+      required: true
+  - type: input
+    id: due
+    attributes:
+      label: New date and time, with its time zone
+      description: As the source states it. Anywhere on Earth (AoE) is UTC-12.
+      placeholder: 2027-03-01 23:59 AoE
+    validations:
+      required: true
+  - type: input
+    id: source_url
+    attributes:
+      label: Source link
+      description: The page that shows this date, preferably the venue's own.
+      placeholder: https://icml.cc/Conferences/2027/Dates
+    validations:
+      required: true
+  - type: input
+    id: verified
+    attributes:
+      label: Date you read the source
+      placeholder: "2026-12-11"
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything else
+      description: For example, a second submission cycle. Please summarise rather than paste.
+    validations:
+      required: false
+  - type: checkboxes
+    id: license
+    attributes:
+      label: License
+      options:
+        - label: I agree that this information is published under CC BY-SA 3.0, as the tracker's data is.
+          required: true

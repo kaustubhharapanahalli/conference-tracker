@@ -8,6 +8,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          # A pull request is checked out as a merge commit; its first parent (HEAD^1)
+          # is the base branch, which check-sources compares against.
+          fetch-depth: ${{ github.event_name == 'pull_request' && 2 || 1 }}
       - uses: astral-sh/setup-uv@v6
       - run: uv sync --locked
       - name: Tests (unit, functional, doctests)
@@ -16,5 +20,8 @@ jobs:
         run: node --test tests/js/*.test.mjs
       - name: Validate venue data
         run: uv run conftrack validate data/venues
+      - name: Check sources of changed venues (pull requests only)
+        if: github.event_name == 'pull_request'
+        run: uv run conftrack check-sources data/venues --base-ref HEAD^1
       - name: Build site data
         run: uv run conftrack build-site data/venues site/data/venues.json --linked-only

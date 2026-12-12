@@ -1,0 +1,10 @@
+id: demo-journal
+name: Demo Journal
+type: journal
+journal:
+  rolling: true
+  source_url: https://journal.example.org/submit
+  verified: '2026-12-11'
+special_issues:
+- title: Graph Learning
+  due: '2027-03-01T23:59:00-12:00'

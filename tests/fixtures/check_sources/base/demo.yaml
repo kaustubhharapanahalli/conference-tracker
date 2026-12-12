@@ -1,0 +1,29 @@
+id: demo
+name: Demo Conference
+acronym: DEMO
+type: conference
+homepage:
+  url: https://demo.example.org
+  source_url: https://demo.example.org
+  verified: '2026-12-01'
+for_codes:
+- '4611'
+core:
+  id: 7
+ranks:
+- system: core
+  value: A
+  edition: ICORE2026
+  current: true
+  source: ICORE Conference Rankings, http://portal.core.edu.au/conf-ranks
+editions:
+- year: 2027
+  source_url: https://demo.example.org/2027/cfp
+  verified: '2026-12-01'
+  deadlines:
+  - kind: abstract
+    due: '2027-01-10T23:59:00-12:00'
+    timezone_label: AoE
+  - kind: paper
+    due: '2027-01-17T23:59:00-12:00'
+    timezone_label: AoE

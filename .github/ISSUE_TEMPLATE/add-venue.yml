@@ -1,0 +1,73 @@
+name: Add a venue
+description: Suggest a conference, journal or workshop the tracker does not list yet.
+title: "Add venue: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Search the venue list first: most conferences are already there from the CORE rankings.
+        Please give links rather than pasted text; we never copy a call for papers into the data.
+  - type: input
+    id: name
+    attributes:
+      label: Full name
+      placeholder: International Workshop on Spatio-Temporal Examples
+    validations:
+      required: true
+  - type: input
+    id: acronym
+    attributes:
+      label: Acronym
+      placeholder: STEx
+    validations:
+      required: false
+  - type: dropdown
+    id: type
+    attributes:
+      label: Type
+      options:
+        - conference
+        - journal
+        - workshop
+    validations:
+      required: true
+  - type: input
+    id: homepage
+    attributes:
+      label: Homepage
+      description: The venue's own website (the series, not one year), if it has one.
+      placeholder: https://stex.example.org
+    validations:
+      required: false
+  - type: input
+    id: source_url
+    attributes:
+      label: Source link
+      description: The page you read the details below on, preferably the venue's own call for papers.
+      placeholder: https://stex.example.org/2027/call
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Next edition and deadlines
+      description: >-
+        Year, place, and each deadline with its time zone as the page states it
+        (for example "paper: 2027-03-01 23:59 AoE"). For a workshop, the conference
+        it is held with. For a journal, whether it takes papers at any time.
+    validations:
+      required: false
+  - type: input
+    id: verified
+    attributes:
+      label: Date you read the source
+      placeholder: "2026-12-11"
+    validations:
+      required: true
+  - type: checkboxes
+    id: license
+    attributes:
+      label: License
+      options:
+        - label: I agree that this information is published under CC BY-SA 3.0, as the tracker's data is.
+          required: true

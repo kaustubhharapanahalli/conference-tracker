@@ -20,6 +20,7 @@ from conftrack.catalog import add_links, catalog_rows, read_catalog, write_catal
 from conftrack.core_import import CURRENT_EDITION, import_core
 from conftrack.linkcheck import apply_links, check_candidates, http_fetcher
 from conftrack.schema import validate_collection
+from conftrack.sourcecheck import check_sources, load_ref, load_tree
 from conftrack.sites import candidates_document, find_sites, load_ccfddl, load_wikidata
 from conftrack.store import load_venues, write_venue
 from conftrack.taxonomy import load_taxonomy
@@ -111,6 +112,12 @@ def main(argv: list[str] | None = None) -> int:
     ad.add_argument("venues_dir", type=Path)
     ad.add_argument("checks", type=Path, help="output of check-deadlines, after review")
     ad.add_argument("--date", default=None, help="date written as verified; defaults to the check date")
+
+    cs = sub.add_parser("check-sources", help="check a pull request's venue changes against the base: sources, re-verification, CORE fields")
+    cs.add_argument("venues_dir", type=Path, help="venue files as changed by the pull request")
+    base = cs.add_mutually_exclusive_group(required=True)
+    base.add_argument("--base-ref", help="git revision holding the base version of venues_dir (CI uses HEAD^1)")
+    base.add_argument("--base-dir", type=Path, help="a directory holding the base version of the venue files")
 
     args = p.parse_args(argv)
 
@@ -282,6 +289,17 @@ def main(argv: list[str] | None = None) -> int:
             updated, report = apply_checks(venues, doc.get("venues") or {}, when)
             write_changed(venues, updated)
             print(", ".join(f"{k} {len(v)}" for k, v in report.items()))
+        elif args.command == "check-sources":
+            before = load_ref(args.base_ref, args.venues_dir) if args.base_ref else load_tree(args.base_dir)
+            after = load_tree(args.venues_dir)
+            changed = sum(1 for name in set(before) | set(after) if before.get(name) != after.get(name))
+            problems = check_sources(before, after)
+            for prob in problems:
+                print(f"{args.venues_dir}/{prob}", file=sys.stderr)
+            if problems:
+                print(f"{len(problems)} problems in {changed} changed venue files; see CONTRIBUTING.md", file=sys.stderr)
+                return 1
+            print(f"{changed} changed venue files, no problems")
     except ValueError as e:  # every conftrack error (CoreImportError, VenueInvalid, ...) is a ValueError
         print(f"error: {e}", file=sys.stderr)
         return 1
