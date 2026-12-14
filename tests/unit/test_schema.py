@@ -358,3 +358,124 @@ def test_guard_a_wikicfp_page_must_be_marked_so_it_is_not_read_as_the_venue_page
     with pytest.raises(VenueInvalid, match="basis"):
         validate_venue(_with_deadline({"kind": "paper", "due": "2026-11-20T23:59:59-12:00", "source_url": WIKICFP_EVENT,
                                        "verified": "2026-12-10"}))
+
+
+# --- themes: cross-cutting tags with evidence (card #23) ---
+
+THEME = {"theme": "av", "level": "named", "via": ["autonomous driving"], "source_url": "https://x.org/cfp", "verified": "2026-12-12", "basis": "cfp-keywords"}
+
+
+@pytest.mark.parametrize("basis", ["cfp-keywords", "nodes", "hand"])
+@pytest.mark.parametrize("level", ["named", "related"])
+def test_theme_levels_and_bases_are_accepted(level, basis):
+    validate_venue(dict(MINIMAL, themes=[dict(THEME, level=level, basis=basis)]))
+
+
+@pytest.mark.parametrize("missing", ["theme", "level", "via", "source_url", "verified", "basis"])
+def test_theme_entry_requires_every_field(missing):
+    v = dict(MINIMAL, themes=[{k: x for k, x in THEME.items() if k != missing}])
+    with pytest.raises(VenueInvalid, match=missing):
+        validate_venue(v)
+
+
+@pytest.mark.parametrize(
+    "bad",
+    [{"level": "strong"}, {"basis": "guess"}, {"via": ["a", "b", "c", "d", "e"]}, {"theme": "Not A Slug"}, {"extra": 1}],
+)
+def test_theme_entry_guards(bad):
+    with pytest.raises(VenueInvalid):
+        validate_venue(dict(MINIMAL, themes=[dict(THEME, **bad)]))
+
+
+def test_same_theme_twice_is_rejected():
+    with pytest.raises(VenueInvalid, match="theme av listed 2 times"):
+        validate_venue(dict(MINIMAL, themes=[THEME, dict(THEME, basis="hand")]))
+
+
+def test_theme_must_exist_in_the_vocabulary():
+    """Guard: a theme id the vocabulary lacks would never show on the site."""
+    ok = dict(MINIMAL, themes=[THEME])
+    validate_collection([ok], themes=["av", "llm"])
+    with pytest.raises(VenueInvalid, match="unknown theme"):
+        validate_collection([ok], themes=["llm"])
+
+
+# --- submission facts (card #24) ---
+
+from conftrack.schema import FACT_BASES, SUBMISSION_FACTS, TEMPLATES, check_fact_value  # noqa: E402
+
+
+def _fact(value, basis="rules"):
+    return {"value": value, "source_url": "https://example.org/cfp", "verified": "2026-12-12", "basis": basis}
+
+
+def test_submission_facts_are_valid():
+    v = copy.deepcopy(FULL)
+    v["editions"][0]["submission"] = {
+        "page_limit": _fact(8),
+        "references_excluded": _fact(True),
+        "template": _fact("acm", "hand"),
+        "double_blind": _fact(True, "model-approved"),
+        "rebuttal": _fact(False),
+        "preprints_allowed": _fact(True),
+        "dual_submission_allowed": _fact(False),
+        "open_access": _fact(True),
+        "article_charge": _fact(False),
+    }
+    validate_venue(v)
+
+
+def test_the_schema_lists_exactly_the_contracted_facts():
+    from conftrack.schema import _validator
+
+    props = _validator().schema["properties"]["editions"]["items"]["properties"]["submission"]["properties"]
+    assert tuple(props) == SUBMISSION_FACTS == (
+        "page_limit", "references_excluded", "template", "double_blind", "rebuttal",
+        "preprints_allowed", "dual_submission_allowed", "open_access", "article_charge",
+    )
+    assert FACT_BASES == ("rules", "model-approved", "hand")
+    assert TEMPLATES == ("acm", "ieee", "lncs", "neurips", "aaai", "acl", "other")
+
+
+@pytest.mark.parametrize(
+    "fact, value",
+    [("page_limit", "8"), ("page_limit", 0), ("page_limit", True), ("double_blind", "yes"), ("template", "latex"), ("rebuttal", None)],
+)
+def test_a_fact_of_the_wrong_type_is_rejected(fact, value):
+    v = copy.deepcopy(FULL)
+    v["editions"][0]["submission"] = {fact: _fact(value)}
+    with pytest.raises(VenueInvalid, match="submission"):
+        validate_venue(v)
+    with pytest.raises(ValueError):
+        check_fact_value(fact, value)
+
+
+@pytest.mark.parametrize("extra", [{"basis": "model"}, {"evidence": "eight pages"}, {"locator": "Submission"}])
+def test_a_fact_carries_no_other_field_or_basis(extra):
+    """Guard: evidence text or a locator cannot reach a venue file."""
+    v = copy.deepcopy(FULL)
+    v["editions"][0]["submission"] = {"page_limit": {**_fact(8), **extra}}
+    with pytest.raises(VenueInvalid):
+        validate_venue(v)
+
+
+def test_an_unknown_fact_name_is_rejected():
+    v = copy.deepcopy(FULL)
+    v["editions"][0]["submission"] = {"camera_ready_pages": _fact(9)}
+    with pytest.raises(VenueInvalid):
+        validate_venue(v)
+
+
+def test_an_empty_submission_block_is_rejected():
+    v = copy.deepcopy(FULL)
+    v["editions"][0]["submission"] = {}
+    with pytest.raises(VenueInvalid, match="empty submission"):
+        validate_venue(v)
+
+
+def test_check_fact_value_accepts_each_type():
+    check_fact_value("page_limit", 8)
+    check_fact_value("template", "other")
+    check_fact_value("open_access", False)
+    with pytest.raises(ValueError, match="unknown fact"):
+        check_fact_value("colour", True)

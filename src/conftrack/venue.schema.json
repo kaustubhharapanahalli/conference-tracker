@@ -44,6 +44,34 @@
         }
       }
     },
+    "themes": {
+      "description": "Cross-cutting research themes (data/themes.yaml) the venue welcomes, each with its evidence. Filled by card #23.",
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["theme", "level", "via", "source_url", "verified", "basis"],
+        "properties": {
+          "theme": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" },
+          "level": {
+            "description": "named: the call for papers names a theme keyword, or the venue carries a core node; related: the venue carries a related node and the call does not name the theme.",
+            "enum": ["named", "related"]
+          },
+          "via": {
+            "description": "The vocabulary terms or taxonomy node ids that matched, at most 4.",
+            "type": "array",
+            "maxItems": 4,
+            "items": { "type": "string", "minLength": 1 }
+          },
+          "source_url": { "type": "string", "pattern": "^https?://" },
+          "verified": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+          "basis": {
+            "description": "cfp-keywords: theme keywords counted in the call for papers; nodes: implied by the venue's categories; hand: entered by a person.",
+            "enum": ["cfp-keywords", "nodes", "hand"]
+          }
+        }
+      }
+    },
     "for_codes": {
       "description": "ANZSRC Field of Research codes as given by CORE (e.g. 4606, 0803, or the literal CSE).",
       "type": "array",
@@ -231,9 +259,117 @@
               }
             }
           },
+          "submission": {
+            "description": "Submission facts read from this edition's call for papers or submission guidelines. A fact that is absent is unknown; false means the page says no. Only the normalised value is kept, never the page's wording (card #24).",
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "page_limit": {
+                "description": "Page limit of a main-track paper, as the call states it.",
+                "$ref": "#/$defs/page_limit_fact"
+              },
+              "references_excluded": {
+                "description": "True when references do not count towards the page limit; false when they do.",
+                "$ref": "#/$defs/bool_fact"
+              },
+              "template": {
+                "description": "The paper template or format the call requires.",
+                "$ref": "#/$defs/template_fact"
+              },
+              "double_blind": {
+                "description": "True when reviewing is double-blind (authors anonymous); false when it is not.",
+                "$ref": "#/$defs/bool_fact"
+              },
+              "rebuttal": {
+                "description": "True when authors can respond to reviews before the decision; false when the call says there is no response.",
+                "$ref": "#/$defs/bool_fact"
+              },
+              "preprints_allowed": {
+                "description": "True when posting the submission as a preprint (e.g. arXiv) is allowed; false when it is not.",
+                "$ref": "#/$defs/bool_fact"
+              },
+              "dual_submission_allowed": {
+                "description": "True when the paper may be under review elsewhere at the same time; false when that is forbidden.",
+                "$ref": "#/$defs/bool_fact"
+              },
+              "open_access": {
+                "description": "True when accepted papers are published open access; false when the call says they are not.",
+                "$ref": "#/$defs/bool_fact"
+              },
+              "article_charge": {
+                "description": "True when authors pay an article processing or publication charge; false when the call says there is none.",
+                "$ref": "#/$defs/bool_fact"
+              }
+            }
+          },
           "source_url": { "type": "string", "pattern": "^https?://" },
           "verified": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" }
         }
+      }
+    }
+  },
+  "$defs": {
+    "fact_basis": {
+      "description": "rules: read by the rule extractor in conftrack.facts; model-approved: proposed by a language model and approved by a person; hand: entered by a person.",
+      "enum": ["rules", "model-approved", "hand"]
+    },
+    "bool_fact": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["value", "source_url", "verified", "basis"],
+      "properties": {
+        "value": { "type": "boolean" },
+        "source_url": {
+          "description": "The page the fact was read from.",
+          "type": "string",
+          "pattern": "^https?://"
+        },
+        "verified": {
+          "description": "When the fact was read on source_url.",
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "basis": { "$ref": "#/$defs/fact_basis" }
+      }
+    },
+    "page_limit_fact": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["value", "source_url", "verified", "basis"],
+      "properties": {
+        "value": { "type": "integer", "minimum": 1, "maximum": 60 },
+        "source_url": {
+          "description": "The page the fact was read from.",
+          "type": "string",
+          "pattern": "^https?://"
+        },
+        "verified": {
+          "description": "When the fact was read on source_url.",
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "basis": { "$ref": "#/$defs/fact_basis" }
+      }
+    },
+    "template_fact": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["value", "source_url", "verified", "basis"],
+      "properties": {
+        "value": {
+          "enum": ["acm", "ieee", "lncs", "neurips", "aaai", "acl", "other"]
+        },
+        "source_url": {
+          "description": "The page the fact was read from.",
+          "type": "string",
+          "pattern": "^https?://"
+        },
+        "verified": {
+          "description": "When the fact was read on source_url.",
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "basis": { "$ref": "#/$defs/fact_basis" }
       }
     }
   }

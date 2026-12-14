@@ -1,0 +1,330 @@
+# Cross-cutting research themes (card #23).
+#
+# A theme cuts across the taxonomy's areas: autonomous-vehicle work goes to
+# robotics, vision, systems and AI venues alike. Each theme has
+#
+# - `keywords`: lower-case phrases that name the theme in a call for papers.
+#   Matching ignores case and hyphens, allows a plural "s"/"es" and needs word
+#   boundaries ("robot" does not match "robotic"). A phrase may serve several
+#   themes; within one theme it appears once.
+# - `core_nodes`: taxonomy nodes (data/taxonomy.yaml) whose venues are about
+#   the theme. Carrying one makes the theme "named".
+# - `related_nodes`: nodes whose venues are a usual home for the theme.
+#   Carrying one, with no keyword in the call, makes the theme "related".
+# - `ignore_near` (optional): words that void the theme's keyword hits in the
+#   same sentence of a page. Topics-list bullets are read whole.
+#
+# A theme is named by the call when a keyword is in a topics-list bullet, or
+# appears at least twice on the page (conftrack.themes.MIN_HITS). So a
+# keyword must be specific: a single common word that turns up in calls on any
+# subject names the theme everywhere. The ids and the first keyword lists come
+# from the round-6 design prototype; the comments say what changed and why.
+# Checked by conftrack.themes (slugs, known nodes, no node both core and
+# related) and tests/functional/test_themes_cli.py.
+themes:
+  - id: av
+    name: Autonomous vehicles and transportation
+    # Dropped "traffic": in networking calls it means network traffic
+    # ("traffic engineering", "traffic analysis"). Kept road-traffic phrases.
+    # Added the common names of the field (self-driving, automated driving,
+    # intelligent vehicles, ADAS, V2X, UAVs) and LiDAR, which is mostly
+    # driving perception.
+    keywords:
+      - autonomous driving
+      - autonomous vehicle
+      - automated driving
+      - self-driving
+      - driverless
+      - intelligent vehicle
+      - connected vehicle
+      - connected and automated vehicle
+      - vehicular network
+      - v2x
+      - advanced driver assistance
+      - adas
+      - lidar
+      - unmanned aerial vehicle
+      - uav
+      - traffic flow
+      - traffic prediction
+      - traffic forecasting
+      - traffic signal
+      - traffic management
+      - traffic simulation
+      - road traffic
+      - smart mobility
+      - vehicle routing
+      - intelligent transportation
+      - transportation system
+      - transportation network
+    core_nodes: [intelligent-transportation]
+    # Added computer-vision: CVPR, ICCV and ECCV are where driving perception
+    # is published, and the prototype listed only 3d-vision.
+    related_nodes:
+      [robotics, computer-vision, 3d-vision, cyber-physical-iot, spatio-temporal-ml, embedded-real-time, control-systems, wireless-mobile]
+
+  - id: robots
+    name: Robots and embodied AI
+    # Dropped "manipulation" (data, image and media manipulation) and "swarm
+    # intelligence" (an evolutionary-computation term). Added "robotic",
+    # which "robot" does not match, and embodied-AI phrases.
+    keywords:
+      - robot
+      - robotic
+      - robotics
+      - robot learning
+      - robotic manipulation
+      - grasping
+      - legged locomotion
+      - humanoid
+      - swarm robotics
+      - embodied ai
+      - embodied agent
+      - embodied intelligence
+    core_nodes: [robotics]
+    related_nodes: [control-systems, reinforcement-learning, multi-agent, 3d-vision]
+
+  - id: llm
+    name: Language models and generative AI
+    # Dropped bare "generative" (generative design, generative grammar) and
+    # "transformer" (power transformers in engineering calls). "llms" is
+    # covered by the plural rule.
+    keywords:
+      - large language model
+      - language model
+      - llm
+      - foundation model
+      - generative ai
+      - generative model
+      - diffusion model
+      - vision language model
+      - multimodal large language model
+      - retrieval augmented generation
+      - in-context learning
+      - prompt engineering
+      - instruction tuning
+    # Many calls now carry a policy on authors and reviewers using LLM tools
+    # ("authors may use large language models (LLMs) ... as writing tools").
+    # On the first 2026-12-12 run that alone named this theme for STOC and
+    # LICS, so a sentence with one of these words does not count. The second
+    # run still matched section titles such as "Use of generative AI" and
+    # desk-rejection rules, hence "use of", "desk rejected" and the rest.
+    ignore_near:
+      - policy
+      - author
+      - reviewer
+      - reviewing
+      - tool
+      - disclose
+      - disclosure
+      - writing
+      - written
+      - plagiarism
+      - confidential
+      - acknowledge
+      - use of
+      - desk rejected
+      - chatgpt
+      - assist
+      - credited
+      - guidance
+    core_nodes: []
+    related_nodes: [nlp, deep-learning]
+
+  - id: trust
+    name: Trustworthy and safe AI
+    # Dropped bare "fairness": in networking and systems calls it means fair
+    # sharing of bandwidth or CPU. Kept the AI phrases and added common ones.
+    keywords:
+      - algorithmic fairness
+      - fairness in machine learning
+      - fair machine learning
+      - interpretability
+      - explainability
+      - explainable ai
+      - ai safety
+      - ai alignment
+      - responsible ai
+      - ai ethics
+      - trustworthy ai
+      - trustworthy machine learning
+      - adversarial robustness
+    core_nodes: [trustworthy-ml]
+    related_nodes: [privacy]
+
+  - id: st
+    name: Spatio-temporal, urban and sensor data
+    # Dropped "sensing" (compressed sensing, spectrum sensing), "tracking"
+    # (eye, object and bug tracking), "spatial" (spatial reasoning, spatial
+    # audio), "urban" alone and bare "trajectory" (trajectory optimisation
+    # in control). Kept the data phrases and added the field's own names.
+    keywords:
+      - time series
+      - spatio-temporal
+      - spatiotemporal
+      - spatial data
+      - geospatial
+      - remote sensing
+      - sensor network
+      - sensor data
+      - trajectory data
+      - trajectory prediction
+      - human mobility
+      - mobility data
+      - smart city
+      - smart cities
+      - urban computing
+      - urban data
+      - location-based service
+    core_nodes: [spatio-temporal-ml, spatial-data]
+    related_nodes: [ubiquitous-computing, data-mining, intelligent-transportation]
+
+  - id: graphs
+    name: Graphs and networked data
+    # Dropped "social": almost every call mentions social impact. Kept
+    # "social network" and added graph-learning phrases.
+    keywords:
+      - knowledge graph
+      - graph algorithm
+      - graph neural network
+      - graph learning
+      - graph representation learning
+      - graph mining
+      - graph analytics
+      - graph database
+      - social network
+      - network science
+      - complex network
+    core_nodes: [graph-learning]
+    related_nodes: [web-social, algorithms]
+
+  - id: edge
+    name: Edge, IoT and cyber-physical systems
+    keywords:
+      - iot
+      - internet of things
+      - edge computing
+      - edge device
+      - edge ai
+      - fog computing
+      - tinyml
+      - cyber-physical
+      - embedded system
+      - sensor network
+    core_nodes: [cyber-physical-iot, embedded-real-time]
+    related_nodes: [wireless-mobile, ubiquitous-computing]
+
+  - id: wireless
+    name: Wireless, 5G and 6G
+    # Added the radio terms calls use for the same work.
+    keywords:
+      - 5g
+      - 6g
+      - wireless
+      - wireless communication
+      - wireless network
+      - mobile network
+      - cellular network
+      - vehicular network
+      - v2x
+      - mmwave
+      - millimeter wave
+      - massive mimo
+      - mimo
+    core_nodes: [wireless-mobile]
+    related_nodes: [networking, signal-processing]
+
+  - id: mlsys
+    name: ML systems and hardware
+    # The prototype had only hardware and HPC words; added the names of ML
+    # systems work itself.
+    keywords:
+      - accelerator
+      - fpga
+      - data center
+      - datacenter
+      - serverless
+      - workload characterization
+      - high performance computing
+      - parallel computing
+      - machine learning systems
+      - ml systems
+      - systems for machine learning
+      - systems for ml
+      - ml compiler
+      - distributed training
+      - model serving
+      - inference serving
+    core_nodes: [hardware-accelerators, hpc]
+    related_nodes: [computer-architecture, distributed-systems]
+
+  - id: health
+    name: Health, biology and medicine
+    # Dropped bare "health" (system health, structural health monitoring).
+    # Added clinical and biomedical phrases.
+    keywords:
+      - bioinformatics
+      - genomics
+      - proteomics
+      - computational biology
+      - biomedical
+      - healthcare
+      - health care
+      - digital health
+      - mobile health
+      - public health
+      - medical
+      - medicine
+      - clinical
+      - electronic health record
+    core_nodes: [health-informatics, bioinformatics]
+    related_nodes: []
+
+  - id: chain
+    name: Blockchain and decentralized systems
+    # Dropped bare "decentralized" (decentralized control and optimisation in
+    # multi-agent calls). Added ledger and crypto-asset phrases.
+    keywords:
+      - blockchain
+      - smart contract
+      - distributed ledger
+      - cryptocurrency
+      - decentralized finance
+      - defi
+      - web3
+      - peer-to-peer
+    core_nodes: []
+    related_nodes: [applied-cryptography, distributed-systems]
+
+  - id: edu
+    name: Computing education
+    # Dropped bare "education": calls list "academia, industry and
+    # education" as audiences. Kept the field's own names.
+    keywords:
+      - computing education
+      - computer science education
+      - cs education
+      - engineering education
+      - educational technology
+      - learning analytics
+      - intelligent tutoring
+      - mooc
+      - programming education
+    core_nodes: [computing-education]
+    related_nodes: []
+
+  - id: data-sets
+    name: Datasets, benchmarks and tools
+    # Dropped "benchmark" and "benchmarking": nearly every ML and systems
+    # call asks for evaluation on benchmarks. Kept phrases that mark datasets
+    # or benchmarks as the contribution.
+    keywords:
+      - datasets and benchmarks
+      - benchmark dataset
+      - benchmark suite
+      - new dataset
+      - dataset paper
+      - datasets track
+      - dataset and benchmark track
+    core_nodes: [benchmarks-evaluation]
+    related_nodes: []

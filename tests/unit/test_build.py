@@ -134,3 +134,66 @@ def test_attribution_credits_wikicfp_and_its_license():
     assert w["license"] == "CC BY-SA 3.0"
     assert w["terms"] == "http://www.wikicfp.com/cfp/terms.jsp"
     assert w["url"] == "http://www.wikicfp.com"
+
+
+# --- themes: the fixed contract with the site (card #23) ---
+
+from conftrack.themes import parse_themes
+
+
+def test_themes_are_published_as_t_level_via_only():
+    entry = {"theme": "av", "level": "named", "via": ["v2x"], "source_url": "https://x.org", "verified": "2026-12-12", "basis": "nodes"}
+    out = build_site_data([{"id": "a", "themes": [entry]}, {"id": "b"}], "x", themes=parse_themes([{"id": "av", "name": "AV", "keywords": ["v2x"]}]))
+    assert out["themes"] == [{"id": "av", "name": "AV"}]
+    assert out["venues"][0]["themes"] == [{"t": "av", "level": "named", "via": ["v2x"]}]
+    assert out["venues"][1]["themes"] == []
+
+
+def test_without_a_vocabulary_the_theme_list_is_empty():
+    assert build_site_data([], "x")["themes"] == []
+
+
+# --- submission facts (card #24) ---
+
+_META = {"source_url": "https://x.org/cfp", "verified": "2026-12-12", "basis": "rules"}
+
+
+def _ed(year, due, **facts):
+    ed = {"year": year, "source_url": "https://x.org", "verified": "2026-12-12"}
+    if due:
+        ed["deadlines"] = [{"kind": "paper", "due": due}]
+    if facts:
+        ed["submission"] = {k: {"value": v, **_META} for k, v in facts.items()}
+    return ed
+
+
+def test_build_publishes_the_facts_of_the_edition_whose_deadline_is_next():
+    v = {"id": "x", "editions": [
+        _ed(2026, "2026-01-10T23:59:00-12:00", page_limit=8),
+        _ed(2027, "2027-01-10T23:59:00-12:00", page_limit=9, double_blind=True),
+        _ed(2028, "2028-01-10T23:59:00-12:00", page_limit=10),
+    ]}
+    [out] = build_site_data([v], "2026-12-12")["venues"]
+    assert out["submission"] == {"page_limit": 9, "double_blind": True}
+
+
+def test_build_falls_back_to_the_latest_edition_with_facts():
+    v = {"id": "x", "editions": [
+        _ed(2025, "2025-01-10T23:59:00-12:00", rebuttal=False),
+        _ed(2026, "2026-01-10T23:59:00-12:00", rebuttal=True),
+        _ed(2027, "2027-01-10T23:59:00-12:00"),
+    ]}
+    [out] = build_site_data([v], "2026-12-12")["venues"]
+    assert out["submission"] == {"rebuttal": True}
+
+
+def test_build_leaves_submission_out_when_nothing_is_known():
+    """Guard: unknown is absent, never false."""
+    [out] = build_site_data([{"id": "x", "editions": [_ed(2027, "2027-01-10T23:59:00-12:00")]}], "2026-12-12")["venues"]
+    assert "submission" not in out
+
+
+def test_build_publishes_false_as_false():
+    v = {"id": "x", "editions": [_ed(2027, None, open_access=False)]}
+    [out] = build_site_data([v], "2026-12-12")["venues"]
+    assert out["submission"] == {"open_access": False}

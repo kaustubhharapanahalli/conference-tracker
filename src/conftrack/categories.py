@@ -33,12 +33,12 @@ from concurrent.futures import ThreadPoolExecutor
 from datetime import date
 from html.parser import HTMLParser
 from pathlib import Path
-from typing import Any
+from typing import Any, Callable
 from urllib.parse import urldefrag, urljoin, urlsplit
 from urllib.robotparser import RobotFileParser
 
 from conftrack.catalog import _TIER, _core_rank
-from conftrack.linkcheck import USER_AGENT, Fetcher, _robots
+from conftrack.linkcheck import USER_AGENT, Fetcher, Page, _robots
 from conftrack.taxonomy import Taxonomy
 
 MIN_HITS = 3
@@ -480,13 +480,27 @@ def _page_url(venue: dict[str, Any]) -> str | None:
     return (venue.get("homepage") or {}).get("url")
 
 
-def _extract_one(
-    page_url: str, tax: Taxonomy, fetch: Fetcher, robots: dict[str, RobotFileParser | None], delay: float
-) -> dict[str, Any]:
-    """Read one venue's page and call for papers; see :func:`extract_categories`."""
+def polite_getter(
+    fetch: Fetcher, robots: dict[str, RobotFileParser | None], delay: float
+) -> Callable[[str], Page | str]:
+    """Return a ``get(url)`` that obeys ``robots.txt`` and spaces its requests.
+
+    Each host's ``robots.txt`` is read once into ``robots`` and checked for
+    :data:`~conftrack.linkcheck.USER_AGENT`. Every request after the first
+    waits ``delay`` seconds.
+
+    Args:
+        fetch: A :data:`conftrack.linkcheck.Fetcher`.
+        robots: Shared cache of robots rules by host; filled as hosts are met.
+        delay: Seconds to wait before every request but the first.
+
+    Returns:
+        A function giving the :class:`~conftrack.linkcheck.Page`, or the
+        status ``"disallowed"``, ``"unreachable"`` or ``"http-error"``.
+    """
     first = [True]
 
-    def get(url: str) -> Any:
+    def get(url: str) -> Page | str:
         host = urlsplit(url).netloc.lower()
         if host not in robots:
             robots[host] = _robots(url, fetch)
@@ -502,6 +516,55 @@ def _extract_one(
             return "unreachable"
         return "http-error" if page.status >= 400 else page
 
+    return get
+
+
+def by_host(
+    venues: list[dict[str, Any]],
+    one: Callable[[dict[str, Any], str, dict[str, RobotFileParser | None]], dict[str, Any]],
+    workers: int = 1,
+    delay: float = 0.0,
+) -> dict[str, dict[str, Any]]:
+    """Run ``one(venue, page_url, robots)`` for every linked venue, politely.
+
+    Venues are grouped by the host of their page (see :func:`_page_url`).
+    Each host's venues run one at a time, ``delay`` seconds apart, sharing one
+    ``robots`` cache; up to ``workers`` hosts run in parallel.
+
+    Args:
+        venues: Venue records; those without a link are skipped.
+        one: Reads one venue's pages and returns its result.
+        workers: Hosts read in parallel.
+        delay: Seconds between two venues of one host.
+
+    Returns:
+        ``{venue_id: result}`` sorted by venue id.
+    """
+    jobs: dict[str, list[tuple[dict[str, Any], str]]] = {}
+    for v in sorted(venues, key=lambda v: v["id"]):
+        url = _page_url(v)
+        if url:
+            jobs.setdefault(urlsplit(url).netloc.lower(), []).append((v, url))
+
+    def run_host(items: list[tuple[dict[str, Any], str]]) -> list[tuple[str, dict[str, Any]]]:
+        robots: dict[str, RobotFileParser | None] = {}
+        out = []
+        for i, (v, url) in enumerate(items):
+            if i and delay:
+                time.sleep(delay)
+            out.append((v["id"], one(v, url, robots)))
+        return out
+
+    with ThreadPoolExecutor(max_workers=max(1, workers)) as pool:
+        results = [r for chunk in pool.map(run_host, [jobs[h] for h in sorted(jobs)]) for r in chunk]
+    return dict(sorted(results))
+
+
+def _extract_one(
+    page_url: str, tax: Taxonomy, fetch: Fetcher, robots: dict[str, RobotFileParser | None], delay: float
+) -> dict[str, Any]:
+    """Read one venue's page and call for papers; see :func:`extract_categories`."""
+    get = polite_getter(fetch, robots, delay)
     out: dict[str, Any] = {
         "page": page_url,
         "cfp_url": None,
@@ -566,24 +629,7 @@ def extract_categories(
         ``keywords``. Page text appears only as the headings of topic bullets
         that matched no node.
     """
-    jobs: dict[str, list[tuple[str, str]]] = {}
-    for v in sorted(venues, key=lambda v: v["id"]):
-        url = _page_url(v)
-        if url:
-            jobs.setdefault(urlsplit(url).netloc.lower(), []).append((v["id"], url))
-
-    def run_host(items: list[tuple[str, str]]) -> list[tuple[str, dict[str, Any]]]:
-        robots: dict[str, RobotFileParser | None] = {}
-        out = []
-        for i, (vid, url) in enumerate(items):
-            if i and delay:
-                time.sleep(delay)
-            out.append((vid, _extract_one(url, tax, fetch, robots, delay)))
-        return out
-
-    with ThreadPoolExecutor(max_workers=max(1, workers)) as pool:
-        results = [r for chunk in pool.map(run_host, [jobs[h] for h in sorted(jobs)]) for r in chunk]
-    return dict(sorted(results))
+    return by_host(venues, lambda _v, url, robots: _extract_one(url, tax, fetch, robots, delay), workers, delay)
 
 
 def apply_categories(

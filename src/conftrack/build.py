@@ -10,10 +10,12 @@ asks reported ranks to link to.
 from __future__ import annotations
 
 import copy
-from typing import Any
+from typing import Any, Iterable
 
 from conftrack.catalog import has_link
+from conftrack.facts import published_submission
 from conftrack.taxonomy import Taxonomy
+from conftrack.themes import Theme
 
 # Links as CORE itself gives them on its portal and website (read 2026-11-19).
 # CORE's reporting guidelines ask that a reported rank be preceded by a link to
@@ -100,13 +102,15 @@ def publish_venue(venue: dict[str, Any]) -> dict[str, Any]:
 
     Returns:
         A copy without unverified or local-only fields, with CORE's advisory
-        attached to any ERA 2010 rank.
+        attached to any ERA 2010 rank, and ``themes`` cut to
+        ``[{t, level, via}]`` (empty when the venue has none).
 
     Examples:
         >>> publish_venue({"id": "x", "core": {"id": 1, "flag_yes_no": "No"}})["core"]
         {'id': 1}
     """
     out = copy.deepcopy(venue)
+    out["themes"] = [{"t": e["theme"], "level": e["level"], "via": list(e["via"])} for e in venue.get("themes", [])]
     if "core" in out:
         for key in _UNPUBLISHED_CORE_KEYS:
             out["core"].pop(key, None)
@@ -123,6 +127,7 @@ def build_site_data(
     generated: str,
     linked_only: bool = False,
     taxonomy: Taxonomy | None = None,
+    themes: Iterable[Theme] | None = None,
 ) -> dict[str, Any]:
     """Assemble the site's data file.
 
@@ -136,9 +141,18 @@ def build_site_data(
         taxonomy: Category tree. Its ids, names and parents are published, in
             file order, so the page can name areas and expand an area to its
             sub-areas. Keywords are not published: they only drive extraction.
+        themes: Theme vocabulary. Its ids and names are published, in file
+            order; keywords and nodes are not.
+
+    Each venue with a known submission fact also gets ``submission: {fact:
+    value}``, from the edition whose deadline is next, else the latest
+    edition with facts (see :func:`conftrack.facts.published_submission`).
+    A venue with none has no ``submission`` key: unknown is never false.
 
     Returns:
-        ``{"generated", "count", "attribution", "taxonomy", "venues"}``.
+        ``{"generated", "count", "attribution", "taxonomy", "themes",
+        "venues"}``. Each venue's ``themes`` is ``[{t, level, via}]``, a
+        fixed contract with the site.
 
     Examples:
         >>> build_site_data([{"id": "b"}, {"id": "a"}], "2026-11-19")["count"]
@@ -147,10 +161,15 @@ def build_site_data(
     if linked_only:
         venues = [v for v in venues if has_link(v)]
     ordered = sorted((publish_venue(v) for v in venues), key=lambda v: v["id"])
+    for v in ordered:
+        sub = published_submission(v, generated[:10])
+        if sub:
+            v["submission"] = sub
     return {
         "generated": generated,
         "count": len(ordered),
         "attribution": copy.deepcopy(ATTRIBUTION),
         "taxonomy": [{"id": n.id, "name": n.name, "parent": n.parent} for n in taxonomy.nodes()] if taxonomy else [],
+        "themes": [{"id": t.id, "name": t.name} for t in (themes or [])],
         "venues": ordered,
     }

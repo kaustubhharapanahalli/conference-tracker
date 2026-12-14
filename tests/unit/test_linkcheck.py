@@ -223,3 +223,38 @@ def test_rejected_urls_are_never_written():
     [v], report = apply_links(VENUES, CANDS, checks_ok(), "2026-12-10", rejected={"https://espd.example.org/"})
     assert "homepage" not in v
     assert report["rejected"] == [("espd", "https://espd.example.org/")]
+
+
+# --- a page cut off mid-download is a fetch error, not a crash ---------------------
+
+
+def test_guard_a_truncated_response_is_reported_as_a_fetch_error(monkeypatch):
+    """Guard: one server closing a chunked reply early stopped a whole extract-facts run.
+
+    ``http.client.IncompleteRead`` is not an ``OSError``, so callers that treat
+    ``OSError`` as "this page failed" let it escape. The fetcher must convert it.
+    """
+    import http.client
+    import urllib.request
+
+    from conftrack.linkcheck import http_fetcher
+
+    class Cut:
+        status = 200
+        headers = http.client.HTTPMessage()
+
+        def read(self, n=-1):
+            raise http.client.IncompleteRead(b"")
+
+        def geturl(self):
+            return "https://x.org/cfp"
+
+        def __enter__(self):
+            return self
+
+        def __exit__(self, *a):
+            return False
+
+    monkeypatch.setattr(urllib.request, "urlopen", lambda req, timeout: Cut())
+    with pytest.raises(OSError, match="IncompleteRead"):
+        http_fetcher()("https://x.org/cfp")

@@ -21,6 +21,7 @@ KEY_ORDER = (
     "publisher",
     "homepage",
     "categories",
+    "themes",
     "for_codes",
     "core",
     "ranks",

@@ -21,6 +21,7 @@ from __future__ import annotations
 
 import copy
 import html
+import http.client
 import re
 import time
 import urllib.error
@@ -88,6 +89,8 @@ def http_fetcher(timeout: float = 15.0) -> Fetcher:
             return Page(e.code, url, "")
         except (urllib.error.URLError, TimeoutError, ValueError) as e:
             raise OSError(str(e)) from e
+        except http.client.HTTPException as e:  # e.g. IncompleteRead: a reply cut off mid-body
+            raise OSError(f"{type(e).__name__}: {e}") from e
 
     return fetch
 
