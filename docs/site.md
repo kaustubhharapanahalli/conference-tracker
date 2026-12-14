@@ -218,6 +218,12 @@ that means on the page:
   GitHub, LinkedIn and Google Scholar, as the portfolio's footer does. The mark
   is drawn as a CSS mask, so it takes the text colour in both themes. A fork
   replaces these two places in `site/index.html` and the file `site/hk.svg`.
+- **Links to other sites open in a new tab**, so a reader keeps their filters
+  and place. One rule in `site/links.js` (tests: `tests/js/links.test.mjs`)
+  marks every link to another origin with `target="_blank"` and
+  `rel="noopener noreferrer"`, when the page loads and whenever a view adds
+  links. The two links back to the portfolio carry `data-same-tab` and stay in
+  the same tab.
 - Pages work by keyboard: a skip link, a link to skip the filters, visible
   focus, and menus that are buttons underneath.
 - The page describes itself to search engines and link previews (`description`

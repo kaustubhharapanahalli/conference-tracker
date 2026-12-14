@@ -14,6 +14,7 @@ import { COMPARE_MAX, encode as encodeWatch, has, inWatch, load, merge, parseHas
 import { ACCS, FACTS, RANKS, REGIONS, SHORT, TYPES, WINDOWS, clearAll, cloneFilters, countWith, emptyFilters, emptyFixes, filterParts, fromJSON, passes, prep, toJSON, without, wouldEmpty } from "./facets.js";
 import { describe } from "./describe.js";
 import { mountThemeSwitch } from "./theme.js";
+import { watchExternalLinks } from "./links.js";
 
 const $ = (id) => document.getElementById(id);
 const el = (tag, props = {}, ...kids) => {
@@ -2265,6 +2266,7 @@ function tick() {
 // The theme switch (System, Light, Dark) sits with the other footer controls; the
 // inline script in index.html applied the saved choice before the first paint.
 mountThemeSwitch($("foot-ctl"), STORE);
+watchExternalLinks(document);
 
 try {
   data = await (await fetch("data/venues.json")).json();

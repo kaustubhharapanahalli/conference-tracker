@@ -58,10 +58,19 @@ def test_the_header_and_footer_lead_back_to_the_portfolio():
     html = (ROOT / "site/index.html").read_text()
     header = re.search(r"<header.*?</header>", html, re.S).group(0)
     footer = re.search(r"<footer.*?</footer>", html, re.S).group(0)
-    home = re.search(r'<a class="home" href="([^"]+)"[^>]*aria-label="([^"]+)"', header)
+    home = re.search(r'<a class="home" href="([^"]+)" data-same-tab[^>]*aria-label="([^"]+)"', header)
     assert home, "no portfolio link in the header"
     assert home.group(1) == PORTFOLIO and "portfolio" in home.group(2).lower()
     assert header.index('class="home"') < header.index('class="brand"'), "portfolio mark comes first"
     assert f'href="{PORTFOLIO}"' in footer
     assert (ROOT / "site/hk.svg").is_file()
     assert "hk.svg" in (ROOT / "site/style.css").read_text()
+
+
+def test_links_that_leave_the_site_open_in_a_new_tab_except_the_way_home():
+    """Every external link is marked by one rule (site/links.js) once the page
+    has loaded; the two links back to the portfolio opt out with data-same-tab."""
+    js = (ROOT / "site/app.js").read_text()
+    html = (ROOT / "site/index.html").read_text()
+    assert 'from "./links.js"' in js and "watchExternalLinks(document);" in js
+    assert html.count(f'href="{PORTFOLIO}" data-same-tab') == 2
