@@ -1,4 +1,4 @@
-"""Functional test: the page script and the page agree (the redesign, cards #12–#17).
+"""Functional test: the page script and the page agree (the redesign, cards #12–#17, and the port of the approved prototype).
 
 `site/app.js` is not unit-tested: its logic lives in modules that are. What
 can break silently in it is the join to the page: an element id the script
@@ -30,15 +30,19 @@ def test_every_element_the_script_looks_up_is_on_the_page():
     assert not missing, f"app.js looks up ids index.html lacks: {sorted(missing)}"
 
 
-def test_every_view_tab_has_a_panel_and_parses_from_the_address():
+def test_every_nav_link_is_a_view_and_every_old_address_still_leads_somewhere():
     html = (ROOT / "site/index.html").read_text()
     js = (ROOT / "site/app.js").read_text()
-    tabs = re.findall(r'name="view" value="([a-z]+)"', html)
-    panels = dict(re.findall(r'(\w+): "([a-z-]+)"', re.search(r"const PANELS = \{([^}]+)\}", js).group(1)))
-    assert set(tabs) | {"venue"} == set(panels)
-    assert all(f'id="{p}"' in html for p in panels.values())
-    views = re.search(r"const VIEWS = \[([^\]]+)\]", (ROOT / "site/watchlist.js").read_text()).group(1)
-    assert set(tabs) == set(re.findall(r'"([a-z]+)"', views))
+    links = dict(re.findall(r'id="nav-([a-z]+)" href="#([a-z]+)"', html))
+    assert links and all(k == v for k, v in links.items())
+    views = set(re.findall(r'"([a-z]+)"', re.search(r"const VIEWS = \[([^\]]+)\]", js).group(1)))
+    assert set(links) == views
+    # Every view an old address names (watchlist.js parses them) maps to a view
+    # that still exists, or to a venue page.
+    legacy = dict(re.findall(r'(\w+): "([a-z]+)"', re.search(r"const LEGACY = \{([^}]+)\}", js).group(1)))
+    old = re.search(r"const VIEWS = \[([^\]]+)\]", (ROOT / "site/watchlist.js").read_text()).group(1)
+    assert set(re.findall(r'"([a-z]+)"', old)) <= set(legacy)
+    assert set(legacy.values()) <= views | {"venue"}
 
 
 def test_the_check_finds_a_missing_id():

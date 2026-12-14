@@ -1,0 +1,9 @@
+/* The theme switch in the footer (theme.js). */
+.theme-row { margin: 0 0 8px; }
+.theme-pick { display: inline-flex; gap: 8px; align-items: center; }
+.theme-pick select {
+  font: inherit; font-size: 0.875rem; padding: 4px 8px; border-radius: 6px;
+  border: 1px solid var(--ros-rule-line, currentColor);
+  background: var(--ros-surface-raised, transparent); color: var(--ros-text-primary, inherit);
+}
+.theme-pick select:focus-visible { outline: 2px solid var(--ros-focus-ink, currentColor); outline-offset: 2px; }

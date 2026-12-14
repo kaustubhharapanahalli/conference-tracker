@@ -39,3 +39,65 @@ export function rateText({ submitted, accepted }) {
   const n = (x) => x.toLocaleString("en-US");
   return `${((100 * accepted) / submitted).toFixed(1)}% (${n(accepted)} of ${n(submitted)})`;
 }
+
+/** The submission facts the venue page lists (card #24), as [key, label]. */
+export const SUBMIT_FACTS = [
+  ["page_limit", "Page limit"],
+  ["double_blind", "Double-blind review"],
+  ["rebuttal", "Rebuttal"],
+  ["preprints_allowed", "Preprints allowed"],
+  ["open_access", "Open access"],
+];
+
+/**
+ * The edition whose facts the site shows: the one whose deadline is next (on
+ * or after `today`), if it has facts, else the latest edition with facts. The
+ * same choice as `published_submission` in src/conftrack/facts.py, which
+ * builds the venue-level `submission` the filters use.
+ */
+function factEdition(venue, today) {
+  const eds = venue.editions || [];
+  const upcoming = eds
+    .map((e) => ({ e, due: (e.deadlines || []).map((d) => d.due.slice(0, 10)).filter((d) => d >= today).sort()[0] }))
+    .filter((x) => x.due)
+    .sort((a, b) => (a.due < b.due ? -1 : a.due > b.due ? 1 : a.e.year - b.e.year));
+  const next = upcoming.length ? upcoming[0].e : null;
+  if (next && next.submission) return next;
+  const withFacts = eds.filter((e) => e.submission);
+  return withFacts.length ? withFacts.reduce((a, b) => (b.year > a.year ? b : a)) : null;
+}
+
+/**
+ * Rows for the venue page's "Submitting" block: one per fact in
+ * `SUBMIT_FACTS`, each with its value, its words and the page it was read
+ * from. A fact not on record is "Unknown" with `value: null`; a fact recorded
+ * as false is "No". Unknown is never shown as no.
+ *
+ * @param {object} venue A venue from venues.json.
+ * @param {string} today YYYY-MM-DD (the data's build date).
+ * @returns {{key: string, label: string, value: boolean|number|null, text: string,
+ *   source_url: string|null, verified: string|null, basis: string|null, year: number|null}[]}
+ */
+export function submissionFacts(venue, today) {
+  const ed = factEdition(venue, today);
+  const sub = (ed && ed.submission) || {};
+  return SUBMIT_FACTS.map(([key, label]) => {
+    const f = sub[key];
+    const known = f && f.value !== null && f.value !== undefined;
+    let text = "Unknown";
+    if (known && key === "page_limit") {
+      const refs = sub.references_excluded && sub.references_excluded.value === true ? ", references excluded" : "";
+      text = `${f.value} pages${refs}`;
+    } else if (known) text = f.value === true ? "Yes" : "No";
+    return {
+      key,
+      label,
+      value: known ? f.value : null,
+      text,
+      source_url: known ? f.source_url || null : null,
+      verified: known ? f.verified || null : null,
+      basis: known ? f.basis || null : null,
+      year: known ? ed.year : null,
+    };
+  });
+}

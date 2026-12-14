@@ -61,3 +61,38 @@ Attribution-ShareAlike 3.0 license (CC BY-SA 3.0,
 (<http://www.wikicfp.com/cfp/terms.jsp>). The deadline data published from
 this repository is therefore licensed CC BY-SA 3.0, with credit to WikiCFP
 (see decision 6 in `docs/adr/0001-data-sources-and-licensing.md`).
+
+## Lucide icons
+
+Source: <https://lucide.dev> (version 0.525.0's license file). Used for: the
+icons in `site/icons.js` and `site/index.html`. Its license:
+
+```text
+ISC License
+
+Copyright (c) for portions of Lucide are held by Cole Bemis 2013-2022 as part of Feather (MIT). All other copyright (c) for Lucide are held by Lucide Contributors 2022.
+
+Permission to use, copy, modify, and/or distribute this software for any
+purpose with or without fee is hereby granted, provided that the above
+copyright notice and this permission notice appear in all copies.
+
+THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES
+WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF
+MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR
+ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES
+WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN
+ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF
+OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
+```
+
+## Inter typeface
+
+Source: <https://github.com/rsms/inter>. Used for: the site's text, served
+from `site/fonts/` (regular and semibold). Licensed under the SIL Open Font
+License 1.1; the full license ships beside the fonts as `site/fonts/OFL.txt`.
+
+## research-os design tokens
+
+`site/tokens.css` is copied unedited from the research-os design guide
+(`design/web/tokens.css`, generated from its `tokens.json` v0.1.0), the
+project author's own design system.

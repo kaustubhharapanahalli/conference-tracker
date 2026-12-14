@@ -8,8 +8,10 @@
 - Card #10: import -> categories -> build-site -> ``site/watchlist.js`` saves a
   watchlist, shares it in a link, and filters the built venues by it.
 - Card #12: import -> categories -> seed-deadlines -> seed-history -> build-site
-  -> ``site/resubmit.js`` lists where to resubmit after a rejection, and
-  ``site/venuepage.js`` lists a venue's editions.
+  -> ``site/planner.js`` dates the rejecting venue's decision and lists where to
+  submit next, the plan's area filter (``site/facets.js``) keeps it to the same
+  area, and ``site/venuepage.js`` lists a venue's editions. The planner replaced
+  the old resubmit view (``site/resubmit.js``).
 """
 
 import json
@@ -215,19 +217,26 @@ def test_seeded_deadlines_lay_out_by_month_in_the_browser_code(tmp_path):
 RESUBMIT = """
 import { readFileSync } from "node:fs";
 import { buildTree } from "%s";
-import { notificationOf, nearbyNodes, resubmitNext } from "%s";
+import { candidates, decisionFor, paperSteps } from "%s";
+import { emptyFilters, passes, prep } from "%s";
 import { editionRows, rateText } from "%s";
 const data = JSON.parse(readFileSync(process.argv[2], "utf8"));
 const tree = buildTree(data.taxonomy);
-const byId = new Map(data.venues.map((v) => [v.id, v]));
 const now = Date.parse("2025-10-01T00:00:00Z");
+data.venues.forEach((v) => prep(v, tree, now));
+const byId = new Map(data.venues.map((v) => [v.id, v]));
 const rejected = byId.get("edw-r");
-const note = notificationOf(rejected, now);
-const near = nearbyNodes(tree, rejected.categories.map((c) => c.node));
-const ids = (from, months) => resubmitNext(data.venues, { from, now, nodes: near, months, exclude: rejected.id }).map((r) => `${r.venue.id}:${r.kind}`);
+const step = paperSteps(rejected)[0];
+const dec = decisionFor(rejected, step.ed, step.paper, null);
+// The plan's filters start from the first venue's area, as the Plan view does.
+const f = emptyFilters();
+rejected._areas.forEach((a) => f.areas.add(a));
+const keep = (v) => passes(v, f, { now });
+const ids = (days) => candidates(data.venues, dec.date, { window: days, keep, exclude: new Set([rejected.id]) }).map((c) => `${c.v.id}:${c.paper.kind}`);
 console.log(JSON.stringify({
-  note: note.due, near: [...near].sort(),
-  three: ids(note.ms, 3), short: ids(note.ms, 1),
+  note: dec.date, how: dec.how, areas: [...f.areas],
+  kept: data.venues.filter((v) => v._areas.length && keep(v)).map((v) => v.id).sort(),
+  three: ids(92), short: ids(31),
   history: editionRows(byId.get("espd")).map((r) => [r.year, r.location, r.dates.map((d) => d.kind), r.acceptance && rateText(r.acceptance)]),
 }));
 """
@@ -245,6 +254,7 @@ def test_built_venues_give_resubmit_choices_and_a_history_page(tmp_path):
     assert main(["import-core", str(FIX), str(venues)]) == 0
     categorise(venues, "espd", "computer-architecture")
     categorise(venues, "edw-r", "operating-systems")  # a sibling node of espd's
+    categorise(venues, "ecco", "databases")  # another area: never a choice
     p = venues / "espd.yaml"
     v = yaml.safe_load(p.read_text())
     v["editions"] = [{"year": 2026, "source_url": f"{CCF_BLOB}/conference/AI/espd.yml", "verified": "2025-10-01"}]
@@ -253,6 +263,7 @@ def test_built_venues_give_resubmit_choices_and_a_history_page(tmp_path):
     p = venues / "edw-r.yaml"
     v = yaml.safe_load(p.read_text())
     v["editions"] = [{"year": 2025, "source_url": "https://edw-r.example.org/", "verified": "2025-10-01", "deadlines": [
+        {"kind": "paper", "due": "2025-07-01T23:59:00-12:00", "timezone_label": "AoE"},
         {"kind": "notification", "due": "2025-10-10T23:59:00-12:00", "timezone_label": "AoE"}]}]
     p.write_text(yaml.safe_dump(v, sort_keys=False))
     ccf = tmp_path / "ccfddl"
@@ -266,13 +277,18 @@ def test_built_venues_give_resubmit_choices_and_a_history_page(tmp_path):
     assert main(["build-site", str(venues), str(out), "--generated", "2025-10-01"]) == 0
 
     script = tmp_path / "resubmit.mjs"
-    script.write_text(RESUBMIT % tuple((ROOT / f"site/{m}.js").as_uri() for m in ("filters", "resubmit", "venuepage")))
+    script.write_text(RESUBMIT % tuple((ROOT / f"site/{m}.js").as_uri() for m in ("filters", "planner", "facets", "venuepage")))
     runs = [subprocess.run([NODE, str(script), str(out)], capture_output=True, text=True, check=True).stdout for _ in range(2)]
     assert runs[0] == runs[1]  # same data, same choices
     got = json.loads(runs[0])
-    assert got["note"] == "2025-10-10T23:59:00-12:00"
-    # Its own node, the sibling under Systems, and nothing from Data.
-    assert got["near"] == ["computer-architecture", "operating-systems"]
+    # The plan dates the next step from the announced notification.
+    assert got["note"] == "2025-10-10"
+    assert got["how"] == "announced"
+    # The same area (Systems, holding espd's node and edw-r's sibling node), and nothing from Data.
+    assert got["areas"] == ["systems"]
+    # espd is kept; ecco, in Data, is not (edw-r, a legacy CORE 2017 entry, is
+    # hidden by the default rank edition, and is the rejecting venue anyway).
+    assert got["kept"] == ["espd"]
     # espd's paper deadline, 14 November AoE, is within three months of the notification...
     assert got["three"] == ["espd:paper"]
     # ...but not within one month (10 October to 10 November).

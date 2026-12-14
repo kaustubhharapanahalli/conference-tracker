@@ -152,3 +152,18 @@ test("guard: compare keeps at most four venues, the first four given", () => {
   const six = { venues: new Set(["a", "b", "c", "d", "e", "f"]), areas: new Set() };
   assert.deepEqual(parseHash("#compare=f,e,d,c,b,a", six).compare, ["f", "e", "d", "c"]);
 });
+
+// Moved from the retired resubmit tests: old links (a venue page, or the
+// resubmit view from a venue) still parse, so the page can open the venue page
+// or the planner from them.
+const OLD = { venues: new Set(["icml", "neur"]), areas: new Set(["ml"]) };
+
+test("the address opens a venue page, or the resubmit view from a venue", () => {
+  assert.deepEqual(parseHash("#venue=neur", OLD), { view: "venue", shared: null, venue: "neur", compare: [] });
+  assert.deepEqual(parseHash("#resubmit", OLD), { view: "resubmit", shared: null, venue: null, compare: [] });
+  assert.deepEqual(parseHash("#view=resubmit&venue=icml", OLD), { view: "resubmit", shared: null, venue: "icml", compare: [] });
+});
+
+test("guard: an unknown venue in the address opens the default view, the dashboard", () => {
+  assert.deepEqual(parseHash("#venue=nosuch", OLD), { view: "dashboard", shared: null, venue: null, compare: [] });
+});

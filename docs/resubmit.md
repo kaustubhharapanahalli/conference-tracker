@@ -1,13 +1,20 @@
 ---
 type: Reference
 title: Resubmit after a rejection
-description: Which venues the resubmit view lists after a rejection, from which date and over which window, and why each choice was made.
+description: The resubmit view of card #12, now replaced by the submission planner, and how the old view worked.
 resource: docs/resubmit.md
 tags: [conference-tracker, deadlines, resubmit, site]
-timestamp: 2026-12-11T12:00:00+00:00
+timestamp: 2026-12-13T01:26:00+00:00
 ---
 
 # Resubmit after a rejection
+
+> **Replaced.** The submission planner (the Plan view, `site/planner.js`)
+> replaces this view. `site/resubmit.js` and its tests were removed. The old
+> address `#view=resubmit&venue=<id>` now opens a plan that starts at that
+> venue. See "Submission plan" in `docs/site.md` for how the planner dates a
+> decision and lists where to submit next. What follows records how the old
+> view worked, for the history of the decisions.
 
 Card #12 ("Resubmit-next view and venue history pages") adds a view that
 answers one question: a paper was just rejected, so where can it go next? The
