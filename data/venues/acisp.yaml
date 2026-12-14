@@ -134,6 +134,11 @@ editions:
     timezone_label: AoE
   location: Melbourne, Australia
   submission:
+    page_limit:
+      value: 20
+      source_url: https://acisp.org/cfp.html
+      verified: '2026-12-14'
+      basis: rules
     references_excluded:
       value: false
       source_url: https://acisp.org/cfp.html

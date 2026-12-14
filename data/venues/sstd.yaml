@@ -144,6 +144,11 @@ editions:
     timezone_label: AoE
   location: Raleigh, North Carolina, USA
   submission:
+    page_limit:
+      value: 10
+      source_url: https://sstdconf27.github.io/calls.html
+      verified: '2026-12-14'
+      basis: rules
     references_excluded:
       value: true
       source_url: https://sstdconf27.github.io/calls.html
@@ -159,12 +164,12 @@ editions:
       source_url: https://sstdconf27.github.io/calls.html
       verified: '2026-12-12'
       basis: rules
-    open_access:
-      value: true
+    dual_submission_allowed:
+      value: false
       source_url: https://sstdconf27.github.io/calls.html
-      verified: '2026-12-12'
+      verified: '2026-12-14'
       basis: rules
-    article_charge:
+    open_access:
       value: true
       source_url: https://sstdconf27.github.io/calls.html
       verified: '2026-12-12'

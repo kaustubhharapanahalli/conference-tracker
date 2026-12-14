@@ -55,6 +55,11 @@ editions:
     due: '2027-03-19T23:59:00-12:00'
     timezone_label: AoE
   submission:
+    page_limit:
+      value: 6
+      source_url: https://papoc-workshop.github.io/2027/cfp.html
+      verified: '2026-12-14'
+      basis: rules
     references_excluded:
       value: true
       source_url: https://papoc-workshop.github.io/2027/cfp.html
@@ -62,11 +67,6 @@ editions:
       basis: rules
     template:
       value: acm
-      source_url: https://papoc-workshop.github.io/2027/cfp.html
-      verified: '2026-12-12'
-      basis: rules
-    double_blind:
-      value: true
       source_url: https://papoc-workshop.github.io/2027/cfp.html
       verified: '2026-12-12'
       basis: rules

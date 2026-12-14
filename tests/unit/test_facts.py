@@ -213,6 +213,90 @@ def test_every_fact_has_exactly_one_extractor():
     assert tuple(EXTRACTORS) == SUBMISSION_FACTS
 
 
+# --- error patterns found by the precision sample (local/design/facts-check/sample.md) ---
+
+
+def test_visible_text_joins_a_paragraph_wrapped_in_the_html_source():
+    # A newline in the HTML source is a space, not a sentence break: only block tags break lines.
+    html = "<p>Authors may, if they wish,\npublish open access\nfor a fee.</p><p>Next</p>"
+    assert visible_text(html) == "Authors may, if they wish, publish open access for a fee.\nNext"
+
+
+def test_open_access_offered_as_an_alternative_is_not_the_default():
+    text = "Alternatively, a single paper can be published fully open access, which the publisher bills to authors."
+    assert value(open_access, text) is None
+
+
+def test_open_access_preprints_do_not_make_the_proceedings_open_access():
+    text = "The proceedings appear in a Springer series. Open access preprints of the papers will be available too."
+    assert value(open_access, text) is None
+
+
+def test_article_charge_price_list_by_membership_is_not_a_charge_on_every_author():
+    text = "The discounted rates are:\n$500 APC for ACM/SIG members\n$750 for non-members"
+    assert value(article_charge, text) is None
+
+
+def test_article_charge_for_optional_open_access_is_not_a_charge_on_every_author():
+    text = "Authors may publish their paper as open access in the proceedings by paying the article processing fee ($640)."
+    assert value(article_charge, text) is None
+
+
+def test_article_charge_on_a_journal_route_is_not_a_charge_on_conference_papers():
+    text = (
+        "Submit a conference paper of up to 5 pages.\n"
+        "Submit a journal paper to the society's open journal instead of the proceedings. "
+        "The article processing charge (APC) is paid after acceptance."
+    )
+    assert value(article_charge, text) is None
+
+
+def test_article_charge_under_acm_open_depends_on_the_institution():
+    # Under ACM Open, whether an author pays depends on their institution, so no sentence on the page settles it.
+    text = "Our publisher follows the ACM Open model.\nNote that APC prices may change in future years."
+    assert value(article_charge, text) is None
+
+
+def test_article_charge_apc_as_a_committee_role_is_not_a_charge():
+    assert value(article_charge, "Every submission is checked by the APCs and OPCs.") is None
+    assert value(article_charge, "An APC of 400 EUR applies to each accepted paper.") is True
+
+
+def test_article_charge_for_buying_further_pages_is_not_an_article_charge():
+    text = "Further pages may be bought after acceptance at a per-page charge."
+    assert value(article_charge, text) is None
+
+
+def test_page_limit_a_parenthesis_belongs_to_the_track_it_follows():
+    # "pages long" does not name the long-paper track; the short-paper limit is in parentheses after "short papers".
+    text = "Besides long papers (up to 12 pages), we also invite short papers (up to 6 pages long)."
+    assert value(page_limit, text) == 12
+
+
+def test_page_limit_a_recommended_length_is_not_a_limit():
+    text = "There is no strict length limit, but we recommend that papers be up to 10 pages (excluding references)."
+    assert value(page_limit, text) is None
+
+
+def test_page_limit_under_another_tracks_heading_is_not_the_paper_limit():
+    text = "Poster Abstracts\nPosters are shown at the conference. Submissions may be up to two pages in length."
+    assert value(page_limit, text) is None
+    # A heading without a track does not hide the limit, and a line that names its own track keeps it.
+    assert value(page_limit, "Submission\nSubmissions may be up to 9 pages in length.") == 9
+    assert value(page_limit, "Short papers: 4 pages\nLong papers: up to 8 pages") == 8
+
+
+def test_page_limit_of_a_proposal_or_special_session_is_not_the_paper_limit():
+    assert value(page_limit, "Special session proposals should include the following (3 pages max.):") is None
+    assert value(page_limit, "Proposals for special sessions are limited to 3 pages.") is None
+
+
+def test_double_blind_need_not_be_anonymised_with_an_aside():
+    assert value(double_blind, "Papers do not need to be (but may be) anonymised.") is False
+    text = "Papers do not need to be (but may be) anonymised.\nFor an anonymized submission, pass the anonymous option."
+    assert value(double_blind, text) is None
+
+
 def test_extractor_returns_the_offset_of_its_evidence_only():
     text = "Welcome.\nReviewing is double-blind."
     found = double_blind(text)
@@ -476,3 +560,59 @@ def test_requests_to_one_host_wait_between_them(monkeypatch):
     monkeypatch.setattr(categories.time, "sleep", slept.append)
     extract_facts([_venue()], _fetcher(PAGES), delay=2.0)
     assert slept == [2.0]  # robots.txt, then the call, then (after a wait) the guidelines page
+
+
+# --- withdrawing a rules fact the rules no longer find (facts precision check, card #24) ---
+
+
+def _with_rules_fact(fact="article_charge", value=True, source=CFP):
+    v = _venue()
+    v["editions"][0]["submission"] = {fact: {"value": value, "source_url": source, "verified": "2026-12-12", "basis": "rules"}}
+    return v
+
+
+def test_apply_withdraws_a_rules_fact_the_same_page_no_longer_gives():
+    """A fixed rule must be able to take back what the old rule wrote: absence is
+    not "no", so the fact becomes unknown, never false."""
+    [w], report = apply_facts([_with_rules_fact()], _proposals(page_limit=8), "2026-12-14")
+    sub = w["editions"][0]["submission"]
+    assert "article_charge" not in sub and sub["page_limit"]["value"] == 8
+    assert report["withdrawn"] == ["espd/article_charge"]
+
+
+def test_apply_withdraws_when_a_page_read_now_gives_no_facts_at_all():
+    [w], report = apply_facts([_with_rules_fact()], _proposals(), "2026-12-14")
+    assert "submission" not in w["editions"][0]
+    assert report["withdrawn"] == ["espd/article_charge"]
+
+
+def test_apply_withdraws_a_fact_read_from_the_guidelines_page_when_that_page_was_read():
+    guide = "https://espd.example.org/guidelines"
+    p = _proposals()
+    p["espd"]["guide_url"] = guide
+    [w], report = apply_facts([_with_rules_fact(source=guide)], p, "2026-12-14")
+    assert report["withdrawn"] == ["espd/article_charge"]
+
+
+def test_guard_apply_keeps_a_rules_fact_when_its_page_was_not_read():
+    """Guard: a page that failed to load, or a fact from a page not read this
+    run, is no evidence the fact is gone."""
+    p = _proposals()
+    p["espd"]["status"] = "no-cfp"
+    [w], _ = apply_facts([_with_rules_fact()], p, "2026-12-14")
+    assert w["editions"][0]["submission"]["article_charge"]["value"] is True
+    [w], report = apply_facts([_with_rules_fact(source="https://espd.example.org/old-call")], _proposals(), "2026-12-14")
+    assert w["editions"][0]["submission"]["article_charge"]["value"] is True and report["withdrawn"] == []
+
+
+@pytest.mark.parametrize("basis", ["hand", "model-approved"])
+def test_guard_apply_never_withdraws_a_persons_fact(basis):
+    v = _with_rules_fact()
+    v["editions"][0]["submission"]["article_charge"]["basis"] = basis
+    [w], report = apply_facts([v], _proposals(), "2026-12-14")
+    assert w["editions"][0]["submission"]["article_charge"]["basis"] == basis and report["withdrawn"] == []
+
+
+def test_withdrawing_is_deterministic():
+    runs = [apply_facts([_with_rules_fact()], _proposals(page_limit=8), "2026-12-14") for _ in range(2)]
+    assert runs[0] == runs[1]

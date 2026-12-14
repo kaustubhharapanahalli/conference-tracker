@@ -129,13 +129,13 @@ editions:
       source_url: https://ieeecompsac.computer.org/2027/call-for-papers/
       verified: '2026-12-12'
       basis: rules
+    double_blind:
+      value: true
+      source_url: https://ieeecompsac.computer.org/2027/information-for-authors/
+      verified: '2026-12-14'
+      basis: rules
     dual_submission_allowed:
       value: false
-      source_url: https://ieeecompsac.computer.org/2027/information-for-authors/
-      verified: '2026-12-12'
-      basis: rules
-    article_charge:
-      value: true
       source_url: https://ieeecompsac.computer.org/2027/information-for-authors/
       verified: '2026-12-12'
       basis: rules

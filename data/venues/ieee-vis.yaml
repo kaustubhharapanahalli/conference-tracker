@@ -170,11 +170,6 @@ editions:
       source_url: https://ieeevis.org/year/2026/info/call-participation/paper-submission-guidelines
       verified: '2026-12-12'
       basis: rules
-    article_charge:
-      value: true
-      source_url: https://ieeevis.org/year/2026/info/call-participation/paper-submission-guidelines
-      verified: '2026-12-12'
-      basis: rules
 - year: 2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/vis.yml
   verified: '2026-12-10'

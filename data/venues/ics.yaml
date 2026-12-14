@@ -170,6 +170,11 @@ editions:
       source_url: https://klab-ai3.github.io/ics2027/submission-guidelines.html
       verified: '2026-12-12'
       basis: rules
+    references_excluded:
+      value: true
+      source_url: https://klab-ai3.github.io/ics2027/submission-guidelines.html
+      verified: '2026-12-14'
+      basis: rules
     template:
       value: acm
       source_url: https://klab-ai3.github.io/ics2027/submission-guidelines.html
@@ -186,11 +191,6 @@ editions:
       verified: '2026-12-12'
       basis: rules
     open_access:
-      value: true
-      source_url: https://klab-ai3.github.io/ics2027/submission-guidelines.html
-      verified: '2026-12-12'
-      basis: rules
-    article_charge:
       value: true
       source_url: https://klab-ai3.github.io/ics2027/submission-guidelines.html
       verified: '2026-12-12'

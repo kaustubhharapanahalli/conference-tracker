@@ -203,6 +203,11 @@ editions:
       source_url: https://icsoc2026.it.p.lodz.pl/call-research-papers.html
       verified: '2026-12-12'
       basis: rules
+    preprints_allowed:
+      value: true
+      source_url: https://icsoc2026.it.p.lodz.pl/call-research-papers.html
+      verified: '2026-12-14'
+      basis: rules
     dual_submission_allowed:
       value: false
       source_url: https://icsoc2026.it.p.lodz.pl/call-research-papers.html

@@ -202,9 +202,9 @@ editions:
   location: Seattle, WA, USA
   submission:
     page_limit:
-      value: 6
+      value: 12
       source_url: https://www.usenix.org/conference/fast28/call-for-papers
-      verified: '2026-12-12'
+      verified: '2026-12-14'
       basis: rules
     rebuttal:
       value: true

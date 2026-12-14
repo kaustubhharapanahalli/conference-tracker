@@ -147,11 +147,6 @@ editions:
     verified: '2026-12-10'
   location: Bangkok, Thailand
   submission:
-    page_limit:
-      value: 12
-      source_url: https://conferences.sigcomm.org/sigcomm/2027/cfp/
-      verified: '2026-12-12'
-      basis: rules
     template:
       value: acm
       source_url: https://conferences.sigcomm.org/sigcomm/2027/submission/

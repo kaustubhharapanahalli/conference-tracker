@@ -202,8 +202,8 @@ editions:
   submission:
     page_limit:
       value: 13
-      source_url: https://conferences.sigcomm.org/imc/2027/submission-instructions/
-      verified: '2026-12-12'
+      source_url: https://conferences.sigcomm.org/imc/2027/cfp/
+      verified: '2026-12-14'
       basis: rules
     references_excluded:
       value: true
@@ -226,11 +226,6 @@ editions:
       verified: '2026-12-12'
       basis: rules
     open_access:
-      value: true
-      source_url: https://conferences.sigcomm.org/imc/2027/cfp/
-      verified: '2026-12-12'
-      basis: rules
-    article_charge:
       value: true
       source_url: https://conferences.sigcomm.org/imc/2027/cfp/
       verified: '2026-12-12'

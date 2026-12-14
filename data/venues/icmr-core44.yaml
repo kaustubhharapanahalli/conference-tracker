@@ -145,11 +145,6 @@ editions:
     timezone_label: UTC-12
   location: Singapore
   submission:
-    page_limit:
-      value: 8
-      source_url: https://www.icmr2027.org/cfc
-      verified: '2026-12-12'
-      basis: rules
     template:
       value: acm
       source_url: https://www.icmr2027.org/cfc

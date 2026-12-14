@@ -181,11 +181,6 @@ editions:
       source_url: http://wisec26.events.cispa.de/call-for-papers/
       verified: '2026-12-12'
       basis: rules
-    article_charge:
-      value: true
-      source_url: http://wisec26.events.cispa.de/call-for-papers/
-      verified: '2026-12-12'
-      basis: rules
 - year: 2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/wisec.yml
   verified: '2026-12-10'

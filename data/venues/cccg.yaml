@@ -100,6 +100,11 @@ editions:
     source_url: https://drive.google.com/file/d/1M9pgpm5fKLCY0QVYJPiVnQM--ReVsrVV/view
     via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/CG/cccg.yml
   submission:
+    page_limit:
+      value: 6
+      source_url: https://sites.google.com/view/cccg-2026/call-for-papers
+      verified: '2026-12-14'
+      basis: rules
     references_excluded:
       value: true
       source_url: https://sites.google.com/view/cccg-2026/call-for-papers

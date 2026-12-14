@@ -83,8 +83,3 @@ editions:
       source_url: https://2027.eswc-conferences.org/calls/contributions-eswc
       verified: '2026-12-12'
       basis: rules
-    open_access:
-      value: true
-      source_url: https://2027.eswc-conferences.org/calls/contributions-eswc
-      verified: '2026-12-12'
-      basis: rules

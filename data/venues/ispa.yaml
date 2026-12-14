@@ -105,6 +105,11 @@ editions:
     timezone_label: AoE
   location: Kuala Lumpur, Malaysia
   submission:
+    page_limit:
+      value: 10
+      source_url: https://ieee-ai-for-science.org/2026/ispa/cfp.php
+      verified: '2026-12-14'
+      basis: rules
     double_blind:
       value: false
       source_url: https://ieee-ai-for-science.org/2026/ispa/cfp.php

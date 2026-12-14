@@ -189,11 +189,6 @@ editions:
       source_url: https://sigspatial2026.sigspatial.org/research-submission.html
       verified: '2026-12-12'
       basis: rules
-    article_charge:
-      value: true
-      source_url: https://sigspatial2026.sigspatial.org/research-submission.html
-      verified: '2026-12-12'
-      basis: rules
 - year: 2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/MX/sigspatial.yml
   verified: '2026-12-10'

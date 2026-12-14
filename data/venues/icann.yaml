@@ -100,3 +100,14 @@ editions:
     timezone_label: AoE
     estimated: true
   location: Linköping, Sweden
+  submission:
+    page_limit:
+      value: 12
+      source_url: https://e-nns.org/icann2027/call-for-papers/
+      verified: '2026-12-14'
+      basis: rules
+    references_excluded:
+      value: false
+      source_url: https://e-nns.org/icann2027/call-for-papers/
+      verified: '2026-12-14'
+      basis: rules

@@ -206,3 +206,8 @@ editions:
       source_url: https://acns2027.isg.rhul.ac.uk/calls/papers
       verified: '2026-12-12'
       basis: rules
+    preprints_allowed:
+      value: false
+      source_url: https://acns2027.isg.rhul.ac.uk/calls/papers
+      verified: '2026-12-14'
+      basis: rules

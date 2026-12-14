@@ -200,6 +200,11 @@ editions:
     timezone_label: AoE
   location: Melbourne, Australia
   submission:
+    page_limit:
+      value: 16
+      source_url: https://www.acml-conf.org/2026/calls/papers/
+      verified: '2026-12-14'
+      basis: rules
     references_excluded:
       value: false
       source_url: https://www.acml-conf.org/2026/calls/papers/

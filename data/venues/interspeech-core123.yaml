@@ -142,6 +142,11 @@ editions:
     timezone_label: UTC+0
   location: São Paulo, Brazil
   submission:
+    references_excluded:
+      value: false
+      source_url: https://interspeech2027.org/for_authors/submission-policy/
+      verified: '2026-12-14'
+      basis: rules
     double_blind:
       value: true
       source_url: https://interspeech2027.org/calls/call_for_papers/

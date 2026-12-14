@@ -162,11 +162,6 @@ editions:
       source_url: https://ispass.org/2027/cfp/
       verified: '2026-12-12'
       basis: rules
-    preprints_allowed:
-      value: true
-      source_url: https://ispass.org/2027/submission/
-      verified: '2026-12-12'
-      basis: rules
     dual_submission_allowed:
       value: false
       source_url: https://ispass.org/2027/submission/

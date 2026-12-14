@@ -83,12 +83,16 @@ class _Lines(HTMLParser):
             self.parts.append("\n")
 
     def handle_data(self, data: str) -> None:
+        # A newline in the HTML source wraps a paragraph; it is not a break. Only block tags break lines.
         if not self._skip:
-            self.parts.append(data)
+            self.parts.append(re.sub(r"\s+", " ", data))
 
 
 def visible_text(html: str) -> str:
     """A page's visible text, one line per block, whitespace collapsed.
+
+    Newlines in the HTML source are spaces, so a paragraph wrapped in the
+    source stays one line and its sentences stay whole.
 
     Offsets returned by the extractors index into this string.
 
@@ -121,11 +125,12 @@ _NUMBER_WORDS = {
 _NUM = r"(?<![\w.-])(\d{1,3}|" + "|".join(sorted(_NUMBER_WORDS, key=len, reverse=True)) + r")"
 _CLAUSE_END = re.compile(r"[.;,!?](?=\s)|\n|\(|\)")
 _SENTENCE_END = re.compile(r"[.;!?](?=\s)|\n")
+_LINE_END = re.compile(r"\n")
 # Clauses about another track or a later stage do not describe the main paper.
 _OTHER_TRACK = re.compile(
     r"\b(?:short|poster|demo|demonstrations?|doctoral|tutorials?|workshops?|camera[- ]?ready|final (?:version|paper)|"
     r"students?|position papers?|industry|industrial|late[- ]breaking|work[- ]in[- ]progress|extended abstracts?|"
-    r"abstracts?|journal[- ](?:track|first)|lightning|vision papers?|artifacts?|competitions?)\b",
+    r"abstracts?|journal[- ](?:track|first)|lightning|vision papers?|artifacts?|competitions?|proposals?|special\s+sessions?)\b",
     re.I,
 )
 # Sentences about the accepted, final version describe a later page budget.
@@ -134,7 +139,10 @@ _LATER_STAGE = re.compile(
     r"extra\s+pages?|proceedings\s+version)\b",
     re.I,
 )
-_MAIN_TRACK = re.compile(r"\b(?:full|long|regular|research|main|technical)\b", re.I)
+_MAIN_TRACK = re.compile(r"\b(?:full|(?<!pages\s)(?<!page\s)long|regular|research|main|technical)\b", re.I)
+# A length the call only recommends, or says it does not enforce, is not a limit.
+_NOT_A_LIMIT = re.compile(r"\brecommend\w*|\bsuggest\w*|\bno\s+strict\b", re.I)
+_CLAUSE_HEAD_END = re.compile(r"[.;,!?](?=\s)|\n|\)")
 
 
 def _around(text: str, start: int, end: int, stops: re.Pattern[str]) -> str:
@@ -146,6 +154,26 @@ def _around(text: str, start: int, end: int, stops: re.Pattern[str]) -> str:
 
 def _clause(text: str, m: re.Match[str]) -> str:
     return _around(text, m.start(), m.end(), _CLAUSE_END)
+
+
+def _heading(text: str, pos: int) -> str:
+    """The nearest heading-like line above ``pos``: at most 8 words, no digit, no closing punctuation; else ``""``."""
+    for line in reversed(text[: text.rfind("\n", 0, pos) + 1].splitlines()):
+        if len(line.split()) <= 8 and not re.search(r"\d|[.;:,!?]$", line):
+            return line
+    return ""
+
+
+def _head(text: str, m: re.Match[str]) -> str:
+    """For a match inside parentheses, the words before the "(" in its clause; else ``""``.
+
+    In "short papers (up to 6 pages)", the parenthesis belongs to "short papers".
+    """
+    left = max((x.end() for x in _CLAUSE_END.finditer(text, 0, m.start())), default=0)
+    if left == 0 or text[left - 1] != "(":
+        return ""
+    start = max((x.end() for x in _CLAUSE_HEAD_END.finditer(text, 0, left - 1)), default=0)
+    return text[start : left - 1]
 
 
 def _sentence(text: str, m: re.Match[str]) -> str:
@@ -218,6 +246,10 @@ def page_limit(text: str) -> Finding | None:
     Reads phrases such as "up to 8 pages", "an 8-page limit", "page limit is
     8" and "8 pages excluding references". A clause about another track (short
     papers, posters, demos, workshops) or a later stage (camera-ready) is
+    ignored, as is a length the call only recommends ("we recommend up to 10
+    pages"). A bare parenthesis ("(up to 6 pages)") takes its track from the
+    words before it; a clause that names no track takes it from the nearest
+    heading above (a short line), so a limit under "Poster Abstracts" is
     ignored. If the remaining numbers disagree, those in a clause naming the
     main track ("full", "long", "regular", "research") decide; if they still
     disagree, the limit is unknown.
@@ -237,7 +269,12 @@ def page_limit(text: str) -> Finding | None:
         for m in p.finditer(text):
             n = _number(m.group(1))
             clause = _clause(text, m)
-            if 1 <= n <= 60 and _main_track(clause) and not _LATER_STAGE.search(_sentence(text, m)):
+            if not (_OTHER_TRACK.search(clause) or _MAIN_TRACK.search(clause)):
+                clause = _head(text, m) + " " + clause  # a bare parenthesis takes its track from the words before it
+            if not (_OTHER_TRACK.search(clause) or _MAIN_TRACK.search(clause)):
+                clause = _heading(text, m.start()) + " " + clause  # else from the heading of its section
+            sentence = _sentence(text, m)
+            if 1 <= n <= 60 and _main_track(clause) and not _LATER_STAGE.search(sentence) and not _NOT_A_LIMIT.search(sentence):
                 found.append((Finding(n, m.start()), bool(_MAIN_TRACK.search(clause))))
     found.sort(key=lambda f: f[0].offset)
     return _vote([f for f, _ in found]) or _vote([f for f, main in found if main])
@@ -337,7 +374,7 @@ _BLIND_YES = [
 ]
 _BLIND_NO = [
     re.compile(r"\bsingle[- ]?(?:blind|anonymous)\b", re.I),
-    re.compile(r"\b(?:do|does|need|should|must)\s+not\s+(?:need\s+to\s+)?be\s+anonymi[sz]ed", re.I),
+    re.compile(r"\b(?:do|does|need|should|must)\s+not\s+(?:need\s+to\s+)?be\s+(?:\([^()]{0,60}\)\s+)?anonymi[sz]ed", re.I),
     re.compile(r"\bnot\s+(?:be\s+)?double[- ]?(?:blind|anonymous)\b", re.I),
 ]
 
@@ -489,7 +526,7 @@ _OA_OPTION = re.compile(
     r"\boption\w*|\bopt(?:[- ]in)?\b|\bchoose\b|\bchoice\b|\belect\b|\bfor\s+an?\s+(?:additional\s+|extra\s+)?fee\b|"
     r"\bupon\s+payment\b|\bif\s+(?:the\s+)?authors?\s+(?:wish|want|prefer)|\bhybrid\b|"
     r"\brepositor(?:y|ies)\b|\bself[- ]archiv\w*|\bencourag\w*|\bagreements?\b|\bpay(?:s|ing|ment)?\b|"
-    r"\b(?:may|can)\s+(?:\w+\s+)?publish\b",
+    r"\b(?:may|can)\s+(?:\w+\s+){0,2}?publish\w*|\balternative\w*|\bpre-?prints?\b",
     re.I,
 )
 _OA_CONTEXT = re.compile(r"\bproceedings\b|\bpublish\w*|\bpapers?\b|\barticles?\b|\bavailable\b", re.I)
@@ -503,8 +540,9 @@ def open_access(text: str) -> Finding | None:
     publishing votes ``True``, or ``False`` for "not ... open access". A
     sentence that offers open access as an option (for a fee, if authors
     choose) does not vote: that is a paid choice, not the venue's default.
-    Nor does one about sharing in an open-access repository, an
-    institution's open-access agreement, or paying to publish open access.
+    Nor does one about sharing in an open-access repository or as an
+    open-access preprint, an institution's open-access agreement, or paying
+    to publish open access.
 
     Args:
         text: Output of :func:`visible_text`.
@@ -536,9 +574,20 @@ _APC_NO = re.compile(
 )
 # Optional over-length charges, and charges that depend on the author, say nothing about the venue.
 _APC_SKIP = re.compile(
-    r"\bover[- ]?length\b|\badditional\s+pages?\b|\bextra\s+pages?\b|\bexcess\s+pages?\b|\bif\b|\bunless\b|"
+    r"\bover[- ]?length\b|\b(?:additional|extra|excess|further)\s+pages?\b|\bper[- ]page\b|\bif\b|\bunless\b|"
     r"\bwhether\b|\bwaivers?\b|\bdepend\w*|\bnot\s+yet\b|\binstitutions?\b|\boptional\w*|\boptions?\b|"
-    r"\bmajority\b|\bdiscount\w*|\beligible\b",
+    r"\bmajority\b|\bdiscount\w*|\beligible\b|\bsubsidi[sz]\w*|\b(?:non-?)?members?\b|"
+    r"\b(?:may|can)\s+(?:\w+\s+){0,3}?publish\w*|\bchoose\b|\bselect\b|\bopt(?:[- ]in)?\b",
+    re.I,
+)
+# A paragraph about a journal route describes the journal's charge, not the conference's.
+_APC_JOURNAL = re.compile(r"\bjournals?\b", re.I)
+# Under ACM Open, whether an author pays depends on their institution: the call cannot settle it.
+_ACM_OPEN = re.compile(r"\bACM\s+Open\b", re.I)
+# The bare acronym "APC" is also a committee role (area paper chair); count it only beside money words.
+_APC_MONEY = re.compile(
+    r"\bcharg\w*|\bfees?\b|\bpa(?:y|id|ying|yment)\b|\bcosts?\b|\bpric\w*|[$€£]|\b(?:USD|EUR|GBP)\b|"
+    r"\bopen[- ]access\b|\bpublish\w*",
     re.I,
 )
 
@@ -551,8 +600,12 @@ def article_charge(text: str) -> Finding | None:
     charges", "free of charge", "waived for all" or "covered by the
     conference", and ``True`` otherwise. A sentence about optional
     over-length page charges, or a charge that depends on the author ("if",
-    "unless", "institutions", "options", "discounted"), does not vote. Registration fees do
-    not count.
+    "unless", "institutions", "options", "discounted", a member's rate, or
+    paying to publish open access by choice), does not vote, nor does one in
+    a paragraph about a journal, nor one about buying further pages. The bare
+    acronym "APC" counts only beside a money word or a "no charge" phrase (it also names a paper
+    chair). A page under the ACM Open model gives no answer: whether an
+    author pays depends on their institution. Registration fees do not count.
 
     Args:
         text: Output of :func:`visible_text`.
@@ -560,11 +613,16 @@ def article_charge(text: str) -> Finding | None:
     Returns:
         The boolean and its offset, or ``None``.
     """
+    if _ACM_OPEN.search(text):
+        return None
     votes, seen = [], set()
+    acronyms = {m.start() for m in _APC.finditer(text)} - {m.start() for m in _APC_I.finditer(text)}
     hits = sorted([*_APC.finditer(text), *_APC_I.finditer(text)], key=lambda m: m.start())
     for m in hits:
         s = _sentence(text, m)
-        if s in seen or _APC_SKIP.search(s):
+        if s in seen or _APC_SKIP.search(s) or _APC_JOURNAL.search(_around(text, m.start(), m.end(), _LINE_END)):
+            continue
+        if m.start() in acronyms and not (_APC_MONEY.search(s.replace(m.group(0), "")) or _APC_NO.search(s)):
             continue
         seen.add(s)
         votes.append(Finding(not _APC_NO.search(s), m.start()))
@@ -939,8 +997,14 @@ def apply_facts(
     """Write rule proposals into the editions they were read for.
 
     Only proposals with status ``ok`` are applied. A fact a person entered or
-    approved (``basis: hand`` or ``model-approved``) is never replaced. A fact
-    the rules did not find is left as it is: absence is not evidence of "no".
+    approved (``basis: hand`` or ``model-approved``) is never replaced.
+
+    A rules fact the rules no longer find is withdrawn (made unknown, never
+    "no"), but only when the page it was read from was read again in this run
+    (``cfp_url`` or ``guide_url``, status ``ok``). Without this, a fixed rule
+    could never take back what the old rule wrote; the precision check of
+    2026-12-14 found 31 article charges the fixed rules no longer give. A page
+    that failed to load, or a fact from a page not read this run, is kept.
 
     Args:
         venues: Venue records (not modified).
@@ -950,7 +1014,8 @@ def apply_facts(
 
     Returns:
         The updated venues, and a report with keys ``written``,
-        ``unchanged`` and ``kept_person`` (``venue/fact`` entries), and
+        ``unchanged``, ``kept_person`` and ``withdrawn`` (``venue/fact``
+        entries), and
         ``skipped`` and ``no_edition`` (venue ids).
 
     Raises:
@@ -965,7 +1030,9 @@ def apply_facts(
             except ValueError as e:
                 raise ValueError(f"{vid}: {e}") from None
 
-    report: dict[str, list[str]] = {"written": [], "unchanged": [], "kept_person": [], "skipped": [], "no_edition": []}
+    report: dict[str, list[str]] = {
+        "written": [], "unchanged": [], "kept_person": [], "withdrawn": [], "skipped": [], "no_edition": []
+    }
     out = []
     for v in venues:
         p = proposals.get(v["id"])
@@ -974,7 +1041,7 @@ def apply_facts(
             continue
         v = copy.deepcopy(v)
         out.append(v)
-        if p.get("status") != "ok" or not p.get("facts"):
+        if p.get("status") != "ok":
             report["skipped"].append(v["id"])
             continue
         ed = next((e for e in v.get("editions") or [] if e["year"] == p.get("year")), None)
@@ -991,6 +1058,17 @@ def apply_facts(
                 report["kept_person"].append(key)
                 continue
             report[write_fact(ed, fact, f["value"], f["source_url"], applied_on, "rules")].append(key)
+        read = {u for u in (p.get("cfp_url"), p.get("guide_url")) if u}
+        sub = ed.get("submission") or {}
+        for fact in SUBMISSION_FACTS:
+            old = sub.get(fact)
+            if fact in (p.get("facts") or {}) or not old or old.get("basis") != "rules":
+                continue
+            if old.get("source_url") in read:
+                del sub[fact]
+                report["withdrawn"].append(f"{v['id']}/{fact}")
+        if "submission" in ed and not ed["submission"]:
+            del ed["submission"]
     return out, report
 
 

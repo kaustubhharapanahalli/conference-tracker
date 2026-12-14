@@ -215,6 +215,11 @@ editions:
       source_url: https://ches.iacr.org/2027/papersubmission.php
       verified: '2026-12-12'
       basis: rules
+    references_excluded:
+      value: true
+      source_url: https://ches.iacr.org/2027/papersubmission.php
+      verified: '2026-12-14'
+      basis: rules
     double_blind:
       value: true
       source_url: https://ches.iacr.org/2027/papersubmission.php

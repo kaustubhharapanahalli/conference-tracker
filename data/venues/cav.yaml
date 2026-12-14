@@ -141,9 +141,9 @@ editions:
   location: KIT, Amsterdam, The Netherlands
   submission:
     page_limit:
-      value: 20
-      source_url: https://conferences.i-cav.org/2027/cfp/
-      verified: '2026-12-12'
+      value: 18
+      source_url: https://conferences.i-cav.org/2027/submission-instructions/
+      verified: '2026-12-14'
       basis: rules
     references_excluded:
       value: true

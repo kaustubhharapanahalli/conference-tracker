@@ -77,11 +77,6 @@ editions:
       source_url: https://conf.researchr.org/track/CC-2027/CC-2027-research-papers
       verified: '2026-12-12'
       basis: rules
-    article_charge:
-      value: true
-      source_url: https://conf.researchr.org/track/CC-2027/CC-2027-research-papers
-      verified: '2026-12-12'
-      basis: rules
 - year: 2028
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/cc.yml
   verified: '2026-12-10'

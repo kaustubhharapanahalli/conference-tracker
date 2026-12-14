@@ -152,6 +152,11 @@ editions:
     verified: '2026-12-10'
   location: Barcelona, Spain
   submission:
+    page_limit:
+      value: 15
+      source_url: https://satisfiability.org/SAT27/pages/cfp.html
+      verified: '2026-12-14'
+      basis: rules
     references_excluded:
       value: true
       source_url: https://satisfiability.org/SAT27/pages/cfp.html

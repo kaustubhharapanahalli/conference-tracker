@@ -53,6 +53,11 @@ editions:
     due: '2027-03-08T23:59:00-12:00'
     timezone_label: AoE
   submission:
+    page_limit:
+      value: 8
+      source_url: https://ds4eiw.github.io/2027/submit.html
+      verified: '2026-12-14'
+      basis: rules
     template:
       value: ieee
       source_url: https://ds4eiw.github.io/2027/submit.html

@@ -91,8 +91,15 @@ seconds (default 2) between two requests to one host.
 Each fact has one rule in `src/conftrack/facts.py`. The rules are
 conservative: a rule returns nothing when the page contradicts itself, and a
 fact the two pages disagree on is left unknown (listed under `conflicts`).
-Sentences about other tracks (short papers, posters, demos, workshops) and the
-camera-ready version are ignored.
+Sentences about other tracks (short papers, posters, demos, workshops,
+proposals, special sessions) and the camera-ready version are ignored. A page
+limit inside parentheses, or in a sentence that names no track, takes its
+track from the words before the parenthesis or the heading above it. A length
+the call only recommends is not a limit. A charge that depends on the author
+(membership, institution, choosing open access) or that belongs to a journal
+route is not an article charge, and an open-access preprint is not
+open-access proceedings. Newlines in a page's HTML source are read as spaces,
+so a wrapped paragraph stays one sentence.
 
 The proposals file and the review sheet are gitignored. For each fact they
 hold the value, the page and the character offset of the evidence in that
@@ -100,9 +107,15 @@ page's visible text, never the text itself. Check a doubtful value by opening
 the page. Then correct the proposals file, or set a venue's `status` to
 anything but `ok` to skip it, before `apply-facts`.
 
-`apply-facts` is idempotent. It keeps `verified` when a fact is unchanged, and
-leaves a fact that a later run no longer finds as it was: a page that has
-moved is not evidence that the rule changed.
+`apply-facts` is idempotent. It keeps `verified` when a fact is unchanged.
+
+A `rules` fact that a later run no longer finds is withdrawn (made unknown,
+never "no"), but only when the page it was read from was read again in that
+run. Otherwise a fixed rule could never take back what an old rule wrote: the
+precision check of 2026-12-14 left 42 such facts, 31 of them article charges.
+A fact whose page failed to load, or came from a page not read this run (a
+call that moved), is kept, and a `hand` or `model-approved` fact is never
+withdrawn. The command reports withdrawn facts as `withdrawn`.
 
 ## Running and reviewing suggestions (card #25)
 

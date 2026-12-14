@@ -238,12 +238,12 @@ editions:
       source_url: https://2027.sigmod.org/calls_papers_sigmod_research.shtml
       verified: '2026-12-12'
       basis: rules
-    open_access:
-      value: true
+    preprints_allowed:
+      value: false
       source_url: https://2027.sigmod.org/calls_papers_sigmod_research.shtml
-      verified: '2026-12-12'
+      verified: '2026-12-14'
       basis: rules
-    article_charge:
+    open_access:
       value: true
       source_url: https://2027.sigmod.org/calls_papers_sigmod_research.shtml
       verified: '2026-12-12'

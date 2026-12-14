@@ -438,6 +438,11 @@ editions:
     timezone_label: PT
   location: Athens, Greece
   submission:
+    page_limit:
+      value: 12
+      source_url: https://www.vldb.org/2027/submission-guidelines.html
+      verified: '2026-12-14'
+      basis: rules
     references_excluded:
       value: true
       source_url: https://www.vldb.org/2027/submission-guidelines.html

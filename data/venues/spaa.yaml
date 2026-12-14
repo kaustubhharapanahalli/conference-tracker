@@ -220,8 +220,3 @@ editions:
       source_url: https://spaa.acm.org/spaa-2027-call-for-papers/
       verified: '2026-12-12'
       basis: rules
-    article_charge:
-      value: true
-      source_url: https://spaa.acm.org/spaa-2027-call-for-papers/
-      verified: '2026-12-12'
-      basis: rules

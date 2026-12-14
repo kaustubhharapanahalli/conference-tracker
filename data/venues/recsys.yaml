@@ -207,8 +207,3 @@ editions:
       source_url: https://recsys.acm.org/recsys27/call/
       verified: '2026-12-12'
       basis: rules
-    article_charge:
-      value: true
-      source_url: https://recsys.acm.org/recsys27/call/
-      verified: '2026-12-12'
-      basis: rules

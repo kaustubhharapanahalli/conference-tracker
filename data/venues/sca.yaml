@@ -104,11 +104,6 @@ editions:
     timezone_label: UTC+0
   location: Barcelona, Spain
   submission:
-    page_limit:
-      value: 10
-      source_url: https://computeranimation.org/instructions.html
-      verified: '2026-12-12'
-      basis: rules
     references_excluded:
       value: true
       source_url: https://computeranimation.org/instructions.html

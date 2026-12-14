@@ -121,6 +121,11 @@ editions:
     timezone_label: UTC-7
   location: Bellevue, WA, USA
   submission:
+    page_limit:
+      value: 6
+      source_url: https://www.ieeesmc2026.org/call-for-papers
+      verified: '2026-12-14'
+      basis: rules
     references_excluded:
       value: false
       source_url: https://www.ieeesmc2026.org/call-for-papers
