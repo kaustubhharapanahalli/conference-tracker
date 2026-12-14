@@ -47,3 +47,21 @@ def test_every_nav_link_is_a_view_and_every_old_address_still_leads_somewhere():
 
 def test_the_check_finds_a_missing_id():
     assert ids_used('$("a"); $("b")') - ids_defined('<p id="a">') == {"b"}
+
+
+PORTFOLIO = "https://kaustubhharapanahalli.me/"
+
+
+def test_the_header_and_footer_lead_back_to_the_portfolio():
+    """The tracker is part of the owner's portfolio: its mark in the header and a
+    line in the footer both go back there, and the mark's image ships with the site."""
+    html = (ROOT / "site/index.html").read_text()
+    header = re.search(r"<header.*?</header>", html, re.S).group(0)
+    footer = re.search(r"<footer.*?</footer>", html, re.S).group(0)
+    home = re.search(r'<a class="home" href="([^"]+)"[^>]*aria-label="([^"]+)"', header)
+    assert home, "no portfolio link in the header"
+    assert home.group(1) == PORTFOLIO and "portfolio" in home.group(2).lower()
+    assert header.index('class="home"') < header.index('class="brand"'), "portfolio mark comes first"
+    assert f'href="{PORTFOLIO}"' in footer
+    assert (ROOT / "site/hk.svg").is_file()
+    assert "hk.svg" in (ROOT / "site/style.css").read_text()

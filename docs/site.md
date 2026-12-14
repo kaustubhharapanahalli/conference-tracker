@@ -212,6 +212,12 @@ that means on the page:
   Every view was checked in both forced themes against both system settings:
   no text has the colour of its background, and the lowest contrast found was
   5.0 to 1.
+- **Part of the owner's portfolio.** The owner's mark (`site/hk.svg`, the
+  portfolio's own logo) comes first in the header and links back to
+  kaustubhharapanahalli.me; a footer line does the same and lists the owner's
+  GitHub, LinkedIn and Google Scholar, as the portfolio's footer does. The mark
+  is drawn as a CSS mask, so it takes the text colour in both themes. A fork
+  replaces these two places in `site/index.html` and the file `site/hk.svg`.
 - Pages work by keyboard: a skip link, a link to skip the filters, visible
   focus, and menus that are buttons underneath.
 - The page describes itself to search engines and link previews (`description`
@@ -234,4 +240,10 @@ published (ADR 0001).
 Before the first run, a maintainer sets Settings → Pages → Source to "GitHub
 Actions". Pages from a private repository needs a paid GitHub plan; making the
 repository public is decided under card #20. All paths in the site are
-relative, so it works under the project sub-path (`/conference-tracker/`).
+relative, so it works both at a custom domain and under a project sub-path.
+
+The site is served at https://conference-tracker.kaustubhharapanahalli.me. That
+needs a DNS CNAME record `conference-tracker` → `kaustubhharapanahalli.github.io`
+and the same domain under Settings → Pages → Custom domain, with "Enforce
+HTTPS" on once GitHub has issued the certificate. The domain is a repository
+setting, not a `CNAME` file: a site deployed by Actions ignores that file.
