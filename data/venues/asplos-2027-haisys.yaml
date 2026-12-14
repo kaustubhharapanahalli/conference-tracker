@@ -16,6 +16,15 @@ categories:
   source_url: https://easychair.org/cfp/haisys-2027
   verified: '2026-12-11'
   basis: hand
+themes:
+- theme: mlsys
+  level: named
+  via:
+  - accelerator
+  - machine learning systems
+  source_url: https://easychair.org/cfp/topic?tid=55895
+  verified: '2026-12-12'
+  basis: cfp-keywords
 editions:
 - year: 2027
   url: https://easychair.org/cfp/haisys-2027

@@ -87,6 +87,22 @@ editions:
     due: '2026-06-10T23:59:59-12:00'
     timezone_label: AoE
   location: Hong Kong SAR, China
+  submission:
+    page_limit:
+      value: 8
+      source_url: https://www.iccd-conf.com/2026/Call_for_papers.html
+      verified: '2026-12-12'
+      basis: rules
+    template:
+      value: ieee
+      source_url: https://www.iccd-conf.com/2026/Call_for_papers.html
+      verified: '2026-12-12'
+      basis: rules
+    double_blind:
+      value: true
+      source_url: https://www.iccd-conf.com/2026/Call_for_papers.html
+      verified: '2026-12-12'
+      basis: rules
 - year: 2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/iccd.yml
   verified: '2026-12-10'

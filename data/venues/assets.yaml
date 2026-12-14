@@ -104,6 +104,22 @@ editions:
     source_url: https://assets26.sigaccess.org/call_for_papers.html
     verified: '2026-12-10'
   location: Porto, Portugal
+  submission:
+    rebuttal:
+      value: true
+      source_url: https://assets26.sigaccess.org/call_for_papers.html
+      verified: '2026-12-12'
+      basis: rules
+    open_access:
+      value: true
+      source_url: https://assets26.sigaccess.org/call_for_papers.html
+      verified: '2026-12-12'
+      basis: rules
+    article_charge:
+      value: true
+      source_url: https://assets26.sigaccess.org/call_for_papers.html
+      verified: '2026-12-12'
+      basis: rules
 - year: 2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/HI/assets.yml
   verified: '2026-12-10'

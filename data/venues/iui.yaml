@@ -7,6 +7,47 @@ categories:
   source_url: https://iui.acm.org/2027/call-for-papers/
   verified: '2026-12-11'
   basis: cfp-topics
+themes:
+- theme: robots
+  level: named
+  via:
+  - embodied agent
+  source_url: https://iui.acm.org/2027/call-for-papers/
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: llm
+  level: named
+  via:
+  - llm
+  - generative ai
+  - generative model
+  - instruction tuning
+  source_url: https://iui.acm.org/2027/call-for-papers/
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: trust
+  level: named
+  via:
+  - explainable ai
+  - responsible ai
+  source_url: https://iui.acm.org/2027/call-for-papers/
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: edge
+  level: named
+  via:
+  - internet of things
+  - iot
+  source_url: https://iui.acm.org/2027/call-for-papers/
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: health
+  level: named
+  via:
+  - healthcare
+  source_url: https://iui.acm.org/2027/call-for-papers/
+  verified: '2026-12-12'
+  basis: cfp-keywords
 for_codes:
 - '4608'
 core:
@@ -152,6 +193,27 @@ editions:
     source_url: https://iui.acm.org/2027/call-for-papers/
     verified: '2026-12-10'
   location: Helsinki, Finland
+  submission:
+    references_excluded:
+      value: true
+      source_url: https://iui.acm.org/2027/call-for-papers/
+      verified: '2026-12-12'
+      basis: rules
+    double_blind:
+      value: true
+      source_url: https://iui.acm.org/2027/call-for-papers/
+      verified: '2026-12-12'
+      basis: rules
+    rebuttal:
+      value: true
+      source_url: https://iui.acm.org/2027/call-for-papers/
+      verified: '2026-12-12'
+      basis: rules
+    article_charge:
+      value: true
+      source_url: https://iui.acm.org/2027/call-for-papers/
+      verified: '2026-12-12'
+      basis: rules
 - year: 2028
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/HI/iui.yml
   verified: '2026-12-10'

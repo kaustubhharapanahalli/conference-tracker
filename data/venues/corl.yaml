@@ -11,6 +11,24 @@ categories:
   source_url: https://www.corl.org/contributions/call-for-papers
   verified: '2026-12-11'
   basis: cfp-keywords
+themes:
+- theme: av
+  level: related
+  via:
+  - robotics
+  source_url: https://www.corl.org/contributions/call-for-papers
+  verified: '2026-12-12'
+  basis: nodes
+- theme: robots
+  level: named
+  via:
+  - robotics
+  - robot
+  - robot learning
+  - robotic
+  source_url: https://www.corl.org/contributions/call-for-papers
+  verified: '2026-12-12'
+  basis: cfp-keywords
 for_codes:
 - '4602'
 - '4611'
@@ -98,6 +116,32 @@ editions:
     accepted: 687
     source_url: https://www.linkedin.com/posts/guanya_corl-2026-decisions-are-out-congrats-to-activity-7501745165179691010-aPb6
     via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/corl.yml
+  submission:
+    page_limit:
+      value: 8
+      source_url: https://www.corl.org/contributions/instruction-for-authors
+      verified: '2026-12-12'
+      basis: rules
+    double_blind:
+      value: true
+      source_url: https://www.corl.org/contributions/instruction-for-authors
+      verified: '2026-12-12'
+      basis: rules
+    rebuttal:
+      value: true
+      source_url: https://www.corl.org/contributions/call-for-papers
+      verified: '2026-12-12'
+      basis: rules
+    preprints_allowed:
+      value: true
+      source_url: https://www.corl.org/contributions/instruction-for-authors
+      verified: '2026-12-12'
+      basis: rules
+    dual_submission_allowed:
+      value: false
+      source_url: https://www.corl.org/contributions/instruction-for-authors
+      verified: '2026-12-12'
+      basis: rules
 - year: 2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/corl.yml
   verified: '2026-12-10'

@@ -11,6 +11,62 @@ categories:
   source_url: https://ieee-iscc.computer.org/2026/call-for-papers/
   verified: '2026-12-11'
   basis: cfp-topics
+themes:
+- theme: av
+  level: named
+  via:
+  - intelligent transportation
+  - v2x
+  - vehicular network
+  source_url: https://ieee-iscc.computer.org/2026/call-for-papers/
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: graphs
+  level: named
+  via:
+  - knowledge graph
+  - social network
+  source_url: https://ieee-iscc.computer.org/2026/call-for-papers/
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: edge
+  level: named
+  via:
+  - iot
+  - cyber-physical
+  - edge ai
+  - edge computing
+  source_url: https://ieee-iscc.computer.org/2026/call-for-papers/
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: wireless
+  level: named
+  via:
+  - wireless
+  - 5g
+  - millimeter wave
+  - v2x
+  source_url: https://ieee-iscc.computer.org/2026/call-for-papers/
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: mlsys
+  level: named
+  via:
+  - serverless
+  - accelerator
+  - data center
+  - high performance computing
+  source_url: https://ieee-iscc.computer.org/2026/call-for-papers/
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: chain
+  level: named
+  via:
+  - peer-to-peer
+  - blockchain
+  source_url: https://ieee-iscc.computer.org/2026/call-for-papers/
+  verified: '2026-12-12'
+  basis: cfp-keywords
 for_codes:
 - '4606'
 core:
@@ -69,6 +125,17 @@ editions:
     due: '2026-02-27T23:59:59-12:00'
     timezone_label: AoE
   location: Vilamoura, Algarve, Portugal
+  submission:
+    template:
+      value: ieee
+      source_url: https://ieee-iscc.computer.org/2026/call-for-papers/
+      verified: '2026-12-12'
+      basis: rules
+    double_blind:
+      value: false
+      source_url: https://ieee-iscc.computer.org/2026/call-for-papers/
+      verified: '2026-12-12'
+      basis: rules
 - year: 2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/iscc.yml
   verified: '2026-12-10'

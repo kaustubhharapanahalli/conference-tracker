@@ -11,6 +11,31 @@ categories:
   source_url: https://ieee-itsc.org/2027/
   verified: '2026-12-11'
   basis: hand
+themes:
+- theme: av
+  level: named
+  via:
+  - intelligent transportation
+  - autonomous vehicle
+  - connected vehicle
+  source_url: https://ieee-itsc.org/2027/contributions/call-for-papers/
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: st
+  level: related
+  via:
+  - intelligent-transportation
+  source_url: https://ieee-itsc.org/2027/
+  verified: '2026-12-12'
+  basis: nodes
+- theme: edge
+  level: named
+  via:
+  - cyber-physical
+  - iot
+  source_url: https://ieee-itsc.org/2027/contributions/call-for-papers/
+  verified: '2026-12-12'
+  basis: cfp-keywords
 editions:
 - year: 2027
   url: https://ieee-itsc.org/2027/
@@ -29,3 +54,14 @@ editions:
   - kind: camera-ready
     due: '2027-05-31T23:59:00-12:00'
     timezone_label: AoE
+  submission:
+    template:
+      value: ieee
+      source_url: https://ieee-itsc.org/2027/contributions/information-for-authors/
+      verified: '2026-12-12'
+      basis: rules
+    double_blind:
+      value: false
+      source_url: https://ieee-itsc.org/2027/contributions/information-for-authors/
+      verified: '2026-12-12'
+      basis: rules

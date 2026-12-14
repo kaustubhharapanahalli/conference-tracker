@@ -11,6 +11,29 @@ categories:
   source_url: https://icdar2027.org/call-for-papers
   verified: '2026-12-11'
   basis: cfp-topics
+themes:
+- theme: av
+  level: related
+  via:
+  - computer-vision
+  source_url: https://icdar2027.org/call-for-papers
+  verified: '2026-12-12'
+  basis: nodes
+- theme: llm
+  level: named
+  via:
+  - foundation model
+  - llm
+  source_url: https://icdar2027.org/call-for-papers
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: health
+  level: named
+  via:
+  - medical
+  source_url: https://icdar2027.org/call-for-papers
+  verified: '2026-12-12'
+  basis: cfp-keywords
 for_codes:
 - '4605'
 core:
@@ -161,3 +184,39 @@ editions:
     due: '2027-05-15T23:59:59-12:00'
     timezone_label: AoE
   location: Kuala Lumpur, Malaysia
+  submission:
+    page_limit:
+      value: 17
+      source_url: https://icdar2027.org/call-for-papers
+      verified: '2026-12-12'
+      basis: rules
+    references_excluded:
+      value: false
+      source_url: https://icdar2027.org/call-for-papers
+      verified: '2026-12-12'
+      basis: rules
+    template:
+      value: lncs
+      source_url: https://icdar2027.org/paper-submission-instruction
+      verified: '2026-12-12'
+      basis: rules
+    double_blind:
+      value: true
+      source_url: https://icdar2027.org/call-for-papers
+      verified: '2026-12-12'
+      basis: rules
+    rebuttal:
+      value: true
+      source_url: https://icdar2027.org/call-for-papers
+      verified: '2026-12-12'
+      basis: rules
+    preprints_allowed:
+      value: true
+      source_url: https://icdar2027.org/call-for-papers
+      verified: '2026-12-12'
+      basis: rules
+    dual_submission_allowed:
+      value: false
+      source_url: https://icdar2027.org/call-for-papers
+      verified: '2026-12-12'
+      basis: rules

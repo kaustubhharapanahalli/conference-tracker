@@ -11,6 +11,24 @@ categories:
   source_url: https://aft.ifca.ai/aft26/CFP.html
   verified: '2026-12-11'
   basis: cfp-topics
+themes:
+- theme: mlsys
+  level: related
+  via:
+  - distributed-systems
+  source_url: https://aft.ifca.ai/aft26/CFP.html
+  verified: '2026-12-12'
+  basis: nodes
+- theme: chain
+  level: named
+  via:
+  - blockchain
+  - decentralized finance
+  - smart contract
+  - defi
+  source_url: https://aft.ifca.ai/aft26/CFP.html
+  verified: '2026-12-12'
+  basis: cfp-keywords
 for_codes:
 - '4606'
 - '4604'
@@ -128,6 +146,17 @@ editions:
     due: '2026-05-27T23:59:59-12:00'
     timezone_label: UTC-12
   location: London, UK
+  submission:
+    page_limit:
+      value: 20
+      source_url: https://aft.ifca.ai/aft26/CFP.html
+      verified: '2026-12-12'
+      basis: rules
+    open_access:
+      value: true
+      source_url: https://aft.ifca.ai/aft26/CFP.html
+      verified: '2026-12-12'
+      basis: rules
 - year: 2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/MX/aft.yml
   verified: '2026-12-10'

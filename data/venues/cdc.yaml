@@ -7,6 +7,21 @@ categories:
   source_url: https://cdc2026.ieeecss.org/
   verified: '2026-12-11'
   basis: hand
+themes:
+- theme: av
+  level: related
+  via:
+  - control-systems
+  source_url: https://cdc2026.ieeecss.org/
+  verified: '2026-12-12'
+  basis: nodes
+- theme: robots
+  level: related
+  via:
+  - control-systems
+  source_url: https://cdc2026.ieeecss.org/
+  verified: '2026-12-12'
+  basis: nodes
 for_codes:
 - '1005'
 core:
@@ -43,3 +58,14 @@ editions:
   - kind: camera-ready
     due: '2026-09-18T23:59:00-12:00'
     timezone_label: AoE
+  submission:
+    page_limit:
+      value: 8
+      source_url: https://cdc2026.ieeecss.org/authors/author-information
+      verified: '2026-12-12'
+      basis: rules
+    preprints_allowed:
+      value: true
+      source_url: https://cdc2026.ieeecss.org/authors/author-information
+      verified: '2026-12-12'
+      basis: rules

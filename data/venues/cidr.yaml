@@ -97,6 +97,27 @@ editions:
     source_url: https://www.cidrdb.org/cidr2027/cfp.html
     verified: '2026-12-10'
   location: Amsterdam, The Netherlands
+  submission:
+    page_limit:
+      value: 6
+      source_url: https://www.cidrdb.org/cidr2027/cfp.html
+      verified: '2026-12-12'
+      basis: rules
+    references_excluded:
+      value: false
+      source_url: https://www.cidrdb.org/cidr2027/cfp.html
+      verified: '2026-12-12'
+      basis: rules
+    template:
+      value: acm
+      source_url: https://www.cidrdb.org/cidr2027/cfp.html
+      verified: '2026-12-12'
+      basis: rules
+    double_blind:
+      value: false
+      source_url: https://www.cidrdb.org/cidr2027/cfp.html
+      verified: '2026-12-12'
+      basis: rules
 - year: 2028
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/cidr.yml
   verified: '2026-12-10'

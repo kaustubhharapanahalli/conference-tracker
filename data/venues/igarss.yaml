@@ -15,6 +15,30 @@ categories:
   source_url: https://www.grss-ieee.org/publications/author-resources/call-for-papers/
   verified: '2026-12-11'
   basis: cfp-keywords
+themes:
+- theme: av
+  level: named
+  via:
+  - lidar
+  - uav
+  source_url: https://www.grss-ieee.org/publications/author-resources/call-for-papers/
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: llm
+  level: named
+  via:
+  - foundation model
+  source_url: https://www.grss-ieee.org/publications/author-resources/call-for-papers/
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: st
+  level: named
+  via:
+  - remote sensing
+  - geospatial
+  source_url: https://www.grss-ieee.org/publications/author-resources/call-for-papers/
+  verified: '2026-12-12'
+  basis: cfp-keywords
 for_codes:
 - '4601'
 core:

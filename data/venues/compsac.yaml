@@ -2,6 +2,23 @@ id: compsac
 name: International Computer Software and Applications Conference
 acronym: COMPSAC
 type: conference
+themes:
+- theme: trust
+  level: named
+  via:
+  - responsible ai
+  source_url: https://ieeecompsac.computer.org/2027/call-for-papers/
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: health
+  level: named
+  via:
+  - clinical
+  - digital health
+  - medicine
+  source_url: https://ieeecompsac.computer.org/2027/call-for-papers/
+  verified: '2026-12-12'
+  basis: cfp-keywords
 for_codes:
 - '4601'
 core:
@@ -106,3 +123,19 @@ editions:
     due: '2027-04-07T23:59:59-12:00'
     timezone_label: AoE
   location: Tokyo, Japan
+  submission:
+    template:
+      value: ieee
+      source_url: https://ieeecompsac.computer.org/2027/call-for-papers/
+      verified: '2026-12-12'
+      basis: rules
+    dual_submission_allowed:
+      value: false
+      source_url: https://ieeecompsac.computer.org/2027/information-for-authors/
+      verified: '2026-12-12'
+      basis: rules
+    article_charge:
+      value: true
+      source_url: https://ieeecompsac.computer.org/2027/information-for-authors/
+      verified: '2026-12-12'
+      basis: rules

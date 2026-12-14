@@ -88,6 +88,32 @@ editions:
     due: '2026-02-25T23:59:59-12:00'
     timezone_label: AoE
   location: Amsterdam, Netherlands (Hybrid)
+  submission:
+    page_limit:
+      value: 8
+      source_url: https://www.auai.org/uai2026/submission_instructions
+      verified: '2026-12-12'
+      basis: rules
+    references_excluded:
+      value: true
+      source_url: https://www.auai.org/uai2026/submission_instructions
+      verified: '2026-12-12'
+      basis: rules
+    double_blind:
+      value: true
+      source_url: https://www.auai.org/uai2026/call_for_papers
+      verified: '2026-12-12'
+      basis: rules
+    rebuttal:
+      value: true
+      source_url: https://www.auai.org/uai2026/submission_instructions
+      verified: '2026-12-12'
+      basis: rules
+    preprints_allowed:
+      value: true
+      source_url: https://www.auai.org/uai2026/submission_instructions
+      verified: '2026-12-12'
+      basis: rules
 - year: 2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/uai.yml
   verified: '2026-12-10'

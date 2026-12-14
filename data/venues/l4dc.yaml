@@ -11,6 +11,21 @@ categories:
   source_url: https://l4dc2027.control.ee.ethz.ch/
   verified: '2026-12-11'
   basis: hand
+themes:
+- theme: av
+  level: related
+  via:
+  - control-systems
+  source_url: https://l4dc2027.control.ee.ethz.ch/
+  verified: '2026-12-12'
+  basis: nodes
+- theme: robots
+  level: related
+  via:
+  - control-systems
+  source_url: https://l4dc2027.control.ee.ethz.ch/
+  verified: '2026-12-12'
+  basis: nodes
 editions:
 - year: 2027
   url: https://l4dc2027.control.ee.ethz.ch/

@@ -15,6 +15,31 @@ categories:
   source_url: https://2026.pricai.org/calls/call-for-papers
   verified: '2026-12-11'
   basis: cfp-topics
+themes:
+- theme: robots
+  level: related
+  via:
+  - multi-agent
+  source_url: https://2026.pricai.org/calls/call-for-papers
+  verified: '2026-12-12'
+  basis: nodes
+- theme: llm
+  level: named
+  via:
+  - generative ai
+  - large language model
+  source_url: https://2026.pricai.org/calls/call-for-papers
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: trust
+  level: named
+  via:
+  - responsible ai
+  - explainable ai
+  - trustworthy ai
+  source_url: https://2026.pricai.org/calls/call-for-papers
+  verified: '2026-12-12'
+  basis: cfp-keywords
 for_codes:
 - '4602'
 core:
@@ -110,6 +135,12 @@ editions:
     due: '2026-08-18T23:59:59-12:00'
     timezone_label: UTC-12
   location: Guangzhou, China
+  submission:
+    references_excluded:
+      value: false
+      source_url: https://2026.pricai.org/calls/call-for-papers
+      verified: '2026-12-12'
+      basis: rules
 - year: 2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/pricai.yml
   verified: '2026-12-10'

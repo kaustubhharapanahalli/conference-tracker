@@ -8,6 +8,28 @@ categories:
   source_url: http://esweek.org/wp-content/uploads/2025/12/ESWeek2026_CFP_v0.5.pdf
   verified: '2026-12-11'
   basis: cfp-keywords
+themes:
+- theme: av
+  level: related
+  via:
+  - wireless-mobile
+  source_url: http://esweek.org/wp-content/uploads/2025/12/ESWeek2026_CFP_v0.5.pdf
+  verified: '2026-12-12'
+  basis: nodes
+- theme: edge
+  level: related
+  via:
+  - wireless-mobile
+  source_url: http://esweek.org/wp-content/uploads/2025/12/ESWeek2026_CFP_v0.5.pdf
+  verified: '2026-12-12'
+  basis: nodes
+- theme: wireless
+  level: named
+  via:
+  - wireless-mobile
+  source_url: http://esweek.org/wp-content/uploads/2025/12/ESWeek2026_CFP_v0.5.pdf
+  verified: '2026-12-12'
+  basis: nodes
 for_codes:
 - CSE
 - '4606'

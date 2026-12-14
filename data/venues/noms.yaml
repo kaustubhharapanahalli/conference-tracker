@@ -7,6 +7,40 @@ categories:
   source_url: https://noms2027.ieee-noms.org/authors/call-technical-session-paper
   verified: '2026-12-11'
   basis: cfp-topics
+themes:
+- theme: edge
+  level: named
+  via:
+  - internet of things
+  - iot
+  source_url: https://noms2027.ieee-noms.org/authors/call-technical-session-paper
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: wireless
+  level: named
+  via:
+  - 5g
+  - 6g
+  - cellular network
+  - wireless
+  source_url: https://noms2027.ieee-noms.org/authors/call-technical-session-paper
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: mlsys
+  level: named
+  via:
+  - data center
+  source_url: https://noms2027.ieee-noms.org/authors/call-technical-session-paper
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: chain
+  level: named
+  via:
+  - distributed ledger
+  - peer-to-peer
+  source_url: https://noms2027.ieee-noms.org/authors/call-technical-session-paper
+  verified: '2026-12-12'
+  basis: cfp-keywords
 for_codes:
 - '4606'
 core:
@@ -97,6 +131,22 @@ editions:
     due: '2027-02-15T23:59:59-12:00'
     timezone_label: AoE
   location: Montreal, Canada
+  submission:
+    template:
+      value: ieee
+      source_url: https://noms2027.ieee-noms.org/authors/call-technical-session-paper
+      verified: '2026-12-12'
+      basis: rules
+    double_blind:
+      value: false
+      source_url: https://noms2027.ieee-noms.org/authors/submission-guidelines
+      verified: '2026-12-12'
+      basis: rules
+    dual_submission_allowed:
+      value: false
+      source_url: https://noms2027.ieee-noms.org/authors/submission-guidelines
+      verified: '2026-12-12'
+      basis: rules
 - year: 2028
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/noms.yml
   verified: '2026-12-10'

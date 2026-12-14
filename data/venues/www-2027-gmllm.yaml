@@ -12,6 +12,14 @@ categories:
   source_url: https://magic-group-buaa.github.io/WWW2027_workshop/
   verified: '2026-12-11'
   basis: hand
+themes:
+- theme: graphs
+  level: named
+  via:
+  - graph-learning
+  source_url: https://magic-group-buaa.github.io/WWW2027_workshop/
+  verified: '2026-12-12'
+  basis: nodes
 editions:
 - year: 2027
   url: https://magic-group-buaa.github.io/WWW2027_workshop/

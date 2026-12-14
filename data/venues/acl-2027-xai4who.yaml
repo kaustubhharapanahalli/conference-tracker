@@ -16,6 +16,22 @@ categories:
   source_url: https://xai4who.github.io/
   verified: '2026-12-11'
   basis: hand
+themes:
+- theme: llm
+  level: related
+  via:
+  - nlp
+  source_url: https://xai4who.github.io/
+  verified: '2026-12-12'
+  basis: nodes
+- theme: trust
+  level: named
+  via:
+  - explainability
+  - interpretability
+  source_url: https://xai4who.github.io/call-for-papers.html
+  verified: '2026-12-12'
+  basis: cfp-keywords
 editions:
 - year: 2027
   url: https://xai4who.github.io/
@@ -31,3 +47,19 @@ editions:
   - kind: camera-ready
     due: '2027-06-12T23:59:00-12:00'
     timezone_label: AoE
+  submission:
+    page_limit:
+      value: 8
+      source_url: https://acl-org.github.io/ACLPUB/formatting.html
+      verified: '2026-12-12'
+      basis: rules
+    references_excluded:
+      value: true
+      source_url: https://acl-org.github.io/ACLPUB/formatting.html
+      verified: '2026-12-12'
+      basis: rules
+    template:
+      value: acl
+      source_url: https://xai4who.github.io/call-for-papers.html
+      verified: '2026-12-12'
+      basis: rules

@@ -7,6 +7,32 @@ categories:
   source_url: https://icc2027.ieee-icc.org/authors/call-symposium-papers
   verified: '2026-12-11'
   basis: cfp-keywords
+themes:
+- theme: av
+  level: related
+  via:
+  - cyber-physical-iot
+  - embedded-real-time
+  source_url: https://icc2027.ieee-icc.org/authors/call-symposium-papers
+  verified: '2026-12-12'
+  basis: nodes
+- theme: edge
+  level: named
+  via:
+  - iot
+  - edge computing
+  - sensor network
+  source_url: https://icc2027.ieee-icc.org/authors/call-symposium-papers
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: wireless
+  level: named
+  via:
+  - wireless communication
+  - wireless network
+  source_url: https://icc2027.ieee-icc.org/authors/call-symposium-papers
+  verified: '2026-12-12'
+  basis: cfp-keywords
 for_codes:
 - '1006'
 core:
@@ -103,6 +129,17 @@ editions:
     due: '2026-10-30T23:59:59-07:00'
     timezone_label: UTC-7
   location: Washington, DC, USA
+  submission:
+    template:
+      value: ieee
+      source_url: https://icc2027.ieee-icc.org/submission-guidelines
+      verified: '2026-12-12'
+      basis: rules
+    dual_submission_allowed:
+      value: false
+      source_url: https://icc2027.ieee-icc.org/submission-guidelines
+      verified: '2026-12-12'
+      basis: rules
 - year: 2028
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/icc.yml
   verified: '2026-12-10'

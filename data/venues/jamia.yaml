@@ -12,3 +12,11 @@ categories:
   source_url: https://academic.oup.com/jamia/pages/About
   verified: '2026-12-11'
   basis: hand
+themes:
+- theme: health
+  level: named
+  via:
+  - health-informatics
+  source_url: https://academic.oup.com/jamia/pages/About
+  verified: '2026-12-12'
+  basis: nodes

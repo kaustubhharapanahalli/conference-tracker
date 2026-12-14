@@ -6,6 +6,23 @@ homepage:
   url: http://www.ieee-globecom.org/
   source_url: https://www.wikidata.org/entity/Q5570195
   verified: '2026-12-10'
+themes:
+- theme: edge
+  level: named
+  via:
+  - iot
+  - sensor network
+  source_url: https://globecom2026.ieee-globecom.org/authors/call-symposium-papers
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: wireless
+  level: named
+  via:
+  - wireless communication
+  - wireless network
+  source_url: https://globecom2026.ieee-globecom.org/authors/call-symposium-papers
+  verified: '2026-12-12'
+  basis: cfp-keywords
 for_codes:
 - '1006'
 core:
@@ -83,6 +100,17 @@ editions:
     due: '2026-05-03T23:59:59-04:00'
     timezone_label: UTC-4
   location: Macao, China
+  submission:
+    template:
+      value: ieee
+      source_url: https://globecom2026.ieee-globecom.org/submission-guidelines
+      verified: '2026-12-12'
+      basis: rules
+    dual_submission_allowed:
+      value: false
+      source_url: https://globecom2026.ieee-globecom.org/submission-guidelines
+      verified: '2026-12-12'
+      basis: rules
 - year: 2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/globecom.yml
   verified: '2026-12-10'

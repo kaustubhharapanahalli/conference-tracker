@@ -2,6 +2,14 @@ id: chiir
 name: ACM SIGIR Conference on Human Information Interaction And Retrieval
 acronym: CHIIR
 type: conference
+themes:
+- theme: llm
+  level: named
+  via:
+  - generative ai
+  source_url: https://chiir2027.github.io/papers.html
+  verified: '2026-12-12'
+  basis: cfp-keywords
 for_codes:
 - '4605'
 - '4608'
@@ -133,6 +141,17 @@ editions:
     due: '2026-12-15T23:59:59-12:00'
     timezone_label: AoE
   location: Berlin, Germany
+  submission:
+    open_access:
+      value: true
+      source_url: https://chiir2027.github.io/papers.html
+      verified: '2026-12-12'
+      basis: rules
+    article_charge:
+      value: true
+      source_url: https://chiir2027.github.io/papers.html
+      verified: '2026-12-12'
+      basis: rules
 - year: 2028
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/chiir.yml
   verified: '2026-12-10'

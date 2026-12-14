@@ -7,6 +7,22 @@ categories:
   source_url: https://event.ntu.edu.sg/cocoon2026/pages/call-for-papers
   verified: '2026-12-11'
   basis: cfp-keywords
+themes:
+- theme: graphs
+  level: related
+  via:
+  - algorithms
+  source_url: https://event.ntu.edu.sg/cocoon2026/pages/call-for-papers
+  verified: '2026-12-12'
+  basis: nodes
+- theme: health
+  level: named
+  via:
+  - bioinformatics
+  - computational biology
+  source_url: https://event.ntu.edu.sg/cocoon2026/pages/call-for-papers
+  verified: '2026-12-12'
+  basis: cfp-keywords
 for_codes:
 - '4613'
 core:
@@ -105,6 +121,22 @@ editions:
     accepted: 34
     source_url: https://link.springer.com/book/10.1007/978-981-92-3309-0
     via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/CT/cocoon.yml
+  submission:
+    references_excluded:
+      value: false
+      source_url: https://event.ntu.edu.sg/cocoon2026/pages/call-for-papers
+      verified: '2026-12-12'
+      basis: rules
+    template:
+      value: lncs
+      source_url: https://event.ntu.edu.sg/cocoon2026/pages/call-for-papers
+      verified: '2026-12-12'
+      basis: rules
+    double_blind:
+      value: true
+      source_url: https://event.ntu.edu.sg/cocoon2026/pages/call-for-papers
+      verified: '2026-12-12'
+      basis: rules
 - year: 2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CT/cocoon.yml
   verified: '2026-12-10'

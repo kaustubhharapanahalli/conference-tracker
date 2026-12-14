@@ -15,6 +15,69 @@ categories:
   source_url: https://collaboratecom.eai-conferences.org/2026/call-for-papers/
   verified: '2026-12-11'
   basis: cfp-topics
+themes:
+- theme: robots
+  level: named
+  via:
+  - robot
+  source_url: https://collaboratecom.eai-conferences.org/2026/call-for-papers/
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: llm
+  level: named
+  via:
+  - generative ai
+  - llm
+  source_url: https://collaboratecom.eai-conferences.org/2026/call-for-papers/
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: st
+  level: named
+  via:
+  - sensor network
+  - spatio-temporal
+  source_url: https://collaboratecom.eai-conferences.org/2026/call-for-papers/
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: edge
+  level: named
+  via:
+  - cyber-physical
+  - internet of things
+  - iot
+  - sensor network
+  source_url: https://collaboratecom.eai-conferences.org/2026/call-for-papers/
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: wireless
+  level: named
+  via:
+  - mobile network
+  - wireless network
+  source_url: https://collaboratecom.eai-conferences.org/2026/call-for-papers/
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: mlsys
+  level: related
+  via:
+  - distributed-systems
+  source_url: https://collaboratecom.eai-conferences.org/2026/call-for-papers/
+  verified: '2026-12-12'
+  basis: nodes
+- theme: health
+  level: named
+  via:
+  - health care
+  source_url: https://collaboratecom.eai-conferences.org/2026/call-for-papers/
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: chain
+  level: named
+  via:
+  - peer-to-peer
+  source_url: https://collaboratecom.eai-conferences.org/2026/call-for-papers/
+  verified: '2026-12-12'
+  basis: cfp-keywords
 for_codes:
 - '4606'
 core:
@@ -127,6 +190,17 @@ editions:
     due: '2026-05-01T23:59:59-12:00'
     timezone_label: AoE
   location: Hong Kong SAR, China
+  submission:
+    dual_submission_allowed:
+      value: false
+      source_url: https://collaboratecom.eai-conferences.org/2026/call-for-papers/
+      verified: '2026-12-12'
+      basis: rules
+    open_access:
+      value: true
+      source_url: https://collaboratecom.eai-conferences.org/2026/call-for-papers/
+      verified: '2026-12-12'
+      basis: rules
 - year: 2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/HI/collaboratecom.yml
   verified: '2026-12-10'

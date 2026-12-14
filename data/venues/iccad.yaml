@@ -15,6 +15,25 @@ categories:
   source_url: https://iccad.com/2026/authors/call-for-papers
   verified: '2026-12-11'
   basis: cfp-topics
+themes:
+- theme: edge
+  level: named
+  via:
+  - cyber-physical
+  - embedded system
+  - edge computing
+  - iot
+  source_url: https://iccad.com/2026/authors/call-for-papers
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: mlsys
+  level: named
+  via:
+  - accelerator
+  - fpga
+  source_url: https://iccad.com/2026/authors/call-for-papers
+  verified: '2026-12-12'
+  basis: cfp-keywords
 for_codes:
 - CSE
 - '4606'
@@ -130,6 +149,27 @@ editions:
     accepted: 371
     source_url: https://iccad2026.hotcrp.com/
     via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/DS/iccad.yml
+  submission:
+    references_excluded:
+      value: true
+      source_url: https://iccad.com/2026/final-author-instructions
+      verified: '2026-12-12'
+      basis: rules
+    template:
+      value: acm
+      source_url: https://iccad.com/2026/final-author-instructions
+      verified: '2026-12-12'
+      basis: rules
+    double_blind:
+      value: true
+      source_url: https://iccad.com/2026/final-author-instructions
+      verified: '2026-12-12'
+      basis: rules
+    rebuttal:
+      value: true
+      source_url: https://iccad.com/2026/authors/call-for-papers
+      verified: '2026-12-12'
+      basis: rules
 - year: 2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/iccad.yml
   verified: '2026-12-10'

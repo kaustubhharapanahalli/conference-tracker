@@ -12,6 +12,14 @@ categories:
   source_url: https://www.ancientnlp.com/alp2027/
   verified: '2026-12-11'
   basis: hand
+themes:
+- theme: llm
+  level: related
+  via:
+  - nlp
+  source_url: https://www.ancientnlp.com/alp2027/
+  verified: '2026-12-12'
+  basis: nodes
 editions:
 - year: 2027
   url: https://www.ancientnlp.com/alp2027/
@@ -27,3 +35,14 @@ editions:
   - kind: camera-ready
     due: '2027-05-15T23:59:00-12:00'
     timezone_label: AoE
+  submission:
+    template:
+      value: acl
+      source_url: https://www.ancientnlp.com/alp2027/call_for_papers/
+      verified: '2026-12-12'
+      basis: rules
+    double_blind:
+      value: true
+      source_url: https://www.ancientnlp.com/alp2027/call_for_papers/
+      verified: '2026-12-12'
+      basis: rules

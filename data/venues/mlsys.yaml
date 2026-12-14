@@ -15,6 +15,39 @@ categories:
   source_url: https://mlsys.org/
   verified: '2026-12-11'
   basis: hand
+themes:
+- theme: llm
+  level: named
+  via:
+  - llm
+  - large language model
+  source_url: https://mlsys.org/Conferences/2027/CallForResearchPapers
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: trust
+  level: named
+  via:
+  - explainability
+  - interpretability
+  source_url: https://mlsys.org/Conferences/2027/CallForResearchPapers
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: mlsys
+  level: named
+  via:
+  - ml systems
+  - ml compiler
+  - systems for machine learning
+  source_url: https://mlsys.org/Conferences/2027/CallForResearchPapers
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: chain
+  level: related
+  via:
+  - distributed-systems
+  source_url: https://mlsys.org/
+  verified: '2026-12-12'
+  basis: nodes
 editions:
 - year: 2027
   url: https://mlsys.org/Conferences/2027
@@ -38,3 +71,24 @@ editions:
   - kind: notification
     due: '2027-02-28T13:00:00-08:00'
     timezone_label: PST
+  submission:
+    page_limit:
+      value: 10
+      source_url: https://mlsys.org/Conferences/2027/CallForResearchPapers
+      verified: '2026-12-12'
+      basis: rules
+    references_excluded:
+      value: true
+      source_url: https://mlsys.org/Conferences/2027/CallForResearchPapers
+      verified: '2026-12-12'
+      basis: rules
+    double_blind:
+      value: true
+      source_url: https://mlsys.org/Conferences/2027/CallForResearchPapers
+      verified: '2026-12-12'
+      basis: rules
+    preprints_allowed:
+      value: true
+      source_url: https://mlsys.org/Conferences/2027/CallForResearchPapers
+      verified: '2026-12-12'
+      basis: rules

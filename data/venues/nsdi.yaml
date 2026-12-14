@@ -7,6 +7,25 @@ categories:
   source_url: https://www.usenix.org/conferences/calls-for-papers
   verified: '2026-12-11'
   basis: cfp-keywords
+themes:
+- theme: av
+  level: named
+  via:
+  - autonomous driving
+  - intelligent transportation
+  - uav
+  - v2x
+  source_url: https://www.usenix.org/conferences/calls-for-papers
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: wireless
+  level: named
+  via:
+  - v2x
+  - wireless communication
+  source_url: https://www.usenix.org/conferences/calls-for-papers
+  verified: '2026-12-12'
+  basis: cfp-keywords
 for_codes:
 - '4606'
 core:

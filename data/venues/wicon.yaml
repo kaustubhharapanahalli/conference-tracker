@@ -11,6 +11,50 @@ categories:
   source_url: https://wicon.eai-conferences.org/2026/call-for-papers/
   verified: '2026-12-11'
   basis: cfp-topics
+themes:
+- theme: av
+  level: related
+  via:
+  - wireless-mobile
+  source_url: https://wicon.eai-conferences.org/2026/call-for-papers/
+  verified: '2026-12-12'
+  basis: nodes
+- theme: llm
+  level: named
+  via:
+  - generative ai
+  - llm
+  source_url: https://wicon.eai-conferences.org/2026/call-for-papers/
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: edge
+  level: named
+  via:
+  - iot
+  - internet of things
+  - edge computing
+  source_url: https://wicon.eai-conferences.org/2026/call-for-papers/
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: wireless
+  level: named
+  via:
+  - wireless
+  - wireless network
+  - 5g
+  - 6g
+  source_url: https://wicon.eai-conferences.org/2026/call-for-papers/
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: health
+  level: named
+  via:
+  - healthcare
+  - medical
+  - medicine
+  source_url: https://wicon.eai-conferences.org/2026/call-for-papers/
+  verified: '2026-12-12'
+  basis: cfp-keywords
 for_codes:
 - '1005'
 core:
@@ -85,6 +129,22 @@ editions:
     due: '2026-09-30T23:59:59+00:00'
     timezone_label: UTC+0
   location: Bratislava, Slovakia (Hybrid)
+  submission:
+    double_blind:
+      value: false
+      source_url: https://wicon.eai-conferences.org/2026/call-for-papers/
+      verified: '2026-12-12'
+      basis: rules
+    dual_submission_allowed:
+      value: false
+      source_url: https://wicon.eai-conferences.org/2026/call-for-papers/
+      verified: '2026-12-12'
+      basis: rules
+    open_access:
+      value: true
+      source_url: https://wicon.eai-conferences.org/2026/call-for-papers/
+      verified: '2026-12-12'
+      basis: rules
 - year: 2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/wicon.yml
   verified: '2026-12-10'

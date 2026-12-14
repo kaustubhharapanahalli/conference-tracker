@@ -116,3 +116,19 @@ editions:
     due: '2027-05-10T23:59:59-12:00'
     timezone_label: AoE
   location: Singapore
+  submission:
+    page_limit:
+      value: 12
+      source_url: https://spmconf2027.github.io/cfp.html
+      verified: '2026-12-12'
+      basis: rules
+    double_blind:
+      value: true
+      source_url: https://spmconf2027.github.io/cfp.html
+      verified: '2026-12-12'
+      basis: rules
+    dual_submission_allowed:
+      value: false
+      source_url: https://spmconf2027.github.io/cfp.html
+      verified: '2026-12-12'
+      basis: rules

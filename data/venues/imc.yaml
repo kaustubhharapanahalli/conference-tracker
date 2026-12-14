@@ -11,6 +11,14 @@ categories:
   source_url: https://conferences.sigcomm.org/imc/2027/cfp/
   verified: '2026-12-11'
   basis: cfp-topics
+themes:
+- theme: wireless
+  level: related
+  via:
+  - networking
+  source_url: https://conferences.sigcomm.org/imc/2027/cfp/
+  verified: '2026-12-12'
+  basis: nodes
 for_codes:
 - '4606'
 core:
@@ -191,3 +199,39 @@ editions:
     source_url: https://conferences.sigcomm.org/imc/2027/cfp/
     verified: '2026-12-10'
   location: Atlanta, GA, USA
+  submission:
+    page_limit:
+      value: 13
+      source_url: https://conferences.sigcomm.org/imc/2027/submission-instructions/
+      verified: '2026-12-12'
+      basis: rules
+    references_excluded:
+      value: true
+      source_url: https://conferences.sigcomm.org/imc/2027/cfp/
+      verified: '2026-12-12'
+      basis: rules
+    template:
+      value: acm
+      source_url: https://conferences.sigcomm.org/imc/2027/submission-instructions/
+      verified: '2026-12-12'
+      basis: rules
+    double_blind:
+      value: true
+      source_url: https://conferences.sigcomm.org/imc/2027/submission-instructions/
+      verified: '2026-12-12'
+      basis: rules
+    rebuttal:
+      value: true
+      source_url: https://conferences.sigcomm.org/imc/2027/cfp/
+      verified: '2026-12-12'
+      basis: rules
+    open_access:
+      value: true
+      source_url: https://conferences.sigcomm.org/imc/2027/cfp/
+      verified: '2026-12-12'
+      basis: rules
+    article_charge:
+      value: true
+      source_url: https://conferences.sigcomm.org/imc/2027/cfp/
+      verified: '2026-12-12'
+      basis: rules

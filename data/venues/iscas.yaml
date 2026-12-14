@@ -11,6 +11,21 @@ categories:
   source_url: https://2027.ieee-iscas.org/call-for-papers
   verified: '2026-12-11'
   basis: cfp-topics
+themes:
+- theme: mlsys
+  level: named
+  via:
+  - high performance computing
+  source_url: https://2027.ieee-iscas.org/call-for-papers
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: health
+  level: named
+  via:
+  - biomedical
+  source_url: https://2027.ieee-iscas.org/call-for-papers
+  verified: '2026-12-12'
+  basis: cfp-keywords
 for_codes:
 - CSE
 core:
@@ -97,6 +112,12 @@ editions:
     due: '2026-10-26T23:59:59-05:00'
     timezone_label: UTC-5
   location: Bordeaux, France
+  submission:
+    page_limit:
+      value: 3
+      source_url: https://2027.ieee-iscas.org/call-for-papers
+      verified: '2026-12-12'
+      basis: rules
 - year: 2028
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/iscas.yml
   verified: '2026-12-10'

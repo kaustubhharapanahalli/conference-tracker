@@ -15,6 +15,33 @@ categories:
   source_url: https://ipsn.acm.org/2024/cfp.html
   verified: '2026-12-11'
   basis: cfp-keywords
+themes:
+- theme: av
+  level: named
+  via:
+  - autonomous vehicle
+  source_url: https://ipsn.acm.org/2024/cfp.html
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: st
+  level: named
+  via:
+  - sensor data
+  - sensor network
+  - smart cities
+  source_url: https://ipsn.acm.org/2024/cfp.html
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: edge
+  level: named
+  via:
+  - iot
+  - sensor network
+  - cyber-physical
+  - embedded system
+  source_url: https://ipsn.acm.org/2024/cfp.html
+  verified: '2026-12-12'
+  basis: cfp-keywords
 for_codes:
 - '4606'
 core:
@@ -96,6 +123,22 @@ editions:
     accepted: 20
     source_url: https://ipsn2024.hotcrp.com/
     via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/NW/ipsn.yml
+  submission:
+    template:
+      value: acm
+      source_url: https://ipsn.acm.org/2024/cfp.html
+      verified: '2026-12-12'
+      basis: rules
+    double_blind:
+      value: true
+      source_url: https://ipsn.acm.org/2024/cfp.html
+      verified: '2026-12-12'
+      basis: rules
+    preprints_allowed:
+      value: true
+      source_url: https://ipsn.acm.org/2024/cfp.html
+      verified: '2026-12-12'
+      basis: rules
 - year: 2025
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/ipsn.yml
   verified: '2026-12-10'

@@ -16,6 +16,14 @@ categories:
   source_url: https://at-mas.github.io/
   verified: '2026-12-11'
   basis: hand
+themes:
+- theme: st
+  level: related
+  via:
+  - data-mining
+  source_url: https://at-mas.github.io/
+  verified: '2026-12-12'
+  basis: nodes
 editions:
 - year: 2027
   url: https://at-mas.github.io/

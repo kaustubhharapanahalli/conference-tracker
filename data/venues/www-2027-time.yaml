@@ -16,6 +16,31 @@ categories:
   source_url: https://time.griffith.edu.au/workshop/time2027/
   verified: '2026-12-11'
   basis: hand
+themes:
+- theme: llm
+  level: named
+  via:
+  - foundation model
+  - generative ai
+  - retrieval augmented generation
+  source_url: https://time.griffith.edu.au/workshop/time2027/submission/
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: trust
+  level: named
+  via:
+  - interpretability
+  - responsible ai
+  source_url: https://time.griffith.edu.au/workshop/time2027/submission/
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: data-sets
+  level: named
+  via:
+  - benchmarks-evaluation
+  source_url: https://time.griffith.edu.au/workshop/time2027/
+  verified: '2026-12-12'
+  basis: nodes
 editions:
 - year: 2027
   url: https://time.griffith.edu.au/workshop/time2027/

@@ -15,6 +15,35 @@ categories:
   source_url: https://bmvc2026.bmva.org/calls/call-for-papers/
   verified: '2026-12-11'
   basis: cfp-topics
+themes:
+- theme: av
+  level: related
+  via:
+  - computer-vision
+  source_url: https://bmvc2026.bmva.org/calls/call-for-papers/
+  verified: '2026-12-12'
+  basis: nodes
+- theme: robots
+  level: named
+  via:
+  - robotics
+  source_url: https://bmvc2026.bmva.org/calls/call-for-papers/
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: llm
+  level: named
+  via:
+  - generative model
+  source_url: https://bmvc2026.bmva.org/calls/call-for-papers/
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: health
+  level: named
+  via:
+  - medical
+  source_url: https://bmvc2026.bmva.org/calls/call-for-papers/
+  verified: '2026-12-12'
+  basis: cfp-keywords
 for_codes:
 - '4603'
 core:
@@ -144,6 +173,37 @@ editions:
     accepted: 404
     source_url: https://www.bmva.org/bmvc/statistics/
     via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/bmvc.yml
+  submission:
+    page_limit:
+      value: 14
+      source_url: https://bmvc2026.bmva.org/calls/call-for-papers/
+      verified: '2026-12-12'
+      basis: rules
+    references_excluded:
+      value: true
+      source_url: https://bmvc2026.bmva.org/calls/call-for-papers/
+      verified: '2026-12-12'
+      basis: rules
+    double_blind:
+      value: true
+      source_url: https://bmvc2026.bmva.org/calls/call-for-papers/
+      verified: '2026-12-12'
+      basis: rules
+    rebuttal:
+      value: true
+      source_url: https://bmvc2026.bmva.org/calls/call-for-papers/
+      verified: '2026-12-12'
+      basis: rules
+    preprints_allowed:
+      value: true
+      source_url: https://bmvc2026.bmva.org/calls/call-for-papers/
+      verified: '2026-12-12'
+      basis: rules
+    dual_submission_allowed:
+      value: false
+      source_url: https://bmvc2026.bmva.org/calls/call-for-papers/
+      verified: '2026-12-12'
+      basis: rules
 - year: 2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/bmvc.yml
   verified: '2026-12-10'

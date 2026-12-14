@@ -11,6 +11,21 @@ categories:
   source_url: https://ifac-control.org/conferences/ifac-congresses/
   verified: '2026-12-11'
   basis: hand
+themes:
+- theme: av
+  level: related
+  via:
+  - control-systems
+  source_url: https://ifac-control.org/conferences/ifac-congresses/
+  verified: '2026-12-12'
+  basis: nodes
+- theme: robots
+  level: related
+  via:
+  - control-systems
+  source_url: https://ifac-control.org/conferences/ifac-congresses/
+  verified: '2026-12-12'
+  basis: nodes
 core:
   id: 2066
 ranks:

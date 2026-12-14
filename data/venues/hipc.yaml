@@ -27,6 +27,55 @@ categories:
   source_url: https://hipc.org/papers/
   verified: '2026-12-11'
   basis: cfp-topics
+themes:
+- theme: trust
+  level: named
+  via:
+  - explainability
+  - interpretability
+  source_url: https://hipc.org/papers/
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: graphs
+  level: named
+  via:
+  - graph algorithm
+  source_url: https://hipc.org/papers/
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: edge
+  level: named
+  via:
+  - edge computing
+  - edge ai
+  - iot
+  source_url: https://hipc.org/papers/
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: mlsys
+  level: named
+  via:
+  - high performance computing
+  - accelerator
+  - data center
+  - fpga
+  source_url: https://hipc.org/papers/
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: health
+  level: named
+  via:
+  - computational biology
+  source_url: https://hipc.org/papers/
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: chain
+  level: related
+  via:
+  - distributed-systems
+  source_url: https://hipc.org/papers/
+  verified: '2026-12-12'
+  basis: nodes
 for_codes:
 - '4606'
 core:

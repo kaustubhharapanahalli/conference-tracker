@@ -11,6 +11,49 @@ categories:
   source_url: https://ijcnn.org/2027/authors/call-for-papers
   verified: '2026-12-11'
   basis: cfp-topics
+themes:
+- theme: robots
+  level: named
+  via:
+  - embodied intelligence
+  - robotics
+  source_url: https://ijcnn.org/2027/authors/call-for-papers
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: llm
+  level: named
+  via:
+  - foundation model
+  - generative ai
+  - llm
+  - prompt engineering
+  source_url: https://ijcnn.org/2027/authors/call-for-papers
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: trust
+  level: named
+  via:
+  - explainable ai
+  source_url: https://ijcnn.org/2027/authors/call-for-papers
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: graphs
+  level: named
+  via:
+  - graph neural network
+  - knowledge graph
+  source_url: https://ijcnn.org/2027/authors/call-for-papers
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: health
+  level: named
+  via:
+  - bioinformatics
+  - biomedical
+  - healthcare
+  source_url: https://ijcnn.org/2027/authors/call-for-papers
+  verified: '2026-12-12'
+  basis: cfp-keywords
 for_codes:
 - '4611'
 core:
@@ -109,3 +152,24 @@ editions:
     due: '2027-03-15T23:59:59-12:00'
     timezone_label: UTC-12
   location: Cape Town, South Africa
+  submission:
+    page_limit:
+      value: 6
+      source_url: https://ijcnn.org/2027/authors/call-for-papers
+      verified: '2026-12-12'
+      basis: rules
+    template:
+      value: ieee
+      source_url: https://ijcnn.org/2027/authors/call-for-papers
+      verified: '2026-12-12'
+      basis: rules
+    double_blind:
+      value: true
+      source_url: https://ijcnn.org/2027/authors/initial-author-instructions
+      verified: '2026-12-12'
+      basis: rules
+    preprints_allowed:
+      value: true
+      source_url: https://ijcnn.org/2027/authors/initial-author-instructions
+      verified: '2026-12-12'
+      basis: rules

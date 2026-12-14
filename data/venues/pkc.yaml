@@ -11,6 +11,14 @@ categories:
   source_url: https://pkc.iacr.org/2027/callforpapers.php
   verified: '2026-12-11'
   basis: cfp-topics
+themes:
+- theme: wireless
+  level: related
+  via:
+  - networking
+  source_url: https://pkc.iacr.org/2027/callforpapers.php
+  verified: '2026-12-12'
+  basis: nodes
 for_codes:
 - '4604'
 core:
@@ -117,6 +125,27 @@ editions:
     due: '2026-08-16T23:59:59-12:00'
     timezone_label: UTC-12
   location: Taipei, Taiwan
+  submission:
+    page_limit:
+      value: 30
+      source_url: https://pkc.iacr.org/2027/papersubmission.php
+      verified: '2026-12-12'
+      basis: rules
+    references_excluded:
+      value: true
+      source_url: https://pkc.iacr.org/2027/papersubmission.php
+      verified: '2026-12-12'
+      basis: rules
+    template:
+      value: lncs
+      source_url: https://pkc.iacr.org/2027/papersubmission.php
+      verified: '2026-12-12'
+      basis: rules
+    rebuttal:
+      value: true
+      source_url: https://pkc.iacr.org/2027/callforpapers.php
+      verified: '2026-12-12'
+      basis: rules
 - year: 2028
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/pkc.yml
   verified: '2026-12-10'

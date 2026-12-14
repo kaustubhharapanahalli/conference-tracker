@@ -7,6 +7,17 @@ categories:
   source_url: https://embc.embs.org/2027/
   verified: '2026-12-11'
   basis: hand
+themes:
+- theme: health
+  level: named
+  via:
+  - biomedical
+  - healthcare
+  - medical
+  - digital health
+  source_url: https://embc.embs.org/2027/papers/
+  verified: '2026-12-12'
+  basis: cfp-keywords
 core:
   id: 2019
 ranks:
@@ -38,3 +49,14 @@ editions:
     label: Full contributed papers
     due: '2027-04-30T23:59:00-12:00'
     timezone_label: AoE
+  submission:
+    page_limit:
+      value: 4
+      source_url: https://embc.embs.org/2027/author-guidelines/
+      verified: '2026-12-12'
+      basis: rules
+    dual_submission_allowed:
+      value: false
+      source_url: https://embc.embs.org/2027/author-guidelines/
+      verified: '2026-12-12'
+      basis: rules

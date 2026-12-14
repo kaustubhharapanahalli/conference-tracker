@@ -11,6 +11,29 @@ categories:
   source_url: https://inlgmeeting.github.io/calls.html
   verified: '2026-12-11'
   basis: cfp-topics
+themes:
+- theme: robots
+  level: named
+  via:
+  - embodied agent
+  - robot
+  source_url: https://inlgmeeting.github.io/calls.html
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: llm
+  level: related
+  via:
+  - nlp
+  source_url: https://inlgmeeting.github.io/calls.html
+  verified: '2026-12-12'
+  basis: nodes
+- theme: trust
+  level: named
+  via:
+  - explainability
+  source_url: https://inlgmeeting.github.io/calls.html
+  verified: '2026-12-12'
+  basis: cfp-keywords
 for_codes:
 - '4602'
 core:

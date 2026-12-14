@@ -133,3 +133,19 @@ editions:
     due: '2027-04-16T23:59:59-12:00'
     timezone_label: AoE
   location: Melbourne, Australia
+  submission:
+    references_excluded:
+      value: false
+      source_url: https://acisp.org/cfp.html
+      verified: '2026-12-12'
+      basis: rules
+    template:
+      value: lncs
+      source_url: https://acisp.org/cfp.html
+      verified: '2026-12-12'
+      basis: rules
+    double_blind:
+      value: true
+      source_url: https://acisp.org/cfp.html
+      verified: '2026-12-12'
+      basis: rules

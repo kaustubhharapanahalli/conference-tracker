@@ -28,3 +28,9 @@ editions:
   - kind: notification
     due: '2027-06-01T23:59:00-12:00'
     timezone_label: AoE
+  submission:
+    references_excluded:
+      value: true
+      source_url: https://verifiedqc.github.io/2027/cfp
+      verified: '2026-12-12'
+      basis: rules

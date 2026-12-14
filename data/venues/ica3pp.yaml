@@ -7,6 +7,58 @@ categories:
   source_url: https://hpcn.exeter.ac.uk/ica3pp2026/call4paper.php
   verified: '2026-12-11'
   basis: cfp-topics
+themes:
+- theme: llm
+  level: named
+  via:
+  - foundation model
+  - generative ai
+  - llm
+  source_url: https://hpcn.exeter.ac.uk/ica3pp2026/call4paper.php
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: graphs
+  level: named
+  via:
+  - social network
+  source_url: https://hpcn.exeter.ac.uk/ica3pp2026/call4paper.php
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: edge
+  level: named
+  via:
+  - cyber-physical
+  - internet of things
+  - iot
+  - edge ai
+  source_url: https://hpcn.exeter.ac.uk/ica3pp2026/call4paper.php
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: wireless
+  level: named
+  via:
+  - mobile network
+  - wireless
+  source_url: https://hpcn.exeter.ac.uk/ica3pp2026/call4paper.php
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: mlsys
+  level: named
+  via:
+  - parallel computing
+  - accelerator
+  - distributed training
+  - serverless
+  source_url: https://hpcn.exeter.ac.uk/ica3pp2026/call4paper.php
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: chain
+  level: named
+  via:
+  - blockchain
+  source_url: https://hpcn.exeter.ac.uk/ica3pp2026/call4paper.php
+  verified: '2026-12-12'
+  basis: cfp-keywords
 for_codes:
 - '4606'
 core:
@@ -94,6 +146,22 @@ editions:
     due: '2026-07-25T23:59:59-12:00'
     timezone_label: AoE
   location: Exeter, UK
+  submission:
+    template:
+      value: lncs
+      source_url: https://hpcn.exeter.ac.uk/ica3pp2026/call4paper.php
+      verified: '2026-12-12'
+      basis: rules
+    double_blind:
+      value: false
+      source_url: https://hpcn.exeter.ac.uk/ica3pp2026/call4paper.php
+      verified: '2026-12-12'
+      basis: rules
+    dual_submission_allowed:
+      value: false
+      source_url: https://hpcn.exeter.ac.uk/ica3pp2026/call4paper.php
+      verified: '2026-12-12'
+      basis: rules
 - year: 2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/ica3pp.yml
   verified: '2026-12-10'

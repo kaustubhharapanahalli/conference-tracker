@@ -11,6 +11,40 @@ categories:
   source_url: https://www.ieee-cicc.org/
   verified: '2026-12-11'
   basis: hand
+themes:
+- theme: edge
+  level: named
+  via:
+  - iot
+  - sensor network
+  source_url: https://www.ieee-cicc.org/2027-call-for-papers/
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: wireless
+  level: named
+  via:
+  - wireless
+  - 5g
+  source_url: https://www.ieee-cicc.org/2027-call-for-papers/
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: mlsys
+  level: named
+  via:
+  - accelerator
+  - fpga
+  - high performance computing
+  source_url: https://www.ieee-cicc.org/2027-call-for-papers/
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: health
+  level: named
+  via:
+  - biomedical
+  - medical
+  source_url: https://www.ieee-cicc.org/2027-call-for-papers/
+  verified: '2026-12-12'
+  basis: cfp-keywords
 editions:
 - year: 2027
   url: https://www.ieee-cicc.org/
@@ -26,3 +60,19 @@ editions:
   - kind: notification
     due: '2027-01-12T23:59:00-12:00'
     timezone_label: AoE
+  submission:
+    page_limit:
+      value: 8
+      source_url: https://www.ieee-cicc.org/2027-cicc-author-submission-guidelines/
+      verified: '2026-12-12'
+      basis: rules
+    template:
+      value: ieee
+      source_url: https://www.ieee-cicc.org/2027-cicc-author-submission-guidelines/
+      verified: '2026-12-12'
+      basis: rules
+    double_blind:
+      value: true
+      source_url: https://www.ieee-cicc.org/2027-cicc-author-submission-guidelines/
+      verified: '2026-12-12'
+      basis: rules

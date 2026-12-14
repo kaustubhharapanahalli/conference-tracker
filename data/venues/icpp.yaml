@@ -15,6 +15,30 @@ categories:
   source_url: https://icpp2026.github.io/call-for-papers/
   verified: '2026-12-11'
   basis: cfp-keywords
+themes:
+- theme: edge
+  level: named
+  via:
+  - edge computing
+  source_url: https://icpp2026.github.io/call-for-papers/
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: mlsys
+  level: named
+  via:
+  - parallel computing
+  - accelerator
+  - datacenter
+  source_url: https://icpp2026.github.io/call-for-papers/
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: chain
+  level: related
+  via:
+  - distributed-systems
+  source_url: https://icpp2026.github.io/call-for-papers/
+  verified: '2026-12-12'
+  basis: nodes
 for_codes:
 - '4606'
 core:
@@ -97,6 +121,32 @@ editions:
     due: '2026-05-01T23:59:59-12:00'
     timezone_label: AoE
   location: Singapore
+  submission:
+    page_limit:
+      value: 10
+      source_url: https://icpp2026.github.io/call-for-papers/
+      verified: '2026-12-12'
+      basis: rules
+    references_excluded:
+      value: false
+      source_url: https://icpp2026.github.io/call-for-papers/
+      verified: '2026-12-12'
+      basis: rules
+    template:
+      value: acm
+      source_url: https://icpp2026.github.io/call-for-papers/
+      verified: '2026-12-12'
+      basis: rules
+    double_blind:
+      value: true
+      source_url: https://icpp2026.github.io/call-for-papers/
+      verified: '2026-12-12'
+      basis: rules
+    open_access:
+      value: true
+      source_url: https://icpp2026.github.io/call-for-papers/
+      verified: '2026-12-12'
+      basis: rules
 - year: 2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/icpp.yml
   verified: '2026-12-10'

@@ -7,6 +7,21 @@ categories:
   source_url: https://ecc27.euca-ecc.org/
   verified: '2026-12-11'
   basis: hand
+themes:
+- theme: av
+  level: related
+  via:
+  - control-systems
+  source_url: https://ecc27.euca-ecc.org/
+  verified: '2026-12-12'
+  basis: nodes
+- theme: robots
+  level: related
+  via:
+  - control-systems
+  source_url: https://ecc27.euca-ecc.org/
+  verified: '2026-12-12'
+  basis: nodes
 editions:
 - year: 2027
   url: https://ecc27.euca-ecc.org/

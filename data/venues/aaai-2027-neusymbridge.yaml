@@ -17,6 +17,42 @@ categories:
   source_url: https://neusymbridge.github.io/
   verified: '2026-12-11'
   basis: hand
+themes:
+- theme: robots
+  level: named
+  via:
+  - robotics
+  source_url: https://neusymbridge.github.io/call-for-papers.html
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: llm
+  level: named
+  via:
+  - llm
+  source_url: https://neusymbridge.github.io/call-for-papers.html
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: trust
+  level: named
+  via:
+  - interpretability
+  source_url: https://neusymbridge.github.io/call-for-papers.html
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: graphs
+  level: named
+  via:
+  - knowledge graph
+  source_url: https://neusymbridge.github.io/call-for-papers.html
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: health
+  level: named
+  via:
+  - healthcare
+  source_url: https://neusymbridge.github.io/call-for-papers.html
+  verified: '2026-12-12'
+  basis: cfp-keywords
 editions:
 - year: 2027
   url: https://neusymbridge.github.io/
@@ -32,3 +68,14 @@ editions:
   - kind: camera-ready
     due: '2027-02-12T23:59:00-12:00'
     timezone_label: AoE
+  submission:
+    template:
+      value: aaai
+      source_url: https://neusymbridge.github.io/call-for-papers.html
+      verified: '2026-12-12'
+      basis: rules
+    double_blind:
+      value: true
+      source_url: https://neusymbridge.github.io/call-for-papers.html
+      verified: '2026-12-12'
+      basis: rules

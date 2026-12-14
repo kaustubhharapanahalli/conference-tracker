@@ -151,3 +151,34 @@ editions:
     source_url: https://lics.siglog.org/lics27/cfp.php
     verified: '2026-12-10'
   location: Montréal, Canada
+  submission:
+    page_limit:
+      value: 22
+      source_url: https://lics.siglog.org/lics27/cfp.php
+      verified: '2026-12-12'
+      basis: rules
+    references_excluded:
+      value: true
+      source_url: https://lics.siglog.org/lics27/cfp.php
+      verified: '2026-12-12'
+      basis: rules
+    double_blind:
+      value: false
+      source_url: https://lics.siglog.org/lics27/cfp.php
+      verified: '2026-12-12'
+      basis: rules
+    rebuttal:
+      value: true
+      source_url: https://lics.siglog.org/lics27/cfp.php
+      verified: '2026-12-12'
+      basis: rules
+    open_access:
+      value: true
+      source_url: https://lics.siglog.org/lics27/cfp.php
+      verified: '2026-12-12'
+      basis: rules
+    article_charge:
+      value: false
+      source_url: https://lics.siglog.org/lics27/cfp.php
+      verified: '2026-12-12'
+      basis: rules

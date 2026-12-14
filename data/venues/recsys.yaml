@@ -11,6 +11,22 @@ categories:
   source_url: https://recsys.acm.org/recsys27/call/
   verified: '2026-12-11'
   basis: cfp-topics
+themes:
+- theme: llm
+  level: named
+  via:
+  - foundation model
+  - large language model
+  source_url: https://recsys.acm.org/recsys27/call/
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: trust
+  level: named
+  via:
+  - explainability
+  source_url: https://recsys.acm.org/recsys27/call/
+  verified: '2026-12-12'
+  basis: cfp-keywords
 for_codes:
 - '4605'
 core:
@@ -160,3 +176,39 @@ editions:
     timezone_label: AoE
     estimated: true
   location: Honolulu, O‘ahu, Hawaii, USA
+  submission:
+    page_limit:
+      value: 8
+      source_url: https://recsys.acm.org/recsys27/call/
+      verified: '2026-12-12'
+      basis: rules
+    references_excluded:
+      value: true
+      source_url: https://recsys.acm.org/recsys27/call/
+      verified: '2026-12-12'
+      basis: rules
+    template:
+      value: acm
+      source_url: https://recsys.acm.org/recsys27/call/
+      verified: '2026-12-12'
+      basis: rules
+    preprints_allowed:
+      value: true
+      source_url: https://recsys.acm.org/recsys27/call/
+      verified: '2026-12-12'
+      basis: rules
+    dual_submission_allowed:
+      value: false
+      source_url: https://recsys.acm.org/recsys27/call/
+      verified: '2026-12-12'
+      basis: rules
+    open_access:
+      value: true
+      source_url: https://recsys.acm.org/recsys27/call/
+      verified: '2026-12-12'
+      basis: rules
+    article_charge:
+      value: true
+      source_url: https://recsys.acm.org/recsys27/call/
+      verified: '2026-12-12'
+      basis: rules

@@ -7,6 +7,43 @@ categories:
   source_url: https://icnp26.cs.ucr.edu/cfp.html
   verified: '2026-12-11'
   basis: cfp-topics
+themes:
+- theme: st
+  level: named
+  via:
+  - sensor network
+  source_url: https://icnp26.cs.ucr.edu/cfp.html
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: edge
+  level: named
+  via:
+  - iot
+  - sensor network
+  source_url: https://icnp26.cs.ucr.edu/cfp.html
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: wireless
+  level: named
+  via:
+  - wireless network
+  source_url: https://icnp26.cs.ucr.edu/cfp.html
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: mlsys
+  level: named
+  via:
+  - data center
+  source_url: https://icnp26.cs.ucr.edu/cfp.html
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: chain
+  level: named
+  via:
+  - blockchain
+  source_url: https://icnp26.cs.ucr.edu/cfp.html
+  verified: '2026-12-12'
+  basis: cfp-keywords
 for_codes:
 - '4606'
 core:
@@ -110,6 +147,32 @@ editions:
     accepted: 67
     source_url: https://icnp26.hotcrp.com/
     via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/NW/icnp.yml
+  submission:
+    page_limit:
+      value: 10
+      source_url: https://icnp26.cs.ucr.edu/cfp.html
+      verified: '2026-12-12'
+      basis: rules
+    references_excluded:
+      value: true
+      source_url: https://icnp26.cs.ucr.edu/cfp.html
+      verified: '2026-12-12'
+      basis: rules
+    template:
+      value: ieee
+      source_url: https://icnp26.cs.ucr.edu/cfp.html
+      verified: '2026-12-12'
+      basis: rules
+    double_blind:
+      value: true
+      source_url: https://icnp26.cs.ucr.edu/cfp.html
+      verified: '2026-12-12'
+      basis: rules
+    dual_submission_allowed:
+      value: false
+      source_url: https://icnp26.cs.ucr.edu/cfp.html
+      verified: '2026-12-12'
+      basis: rules
 - year: 2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/icnp.yml
   verified: '2026-12-10'

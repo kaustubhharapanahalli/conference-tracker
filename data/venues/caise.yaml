@@ -143,6 +143,32 @@ editions:
     source_url: https://deal.us.es/caise27/calls/papers/
     verified: '2026-12-10'
   location: Seville, Spain
+  submission:
+    page_limit:
+      value: 14
+      source_url: https://deal.us.es/caise27/calls/papers/
+      verified: '2026-12-12'
+      basis: rules
+    references_excluded:
+      value: true
+      source_url: https://deal.us.es/caise27/calls/papers/
+      verified: '2026-12-12'
+      basis: rules
+    template:
+      value: lncs
+      source_url: https://deal.us.es/caise27/calls/papers/
+      verified: '2026-12-12'
+      basis: rules
+    double_blind:
+      value: true
+      source_url: https://deal.us.es/caise27/calls/papers/
+      verified: '2026-12-12'
+      basis: rules
+    preprints_allowed:
+      value: true
+      source_url: https://deal.us.es/caise27/calls/papers/
+      verified: '2026-12-12'
+      basis: rules
 - year: 2028
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/caise.yml
   verified: '2026-12-10'

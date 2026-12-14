@@ -7,6 +7,28 @@ categories:
   source_url: https://www.itctestweek.org/wp-content/uploads/2026/10/ITC_2027_CFP_v2026Oct10.pdf
   verified: '2026-12-11'
   basis: cfp-keywords
+themes:
+- theme: av
+  level: related
+  via:
+  - wireless-mobile
+  source_url: https://www.itctestweek.org/wp-content/uploads/2026/10/ITC_2027_CFP_v2026Oct10.pdf
+  verified: '2026-12-12'
+  basis: nodes
+- theme: edge
+  level: related
+  via:
+  - wireless-mobile
+  source_url: https://www.itctestweek.org/wp-content/uploads/2026/10/ITC_2027_CFP_v2026Oct10.pdf
+  verified: '2026-12-12'
+  basis: nodes
+- theme: wireless
+  level: named
+  via:
+  - wireless-mobile
+  source_url: https://www.itctestweek.org/wp-content/uploads/2026/10/ITC_2027_CFP_v2026Oct10.pdf
+  verified: '2026-12-12'
+  basis: nodes
 for_codes:
 - CSE
 core:

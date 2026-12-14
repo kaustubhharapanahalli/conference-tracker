@@ -16,6 +16,21 @@ categories:
   source_url: https://www.emc2-ai.org/aaai-27
   verified: '2026-12-11'
   basis: hand
+themes:
+- theme: llm
+  level: related
+  via:
+  - deep-learning
+  source_url: https://www.emc2-ai.org/aaai-27
+  verified: '2026-12-12'
+  basis: nodes
+- theme: mlsys
+  level: named
+  via:
+  - hardware-accelerators
+  source_url: https://www.emc2-ai.org/aaai-27
+  verified: '2026-12-12'
+  basis: nodes
 editions:
 - year: 2027
   url: https://www.emc2-ai.org/aaai-27

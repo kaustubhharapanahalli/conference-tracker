@@ -7,6 +7,21 @@ categories:
   source_url: https://conferences.sigcomm.org/sigcomm/2027/cfp/
   verified: '2026-12-11'
   basis: cfp-topics
+themes:
+- theme: wireless
+  level: named
+  via:
+  - wireless
+  source_url: https://conferences.sigcomm.org/sigcomm/2027/cfp/
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: mlsys
+  level: named
+  via:
+  - datacenter
+  source_url: https://conferences.sigcomm.org/sigcomm/2027/cfp/
+  verified: '2026-12-12'
+  basis: cfp-keywords
 for_codes:
 - '4606'
 core:
@@ -131,3 +146,29 @@ editions:
     source_url: https://conferences.sigcomm.org/sigcomm/2027/
     verified: '2026-12-10'
   location: Bangkok, Thailand
+  submission:
+    page_limit:
+      value: 12
+      source_url: https://conferences.sigcomm.org/sigcomm/2027/cfp/
+      verified: '2026-12-12'
+      basis: rules
+    template:
+      value: acm
+      source_url: https://conferences.sigcomm.org/sigcomm/2027/submission/
+      verified: '2026-12-12'
+      basis: rules
+    double_blind:
+      value: true
+      source_url: https://conferences.sigcomm.org/sigcomm/2027/submission/
+      verified: '2026-12-12'
+      basis: rules
+    rebuttal:
+      value: false
+      source_url: https://conferences.sigcomm.org/sigcomm/2027/cfp/
+      verified: '2026-12-12'
+      basis: rules
+    preprints_allowed:
+      value: true
+      source_url: https://conferences.sigcomm.org/sigcomm/2027/submission/
+      verified: '2026-12-12'
+      basis: rules

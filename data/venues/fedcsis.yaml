@@ -6,6 +6,14 @@ homepage:
   url: https://fedcsis.org/
   source_url: https://www.wikidata.org/entity/Q105695482
   verified: '2026-12-10'
+themes:
+- theme: edge
+  level: named
+  via:
+  - iot
+  source_url: https://2027.fedcsis.org/node/74
+  verified: '2026-12-12'
+  basis: cfp-keywords
 for_codes:
 - '4602'
 - '4612'

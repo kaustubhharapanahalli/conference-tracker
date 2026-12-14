@@ -11,6 +11,14 @@ categories:
   source_url: https://asiaccs2027.cityu.edu.mo/call-for-papers/index.html
   verified: '2026-12-11'
   basis: cfp-keywords
+themes:
+- theme: chain
+  level: named
+  via:
+  - blockchain
+  source_url: https://asiaccs2027.cityu.edu.mo/call-for-papers/index.html
+  verified: '2026-12-12'
+  basis: cfp-keywords
 for_codes:
 - '4604'
 core:
@@ -172,3 +180,39 @@ editions:
     source_url: https://asiaccs2027.cityu.edu.mo/call-for-papers/index.html
     verified: '2026-12-10'
   location: Macau, China
+  submission:
+    page_limit:
+      value: 12
+      source_url: https://asiaccs2027.cityu.edu.mo/call-for-papers/index.html
+      verified: '2026-12-12'
+      basis: rules
+    references_excluded:
+      value: true
+      source_url: https://asiaccs2027.cityu.edu.mo/call-for-papers/index.html
+      verified: '2026-12-12'
+      basis: rules
+    template:
+      value: acm
+      source_url: https://asiaccs2027.cityu.edu.mo/call-for-papers/index.html
+      verified: '2026-12-12'
+      basis: rules
+    double_blind:
+      value: true
+      source_url: https://asiaccs2027.cityu.edu.mo/call-for-papers/index.html
+      verified: '2026-12-12'
+      basis: rules
+    rebuttal:
+      value: true
+      source_url: https://asiaccs2027.cityu.edu.mo/call-for-papers/index.html
+      verified: '2026-12-12'
+      basis: rules
+    dual_submission_allowed:
+      value: false
+      source_url: https://asiaccs2027.cityu.edu.mo/call-for-papers/index.html
+      verified: '2026-12-12'
+      basis: rules
+    open_access:
+      value: true
+      source_url: https://asiaccs2027.cityu.edu.mo/call-for-papers/index.html
+      verified: '2026-12-12'
+      basis: rules

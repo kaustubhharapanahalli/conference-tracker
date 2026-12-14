@@ -7,6 +7,49 @@ categories:
   source_url: https://2027.rtas.org/cfp
   verified: '2026-12-11'
   basis: cfp-topics
+themes:
+- theme: av
+  level: named
+  via:
+  - autonomous driving
+  source_url: https://2027.rtas.org/cfp
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: robots
+  level: named
+  via:
+  - robotic
+  - robotics
+  source_url: https://2027.rtas.org/cfp
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: st
+  level: named
+  via:
+  - smart cities
+  source_url: https://2027.rtas.org/cfp
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: edge
+  level: named
+  via:
+  - iot
+  - cyber-physical
+  - embedded system
+  - edge computing
+  source_url: https://2027.rtas.org/cfp
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: mlsys
+  level: named
+  via:
+  - serverless
+  - accelerator
+  - data center
+  - datacenter
+  source_url: https://2027.rtas.org/cfp
+  verified: '2026-12-12'
+  basis: cfp-keywords
 for_codes:
 - '4606'
 core:
@@ -126,6 +169,17 @@ editions:
     source_url: https://2027.rtas.org/cfp
     verified: '2026-12-10'
   location: Boulder, Colorado
+  submission:
+    double_blind:
+      value: true
+      source_url: https://2027.rtas.org/cfp
+      verified: '2026-12-12'
+      basis: rules
+    rebuttal:
+      value: true
+      source_url: https://2027.rtas.org/cfp
+      verified: '2026-12-12'
+      basis: rules
 - year: 2028
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/rtas.yml
   verified: '2026-12-10'

@@ -48,3 +48,19 @@ editions:
     timezone_label: AoE
     estimated: true
   location: Limassol, Cyprus
+  submission:
+    references_excluded:
+      value: true
+      source_url: https://ecscw.eusset.eu/2027/submissions/conference-papers/
+      verified: '2026-12-12'
+      basis: rules
+    double_blind:
+      value: true
+      source_url: https://ecscw.eusset.eu/2027/submissions/conference-papers/
+      verified: '2026-12-12'
+      basis: rules
+    open_access:
+      value: true
+      source_url: https://ecscw.eusset.eu/2027/submissions/
+      verified: '2026-12-12'
+      basis: rules

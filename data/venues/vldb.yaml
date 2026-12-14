@@ -15,6 +15,40 @@ categories:
   source_url: https://www.vldb.org/2027/call-for-research-track.html
   verified: '2026-12-11'
   basis: cfp-topics
+themes:
+- theme: st
+  level: named
+  via:
+  - time series
+  source_url: https://www.vldb.org/2027/call-for-research-track.html
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: graphs
+  level: named
+  via:
+  - graph algorithm
+  - graph database
+  - graph mining
+  - knowledge graph
+  source_url: https://www.vldb.org/2027/call-for-research-track.html
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: mlsys
+  level: named
+  via:
+  - ml systems
+  - workload characterization
+  source_url: https://www.vldb.org/2027/call-for-research-track.html
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: health
+  level: named
+  via:
+  - medical
+  - medicine
+  source_url: https://www.vldb.org/2027/call-for-research-track.html
+  verified: '2026-12-12'
+  basis: cfp-keywords
 for_codes:
 - '4605'
 core:
@@ -403,3 +437,14 @@ editions:
     due: '2027-03-01T17:00:00-08:00'
     timezone_label: PT
   location: Athens, Greece
+  submission:
+    references_excluded:
+      value: true
+      source_url: https://www.vldb.org/2027/submission-guidelines.html
+      verified: '2026-12-12'
+      basis: rules
+    double_blind:
+      value: false
+      source_url: https://www.vldb.org/2027/submission-guidelines.html
+      verified: '2026-12-12'
+      basis: rules

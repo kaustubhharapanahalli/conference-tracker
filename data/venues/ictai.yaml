@@ -7,6 +7,28 @@ categories:
   source_url: https://ictai.computer.org/2026/wp-content/uploads/sites/7/2026/04/ICTAI-CFP-2026.pdf
   verified: '2026-12-11'
   basis: cfp-keywords
+themes:
+- theme: av
+  level: related
+  via:
+  - wireless-mobile
+  source_url: https://ictai.computer.org/2026/wp-content/uploads/sites/7/2026/04/ICTAI-CFP-2026.pdf
+  verified: '2026-12-12'
+  basis: nodes
+- theme: edge
+  level: related
+  via:
+  - wireless-mobile
+  source_url: https://ictai.computer.org/2026/wp-content/uploads/sites/7/2026/04/ICTAI-CFP-2026.pdf
+  verified: '2026-12-12'
+  basis: nodes
+- theme: wireless
+  level: named
+  via:
+  - wireless-mobile
+  source_url: https://ictai.computer.org/2026/wp-content/uploads/sites/7/2026/04/ICTAI-CFP-2026.pdf
+  verified: '2026-12-12'
+  basis: nodes
 for_codes:
 - '4602'
 core:

@@ -15,6 +15,29 @@ categories:
   source_url: https://sgp2027.github.io/call-for-papers.html
   verified: '2026-12-11'
   basis: cfp-topics
+themes:
+- theme: av
+  level: related
+  via:
+  - computer-vision
+  - 3d-vision
+  source_url: https://sgp2027.github.io/call-for-papers.html
+  verified: '2026-12-12'
+  basis: nodes
+- theme: robots
+  level: related
+  via:
+  - 3d-vision
+  source_url: https://sgp2027.github.io/call-for-papers.html
+  verified: '2026-12-12'
+  basis: nodes
+- theme: data-sets
+  level: named
+  via:
+  - dataset paper
+  source_url: https://sgp2027.github.io/call-for-papers.html
+  verified: '2026-12-12'
+  basis: cfp-keywords
 for_codes:
 - '4607'
 - '4603'
@@ -155,3 +178,14 @@ editions:
     timezone_label: UTC+0
     estimated: true
   location: Singapore
+  submission:
+    page_limit:
+      value: 10
+      source_url: https://sgp2027.github.io/call-for-papers.html
+      verified: '2026-12-12'
+      basis: rules
+    references_excluded:
+      value: true
+      source_url: https://sgp2027.github.io/call-for-papers.html
+      verified: '2026-12-12'
+      basis: rules

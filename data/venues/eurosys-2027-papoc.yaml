@@ -16,6 +16,29 @@ categories:
   source_url: https://papoc-workshop.github.io/2027/cfp.html
   verified: '2026-12-11'
   basis: hand
+themes:
+- theme: edge
+  level: named
+  via:
+  - edge computing
+  source_url: https://papoc-workshop.github.io/2027/cfp.html
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: mlsys
+  level: related
+  via:
+  - distributed-systems
+  source_url: https://papoc-workshop.github.io/2027/cfp.html
+  verified: '2026-12-12'
+  basis: nodes
+- theme: chain
+  level: named
+  via:
+  - peer-to-peer
+  - blockchain
+  source_url: https://papoc-workshop.github.io/2027/cfp.html
+  verified: '2026-12-12'
+  basis: cfp-keywords
 editions:
 - year: 2027
   url: https://papoc-workshop.github.io/2027/
@@ -31,3 +54,19 @@ editions:
   - kind: camera-ready
     due: '2027-03-19T23:59:00-12:00'
     timezone_label: AoE
+  submission:
+    references_excluded:
+      value: true
+      source_url: https://papoc-workshop.github.io/2027/cfp.html
+      verified: '2026-12-12'
+      basis: rules
+    template:
+      value: acm
+      source_url: https://papoc-workshop.github.io/2027/cfp.html
+      verified: '2026-12-12'
+      basis: rules
+    double_blind:
+      value: true
+      source_url: https://papoc-workshop.github.io/2027/cfp.html
+      verified: '2026-12-12'
+      basis: rules

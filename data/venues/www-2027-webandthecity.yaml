@@ -16,6 +16,29 @@ categories:
   source_url: https://webandthecity.home.blog/
   verified: '2026-12-11'
   basis: hand
+themes:
+- theme: st
+  level: named
+  via:
+  - smart city
+  - smart cities
+  source_url: https://webandthecity.home.blog/2024/11/21/cfp/
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: graphs
+  level: related
+  via:
+  - web-social
+  source_url: https://webandthecity.home.blog/
+  verified: '2026-12-12'
+  basis: nodes
+- theme: edge
+  level: related
+  via:
+  - ubiquitous-computing
+  source_url: https://webandthecity.home.blog/
+  verified: '2026-12-12'
+  basis: nodes
 editions:
 - year: 2027
   url: https://webandthecity.home.blog/
@@ -31,3 +54,9 @@ editions:
   - kind: camera-ready
     due: '2027-02-16T23:59:00-12:00'
     timezone_label: AoE
+  submission:
+    template:
+      value: acm
+      source_url: https://webandthecity.home.blog/2024/11/21/cfp/
+      verified: '2026-12-12'
+      basis: rules

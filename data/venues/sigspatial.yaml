@@ -11,6 +11,57 @@ categories:
   source_url: https://sigspatial2026.sigspatial.org/research-submission.html
   verified: '2026-12-11'
   basis: cfp-topics
+themes:
+- theme: av
+  level: named
+  via:
+  - autonomous vehicle
+  - intelligent transportation
+  - transportation system
+  source_url: https://sigspatial2026.sigspatial.org/research-submission.html
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: robots
+  level: named
+  via:
+  - robotics
+  source_url: https://sigspatial2026.sigspatial.org/research-submission.html
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: llm
+  level: named
+  via:
+  - foundation model
+  - retrieval augmented generation
+  - generative ai
+  source_url: https://sigspatial2026.sigspatial.org/research-submission.html
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: trust
+  level: named
+  via:
+  - explainability
+  source_url: https://sigspatial2026.sigspatial.org/research-submission.html
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: st
+  level: named
+  via:
+  - spatial data
+  - spatio-temporal
+  - geospatial
+  - location-based service
+  source_url: https://sigspatial2026.sigspatial.org/research-submission.html
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: edge
+  level: named
+  via:
+  - cyber-physical
+  - sensor network
+  source_url: https://sigspatial2026.sigspatial.org/research-submission.html
+  verified: '2026-12-12'
+  basis: cfp-keywords
 for_codes:
 - '4601'
 - '4611'
@@ -112,6 +163,37 @@ editions:
     source_url: https://sigspatial2026.sigspatial.org/research-submission.html
     verified: '2026-12-10'
   location: Riverside, CA, USA
+  submission:
+    page_limit:
+      value: 10
+      source_url: https://sigspatial2026.sigspatial.org/research-submission.html
+      verified: '2026-12-12'
+      basis: rules
+    references_excluded:
+      value: true
+      source_url: https://sigspatial2026.sigspatial.org/research-submission.html
+      verified: '2026-12-12'
+      basis: rules
+    template:
+      value: acm
+      source_url: https://sigspatial2026.sigspatial.org/research-submission.html
+      verified: '2026-12-12'
+      basis: rules
+    double_blind:
+      value: false
+      source_url: https://sigspatial2026.sigspatial.org/research-submission.html
+      verified: '2026-12-12'
+      basis: rules
+    open_access:
+      value: true
+      source_url: https://sigspatial2026.sigspatial.org/research-submission.html
+      verified: '2026-12-12'
+      basis: rules
+    article_charge:
+      value: true
+      source_url: https://sigspatial2026.sigspatial.org/research-submission.html
+      verified: '2026-12-12'
+      basis: rules
 - year: 2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/MX/sigspatial.yml
   verified: '2026-12-10'

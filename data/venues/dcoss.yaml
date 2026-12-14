@@ -15,6 +15,67 @@ categories:
   source_url: https://dcoss.org/call-for-papers/
   verified: '2026-12-11'
   basis: cfp-topics
+themes:
+- theme: av
+  level: named
+  via:
+  - uav
+  - unmanned aerial vehicle
+  source_url: https://dcoss.org/call-for-papers/
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: robots
+  level: named
+  via:
+  - embodied ai
+  - robot
+  - robotic
+  source_url: https://dcoss.org/call-for-papers/
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: llm
+  level: named
+  via:
+  - foundation model
+  - generative ai
+  - large language model
+  - llm
+  source_url: https://dcoss.org/call-for-papers/
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: st
+  level: named
+  via:
+  - sensor network
+  - smart cities
+  source_url: https://dcoss.org/call-for-papers/
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: edge
+  level: named
+  via:
+  - iot
+  - internet of things
+  - cyber-physical
+  - edge ai
+  source_url: https://dcoss.org/call-for-papers/
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: wireless
+  level: named
+  via:
+  - 6g
+  - 5g
+  source_url: https://dcoss.org/call-for-papers/
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: health
+  level: named
+  via:
+  - healthcare
+  source_url: https://dcoss.org/call-for-papers/
+  verified: '2026-12-12'
+  basis: cfp-keywords
 for_codes:
 - '4606'
 core:

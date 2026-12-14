@@ -7,6 +7,21 @@ categories:
   source_url: https://2027.ieee-iros.org/
   verified: '2026-12-11'
   basis: hand
+themes:
+- theme: av
+  level: related
+  via:
+  - robotics
+  source_url: https://2027.ieee-iros.org/
+  verified: '2026-12-12'
+  basis: nodes
+- theme: robots
+  level: named
+  via:
+  - robotics
+  source_url: https://2027.ieee-iros.org/
+  verified: '2026-12-12'
+  basis: nodes
 for_codes:
 - '4602'
 - CSE

@@ -11,6 +11,21 @@ categories:
   source_url: https://pam2026.at/cfp/
   verified: '2026-12-11'
   basis: cfp-topics
+themes:
+- theme: wireless
+  level: named
+  via:
+  - wireless network
+  source_url: https://pam2026.at/cfp/
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: mlsys
+  level: named
+  via:
+  - data center
+  source_url: https://pam2026.at/cfp/
+  verified: '2026-12-12'
+  basis: cfp-keywords
 for_codes:
 - '4606'
 core:
@@ -123,6 +138,17 @@ editions:
     accepted: 18
     source_url: https://link.springer.com/content/pdf/bfm:978-3-032-18268-5/1
     via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SC/pam.yml
+  submission:
+    template:
+      value: lncs
+      source_url: https://pam2026.at/cfp/
+      verified: '2026-12-12'
+      basis: rules
+    double_blind:
+      value: true
+      source_url: https://pam2026.at/cfp/
+      verified: '2026-12-12'
+      basis: rules
 - year: 2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/pam.yml
   verified: '2026-12-10'

@@ -127,3 +127,24 @@ editions:
     due: '2027-01-18T23:59:59-12:00'
     timezone_label: AoE
   location: Stockholm, Sweden
+  submission:
+    references_excluded:
+      value: true
+      source_url: https://dis.acm.org/2027/call-for-papers/
+      verified: '2026-12-12'
+      basis: rules
+    template:
+      value: acm
+      source_url: https://dis.acm.org/2027/call-for-papers/
+      verified: '2026-12-12'
+      basis: rules
+    double_blind:
+      value: true
+      source_url: https://dis.acm.org/2027/call-for-papers/
+      verified: '2026-12-12'
+      basis: rules
+    open_access:
+      value: true
+      source_url: https://dis.acm.org/2027/call-for-papers/
+      verified: '2026-12-12'
+      basis: rules

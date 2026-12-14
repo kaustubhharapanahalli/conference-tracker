@@ -7,6 +7,23 @@ categories:
   source_url: https://ches.iacr.org/2027/callforpapers.php
   verified: '2026-12-11'
   basis: cfp-topics
+themes:
+- theme: edge
+  level: named
+  via:
+  - embedded system
+  - internet of things
+  - sensor network
+  source_url: https://ches.iacr.org/2027/callforpapers.php
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: mlsys
+  level: related
+  via:
+  - computer-architecture
+  source_url: https://ches.iacr.org/2027/callforpapers.php
+  verified: '2026-12-12'
+  basis: nodes
 for_codes:
 - '4604'
 core:
@@ -192,3 +209,29 @@ editions:
     source_url: https://ches.iacr.org/2027/
     verified: '2026-12-10'
   location: Cancún, Mexico
+  submission:
+    page_limit:
+      value: 40
+      source_url: https://ches.iacr.org/2027/papersubmission.php
+      verified: '2026-12-12'
+      basis: rules
+    double_blind:
+      value: true
+      source_url: https://ches.iacr.org/2027/papersubmission.php
+      verified: '2026-12-12'
+      basis: rules
+    rebuttal:
+      value: true
+      source_url: https://ches.iacr.org/2027/papersubmission.php
+      verified: '2026-12-12'
+      basis: rules
+    preprints_allowed:
+      value: true
+      source_url: https://ches.iacr.org/2027/papersubmission.php
+      verified: '2026-12-12'
+      basis: rules
+    open_access:
+      value: true
+      source_url: https://ches.iacr.org/2027/callforpapers.php
+      verified: '2026-12-12'
+      basis: rules

@@ -11,6 +11,48 @@ categories:
   source_url: https://secon2027.ieee-secon.org/call-papers
   verified: '2026-12-11'
   basis: cfp-topics
+themes:
+- theme: av
+  level: named
+  via:
+  - uav
+  - unmanned aerial vehicle
+  source_url: https://secon2027.ieee-secon.org/call-papers
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: st
+  level: named
+  via:
+  - smart cities
+  source_url: https://secon2027.ieee-secon.org/call-papers
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: edge
+  level: named
+  via:
+  - cyber-physical
+  - fog computing
+  - internet of things
+  - iot
+  source_url: https://secon2027.ieee-secon.org/call-papers
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: wireless
+  level: named
+  via:
+  - wireless
+  - 5g
+  - 6g
+  source_url: https://secon2027.ieee-secon.org/call-papers
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: health
+  level: named
+  via:
+  - healthcare
+  source_url: https://secon2027.ieee-secon.org/call-papers
+  verified: '2026-12-12'
+  basis: cfp-keywords
 for_codes:
 - '4606'
 core:
@@ -99,3 +141,29 @@ editions:
     due: '2027-02-15T23:59:59-12:00'
     timezone_label: AoE
   location: Lisbon, Portugal
+  submission:
+    page_limit:
+      value: 9
+      source_url: https://secon2027.ieee-secon.org/submission-guidelines
+      verified: '2026-12-12'
+      basis: rules
+    template:
+      value: ieee
+      source_url: https://secon2027.ieee-secon.org/submission-guidelines
+      verified: '2026-12-12'
+      basis: rules
+    double_blind:
+      value: true
+      source_url: https://secon2027.ieee-secon.org/call-papers
+      verified: '2026-12-12'
+      basis: rules
+    preprints_allowed:
+      value: false
+      source_url: https://secon2027.ieee-secon.org/call-papers
+      verified: '2026-12-12'
+      basis: rules
+    dual_submission_allowed:
+      value: false
+      source_url: https://secon2027.ieee-secon.org/submission-guidelines
+      verified: '2026-12-12'
+      basis: rules

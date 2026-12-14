@@ -7,6 +7,14 @@ categories:
   source_url: https://iccv.thecvf.com/Conferences/2027/CallForWorkshops
   verified: '2026-12-11'
   basis: cfp-keywords
+themes:
+- theme: av
+  level: related
+  via:
+  - computer-vision
+  source_url: https://iccv.thecvf.com/Conferences/2027/CallForWorkshops
+  verified: '2026-12-12'
+  basis: nodes
 for_codes:
 - '4603'
 core:

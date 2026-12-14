@@ -63,3 +63,24 @@ editions:
     source_url: https://sigops.org/s/conferences/hotos/2027/cfp.html
     verified: '2026-12-10'
   location: Burghausen, Bavaria, Germany
+  submission:
+    template:
+      value: acm
+      source_url: https://sigops.org/s/conferences/hotos/2027/cfp.html
+      verified: '2026-12-12'
+      basis: rules
+    double_blind:
+      value: true
+      source_url: https://sigops.org/s/conferences/hotos/2027/cfp.html
+      verified: '2026-12-12'
+      basis: rules
+    open_access:
+      value: true
+      source_url: https://sigops.org/s/conferences/hotos/2027/cfp.html
+      verified: '2026-12-12'
+      basis: rules
+    article_charge:
+      value: true
+      source_url: https://sigops.org/s/conferences/hotos/2027/cfp.html
+      verified: '2026-12-12'
+      basis: rules

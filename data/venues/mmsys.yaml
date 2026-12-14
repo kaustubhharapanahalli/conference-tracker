@@ -7,6 +7,31 @@ categories:
   source_url: https://2027.acmmmsys.org/research-track.html
   verified: '2026-12-11'
   basis: cfp-topics
+themes:
+- theme: llm
+  level: named
+  via:
+  - multimodal large language model
+  source_url: https://2027.acmmmsys.org/research-track.html
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: edge
+  level: named
+  via:
+  - cyber-physical
+  - edge computing
+  source_url: https://2027.acmmmsys.org/research-track.html
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: wireless
+  level: named
+  via:
+  - 5g
+  - 6g
+  - cellular network
+  source_url: https://2027.acmmmsys.org/research-track.html
+  verified: '2026-12-12'
+  basis: cfp-keywords
 for_codes:
 - '4606'
 - '4603'
@@ -229,6 +254,27 @@ editions:
     source_url: https://2027.acmmmsys.org/research-track.html
     verified: '2026-12-10'
   location: Ghent, Belgium
+  submission:
+    page_limit:
+      value: 10
+      source_url: https://2027.acmmmsys.org/research-track.html
+      verified: '2026-12-12'
+      basis: rules
+    references_excluded:
+      value: true
+      source_url: https://2027.acmmmsys.org/research-track.html
+      verified: '2026-12-12'
+      basis: rules
+    template:
+      value: acm
+      source_url: https://2027.acmmmsys.org/research-track.html
+      verified: '2026-12-12'
+      basis: rules
+    double_blind:
+      value: true
+      source_url: https://2027.acmmmsys.org/research-track.html
+      verified: '2026-12-12'
+      basis: rules
 - year: 2028
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/mmsys.yml
   verified: '2026-12-10'

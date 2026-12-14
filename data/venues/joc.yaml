@@ -16,3 +16,11 @@ categories:
   source_url: https://link.springer.com/journal/145/aims-and-scope
   verified: '2026-12-11'
   basis: hand
+themes:
+- theme: chain
+  level: related
+  via:
+  - applied-cryptography
+  source_url: https://link.springer.com/journal/145/aims-and-scope
+  verified: '2026-12-12'
+  basis: nodes

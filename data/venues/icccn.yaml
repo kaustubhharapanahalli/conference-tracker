@@ -2,6 +2,15 @@ id: icccn
 name: International Conference on Computer Communication and Networks
 acronym: ICCCN
 type: conference
+themes:
+- theme: edge
+  level: named
+  via:
+  - cyber-physical
+  - iot
+  source_url: https://www.icccn.org/ICCCN27/call-for-papers/index.html
+  verified: '2026-12-12'
+  basis: cfp-keywords
 for_codes:
 - '4606'
 core:
@@ -92,3 +101,19 @@ editions:
     due: '2027-04-16T23:59:59-12:00'
     timezone_label: AoE
   location: Rome, Italy
+  submission:
+    page_limit:
+      value: 9
+      source_url: https://www.icccn.org/ICCCN27/call-for-papers/index.html
+      verified: '2026-12-12'
+      basis: rules
+    double_blind:
+      value: false
+      source_url: https://www.icccn.org/ICCCN27/call-for-papers/index.html
+      verified: '2026-12-12'
+      basis: rules
+    dual_submission_allowed:
+      value: false
+      source_url: https://www.icccn.org/ICCCN27/call-for-papers/author-information/index.html
+      verified: '2026-12-12'
+      basis: rules

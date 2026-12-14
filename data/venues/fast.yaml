@@ -11,6 +11,14 @@ categories:
   source_url: https://www.usenix.org/conference/fast28/call-for-papers
   verified: '2026-12-11'
   basis: cfp-topics
+themes:
+- theme: mlsys
+  level: related
+  via:
+  - computer-architecture
+  source_url: https://www.usenix.org/conference/fast28/call-for-papers
+  verified: '2026-12-12'
+  basis: nodes
 for_codes:
 - '4605'
 core:
@@ -192,3 +200,19 @@ editions:
     source_url: https://www.usenix.org/conference/fast28/call-for-papers
     verified: '2026-12-10'
   location: Seattle, WA, USA
+  submission:
+    page_limit:
+      value: 6
+      source_url: https://www.usenix.org/conference/fast28/call-for-papers
+      verified: '2026-12-12'
+      basis: rules
+    rebuttal:
+      value: true
+      source_url: https://www.usenix.org/conference/fast28/call-for-papers
+      verified: '2026-12-12'
+      basis: rules
+    preprints_allowed:
+      value: true
+      source_url: https://www.usenix.org/conference/fast28/call-for-papers
+      verified: '2026-12-12'
+      basis: rules

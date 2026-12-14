@@ -128,3 +128,14 @@ editions:
     source_url: https://ecai2027.org/
     verified: '2026-12-10'
   location: Athens, Greece
+  submission:
+    double_blind:
+      value: false
+      source_url: https://ecai2027.org/calls/pais-track.html
+      verified: '2026-12-12'
+      basis: rules
+    dual_submission_allowed:
+      value: false
+      source_url: https://ecai2027.org/calls/pais-track.html
+      verified: '2026-12-12'
+      basis: rules

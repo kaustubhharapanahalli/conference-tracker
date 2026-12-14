@@ -19,6 +19,35 @@ categories:
   source_url: https://acns2027.isg.rhul.ac.uk/calls/papers
   verified: '2026-12-11'
   basis: cfp-topics
+themes:
+- theme: trust
+  level: related
+  via:
+  - privacy
+  source_url: https://acns2027.isg.rhul.ac.uk/calls/papers
+  verified: '2026-12-12'
+  basis: nodes
+- theme: edge
+  level: named
+  via:
+  - internet of things
+  source_url: https://acns2027.isg.rhul.ac.uk/calls/papers
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: wireless
+  level: named
+  via:
+  - wireless
+  source_url: https://acns2027.isg.rhul.ac.uk/calls/papers
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: chain
+  level: named
+  via:
+  - blockchain
+  source_url: https://acns2027.isg.rhul.ac.uk/calls/papers
+  verified: '2026-12-12'
+  basis: cfp-keywords
 for_codes:
 - '4604'
 core:
@@ -166,3 +195,14 @@ editions:
     due: '2027-03-25T23:59:59-12:00'
     timezone_label: AoE
   location: Royal Holloway, Egham, UK
+  submission:
+    page_limit:
+      value: 20
+      source_url: https://acns2027.isg.rhul.ac.uk/calls/papers
+      verified: '2026-12-12'
+      basis: rules
+    template:
+      value: lncs
+      source_url: https://acns2027.isg.rhul.ac.uk/calls/papers
+      verified: '2026-12-12'
+      basis: rules

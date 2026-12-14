@@ -11,6 +11,36 @@ categories:
   source_url: https://sites.google.com/di.uniroma1.it/esorics2026/call-for/papers
   verified: '2026-12-11'
   basis: cfp-topics
+themes:
+- theme: st
+  level: named
+  via:
+  - location-based service
+  source_url: https://sites.google.com/di.uniroma1.it/esorics2026/call-for/papers
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: graphs
+  level: named
+  via:
+  - social network
+  source_url: https://sites.google.com/di.uniroma1.it/esorics2026/call-for/papers
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: edge
+  level: named
+  via:
+  - iot
+  - cyber-physical
+  source_url: https://sites.google.com/di.uniroma1.it/esorics2026/call-for/papers
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: wireless
+  level: named
+  via:
+  - wireless
+  source_url: https://sites.google.com/di.uniroma1.it/esorics2026/call-for/papers
+  verified: '2026-12-12'
+  basis: cfp-keywords
 for_codes:
 - '4604'
 core:
@@ -158,6 +188,27 @@ editions:
     accepted: 130
     source_url: https://link.springer.com/book/9783032386915
     via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SC/esorics.yml
+  submission:
+    references_excluded:
+      value: true
+      source_url: https://sites.google.com/di.uniroma1.it/esorics2026/call-for/papers
+      verified: '2026-12-12'
+      basis: rules
+    template:
+      value: lncs
+      source_url: https://sites.google.com/di.uniroma1.it/esorics2026/call-for/papers
+      verified: '2026-12-12'
+      basis: rules
+    double_blind:
+      value: false
+      source_url: https://sites.google.com/di.uniroma1.it/esorics2026/call-for/papers
+      verified: '2026-12-12'
+      basis: rules
+    dual_submission_allowed:
+      value: false
+      source_url: https://sites.google.com/di.uniroma1.it/esorics2026/call-for/papers
+      verified: '2026-12-12'
+      basis: rules
 - year: 2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/esorics.yml
   verified: '2026-12-10'

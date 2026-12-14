@@ -7,6 +7,14 @@ categories:
   source_url: https://conf.researchr.org/track/CC-2027/CC-2027-research-papers
   verified: '2026-12-11'
   basis: cfp-topics
+themes:
+- theme: mlsys
+  level: named
+  via:
+  - accelerator
+  source_url: https://conf.researchr.org/track/CC-2027/CC-2027-research-papers
+  verified: '2026-12-12'
+  basis: cfp-keywords
 for_codes:
 - '4606'
 core:
@@ -38,6 +46,42 @@ editions:
     due: '2027-01-20T23:59:59-12:00'
     timezone_label: AoE
   location: Salt Lake City, Utah, USA
+  submission:
+    page_limit:
+      value: 10
+      source_url: https://conf.researchr.org/track/CC-2027/CC-2027-research-papers
+      verified: '2026-12-12'
+      basis: rules
+    references_excluded:
+      value: true
+      source_url: https://conf.researchr.org/track/CC-2027/CC-2027-research-papers
+      verified: '2026-12-12'
+      basis: rules
+    template:
+      value: acm
+      source_url: https://conf.researchr.org/track/CC-2027/CC-2027-research-papers
+      verified: '2026-12-12'
+      basis: rules
+    double_blind:
+      value: true
+      source_url: https://conf.researchr.org/track/CC-2027/CC-2027-research-papers
+      verified: '2026-12-12'
+      basis: rules
+    rebuttal:
+      value: true
+      source_url: https://conf.researchr.org/track/CC-2027/CC-2027-research-papers
+      verified: '2026-12-12'
+      basis: rules
+    open_access:
+      value: true
+      source_url: https://conf.researchr.org/track/CC-2027/CC-2027-research-papers
+      verified: '2026-12-12'
+      basis: rules
+    article_charge:
+      value: true
+      source_url: https://conf.researchr.org/track/CC-2027/CC-2027-research-papers
+      verified: '2026-12-12'
+      basis: rules
 - year: 2028
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/cc.yml
   verified: '2026-12-10'

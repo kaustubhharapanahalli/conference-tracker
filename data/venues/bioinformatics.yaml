@@ -12,3 +12,11 @@ categories:
   source_url: https://academic.oup.com/bioinformatics/pages/about
   verified: '2026-12-11'
   basis: hand
+themes:
+- theme: health
+  level: named
+  via:
+  - bioinformatics
+  source_url: https://academic.oup.com/bioinformatics/pages/about
+  verified: '2026-12-12'
+  basis: nodes

@@ -7,6 +7,23 @@ categories:
   source_url: https://swc-ieee-2026.github.io/swc/
   verified: '2026-12-11'
   basis: cfp-keywords
+themes:
+- theme: av
+  level: related
+  via:
+  - cyber-physical-iot
+  - embedded-real-time
+  source_url: https://swc-ieee-2026.github.io/swc/
+  verified: '2026-12-12'
+  basis: nodes
+- theme: edge
+  level: named
+  via:
+  - iot
+  - cyber-physical
+  source_url: https://swc-ieee-2026.github.io/swc/
+  verified: '2026-12-12'
+  basis: cfp-keywords
 for_codes:
 - '4606'
 - '4608'
@@ -58,6 +75,12 @@ editions:
     due: '2026-05-31T23:59:59+02:00'
     timezone_label: UTC+2
   location: Rende, Italy
+  submission:
+    template:
+      value: ieee
+      source_url: https://swc-ieee-2026.github.io/swc/
+      verified: '2026-12-12'
+      basis: rules
 - year: 2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/HI/uic.yml
   verified: '2026-12-10'

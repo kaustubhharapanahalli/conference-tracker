@@ -7,6 +7,22 @@ categories:
   source_url: https://roboticsconference.org/information/cfp/
   verified: '2026-12-11'
   basis: cfp-keywords
+themes:
+- theme: av
+  level: related
+  via:
+  - robotics
+  source_url: https://roboticsconference.org/information/cfp/
+  verified: '2026-12-12'
+  basis: nodes
+- theme: robots
+  level: named
+  via:
+  - robotics
+  - robot
+  source_url: https://roboticsconference.org/information/cfp/
+  verified: '2026-12-12'
+  basis: cfp-keywords
 for_codes:
 - CSE
 core:
@@ -111,6 +127,27 @@ editions:
     due: '2027-04-30T23:59:59-12:00'
     timezone_label: AoE
   location: Athens, Greece
+  submission:
+    references_excluded:
+      value: true
+      source_url: https://roboticsconference.org/information/cfp/
+      verified: '2026-12-12'
+      basis: rules
+    double_blind:
+      value: true
+      source_url: https://roboticsconference.org/information/cfp/
+      verified: '2026-12-12'
+      basis: rules
+    rebuttal:
+      value: true
+      source_url: https://roboticsconference.org/information/cfp/
+      verified: '2026-12-12'
+      basis: rules
+    dual_submission_allowed:
+      value: false
+      source_url: https://roboticsconference.org/information/cfp/
+      verified: '2026-12-12'
+      basis: rules
 - year: 2028
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/rss.yml
   verified: '2026-12-10'

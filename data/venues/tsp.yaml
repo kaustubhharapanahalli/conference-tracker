@@ -12,3 +12,11 @@ categories:
   source_url: https://signalprocessingsociety.org/publications-resources/ieee-transactions-signal-processing
   verified: '2026-12-11'
   basis: hand
+themes:
+- theme: wireless
+  level: related
+  via:
+  - signal-processing
+  source_url: https://signalprocessingsociety.org/publications-resources/ieee-transactions-signal-processing
+  verified: '2026-12-12'
+  basis: nodes

@@ -7,6 +7,56 @@ categories:
   source_url: https://2026.rtss.org/submissions/cfp/
   verified: '2026-12-11'
   basis: cfp-keywords
+themes:
+- theme: av
+  level: related
+  via:
+  - cyber-physical-iot
+  - embedded-real-time
+  source_url: https://2026.rtss.org/submissions/cfp/
+  verified: '2026-12-12'
+  basis: nodes
+- theme: trust
+  level: named
+  via:
+  - ai safety
+  - explainability
+  source_url: https://2026.rtss.org/submissions/cfp/
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: edge
+  level: named
+  via:
+  - iot
+  - cyber-physical
+  - edge computing
+  - embedded system
+  source_url: https://2026.rtss.org/submissions/cfp/
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: wireless
+  level: named
+  via:
+  - 5g
+  - 6g
+  source_url: https://2026.rtss.org/submissions/cfp/
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: mlsys
+  level: named
+  via:
+  - accelerator
+  - fpga
+  source_url: https://2026.rtss.org/submissions/cfp/
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: health
+  level: named
+  via:
+  - healthcare
+  source_url: https://2026.rtss.org/submissions/cfp/
+  verified: '2026-12-12'
+  basis: cfp-keywords
 for_codes:
 - '4606'
 core:
@@ -110,6 +160,17 @@ editions:
     source_url: http://2026.rtss.org/
     verified: '2026-12-10'
   location: Yokohama, Japan
+  submission:
+    double_blind:
+      value: true
+      source_url: https://2026.rtss.org/submissions/cfp/
+      verified: '2026-12-12'
+      basis: rules
+    rebuttal:
+      value: true
+      source_url: https://2026.rtss.org/submissions/dates/
+      verified: '2026-12-12'
+      basis: rules
 - year: 2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/MX/rtss.yml
   verified: '2026-12-10'

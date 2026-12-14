@@ -16,6 +16,28 @@ categories:
   source_url: https://greensys-org.github.io/workshop/call-for-papers/
   verified: '2026-12-11'
   basis: hand
+themes:
+- theme: edge
+  level: named
+  via:
+  - edge device
+  source_url: https://greensys-org.github.io/workshop/call-for-papers/
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: mlsys
+  level: named
+  via:
+  - data center
+  source_url: https://greensys-org.github.io/workshop/call-for-papers/
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: chain
+  level: related
+  via:
+  - distributed-systems
+  source_url: https://greensys-org.github.io/workshop/call-for-papers/
+  verified: '2026-12-12'
+  basis: nodes
 editions:
 - year: 2027
   url: https://greensys-org.github.io/workshop/

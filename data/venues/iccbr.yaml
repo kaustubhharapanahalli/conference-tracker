@@ -6,6 +6,25 @@ homepage:
   url: http://www.iccbr.org/
   source_url: https://www.wikidata.org/entity/Q105693004
   verified: '2026-12-10'
+themes:
+- theme: robots
+  level: named
+  via:
+  - robot
+  - robotics
+  source_url: https://2026.iccbr.org/call-for-papers/
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: llm
+  level: named
+  via:
+  - generative ai
+  - large language model
+  - llm
+  - retrieval augmented generation
+  source_url: https://2026.iccbr.org/call-for-papers/
+  verified: '2026-12-12'
+  basis: cfp-keywords
 for_codes:
 - '4602'
 core:
@@ -120,6 +139,22 @@ editions:
     accepted: 36
     source_url: https://link.springer.com/content/pdf/bfm:978-3-032-33865-5/1
     via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/AI/iccbr.yml
+  submission:
+    page_limit:
+      value: 14
+      source_url: https://2026.iccbr.org/call-for-papers/
+      verified: '2026-12-12'
+      basis: rules
+    template:
+      value: lncs
+      source_url: https://2026.iccbr.org/call-for-papers/
+      verified: '2026-12-12'
+      basis: rules
+    double_blind:
+      value: false
+      source_url: https://2026.iccbr.org/call-for-papers/
+      verified: '2026-12-12'
+      basis: rules
 - year: 2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/iccbr.yml
   verified: '2026-12-10'

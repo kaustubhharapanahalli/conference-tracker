@@ -15,6 +15,29 @@ categories:
   source_url: https://www.systor.org/2026/cfp/
   verified: '2026-12-11'
   basis: cfp-topics
+themes:
+- theme: wireless
+  level: named
+  via:
+  - wireless
+  source_url: https://www.systor.org/2026/cfp/
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: mlsys
+  level: named
+  via:
+  - data center
+  - workload characterization
+  source_url: https://www.systor.org/2026/cfp/
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: chain
+  level: named
+  via:
+  - peer-to-peer
+  source_url: https://www.systor.org/2026/cfp/
+  verified: '2026-12-12'
+  basis: cfp-keywords
 for_codes:
 - '4606'
 - '4605'
@@ -95,6 +118,42 @@ editions:
     due: '2026-05-25T23:59:59-12:00'
     timezone_label: AoE
   location: Virtual
+  submission:
+    references_excluded:
+      value: true
+      source_url: https://www.systor.org/2026/cfp/
+      verified: '2026-12-12'
+      basis: rules
+    template:
+      value: acm
+      source_url: https://www.systor.org/2026/cfp/
+      verified: '2026-12-12'
+      basis: rules
+    double_blind:
+      value: true
+      source_url: https://www.systor.org/2026/cfp/
+      verified: '2026-12-12'
+      basis: rules
+    preprints_allowed:
+      value: true
+      source_url: https://www.systor.org/2026/cfp/
+      verified: '2026-12-12'
+      basis: rules
+    dual_submission_allowed:
+      value: false
+      source_url: https://www.systor.org/2026/cfp/
+      verified: '2026-12-12'
+      basis: rules
+    open_access:
+      value: true
+      source_url: https://www.systor.org/2026/cfp/
+      verified: '2026-12-12'
+      basis: rules
+    article_charge:
+      value: true
+      source_url: https://www.systor.org/2026/cfp/
+      verified: '2026-12-12'
+      basis: rules
 - year: 2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/systor.yml
   verified: '2026-12-10'

@@ -15,6 +15,24 @@ categories:
   source_url: https://hpcclab.org/?page_id=1886
   verified: '2026-12-11'
   basis: cfp-keywords
+themes:
+- theme: mlsys
+  level: named
+  via:
+  - accelerator
+  - data center
+  - serverless
+  - workload characterization
+  source_url: https://hpcclab.org/?page_id=1886
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: chain
+  level: related
+  via:
+  - distributed-systems
+  source_url: https://hpcclab.org/?page_id=1886
+  verified: '2026-12-12'
+  basis: nodes
 for_codes:
 - '4606'
 core:
@@ -122,6 +140,22 @@ editions:
     due: '2027-02-01T23:59:59-12:00'
     timezone_label: AoE
   location: Dallas-Fort Worth, Texas, USA
+  submission:
+    template:
+      value: ieee
+      source_url: https://hpcclab.org/?page_id=1886
+      verified: '2026-12-12'
+      basis: rules
+    double_blind:
+      value: true
+      source_url: https://hpcclab.org/?page_id=1886
+      verified: '2026-12-12'
+      basis: rules
+    dual_submission_allowed:
+      value: false
+      source_url: https://hpcclab.org/?page_id=1886
+      verified: '2026-12-12'
+      basis: rules
 - year: 2028
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/ccgrid.yml
   verified: '2026-12-10'

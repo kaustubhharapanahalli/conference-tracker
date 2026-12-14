@@ -11,6 +11,14 @@ categories:
   source_url: https://conf.researchr.org/track/cain-2027/cain-2027-call-for-papers
   verified: '2026-12-11'
   basis: cfp-topics
+themes:
+- theme: llm
+  level: named
+  via:
+  - generative ai
+  source_url: https://conf.researchr.org/track/cain-2027/cain-2027-call-for-papers
+  verified: '2026-12-12'
+  basis: cfp-keywords
 for_codes:
 - '4612'
 core:

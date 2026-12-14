@@ -112,3 +112,19 @@ editions:
     due: '2027-04-30T23:59:59-12:00'
     timezone_label: AoE
   location: Winnipeg, Canada
+  submission:
+    references_excluded:
+      value: true
+      source_url: https://conferences.graphicsinterface.org/2027/submissions/
+      verified: '2026-12-12'
+      basis: rules
+    double_blind:
+      value: false
+      source_url: https://conferences.graphicsinterface.org/2027/submissions/
+      verified: '2026-12-12'
+      basis: rules
+    article_charge:
+      value: false
+      source_url: https://conferences.graphicsinterface.org/2027/submissions/
+      verified: '2026-12-12'
+      basis: rules

@@ -7,6 +7,15 @@ categories:
   source_url: https://mmm2027.net/call_for_submissions.html
   verified: '2026-12-11'
   basis: cfp-topics
+themes:
+- theme: health
+  level: named
+  via:
+  - medical
+  - medicine
+  source_url: https://mmm2027.net/call_for_submissions.html
+  verified: '2026-12-12'
+  basis: cfp-keywords
 for_codes:
 - '4603'
 core:

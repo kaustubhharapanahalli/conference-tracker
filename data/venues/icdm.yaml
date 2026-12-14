@@ -11,6 +11,22 @@ categories:
   source_url: https://icdm2027-website.onrender.com/cfp/
   verified: '2026-12-11'
   basis: cfp-keywords
+themes:
+- theme: st
+  level: related
+  via:
+  - data-mining
+  source_url: https://icdm2027-website.onrender.com/cfp/
+  verified: '2026-12-12'
+  basis: nodes
+- theme: graphs
+  level: named
+  via:
+  - graph mining
+  - knowledge graph
+  source_url: https://icdm2027-website.onrender.com/cfp/
+  verified: '2026-12-12'
+  basis: cfp-keywords
 for_codes:
 - '4605'
 - '4611'
@@ -144,3 +160,29 @@ editions:
     source_url: https://icdm2027-website.onrender.com/
     verified: '2026-12-10'
   location: Brisbane, Australia
+  submission:
+    page_limit:
+      value: 10
+      source_url: https://icdm2027-website.onrender.com/cfp/
+      verified: '2026-12-12'
+      basis: rules
+    references_excluded:
+      value: false
+      source_url: https://icdm2027-website.onrender.com/cfp/
+      verified: '2026-12-12'
+      basis: rules
+    template:
+      value: ieee
+      source_url: https://icdm2027-website.onrender.com/cfp/
+      verified: '2026-12-12'
+      basis: rules
+    double_blind:
+      value: true
+      source_url: https://icdm2027-website.onrender.com/cfp/
+      verified: '2026-12-12'
+      basis: rules
+    dual_submission_allowed:
+      value: false
+      source_url: https://icdm2027-website.onrender.com/cfp/
+      verified: '2026-12-12'
+      basis: rules

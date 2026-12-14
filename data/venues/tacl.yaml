@@ -12,6 +12,14 @@ categories:
   source_url: https://transacl.org/index.php/tacl/about/submissions
   verified: '2026-12-11'
   basis: hand
+themes:
+- theme: llm
+  level: related
+  via:
+  - nlp
+  source_url: https://transacl.org/index.php/tacl/about/submissions
+  verified: '2026-12-12'
+  basis: nodes
 journal:
   rolling: false
   source_url: https://transacl.org/index.php/tacl/about/submissions

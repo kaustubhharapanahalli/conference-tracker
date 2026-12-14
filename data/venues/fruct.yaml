@@ -15,6 +15,57 @@ categories:
   source_url: https://fruct.org/conferences/41/call-for-participation
   verified: '2026-12-11'
   basis: cfp-topics
+themes:
+- theme: robots
+  level: named
+  via:
+  - robotics
+  source_url: https://fruct.org/conferences/41/call-for-participation
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: st
+  level: named
+  via:
+  - location-based service
+  source_url: https://fruct.org/conferences/41/call-for-participation
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: graphs
+  level: related
+  via:
+  - web-social
+  source_url: https://fruct.org/conferences/41/call-for-participation
+  verified: '2026-12-12'
+  basis: nodes
+- theme: edge
+  level: named
+  via:
+  - internet of things
+  source_url: https://fruct.org/conferences/41/call-for-participation
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: wireless
+  level: named
+  via:
+  - 5g
+  - wireless
+  source_url: https://fruct.org/conferences/41/call-for-participation
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: chain
+  level: named
+  via:
+  - blockchain
+  source_url: https://fruct.org/conferences/41/call-for-participation
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: edu
+  level: named
+  via:
+  - computer science education
+  source_url: https://fruct.org/conferences/41/call-for-participation
+  verified: '2026-12-12'
+  basis: cfp-keywords
 for_codes:
 - '4606'
 - '4613'

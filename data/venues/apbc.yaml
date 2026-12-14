@@ -7,6 +7,17 @@ categories:
   source_url: https://www.apbc2026.com/submission/call-for-papers
   verified: '2026-12-11'
   basis: cfp-keywords
+themes:
+- theme: health
+  level: named
+  via:
+  - bioinformatics
+  - computational biology
+  - biomedical
+  - genomics
+  source_url: https://www.apbc2026.com/submission/call-for-papers
+  verified: '2026-12-12'
+  basis: cfp-keywords
 for_codes:
 - '4601'
 core:

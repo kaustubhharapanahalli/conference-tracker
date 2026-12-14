@@ -11,6 +11,37 @@ categories:
   source_url: https://2027.ieeeicip.org/call-for-papers/
   verified: '2026-12-11'
   basis: cfp-topics
+themes:
+- theme: av
+  level: related
+  via:
+  - computer-vision
+  source_url: https://2027.ieeeicip.org/call-for-papers/
+  verified: '2026-12-12'
+  basis: nodes
+- theme: trust
+  level: named
+  via:
+  - explainable ai
+  - trustworthy ai
+  source_url: https://2027.ieeeicip.org/call-for-papers/
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: health
+  level: named
+  via:
+  - biomedical
+  - public health
+  source_url: https://2027.ieeeicip.org/call-for-papers/
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: data-sets
+  level: named
+  via:
+  - datasets and benchmarks
+  source_url: https://2027.ieeeicip.org/call-for-papers/
+  verified: '2026-12-12'
+  basis: cfp-keywords
 for_codes:
 - '4603'
 core:
@@ -118,3 +149,24 @@ editions:
     due: '2027-08-06T23:59:59-12:00'
     timezone_label: AoE
   location: Singapore
+  submission:
+    double_blind:
+      value: true
+      source_url: https://2027.ieeeicip.org/call-for-papers/
+      verified: '2026-12-12'
+      basis: rules
+    rebuttal:
+      value: true
+      source_url: https://2027.ieeeicip.org/call-for-papers/
+      verified: '2026-12-12'
+      basis: rules
+    open_access:
+      value: true
+      source_url: https://2027.ieeeicip.org/call-for-papers/
+      verified: '2026-12-12'
+      basis: rules
+    article_charge:
+      value: true
+      source_url: https://2027.ieeeicip.org/call-for-papers/
+      verified: '2026-12-12'
+      basis: rules

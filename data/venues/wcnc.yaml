@@ -11,6 +11,56 @@ categories:
   source_url: https://wcnc2027.ieee-wcnc.org/authors/call-papers
   verified: '2026-12-11'
   basis: cfp-topics
+themes:
+- theme: av
+  level: named
+  via:
+  - connected vehicle
+  - uav
+  source_url: https://wcnc2027.ieee-wcnc.org/authors/call-papers
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: llm
+  level: named
+  via:
+  - generative ai
+  - generative model
+  - large language model
+  source_url: https://wcnc2027.ieee-wcnc.org/authors/call-papers
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: edge
+  level: named
+  via:
+  - iot
+  - edge computing
+  source_url: https://wcnc2027.ieee-wcnc.org/authors/call-papers
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: wireless
+  level: named
+  via:
+  - wireless communication
+  - wireless
+  - wireless network
+  - 5g
+  source_url: https://wcnc2027.ieee-wcnc.org/authors/call-papers
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: health
+  level: named
+  via:
+  - mobile health
+  source_url: https://wcnc2027.ieee-wcnc.org/authors/call-papers
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: chain
+  level: named
+  via:
+  - blockchain
+  source_url: https://wcnc2027.ieee-wcnc.org/authors/call-papers
+  verified: '2026-12-12'
+  basis: cfp-keywords
 for_codes:
 - '4606'
 core:
@@ -99,6 +149,17 @@ editions:
     due: '2026-09-15T23:59:59-12:00'
     timezone_label: AoE
   location: Panama City, Panama
+  submission:
+    template:
+      value: ieee
+      source_url: https://wcnc2027.ieee-wcnc.org/authors/submission-guidelines
+      verified: '2026-12-12'
+      basis: rules
+    dual_submission_allowed:
+      value: false
+      source_url: https://wcnc2027.ieee-wcnc.org/authors/submission-guidelines
+      verified: '2026-12-12'
+      basis: rules
 - year: 2028
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/wcnc.yml
   verified: '2026-12-10'

@@ -148,3 +148,34 @@ editions:
     source_url: https://icml.cc/Conferences/2027/CallForPapers
     verified: '2026-12-10'
   location: Riocentro, Rio de Janeiro, Brazil
+  submission:
+    page_limit:
+      value: 8
+      source_url: https://icml.cc/Conferences/2027/AuthorInstructions
+      verified: '2026-12-12'
+      basis: rules
+    references_excluded:
+      value: true
+      source_url: https://icml.cc/Conferences/2027/CallForPapers
+      verified: '2026-12-12'
+      basis: rules
+    double_blind:
+      value: true
+      source_url: https://icml.cc/Conferences/2027/CallForPapers
+      verified: '2026-12-12'
+      basis: rules
+    rebuttal:
+      value: true
+      source_url: https://icml.cc/Conferences/2027/AuthorInstructions
+      verified: '2026-12-12'
+      basis: rules
+    preprints_allowed:
+      value: true
+      source_url: https://icml.cc/Conferences/2027/CallForPapers
+      verified: '2026-12-12'
+      basis: rules
+    dual_submission_allowed:
+      value: false
+      source_url: https://icml.cc/Conferences/2027/CallForPapers
+      verified: '2026-12-12'
+      basis: rules

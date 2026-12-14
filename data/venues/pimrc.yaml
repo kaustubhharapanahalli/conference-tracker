@@ -11,6 +11,42 @@ categories:
   source_url: https://pimrc2026.ieee-pimrc.org/call-papers
   verified: '2026-12-11'
   basis: cfp-topics
+themes:
+- theme: av
+  level: named
+  via:
+  - connected vehicle
+  - uav
+  source_url: https://pimrc2026.ieee-pimrc.org/call-papers
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: st
+  level: named
+  via:
+  - sensor network
+  source_url: https://pimrc2026.ieee-pimrc.org/call-papers
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: edge
+  level: named
+  via:
+  - sensor network
+  - fog computing
+  - internet of things
+  - iot
+  source_url: https://pimrc2026.ieee-pimrc.org/call-papers
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: wireless
+  level: named
+  via:
+  - wireless
+  - mimo
+  - wireless network
+  - 6g
+  source_url: https://pimrc2026.ieee-pimrc.org/call-papers
+  verified: '2026-12-12'
+  basis: cfp-keywords
 for_codes:
 - '4606'
 core:

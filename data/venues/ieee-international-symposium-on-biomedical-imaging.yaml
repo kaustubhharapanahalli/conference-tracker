@@ -7,6 +7,14 @@ categories:
   source_url: https://biomedicalimaging.org/2027/
   verified: '2026-12-11'
   basis: hand
+themes:
+- theme: health
+  level: named
+  via:
+  - biomedical
+  source_url: https://biomedicalimaging.org/2027/call-for-reviewers/
+  verified: '2026-12-12'
+  basis: cfp-keywords
 for_codes:
 - 0903
 core:

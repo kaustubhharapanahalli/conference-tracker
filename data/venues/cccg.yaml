@@ -99,6 +99,22 @@ editions:
     accepted: 50
     source_url: https://drive.google.com/file/d/1M9pgpm5fKLCY0QVYJPiVnQM--ReVsrVV/view
     via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/CG/cccg.yml
+  submission:
+    references_excluded:
+      value: true
+      source_url: https://sites.google.com/view/cccg-2026/call-for-papers
+      verified: '2026-12-12'
+      basis: rules
+    double_blind:
+      value: true
+      source_url: https://sites.google.com/view/cccg-2026/call-for-papers
+      verified: '2026-12-12'
+      basis: rules
+    dual_submission_allowed:
+      value: false
+      source_url: https://sites.google.com/view/cccg-2026/call-for-papers
+      verified: '2026-12-12'
+      basis: rules
 - year: 2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/cccg.yml
   verified: '2026-12-10'

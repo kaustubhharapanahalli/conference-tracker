@@ -130,6 +130,22 @@ editions:
     accepted: 62
     source_url: https://doi.org/10.4230/LIPIcs.CP.2026.0
     via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/cp.yml
+  submission:
+    double_blind:
+      value: true
+      source_url: https://cp2026.a4cp.org/cfp.html
+      verified: '2026-12-12'
+      basis: rules
+    rebuttal:
+      value: true
+      source_url: https://cp2026.a4cp.org/cfp.html
+      verified: '2026-12-12'
+      basis: rules
+    preprints_allowed:
+      value: true
+      source_url: https://cp2026.a4cp.org/cfp.html
+      verified: '2026-12-12'
+      basis: rules
 - year: 2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/cp.yml
   verified: '2026-12-10'

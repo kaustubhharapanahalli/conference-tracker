@@ -19,6 +19,70 @@ categories:
   source_url: https://www.sigmobile.org/mobicom/2027/cfp.html
   verified: '2026-12-11'
   basis: cfp-topics
+themes:
+- theme: av
+  level: related
+  via:
+  - wireless-mobile
+  source_url: https://www.sigmobile.org/mobicom/2027/cfp.html
+  verified: '2026-12-12'
+  basis: nodes
+- theme: robots
+  level: named
+  via:
+  - embodied ai
+  - robotic
+  source_url: https://www.sigmobile.org/mobicom/2027/cfp.html
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: llm
+  level: named
+  via:
+  - foundation model
+  source_url: https://www.sigmobile.org/mobicom/2027/cfp.html
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: st
+  level: named
+  via:
+  - smart cities
+  source_url: https://www.sigmobile.org/mobicom/2027/cfp.html
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: graphs
+  level: related
+  via:
+  - web-social
+  source_url: https://www.sigmobile.org/mobicom/2027/cfp.html
+  verified: '2026-12-12'
+  basis: nodes
+- theme: edge
+  level: named
+  via:
+  - edge ai
+  - edge computing
+  - iot
+  source_url: https://www.sigmobile.org/mobicom/2027/cfp.html
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: wireless
+  level: named
+  via:
+  - wireless
+  - mmwave
+  - mobile network
+  - wireless communication
+  source_url: https://www.sigmobile.org/mobicom/2027/cfp.html
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: health
+  level: named
+  via:
+  - medical
+  - mobile health
+  source_url: https://www.sigmobile.org/mobicom/2027/cfp.html
+  verified: '2026-12-12'
+  basis: cfp-keywords
 for_codes:
 - '4606'
 core:
@@ -209,6 +273,37 @@ editions:
     timezone_label: AoE
     source_url: https://www.sigmobile.org/mobicom/2027/cfp.html
     verified: '2026-12-10'
+  submission:
+    page_limit:
+      value: 12
+      source_url: https://www.sigmobile.org/mobicom/2027/cfp.html
+      verified: '2026-12-12'
+      basis: rules
+    double_blind:
+      value: true
+      source_url: https://www.sigmobile.org/mobicom/2027/cfp.html
+      verified: '2026-12-12'
+      basis: rules
+    rebuttal:
+      value: true
+      source_url: https://www.sigmobile.org/mobicom/2027/cfp.html
+      verified: '2026-12-12'
+      basis: rules
+    dual_submission_allowed:
+      value: false
+      source_url: https://www.sigmobile.org/mobicom/2027/cfp.html
+      verified: '2026-12-12'
+      basis: rules
+    open_access:
+      value: true
+      source_url: https://www.sigmobile.org/mobicom/2027/cfp.html
+      verified: '2026-12-12'
+      basis: rules
+    article_charge:
+      value: true
+      source_url: https://www.sigmobile.org/mobicom/2027/cfp.html
+      verified: '2026-12-12'
+      basis: rules
 - year: 2028
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/mobicom.yml
   verified: '2026-12-10'

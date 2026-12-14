@@ -15,6 +15,45 @@ categories:
   source_url: https://sp2027.ieee-security.org/cfpapers.html
   verified: '2026-12-11'
   basis: cfp-topics
+themes:
+- theme: llm
+  level: named
+  via:
+  - generative ai
+  - generative model
+  source_url: https://sp2027.ieee-security.org/cfpapers.html
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: edge
+  level: named
+  via:
+  - cyber-physical
+  - embedded system
+  source_url: https://sp2027.ieee-security.org/cfpapers.html
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: wireless
+  level: named
+  via:
+  - wireless
+  source_url: https://sp2027.ieee-security.org/cfpapers.html
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: mlsys
+  level: named
+  via:
+  - ml systems
+  source_url: https://sp2027.ieee-security.org/cfpapers.html
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: chain
+  level: named
+  via:
+  - blockchain
+  - distributed ledger
+  source_url: https://sp2027.ieee-security.org/cfpapers.html
+  verified: '2026-12-12'
+  basis: cfp-keywords
 for_codes:
 - '4604'
 core:
@@ -222,6 +261,32 @@ editions:
     source_url: https://sp2027.ieee-security.org/cfpapers.html
     verified: '2026-12-10'
   location: MONTREAL, CANADA
+  submission:
+    references_excluded:
+      value: true
+      source_url: https://sp2027.ieee-security.org/cfpapers.html
+      verified: '2026-12-12'
+      basis: rules
+    template:
+      value: ieee
+      source_url: https://sp2027.ieee-security.org/cfpapers.html
+      verified: '2026-12-12'
+      basis: rules
+    rebuttal:
+      value: true
+      source_url: https://sp2027.ieee-security.org/cfpapers.html
+      verified: '2026-12-12'
+      basis: rules
+    preprints_allowed:
+      value: true
+      source_url: https://sp2027.ieee-security.org/cfpapers.html
+      verified: '2026-12-12'
+      basis: rules
+    open_access:
+      value: true
+      source_url: https://sp2027.ieee-security.org/cfpapers.html
+      verified: '2026-12-12'
+      basis: rules
 - year: 2028
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/sp.yml
   verified: '2026-12-10'

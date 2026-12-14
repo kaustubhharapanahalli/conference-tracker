@@ -158,6 +158,22 @@ editions:
     due: '2027-03-17T11:59:59+00:00'
     timezone_label: UTC
   location: Baltimore, MD, USA
+  submission:
+    references_excluded:
+      value: true
+      source_url: https://www.usenix.org/conference/osdi27/call-for-papers
+      verified: '2026-12-12'
+      basis: rules
+    double_blind:
+      value: true
+      source_url: https://www.usenix.org/conference/osdi27/call-for-papers
+      verified: '2026-12-12'
+      basis: rules
+    preprints_allowed:
+      value: true
+      source_url: https://www.usenix.org/conference/osdi27/call-for-papers
+      verified: '2026-12-12'
+      basis: rules
 - year: 2028
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/osdi.yml
   verified: '2026-12-10'

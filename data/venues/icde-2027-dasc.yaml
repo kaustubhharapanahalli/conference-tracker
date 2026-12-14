@@ -16,6 +16,30 @@ categories:
   source_url: https://dasc2027.wordpress.com/call-for-papers/
   verified: '2026-12-11'
   basis: hand
+themes:
+- theme: av
+  level: named
+  via:
+  - intelligent-transportation
+  source_url: https://dasc2027.wordpress.com/call-for-papers/
+  verified: '2026-12-12'
+  basis: nodes
+- theme: llm
+  level: named
+  via:
+  - foundation model
+  - llm
+  source_url: https://dasc2027.wordpress.com/call-for-papers-2/
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: st
+  level: named
+  via:
+  - smart cities
+  - smart city
+  source_url: https://dasc2027.wordpress.com/call-for-papers-2/
+  verified: '2026-12-12'
+  basis: cfp-keywords
 editions:
 - year: 2027
   url: https://dasc2027.wordpress.com/
@@ -31,3 +55,19 @@ editions:
   - kind: camera-ready
     due: '2027-03-09T23:59:00-12:00'
     timezone_label: AoE
+  submission:
+    page_limit:
+      value: 8
+      source_url: https://dasc2027.wordpress.com/call-for-papers-2/
+      verified: '2026-12-12'
+      basis: rules
+    references_excluded:
+      value: false
+      source_url: https://dasc2027.wordpress.com/call-for-papers-2/
+      verified: '2026-12-12'
+      basis: rules
+    template:
+      value: ieee
+      source_url: https://dasc2027.wordpress.com/call-for-papers-2/
+      verified: '2026-12-12'
+      basis: rules

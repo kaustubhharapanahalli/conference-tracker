@@ -105,6 +105,17 @@ editions:
     source_url: https://acm-stoc.org/stoc2027/stoc2027-cfp.html
     verified: '2026-12-10'
   location: Atlanta, Georgia, USA
+  submission:
+    template:
+      value: acm
+      source_url: https://acm-stoc.org/stoc2027/stoc2027-cfp.html
+      verified: '2026-12-12'
+      basis: rules
+    preprints_allowed:
+      value: true
+      source_url: https://acm-stoc.org/stoc2027/stoc2027-cfp.html
+      verified: '2026-12-12'
+      basis: rules
 - year: 2028
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CT/stoc.yml
   verified: '2026-12-10'

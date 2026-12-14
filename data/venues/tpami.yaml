@@ -16,6 +16,14 @@ categories:
   source_url: https://www.computer.org/digital-library/journals/tp/cfp-ieee-pattern-analysis-machine-intelligence
   verified: '2026-12-11'
   basis: hand
+themes:
+- theme: av
+  level: related
+  via:
+  - computer-vision
+  source_url: https://www.computer.org/digital-library/journals/tp/cfp-ieee-pattern-analysis-machine-intelligence
+  verified: '2026-12-12'
+  basis: nodes
 journal:
   rolling: true
   source_url: https://www.computer.org/publications/author-resources/calls-for-papers

@@ -7,6 +7,45 @@ categories:
   source_url: https://ieee-ai-for-science.org/2026/ispa/cfp.php
   verified: '2026-12-11'
   basis: cfp-topics
+themes:
+- theme: llm
+  level: named
+  via:
+  - generative ai
+  - llm
+  source_url: https://ieee-ai-for-science.org/2026/ispa/cfp.php
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: edge
+  level: named
+  via:
+  - cyber-physical
+  - iot
+  source_url: https://ieee-ai-for-science.org/2026/ispa/cfp.php
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: wireless
+  level: named
+  via:
+  - mobile network
+  - wireless
+  source_url: https://ieee-ai-for-science.org/2026/ispa/cfp.php
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: mlsys
+  level: related
+  via:
+  - computer-architecture
+  source_url: https://ieee-ai-for-science.org/2026/ispa/cfp.php
+  verified: '2026-12-12'
+  basis: nodes
+- theme: chain
+  level: named
+  via:
+  - blockchain
+  source_url: https://ieee-ai-for-science.org/2026/ispa/cfp.php
+  verified: '2026-12-12'
+  basis: cfp-keywords
 for_codes:
 - '4606'
 core:
@@ -65,6 +104,12 @@ editions:
     due: '2026-09-30T23:59:59-12:00'
     timezone_label: AoE
   location: Kuala Lumpur, Malaysia
+  submission:
+    double_blind:
+      value: false
+      source_url: https://ieee-ai-for-science.org/2026/ispa/cfp.php
+      verified: '2026-12-12'
+      basis: rules
 - year: 2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/ispa.yml
   verified: '2026-12-10'

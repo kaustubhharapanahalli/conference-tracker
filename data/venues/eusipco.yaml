@@ -7,6 +7,14 @@ categories:
   source_url: https://eusipco2027.de/
   verified: '2026-12-11'
   basis: hand
+themes:
+- theme: wireless
+  level: related
+  via:
+  - signal-processing
+  source_url: https://eusipco2027.de/
+  verified: '2026-12-12'
+  basis: nodes
 for_codes:
 - '1006'
 core:

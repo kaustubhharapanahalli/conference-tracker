@@ -8,6 +8,22 @@ categories:
   source_url: https://raid2026.org/call.html
   verified: '2026-12-11'
   basis: cfp-topics
+themes:
+- theme: edge
+  level: named
+  via:
+  - cyber-physical
+  - iot
+  source_url: https://raid2026.org/call.html
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: mlsys
+  level: named
+  via:
+  - machine learning systems
+  source_url: https://raid2026.org/call.html
+  verified: '2026-12-12'
+  basis: cfp-keywords
 for_codes:
 - '4604'
 core:
@@ -109,6 +125,32 @@ editions:
     accepted: 59
     source_url: https://link.springer.com/book/9783032429384
     via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SC/raid.yml
+  submission:
+    page_limit:
+      value: 20
+      source_url: https://raid2026.org/call.html
+      verified: '2026-12-12'
+      basis: rules
+    references_excluded:
+      value: true
+      source_url: https://raid2026.org/call.html
+      verified: '2026-12-12'
+      basis: rules
+    template:
+      value: lncs
+      source_url: https://raid2026.org/call.html
+      verified: '2026-12-12'
+      basis: rules
+    double_blind:
+      value: true
+      source_url: https://raid2026.org/call.html
+      verified: '2026-12-12'
+      basis: rules
+    preprints_allowed:
+      value: true
+      source_url: https://raid2026.org/call.html
+      verified: '2026-12-12'
+      basis: rules
 - year: 2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/raid.yml
   verified: '2026-12-10'

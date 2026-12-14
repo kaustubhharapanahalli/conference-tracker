@@ -11,6 +11,56 @@ categories:
   source_url: https://ijcb2027.ieee-biometrics.org/call-for-papers/
   verified: '2026-12-11'
   basis: cfp-topics
+themes:
+- theme: av
+  level: related
+  via:
+  - computer-vision
+  source_url: https://ijcb2027.ieee-biometrics.org/call-for-papers/
+  verified: '2026-12-12'
+  basis: nodes
+- theme: robots
+  level: named
+  via:
+  - robotics
+  source_url: https://ijcb2027.ieee-biometrics.org/call-for-papers/
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: llm
+  level: named
+  via:
+  - foundation model
+  - diffusion model
+  - generative ai
+  - generative model
+  source_url: https://ijcb2027.ieee-biometrics.org/call-for-papers/
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: trust
+  level: named
+  via:
+  - adversarial robustness
+  - explainability
+  - explainable ai
+  - responsible ai
+  source_url: https://ijcb2027.ieee-biometrics.org/call-for-papers/
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: edge
+  level: named
+  via:
+  - edge ai
+  - iot
+  source_url: https://ijcb2027.ieee-biometrics.org/call-for-papers/
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: health
+  level: named
+  via:
+  - healthcare
+  source_url: https://ijcb2027.ieee-biometrics.org/call-for-papers/
+  verified: '2026-12-12'
+  basis: cfp-keywords
 for_codes:
 - '4603'
 - '4604'
@@ -121,3 +171,39 @@ editions:
     due: '2027-07-12T23:59:59-12:00'
     timezone_label: AoE
   location: Foz do Iguaçu, Brazil
+  submission:
+    page_limit:
+      value: 8
+      source_url: https://ijcb2027.ieee-biometrics.org/call-for-papers/
+      verified: '2026-12-12'
+      basis: rules
+    references_excluded:
+      value: true
+      source_url: https://ijcb2027.ieee-biometrics.org/call-for-papers/
+      verified: '2026-12-12'
+      basis: rules
+    template:
+      value: ieee
+      source_url: https://ijcb2027.ieee-biometrics.org/call-for-papers/
+      verified: '2026-12-12'
+      basis: rules
+    double_blind:
+      value: true
+      source_url: https://ijcb2027.ieee-biometrics.org/call-for-papers/
+      verified: '2026-12-12'
+      basis: rules
+    rebuttal:
+      value: true
+      source_url: https://ijcb2027.ieee-biometrics.org/call-for-papers/
+      verified: '2026-12-12'
+      basis: rules
+    preprints_allowed:
+      value: true
+      source_url: https://ijcb2027.ieee-biometrics.org/call-for-papers/
+      verified: '2026-12-12'
+      basis: rules
+    dual_submission_allowed:
+      value: false
+      source_url: https://ijcb2027.ieee-biometrics.org/call-for-papers/
+      verified: '2026-12-12'
+      basis: rules

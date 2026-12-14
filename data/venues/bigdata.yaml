@@ -7,6 +7,54 @@ categories:
   source_url: https://bigdataieee.org/BigData2026/calls/papers/
   verified: '2026-12-11'
   basis: cfp-topics
+themes:
+- theme: llm
+  level: named
+  via:
+  - foundation model
+  - prompt engineering
+  source_url: https://bigdataieee.org/BigData2026/calls/papers/
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: st
+  level: named
+  via:
+  - geospatial
+  - smart cities
+  source_url: https://bigdataieee.org/BigData2026/calls/papers/
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: edge
+  level: named
+  via:
+  - iot
+  source_url: https://bigdataieee.org/BigData2026/calls/papers/
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: mlsys
+  level: named
+  via:
+  - parallel computing
+  source_url: https://bigdataieee.org/BigData2026/calls/papers/
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: health
+  level: named
+  via:
+  - healthcare
+  - medicine
+  - bioinformatics
+  - genomics
+  source_url: https://bigdataieee.org/BigData2026/calls/papers/
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: data-sets
+  level: named
+  via:
+  - new dataset
+  source_url: https://bigdataieee.org/BigData2026/calls/papers/
+  verified: '2026-12-12'
+  basis: cfp-keywords
 for_codes:
 - '4605'
 - '4611'
@@ -76,6 +124,27 @@ editions:
     due: '2026-08-21T23:59:59-12:00'
     timezone_label: AoE
   location: Phoenix, Arizona, United State
+  submission:
+    page_limit:
+      value: 10
+      source_url: https://bigdataieee.org/BigData2026/calls/papers/
+      verified: '2026-12-12'
+      basis: rules
+    references_excluded:
+      value: false
+      source_url: https://bigdataieee.org/BigData2026/calls/papers/
+      verified: '2026-12-12'
+      basis: rules
+    template:
+      value: ieee
+      source_url: https://bigdataieee.org/BigData2026/calls/papers/
+      verified: '2026-12-12'
+      basis: rules
+    double_blind:
+      value: false
+      source_url: https://bigdataieee.org/BigData2026/calls/papers/
+      verified: '2026-12-12'
+      basis: rules
 - year: 2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/MX/bigdata.yml
   verified: '2026-12-10'

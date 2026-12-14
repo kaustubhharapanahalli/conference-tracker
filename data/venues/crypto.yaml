@@ -106,6 +106,32 @@ editions:
     accepted: 193
     source_url: https://link.springer.com/content/pdf/bfm:978-3-032-35367-2/1
     via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SC/crypto.yml
+  submission:
+    page_limit:
+      value: 30
+      source_url: https://crypto.iacr.org/2026/papersubmission.php
+      verified: '2026-12-12'
+      basis: rules
+    references_excluded:
+      value: true
+      source_url: https://crypto.iacr.org/2026/papersubmission.php
+      verified: '2026-12-12'
+      basis: rules
+    template:
+      value: lncs
+      source_url: https://crypto.iacr.org/2026/papersubmission.php
+      verified: '2026-12-12'
+      basis: rules
+    double_blind:
+      value: true
+      source_url: https://crypto.iacr.org/2026/callforpapers.php
+      verified: '2026-12-12'
+      basis: rules
+    rebuttal:
+      value: true
+      source_url: https://crypto.iacr.org/2026/callforpapers.php
+      verified: '2026-12-12'
+      basis: rules
 - year: 2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/crypto.yml
   verified: '2026-12-10'

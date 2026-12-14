@@ -7,6 +7,39 @@ categories:
   source_url: https://conferences.sigappfr.org/wise2026/call-for-papers/
   verified: '2026-12-11'
   basis: cfp-topics
+themes:
+- theme: llm
+  level: named
+  via:
+  - llm
+  - large language model
+  source_url: https://conferences.sigappfr.org/wise2026/call-for-papers/
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: trust
+  level: named
+  via:
+  - explainable ai
+  - trustworthy ai
+  source_url: https://conferences.sigappfr.org/wise2026/call-for-papers/
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: graphs
+  level: named
+  via:
+  - knowledge graph
+  - social network
+  source_url: https://conferences.sigappfr.org/wise2026/call-for-papers/
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: health
+  level: named
+  via:
+  - clinical
+  - healthcare
+  source_url: https://conferences.sigappfr.org/wise2026/call-for-papers/
+  verified: '2026-12-12'
+  basis: cfp-keywords
 for_codes:
 - '4605'
 - '4606'
@@ -107,6 +140,27 @@ editions:
     due: '2026-06-30T23:59:59-12:00'
     timezone_label: AoE
   location: Venice, Italy
+  submission:
+    references_excluded:
+      value: false
+      source_url: https://conferences.sigappfr.org/wise2026/call-for-papers/
+      verified: '2026-12-12'
+      basis: rules
+    template:
+      value: lncs
+      source_url: https://conferences.sigappfr.org/wise2026/call-for-papers/
+      verified: '2026-12-12'
+      basis: rules
+    double_blind:
+      value: true
+      source_url: https://conferences.sigappfr.org/wise2026/call-for-papers/
+      verified: '2026-12-12'
+      basis: rules
+    dual_submission_allowed:
+      value: false
+      source_url: https://conferences.sigappfr.org/wise2026/call-for-papers/
+      verified: '2026-12-12'
+      basis: rules
 - year: 2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/wise.yml
   verified: '2026-12-10'

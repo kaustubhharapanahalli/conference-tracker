@@ -12,3 +12,20 @@ categories:
   source_url: https://ieee-itss.org/pub/t-its/
   verified: '2026-12-11'
   basis: hand
+themes:
+- theme: av
+  level: named
+  via:
+  - intelligent transportation
+  - automated driving
+  - intelligent vehicle
+  source_url: https://ieee-itss.org/conf/proposals/
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: st
+  level: related
+  via:
+  - intelligent-transportation
+  source_url: https://ieee-itss.org/pub/t-its/
+  verified: '2026-12-12'
+  basis: nodes

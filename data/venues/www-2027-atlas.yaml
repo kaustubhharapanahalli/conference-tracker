@@ -16,6 +16,30 @@ categories:
   source_url: https://atlas.liris.cnrs.fr/
   verified: '2026-12-11'
   basis: hand
+themes:
+- theme: av
+  level: related
+  via:
+  - cyber-physical-iot
+  - embedded-real-time
+  source_url: https://atlas.liris.cnrs.fr/
+  verified: '2026-12-12'
+  basis: nodes
+- theme: robots
+  level: related
+  via:
+  - multi-agent
+  source_url: https://atlas.liris.cnrs.fr/
+  verified: '2026-12-12'
+  basis: nodes
+- theme: edge
+  level: named
+  via:
+  - cyber-physical-iot
+  - embedded-real-time
+  source_url: https://atlas.liris.cnrs.fr/
+  verified: '2026-12-12'
+  basis: nodes
 editions:
 - year: 2027
   url: https://atlas.liris.cnrs.fr/

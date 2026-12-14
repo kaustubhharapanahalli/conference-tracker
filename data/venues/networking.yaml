@@ -7,6 +7,47 @@ categories:
   source_url: https://networking.ifip.org/2027/index.php/author-info/call-for-papers
   verified: '2026-12-11'
   basis: cfp-topics
+themes:
+- theme: av
+  level: named
+  via:
+  - vehicular network
+  source_url: https://networking.ifip.org/2027/index.php/author-info/call-for-papers
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: st
+  level: named
+  via:
+  - sensor network
+  source_url: https://networking.ifip.org/2027/index.php/author-info/call-for-papers
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: edge
+  level: named
+  via:
+  - internet of things
+  - iot
+  - sensor network
+  source_url: https://networking.ifip.org/2027/index.php/author-info/call-for-papers
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: wireless
+  level: named
+  via:
+  - wireless
+  - 5g
+  - 6g
+  - mmwave
+  source_url: https://networking.ifip.org/2027/index.php/author-info/call-for-papers
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: mlsys
+  level: named
+  via:
+  - data center
+  source_url: https://networking.ifip.org/2027/index.php/author-info/call-for-papers
+  verified: '2026-12-12'
+  basis: cfp-keywords
 for_codes:
 - '4606'
 core:
@@ -102,3 +143,14 @@ editions:
     due: '2027-04-09T23:59:59-12:00'
     timezone_label: AoE
   location: Dublin, Ireland
+  submission:
+    template:
+      value: ieee
+      source_url: https://networking.ifip.org/2027/index.php/author-info/call-for-papers
+      verified: '2026-12-12'
+      basis: rules
+    double_blind:
+      value: true
+      source_url: https://networking.ifip.org/2027/index.php/author-info/call-for-papers
+      verified: '2026-12-12'
+      basis: rules

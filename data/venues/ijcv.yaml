@@ -12,6 +12,14 @@ categories:
   source_url: https://link.springer.com/journal/11263/aims-and-scope
   verified: '2026-12-11'
   basis: hand
+themes:
+- theme: av
+  level: related
+  via:
+  - computer-vision
+  source_url: https://link.springer.com/journal/11263/aims-and-scope
+  verified: '2026-12-12'
+  basis: nodes
 special_issues:
 - title: 'Generative AI in the Real World: Fairness, Privacy, and Safety'
   url: https://link.springer.com/collections/dahdaeecji

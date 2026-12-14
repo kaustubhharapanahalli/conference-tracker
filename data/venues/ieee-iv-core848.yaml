@@ -7,6 +7,32 @@ categories:
   source_url: https://ieee-iv.org/2027/
   verified: '2026-12-11'
   basis: hand
+themes:
+- theme: av
+  level: named
+  via:
+  - intelligent vehicle
+  - autonomous vehicle
+  - adas
+  - advanced driver assistance
+  source_url: https://ieee-iv.org/2027/contributions/call-for-papers/
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: llm
+  level: named
+  via:
+  - foundation model
+  - llm
+  source_url: https://ieee-iv.org/2027/contributions/call-for-papers/
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: st
+  level: related
+  via:
+  - intelligent-transportation
+  source_url: https://ieee-iv.org/2027/
+  verified: '2026-12-12'
+  basis: nodes
 for_codes:
 - 0902
 core:
@@ -34,3 +60,24 @@ editions:
   - kind: camera-ready
     due: '2027-02-01T23:59:00-08:00'
     timezone_label: Pacific Time (UTC-8)
+  submission:
+    page_limit:
+      value: 6
+      source_url: https://ieee-iv.org/2027/contributions/call-for-papers/
+      verified: '2026-12-12'
+      basis: rules
+    references_excluded:
+      value: false
+      source_url: https://ieee-iv.org/2027/contributions/call-for-papers/
+      verified: '2026-12-12'
+      basis: rules
+    template:
+      value: ieee
+      source_url: https://ieee-iv.org/2027/contributions/information-for-authors/
+      verified: '2026-12-12'
+      basis: rules
+    double_blind:
+      value: true
+      source_url: https://ieee-iv.org/2027/contributions/information-for-authors/
+      verified: '2026-12-12'
+      basis: rules

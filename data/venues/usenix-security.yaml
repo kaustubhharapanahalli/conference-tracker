@@ -7,6 +7,31 @@ categories:
   source_url: https://www.usenix.org/conference/usenixsecurity27/call-for-papers
   verified: '2026-12-11'
   basis: cfp-topics
+themes:
+- theme: edge
+  level: named
+  via:
+  - cyber-physical
+  - embedded system
+  - iot
+  source_url: https://www.usenix.org/conference/usenixsecurity27/call-for-papers
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: wireless
+  level: named
+  via:
+  - wireless
+  source_url: https://www.usenix.org/conference/usenixsecurity27/call-for-papers
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: chain
+  level: named
+  via:
+  - blockchain
+  - distributed ledger
+  source_url: https://www.usenix.org/conference/usenixsecurity27/call-for-papers
+  verified: '2026-12-12'
+  basis: cfp-keywords
 for_codes:
 - '4604'
 core:
@@ -216,3 +241,29 @@ editions:
     source_url: https://www.usenix.org/conference/usenixsecurity27/call-for-papers
     verified: '2026-12-10'
   location: Denver, CO, USA
+  submission:
+    page_limit:
+      value: 13
+      source_url: https://www.usenix.org/conference/usenixsecurity27/call-for-papers
+      verified: '2026-12-12'
+      basis: rules
+    references_excluded:
+      value: true
+      source_url: https://www.usenix.org/conference/usenixsecurity27/call-for-papers
+      verified: '2026-12-12'
+      basis: rules
+    double_blind:
+      value: true
+      source_url: https://www.usenix.org/conference/usenixsecurity27/call-for-papers
+      verified: '2026-12-12'
+      basis: rules
+    rebuttal:
+      value: true
+      source_url: https://www.usenix.org/conference/usenixsecurity27/call-for-papers
+      verified: '2026-12-12'
+      basis: rules
+    preprints_allowed:
+      value: true
+      source_url: https://www.usenix.org/conference/usenixsecurity27/call-for-papers
+      verified: '2026-12-12'
+      basis: rules

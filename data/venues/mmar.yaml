@@ -11,6 +11,46 @@ categories:
   source_url: http://mmar.edu.pl/index.php/submission/call-for-papers/
   verified: '2026-12-11'
   basis: cfp-topics
+themes:
+- theme: av
+  level: named
+  via:
+  - intelligent transportation
+  source_url: http://mmar.edu.pl/index.php/submission/call-for-papers/
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: robots
+  level: named
+  via:
+  - robotics
+  - robot
+  - robotic
+  - grasping
+  source_url: http://mmar.edu.pl/index.php/submission/call-for-papers/
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: llm
+  level: named
+  via:
+  - foundation model
+  source_url: http://mmar.edu.pl/index.php/submission/call-for-papers/
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: edge
+  level: named
+  via:
+  - cyber-physical
+  source_url: http://mmar.edu.pl/index.php/submission/call-for-papers/
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: health
+  level: named
+  via:
+  - biomedical
+  - medical
+  source_url: http://mmar.edu.pl/index.php/submission/call-for-papers/
+  verified: '2026-12-12'
+  basis: cfp-keywords
 for_codes:
 - '4611'
 - '4602'

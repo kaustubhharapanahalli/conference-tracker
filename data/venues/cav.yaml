@@ -11,6 +11,22 @@ categories:
   source_url: https://conferences.i-cav.org/2027/cfp/
   verified: '2026-12-11'
   basis: cfp-topics
+themes:
+- theme: trust
+  level: named
+  via:
+  - ai safety
+  - explainability
+  source_url: https://conferences.i-cav.org/2027/cfp/
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: edge
+  level: named
+  via:
+  - cyber-physical
+  source_url: https://conferences.i-cav.org/2027/cfp/
+  verified: '2026-12-12'
+  basis: cfp-keywords
 for_codes:
 - '4612'
 - '4613'
@@ -123,3 +139,39 @@ editions:
     source_url: https://conferences.i-cav.org/2027/cfp/
     verified: '2026-12-10'
   location: KIT, Amsterdam, The Netherlands
+  submission:
+    page_limit:
+      value: 20
+      source_url: https://conferences.i-cav.org/2027/cfp/
+      verified: '2026-12-12'
+      basis: rules
+    references_excluded:
+      value: true
+      source_url: https://conferences.i-cav.org/2027/submission-instructions/
+      verified: '2026-12-12'
+      basis: rules
+    template:
+      value: lncs
+      source_url: https://conferences.i-cav.org/2027/cfp/
+      verified: '2026-12-12'
+      basis: rules
+    double_blind:
+      value: true
+      source_url: https://conferences.i-cav.org/2027/submission-instructions/
+      verified: '2026-12-12'
+      basis: rules
+    rebuttal:
+      value: true
+      source_url: https://conferences.i-cav.org/2027/cfp/
+      verified: '2026-12-12'
+      basis: rules
+    preprints_allowed:
+      value: true
+      source_url: https://conferences.i-cav.org/2027/submission-instructions/
+      verified: '2026-12-12'
+      basis: rules
+    dual_submission_allowed:
+      value: false
+      source_url: https://conferences.i-cav.org/2027/cfp/
+      verified: '2026-12-12'
+      basis: rules

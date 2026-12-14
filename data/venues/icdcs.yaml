@@ -7,6 +7,50 @@ categories:
   source_url: https://icdcs2027.icdcs.org/calls/call-for-research-papers/
   verified: '2026-12-11'
   basis: cfp-topics
+themes:
+- theme: llm
+  level: named
+  via:
+  - foundation model
+  - llm
+  source_url: https://icdcs2027.icdcs.org/calls/call-for-research-papers/
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: edge
+  level: named
+  via:
+  - cyber-physical
+  - edge computing
+  - embedded system
+  - internet of things
+  source_url: https://icdcs2027.icdcs.org/calls/call-for-research-papers/
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: wireless
+  level: named
+  via:
+  - wireless
+  source_url: https://icdcs2027.icdcs.org/calls/call-for-research-papers/
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: mlsys
+  level: named
+  via:
+  - datacenter
+  - distributed training
+  - model serving
+  source_url: https://icdcs2027.icdcs.org/calls/call-for-research-papers/
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: chain
+  level: named
+  via:
+  - blockchain
+  - cryptocurrency
+  - smart contract
+  source_url: https://icdcs2027.icdcs.org/calls/call-for-research-papers/
+  verified: '2026-12-12'
+  basis: cfp-keywords
 for_codes:
 - '4606'
 core:
@@ -125,3 +169,19 @@ editions:
     source_url: https://icdcs2027.icdcs.org/calls/call-for-research-papers/
     verified: '2026-12-10'
   location: Melbourne, Australia
+  submission:
+    template:
+      value: ieee
+      source_url: https://icdcs2027.icdcs.org/calls/call-for-research-papers/
+      verified: '2026-12-12'
+      basis: rules
+    double_blind:
+      value: true
+      source_url: https://icdcs2027.icdcs.org/calls/call-for-research-papers/
+      verified: '2026-12-12'
+      basis: rules
+    preprints_allowed:
+      value: true
+      source_url: https://icdcs2027.icdcs.org/calls/call-for-research-papers/
+      verified: '2026-12-12'
+      basis: rules

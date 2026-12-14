@@ -113,3 +113,19 @@ editions:
     source_url: https://2027.ieeeicme.org/authors/call-for-papers
     verified: '2026-12-10'
   location: Xiamen, China
+  submission:
+    double_blind:
+      value: true
+      source_url: https://2027.ieeeicme.org/authors/initial-author-instructions
+      verified: '2026-12-12'
+      basis: rules
+    rebuttal:
+      value: true
+      source_url: https://2027.ieeeicme.org/authors/initial-author-instructions
+      verified: '2026-12-12'
+      basis: rules
+    dual_submission_allowed:
+      value: false
+      source_url: https://2027.ieeeicme.org/authors/initial-author-instructions
+      verified: '2026-12-12'
+      basis: rules

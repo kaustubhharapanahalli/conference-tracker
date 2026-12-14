@@ -8,6 +8,16 @@ categories:
   source_url: https://services.conferences.computer.org/2026/sse/sse-call-for-papers
   verified: '2026-12-11'
   basis: cfp-keywords
+themes:
+- theme: edu
+  level: named
+  via:
+  - engineering education
+  - programming education
+  - intelligent tutoring
+  source_url: https://services.conferences.computer.org/2026/sse/sse-call-for-papers
+  verified: '2026-12-12'
+  basis: cfp-keywords
 for_codes:
 - '4606'
 core:
@@ -100,6 +110,27 @@ editions:
     accepted: 40
     source_url: https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11664965
     via_url: https://github.com/ccfddl/ccf-deadlines/blob/main/accept_rates/SE/sse.yml
+  submission:
+    template:
+      value: ieee
+      source_url: https://services.conferences.computer.org/2026/info-for-authors/
+      verified: '2026-12-12'
+      basis: rules
+    double_blind:
+      value: true
+      source_url: https://services.conferences.computer.org/2026/info-for-authors/
+      verified: '2026-12-12'
+      basis: rules
+    preprints_allowed:
+      value: true
+      source_url: https://services.conferences.computer.org/2026/info-for-authors/
+      verified: '2026-12-12'
+      basis: rules
+    dual_submission_allowed:
+      value: false
+      source_url: https://services.conferences.computer.org/2026/info-for-authors/
+      verified: '2026-12-12'
+      basis: rules
 - year: 2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/sse.yml
   verified: '2026-12-10'

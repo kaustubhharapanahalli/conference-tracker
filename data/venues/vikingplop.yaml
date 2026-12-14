@@ -6,6 +6,14 @@ homepage:
   url: https://vikingplop.org/
   source_url: https://www.wikidata.org/entity/Q105700481
   verified: '2026-12-10'
+themes:
+- theme: edge
+  level: named
+  via:
+  - embedded system
+  source_url: https://vikingplop.org/call-for-papers/
+  verified: '2026-12-12'
+  basis: cfp-keywords
 for_codes:
 - 0803
 core:

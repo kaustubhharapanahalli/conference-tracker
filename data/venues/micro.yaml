@@ -11,6 +11,22 @@ categories:
   source_url: https://microarch.org/micro59/submit/papers.php
   verified: '2026-12-11'
   basis: cfp-topics
+themes:
+- theme: edge
+  level: named
+  via:
+  - iot
+  source_url: https://microarch.org/micro59/submit/papers.php
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: mlsys
+  level: named
+  via:
+  - accelerator
+  - datacenter
+  source_url: https://microarch.org/micro59/submit/papers.php
+  verified: '2026-12-12'
+  basis: cfp-keywords
 for_codes:
 - CSE
 core:
@@ -138,6 +154,17 @@ editions:
     source_url: https://microarch.org/micro59/submit/papers.php
     verified: '2026-12-10'
   location: Athens, Greece
+  submission:
+    double_blind:
+      value: true
+      source_url: https://microarch.org/micro59/submit/papers.php
+      verified: '2026-12-12'
+      basis: rules
+    rebuttal:
+      value: true
+      source_url: https://microarch.org/micro59/submit/papers.php
+      verified: '2026-12-12'
+      basis: rules
 - year: 2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/micro.yml
   verified: '2026-12-10'

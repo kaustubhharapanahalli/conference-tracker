@@ -11,6 +11,44 @@ categories:
   source_url: https://www.icmr2027.org/cfc
   verified: '2026-12-11'
   basis: cfp-topics
+themes:
+- theme: robots
+  level: named
+  via:
+  - embodied ai
+  - embodied agent
+  - robotics
+  source_url: https://www.icmr2027.org/cfc
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: trust
+  level: named
+  via:
+  - explainability
+  source_url: https://www.icmr2027.org/cfc
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: st
+  level: named
+  via:
+  - sensor data
+  source_url: https://www.icmr2027.org/cfc
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: mlsys
+  level: named
+  via:
+  - fpga
+  source_url: https://www.icmr2027.org/cfc
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: health
+  level: named
+  via:
+  - medicine
+  source_url: https://www.icmr2027.org/cfc
+  verified: '2026-12-12'
+  basis: cfp-keywords
 for_codes:
 - '4603'
 - '4605'
@@ -106,3 +144,24 @@ editions:
     due: '2027-04-01T23:59:59-12:00'
     timezone_label: UTC-12
   location: Singapore
+  submission:
+    page_limit:
+      value: 8
+      source_url: https://www.icmr2027.org/cfc
+      verified: '2026-12-12'
+      basis: rules
+    template:
+      value: acm
+      source_url: https://www.icmr2027.org/cfc
+      verified: '2026-12-12'
+      basis: rules
+    double_blind:
+      value: true
+      source_url: https://www.icmr2027.org/cfc
+      verified: '2026-12-12'
+      basis: rules
+    open_access:
+      value: true
+      source_url: https://www.icmr2027.org/cfc
+      verified: '2026-12-12'
+      basis: rules

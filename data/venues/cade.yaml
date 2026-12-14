@@ -92,3 +92,19 @@ editions:
     source_url: https://fscd-cade.science.ru.nl/
     verified: '2026-12-10'
   location: Nijmegen, Netherlands
+  submission:
+    references_excluded:
+      value: true
+      source_url: https://fscd-cade.science.ru.nl/calls/papers-cade
+      verified: '2026-12-12'
+      basis: rules
+    rebuttal:
+      value: true
+      source_url: https://fscd-cade.science.ru.nl/calls/papers-cade
+      verified: '2026-12-12'
+      basis: rules
+    open_access:
+      value: true
+      source_url: https://fscd-cade.science.ru.nl/calls/papers-cade
+      verified: '2026-12-12'
+      basis: rules

@@ -12,3 +12,32 @@ categories:
   source_url: https://www.comsoc.org/publications/journals/ieee-tnet
   verified: '2026-12-11'
   basis: hand
+themes:
+- theme: edge
+  level: named
+  via:
+  - internet of things
+  - cyber-physical
+  - edge computing
+  - iot
+  source_url: https://www.comsoc.org/publications/magazines/ieee-communications-magazine/cfp
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: wireless
+  level: named
+  via:
+  - 6g
+  - 5g
+  - wireless communication
+  - wireless
+  source_url: https://www.comsoc.org/publications/magazines/ieee-communications-magazine/cfp
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: chain
+  level: named
+  via:
+  - blockchain
+  - web3
+  source_url: https://www.comsoc.org/publications/magazines/ieee-communications-magazine/cfp
+  verified: '2026-12-12'
+  basis: cfp-keywords

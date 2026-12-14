@@ -16,6 +16,14 @@ categories:
   source_url: https://link.springer.com/journal/10207/aims-and-scope
   verified: '2026-12-11'
   basis: hand
+themes:
+- theme: chain
+  level: related
+  via:
+  - applied-cryptography
+  source_url: https://link.springer.com/journal/10207/aims-and-scope
+  verified: '2026-12-12'
+  basis: nodes
 special_issues:
 - title: 'The Convergence of Artificial Intelligence and Cybersecurity: Securing AI and Securing with
     AI'

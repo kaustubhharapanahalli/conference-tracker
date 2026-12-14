@@ -11,6 +11,29 @@ categories:
   source_url: https://2027.coling-iccl.org/calls/main_conference_papers/
   verified: '2026-12-11'
   basis: cfp-topics
+themes:
+- theme: robots
+  level: named
+  via:
+  - robotics
+  source_url: https://2027.coling-iccl.org/calls/main_conference_papers/
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: llm
+  level: named
+  via:
+  - llm
+  source_url: https://2027.coling-iccl.org/calls/main_conference_papers/
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: trust
+  level: named
+  via:
+  - explainability
+  - interpretability
+  source_url: https://2027.coling-iccl.org/calls/main_conference_papers/
+  verified: '2026-12-12'
+  basis: cfp-keywords
 for_codes:
 - '4602'
 core:

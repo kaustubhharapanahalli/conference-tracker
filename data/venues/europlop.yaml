@@ -11,6 +11,37 @@ categories:
   source_url: https://www.europlop.net/call-for-papers/
   verified: '2026-12-11'
   basis: cfp-topics
+themes:
+- theme: robots
+  level: named
+  via:
+  - robotic
+  source_url: https://www.europlop.net/call-for-papers/
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: llm
+  level: named
+  via:
+  - generative ai
+  source_url: https://www.europlop.net/call-for-papers/
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: edge
+  level: named
+  via:
+  - cyber-physical
+  - internet of things
+  - iot
+  source_url: https://www.europlop.net/call-for-papers/
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: mlsys
+  level: named
+  via:
+  - serverless
+  source_url: https://www.europlop.net/call-for-papers/
+  verified: '2026-12-12'
+  basis: cfp-keywords
 for_codes:
 - '4612'
 core:

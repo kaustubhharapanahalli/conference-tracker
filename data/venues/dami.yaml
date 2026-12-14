@@ -12,6 +12,14 @@ categories:
   source_url: https://link.springer.com/journal/10618/aims-and-scope
   verified: '2026-12-11'
   basis: hand
+themes:
+- theme: st
+  level: related
+  via:
+  - data-mining
+  source_url: https://link.springer.com/journal/10618/aims-and-scope
+  verified: '2026-12-12'
+  basis: nodes
 special_issues:
 - title: ECML PKDD 2027
   url: https://link.springer.com/collections/ifhhchfebi

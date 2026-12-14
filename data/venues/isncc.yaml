@@ -27,6 +27,77 @@ categories:
   source_url: https://www.isncc-conf.org/calls/call-for-papers
   verified: '2026-12-11'
   basis: cfp-keywords
+themes:
+- theme: av
+  level: named
+  via:
+  - uav
+  - autonomous vehicle
+  - intelligent transportation
+  - unmanned aerial vehicle
+  source_url: https://www.isncc-conf.org/calls/call-for-papers
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: st
+  level: named
+  via:
+  - sensor network
+  - smart cities
+  - remote sensing
+  source_url: https://www.isncc-conf.org/calls/call-for-papers
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: graphs
+  level: named
+  via:
+  - graph mining
+  - social network
+  source_url: https://www.isncc-conf.org/calls/call-for-papers
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: edge
+  level: named
+  via:
+  - iot
+  - edge computing
+  - internet of things
+  - sensor network
+  source_url: https://www.isncc-conf.org/calls/call-for-papers
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: wireless
+  level: named
+  via:
+  - 6g
+  - 5g
+  - wireless
+  - wireless communication
+  source_url: https://www.isncc-conf.org/calls/call-for-papers
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: mlsys
+  level: named
+  via:
+  - data center
+  source_url: https://www.isncc-conf.org/calls/call-for-papers
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: health
+  level: named
+  via:
+  - biomedical
+  - medical
+  source_url: https://www.isncc-conf.org/calls/call-for-papers
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: chain
+  level: named
+  via:
+  - blockchain
+  - peer-to-peer
+  source_url: https://www.isncc-conf.org/calls/call-for-papers
+  verified: '2026-12-12'
+  basis: cfp-keywords
 for_codes:
 - '4606'
 core:

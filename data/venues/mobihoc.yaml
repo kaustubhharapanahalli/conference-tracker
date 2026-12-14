@@ -19,6 +19,68 @@ categories:
   source_url: https://www.sigmobile.org/mobihoc/2026/cfp.html
   verified: '2026-12-11'
   basis: cfp-keywords
+themes:
+- theme: av
+  level: related
+  via:
+  - cyber-physical-iot
+  - embedded-real-time
+  - wireless-mobile
+  source_url: https://www.sigmobile.org/mobihoc/2026/cfp.html
+  verified: '2026-12-12'
+  basis: nodes
+- theme: llm
+  level: named
+  via:
+  - generative ai
+  - llm
+  - large language model
+  source_url: https://www.sigmobile.org/mobihoc/2026/cfp.html
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: st
+  level: named
+  via:
+  - sensor network
+  - smart cities
+  source_url: https://www.sigmobile.org/mobihoc/2026/cfp.html
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: edge
+  level: named
+  via:
+  - cyber-physical
+  - embedded system
+  - fog computing
+  - internet of things
+  source_url: https://www.sigmobile.org/mobihoc/2026/cfp.html
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: wireless
+  level: named
+  via:
+  - mobile network
+  - wireless network
+  - cellular network
+  - mmwave
+  source_url: https://www.sigmobile.org/mobihoc/2026/cfp.html
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: mlsys
+  level: named
+  via:
+  - data center
+  - datacenter
+  source_url: https://www.sigmobile.org/mobihoc/2026/cfp.html
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: chain
+  level: related
+  via:
+  - distributed-systems
+  source_url: https://www.sigmobile.org/mobihoc/2026/cfp.html
+  verified: '2026-12-12'
+  basis: nodes
 for_codes:
 - '4606'
 core:
@@ -120,6 +182,37 @@ editions:
     due: '2026-04-13T23:59:59-12:00'
     timezone_label: AoE
   location: Tokyo, Japan
+  submission:
+    template:
+      value: acm
+      source_url: https://www.sigmobile.org/mobihoc/2026/submission.html
+      verified: '2026-12-12'
+      basis: rules
+    double_blind:
+      value: true
+      source_url: https://www.sigmobile.org/mobihoc/2026/cfp.html
+      verified: '2026-12-12'
+      basis: rules
+    rebuttal:
+      value: true
+      source_url: https://www.sigmobile.org/mobihoc/2026/cfp.html
+      verified: '2026-12-12'
+      basis: rules
+    preprints_allowed:
+      value: true
+      source_url: https://www.sigmobile.org/mobihoc/2026/cfp.html
+      verified: '2026-12-12'
+      basis: rules
+    open_access:
+      value: true
+      source_url: https://www.sigmobile.org/mobihoc/2026/cfp.html
+      verified: '2026-12-12'
+      basis: rules
+    article_charge:
+      value: true
+      source_url: https://www.sigmobile.org/mobihoc/2026/cfp.html
+      verified: '2026-12-12'
+      basis: rules
 - year: 2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/mobihoc.yml
   verified: '2026-12-10'

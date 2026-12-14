@@ -124,3 +124,14 @@ editions:
     due: '2027-06-01T11:59:59+00:00'
     timezone_label: UTC
   location: Cairns, Australia
+  submission:
+    template:
+      value: lncs
+      source_url: https://www.cgs-network.org/cgi27/for-authors/
+      verified: '2026-12-12'
+      basis: rules
+    double_blind:
+      value: true
+      source_url: https://www.cgs-network.org/cgi27/for-authors/
+      verified: '2026-12-12'
+      basis: rules

@@ -11,6 +11,14 @@ categories:
   source_url: https://tcc.iacr.org/2026/callforpapers.php
   verified: '2026-12-11'
   basis: cfp-topics
+themes:
+- theme: chain
+  level: related
+  via:
+  - applied-cryptography
+  source_url: https://tcc.iacr.org/2026/callforpapers.php
+  verified: '2026-12-12'
+  basis: nodes
 for_codes:
 - '4604'
 - '4613'
@@ -104,6 +112,17 @@ editions:
     due: '2026-05-19T23:59:59-12:00'
     timezone_label: AoE
   location: New York City, USA
+  submission:
+    template:
+      value: lncs
+      source_url: https://tcc.iacr.org/2026/papersubmission.php
+      verified: '2026-12-12'
+      basis: rules
+    rebuttal:
+      value: false
+      source_url: https://tcc.iacr.org/2026/papersubmission.php
+      verified: '2026-12-12'
+      basis: rules
 - year: 2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/tcc.yml
   verified: '2026-12-10'

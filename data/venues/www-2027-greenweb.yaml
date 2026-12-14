@@ -16,6 +16,14 @@ categories:
   source_url: https://greenweb27.github.io/
   verified: '2026-12-11'
   basis: hand
+themes:
+- theme: graphs
+  level: related
+  via:
+  - web-social
+  source_url: https://greenweb27.github.io/
+  verified: '2026-12-12'
+  basis: nodes
 editions:
 - year: 2027
   url: https://greenweb27.github.io/

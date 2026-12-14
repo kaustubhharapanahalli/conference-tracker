@@ -11,6 +11,22 @@ categories:
   source_url: https://2027.sigmod.org/calls_papers_sigmod_research.shtml
   verified: '2026-12-11'
   basis: cfp-topics
+themes:
+- theme: st
+  level: named
+  via:
+  - sensor network
+  source_url: https://2027.sigmod.org/calls_papers_sigmod_research.shtml
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: edge
+  level: named
+  via:
+  - iot
+  - sensor network
+  source_url: https://2027.sigmod.org/calls_papers_sigmod_research.shtml
+  verified: '2026-12-12'
+  basis: cfp-keywords
 for_codes:
 - '4605'
 core:
@@ -201,6 +217,37 @@ editions:
     due: '2027-03-01T23:59:59-12:00'
     timezone_label: AoE
   location: Huntington Beach, California, USA
+  submission:
+    references_excluded:
+      value: true
+      source_url: https://2027.sigmod.org/calls_papers_sigmod_research.shtml
+      verified: '2026-12-12'
+      basis: rules
+    template:
+      value: acm
+      source_url: https://2027.sigmod.org/calls_papers_sigmod_research.shtml
+      verified: '2026-12-12'
+      basis: rules
+    double_blind:
+      value: true
+      source_url: https://2027.sigmod.org/calls_papers_sigmod_research.shtml
+      verified: '2026-12-12'
+      basis: rules
+    rebuttal:
+      value: true
+      source_url: https://2027.sigmod.org/calls_papers_sigmod_research.shtml
+      verified: '2026-12-12'
+      basis: rules
+    open_access:
+      value: true
+      source_url: https://2027.sigmod.org/calls_papers_sigmod_research.shtml
+      verified: '2026-12-12'
+      basis: rules
+    article_charge:
+      value: true
+      source_url: https://2027.sigmod.org/calls_papers_sigmod_research.shtml
+      verified: '2026-12-12'
+      basis: rules
 - year: 2028
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/pods.yml
   verified: '2026-12-11'

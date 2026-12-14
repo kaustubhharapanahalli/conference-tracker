@@ -54,3 +54,14 @@ editions:
     timezone_label: AoE
     source_url: https://www.isscc.org/late-breaking-news-1
     verified: '2026-12-11'
+  submission:
+    double_blind:
+      value: true
+      source_url: https://www.isscc.org/call-for-papers-overview-26
+      verified: '2026-12-12'
+      basis: rules
+    preprints_allowed:
+      value: true
+      source_url: https://www.isscc.org/paper-submission-26
+      verified: '2026-12-12'
+      basis: rules

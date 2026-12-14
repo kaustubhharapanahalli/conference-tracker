@@ -12,6 +12,14 @@ categories:
   source_url: https://prompteng-ws.github.io/2027/
   verified: '2026-12-11'
   basis: hand
+themes:
+- theme: llm
+  level: related
+  via:
+  - nlp
+  source_url: https://prompteng-ws.github.io/2027/
+  verified: '2026-12-12'
+  basis: nodes
 editions:
 - year: 2027
   url: https://prompteng-ws.github.io/2027/

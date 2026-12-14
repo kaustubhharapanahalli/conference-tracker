@@ -15,6 +15,30 @@ categories:
   source_url: https://icmv.org/cfp.html
   verified: '2026-12-11'
   basis: cfp-keywords
+themes:
+- theme: av
+  level: named
+  via:
+  - autonomous vehicle
+  - self-driving
+  source_url: https://icmv.org/cfp.html
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: robots
+  level: named
+  via:
+  - robot
+  - robotics
+  source_url: https://icmv.org/cfp.html
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: llm
+  level: related
+  via:
+  - deep-learning
+  source_url: https://icmv.org/cfp.html
+  verified: '2026-12-12'
+  basis: nodes
 for_codes:
 - '4603'
 core:

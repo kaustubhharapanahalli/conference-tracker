@@ -15,6 +15,58 @@ categories:
   source_url: https://cs3-lab.github.io/icdcn/submission/call-for-paper.html
   verified: '2026-12-11'
   basis: cfp-topics
+themes:
+- theme: av
+  level: named
+  via:
+  - uav
+  - vehicular network
+  source_url: https://cs3-lab.github.io/icdcn/submission/call-for-paper.html
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: graphs
+  level: named
+  via:
+  - social network
+  - graph algorithm
+  source_url: https://cs3-lab.github.io/icdcn/submission/call-for-paper.html
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: edge
+  level: named
+  via:
+  - cyber-physical
+  - edge computing
+  - embedded system
+  - internet of things
+  source_url: https://cs3-lab.github.io/icdcn/submission/call-for-paper.html
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: wireless
+  level: named
+  via:
+  - 5g
+  - 6g
+  - mmwave
+  - vehicular network
+  source_url: https://cs3-lab.github.io/icdcn/submission/call-for-paper.html
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: mlsys
+  level: named
+  via:
+  - datacenter
+  - high performance computing
+  source_url: https://cs3-lab.github.io/icdcn/submission/call-for-paper.html
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: chain
+  level: named
+  via:
+  - blockchain
+  source_url: https://cs3-lab.github.io/icdcn/submission/call-for-paper.html
+  verified: '2026-12-12'
+  basis: cfp-keywords
 for_codes:
 - '4606'
 core:

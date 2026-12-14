@@ -7,6 +7,17 @@ categories:
   source_url: https://ispass.org/2027/cfp/
   verified: '2026-12-11'
   basis: cfp-topics
+themes:
+- theme: mlsys
+  level: named
+  via:
+  - accelerator
+  - data center
+  - datacenter
+  - fpga
+  source_url: https://ispass.org/2027/cfp/
+  verified: '2026-12-12'
+  basis: cfp-keywords
 for_codes:
 - '4612'
 core:
@@ -135,3 +146,29 @@ editions:
     due: '2027-03-08T23:59:59-12:00'
     timezone_label: AoE
   location: New York City, USA
+  submission:
+    template:
+      value: ieee
+      source_url: https://ispass.org/2027/submission/
+      verified: '2026-12-12'
+      basis: rules
+    double_blind:
+      value: true
+      source_url: https://ispass.org/2027/cfp/
+      verified: '2026-12-12'
+      basis: rules
+    rebuttal:
+      value: true
+      source_url: https://ispass.org/2027/cfp/
+      verified: '2026-12-12'
+      basis: rules
+    preprints_allowed:
+      value: true
+      source_url: https://ispass.org/2027/submission/
+      verified: '2026-12-12'
+      basis: rules
+    dual_submission_allowed:
+      value: false
+      source_url: https://ispass.org/2027/submission/
+      verified: '2026-12-12'
+      basis: rules

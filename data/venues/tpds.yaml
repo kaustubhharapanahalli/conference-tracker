@@ -16,6 +16,21 @@ categories:
   source_url: https://www.computer.org/digital-library/journals/td/cfp-parallel-distributed-systems
   verified: '2026-12-11'
   basis: hand
+themes:
+- theme: mlsys
+  level: named
+  via:
+  - hpc
+  source_url: https://www.computer.org/digital-library/journals/td/cfp-parallel-distributed-systems
+  verified: '2026-12-12'
+  basis: nodes
+- theme: chain
+  level: related
+  via:
+  - distributed-systems
+  source_url: https://www.computer.org/digital-library/journals/td/cfp-parallel-distributed-systems
+  verified: '2026-12-12'
+  basis: nodes
 journal:
   rolling: true
   source_url: https://www.computer.org/publications/author-resources/calls-for-papers

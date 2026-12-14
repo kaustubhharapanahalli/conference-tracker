@@ -2,6 +2,15 @@ id: asplos
 name: Architectural Support for Programming Languages and Operating Systems
 acronym: ASPLOS
 type: conference
+themes:
+- theme: llm
+  level: named
+  via:
+  - large language model
+  - llm
+  source_url: https://www.asplos-conference.org/asplos2027/call-for-workshops-and-tutorials/
+  verified: '2026-12-12'
+  basis: cfp-keywords
 for_codes:
 - '4612'
 - '4606'

@@ -7,6 +7,29 @@ categories:
   source_url: https://ieeecec.org/2027/authors/call-for-papers
   verified: '2026-12-10'
   basis: cfp-keywords
+themes:
+- theme: robots
+  level: named
+  via:
+  - robotics
+  source_url: https://ieeecec.org/2027/authors/call-for-papers
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: trust
+  level: named
+  via:
+  - ai ethics
+  source_url: https://ieeecec.org/2027/authors/call-for-papers
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: health
+  level: named
+  via:
+  - bioinformatics
+  - computational biology
+  source_url: https://ieeecec.org/2027/authors/call-for-papers
+  verified: '2026-12-12'
+  basis: cfp-keywords
 for_codes:
 - '4602'
 core:
@@ -90,3 +113,24 @@ editions:
     due: '2027-04-07T23:59:59-12:00'
     timezone_label: UTC-12
   location: Edinburgh, Scotland, UK
+  submission:
+    template:
+      value: ieee
+      source_url: https://ieeecec.org/2027/initial-paper-submission-instructions
+      verified: '2026-12-12'
+      basis: rules
+    double_blind:
+      value: true
+      source_url: https://ieeecec.org/2027/initial-paper-submission-instructions
+      verified: '2026-12-12'
+      basis: rules
+    preprints_allowed:
+      value: true
+      source_url: https://ieeecec.org/2027/initial-paper-submission-instructions
+      verified: '2026-12-12'
+      basis: rules
+    dual_submission_allowed:
+      value: false
+      source_url: https://ieeecec.org/2027/initial-paper-submission-instructions
+      verified: '2026-12-12'
+      basis: rules

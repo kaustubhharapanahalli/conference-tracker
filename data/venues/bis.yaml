@@ -15,6 +15,23 @@ categories:
   source_url: https://bisconf.org/2027/call-for-papers/
   verified: '2026-12-11'
   basis: cfp-keywords
+themes:
+- theme: llm
+  level: named
+  via:
+  - generative ai
+  - large language model
+  - llm
+  source_url: https://bisconf.org/2027/call-for-papers/
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: trust
+  level: named
+  via:
+  - responsible ai
+  source_url: https://bisconf.org/2027/call-for-papers/
+  verified: '2026-12-12'
+  basis: cfp-keywords
 for_codes:
 - 0806
 core:
@@ -79,3 +96,9 @@ editions:
     due: '2027-01-10T23:59:59-12:00'
     timezone_label: AoE
   location: Poznań, Poland
+  submission:
+    page_limit:
+      value: 12
+      source_url: https://bisconf.org/2027/call-for-papers/
+      verified: '2026-12-12'
+      basis: rules

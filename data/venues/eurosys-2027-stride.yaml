@@ -16,6 +16,21 @@ categories:
   source_url: https://distributedsystems.berlin/stride2027/
   verified: '2026-12-11'
   basis: hand
+themes:
+- theme: mlsys
+  level: related
+  via:
+  - distributed-systems
+  source_url: https://distributedsystems.berlin/stride2027/
+  verified: '2026-12-12'
+  basis: nodes
+- theme: chain
+  level: related
+  via:
+  - distributed-systems
+  source_url: https://distributedsystems.berlin/stride2027/
+  verified: '2026-12-12'
+  basis: nodes
 editions:
 - year: 2027
   url: https://distributedsystems.berlin/stride2027/

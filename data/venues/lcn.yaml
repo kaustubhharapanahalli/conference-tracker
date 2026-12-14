@@ -11,6 +11,28 @@ categories:
   source_url: https://www.ieeelcn.org/LCN2027-CfP.pdf
   verified: '2026-12-11'
   basis: cfp-keywords
+themes:
+- theme: av
+  level: related
+  via:
+  - wireless-mobile
+  source_url: https://www.ieeelcn.org/LCN2027-CfP.pdf
+  verified: '2026-12-12'
+  basis: nodes
+- theme: edge
+  level: related
+  via:
+  - wireless-mobile
+  source_url: https://www.ieeelcn.org/LCN2027-CfP.pdf
+  verified: '2026-12-12'
+  basis: nodes
+- theme: wireless
+  level: named
+  via:
+  - wireless-mobile
+  source_url: https://www.ieeelcn.org/LCN2027-CfP.pdf
+  verified: '2026-12-12'
+  basis: nodes
 for_codes:
 - '4606'
 core:

@@ -11,6 +11,14 @@ categories:
   source_url: https://2027.ieeeicassp.org/
   verified: '2026-12-11'
   basis: hand
+themes:
+- theme: wireless
+  level: related
+  via:
+  - signal-processing
+  source_url: https://2027.ieeeicassp.org/
+  verified: '2026-12-12'
+  basis: nodes
 for_codes:
 - '4603'
 core:

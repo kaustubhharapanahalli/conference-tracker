@@ -11,6 +11,30 @@ categories:
   source_url: https://hpdc.sci.utah.edu/2027/calls-cfp.html
   verified: '2026-12-11'
   basis: cfp-topics
+themes:
+- theme: edge
+  level: named
+  via:
+  - iot
+  source_url: https://hpdc.sci.utah.edu/2027/calls-cfp.html
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: mlsys
+  level: named
+  via:
+  - accelerator
+  - datacenter
+  - serverless
+  source_url: https://hpdc.sci.utah.edu/2027/calls-cfp.html
+  verified: '2026-12-12'
+  basis: cfp-keywords
+- theme: chain
+  level: related
+  via:
+  - distributed-systems
+  source_url: https://hpdc.sci.utah.edu/2027/calls-cfp.html
+  verified: '2026-12-12'
+  basis: nodes
 for_codes:
 - '4606'
 - CSE
@@ -138,3 +162,39 @@ editions:
     source_url: https://hpdc.sci.utah.edu/2027/calls-cfp.html
     verified: '2026-12-10'
   location: Atlanta, GA, USA
+  submission:
+    page_limit:
+      value: 11
+      source_url: https://hpdc.sci.utah.edu/2027/calls-cfp.html
+      verified: '2026-12-12'
+      basis: rules
+    references_excluded:
+      value: true
+      source_url: https://hpdc.sci.utah.edu/2027/calls-cfp.html
+      verified: '2026-12-12'
+      basis: rules
+    template:
+      value: acm
+      source_url: https://hpdc.sci.utah.edu/2027/calls-cfp.html
+      verified: '2026-12-12'
+      basis: rules
+    double_blind:
+      value: true
+      source_url: https://hpdc.sci.utah.edu/2027/calls-cfp.html
+      verified: '2026-12-12'
+      basis: rules
+    rebuttal:
+      value: true
+      source_url: https://hpdc.sci.utah.edu/2027/calls-cfp.html
+      verified: '2026-12-12'
+      basis: rules
+    open_access:
+      value: true
+      source_url: https://hpdc.sci.utah.edu/2027/calls-cfp.html
+      verified: '2026-12-12'
+      basis: rules
+    article_charge:
+      value: true
+      source_url: https://hpdc.sci.utah.edu/2027/calls-cfp.html
+      verified: '2026-12-12'
+      basis: rules
