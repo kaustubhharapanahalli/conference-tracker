@@ -1,0 +1,59 @@
+name: pages
+# Publishes site/ to GitHub Pages (card #20). The site data is generated, not
+# committed (site/data is gitignored), so this job builds it from data/venues.
+# It runs the same checks as ci.yml first: a build that fails them is never
+# published.
+#
+# Before the first run, a maintainer must set Settings → Pages → Source to
+# "GitHub Actions". Pages from a private repository needs a paid plan.
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+# One deployment at a time; a newer push replaces a queued one, but a
+# deployment already running is allowed to finish.
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+      - run: uv sync --locked
+      - name: Tests (unit, functional, doctests)
+        run: uv run pytest -q
+      - name: Browser logic tests (Node's built-in runner)
+        run: node --test tests/js/*.test.mjs
+      - name: Validate venue data
+        run: uv run conftrack validate data/venues
+      - name: Build site data
+        run: uv run conftrack build-site data/venues site/data/venues.json --linked-only
+      - name: Guard - nothing private or unlicensed is published
+        # CORE's own files (ADR 0001) and local working files must never be served.
+        run: |
+          test ! -e site/data/sources
+          ! grep -rIl --include='*' -e 'portal.core.edu.au/core/media' site/data || { echo "CORE file link in site data"; exit 1; }
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

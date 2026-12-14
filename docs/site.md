@@ -221,3 +221,17 @@ that means on the page:
   with the full sources table.
 - The layout was checked in Chrome at 1,280 pixels (light) and 390 pixels
   (dark).
+
+## Deploying
+
+`.github/workflows/pages.yml` publishes `site/` to GitHub Pages on every push
+to `main`, and on demand from the Actions tab. The site data is generated, not
+committed, so the job runs the same checks as `ci.yml`, builds
+`site/data/venues.json` and the calendar feeds, and only then uploads `site/`.
+A guard step stops the job if CORE's own files, or links to them, would be
+published (ADR 0001).
+
+Before the first run, a maintainer sets Settings → Pages → Source to "GitHub
+Actions". Pages from a private repository needs a paid GitHub plan; making the
+repository public is decided under card #20. All paths in the site are
+relative, so it works under the project sub-path (`/conference-tracker/`).
