@@ -170,3 +170,23 @@ editions:
       source_url: https://icaps27.icaps-conference.org/calls/cfp
       verified: '2026-12-12'
       basis: rules
+- year: 2028
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/icaps.yml
+  verified: '2026-12-21'
+  deadlines:
+  - kind: abstract
+    due: '2027-12-07T23:59:59-12:00'
+    timezone_label: UTC-12
+    estimated: true
+  - kind: paper
+    due: '2027-12-14T23:59:59-12:00'
+    timezone_label: UTC-12
+    estimated: true
+  - kind: rebuttal-end
+    due: '2028-02-08T23:59:59-12:00'
+    timezone_label: UTC-12
+    estimated: true
+  - kind: notification
+    due: '2028-02-26T23:59:59-12:00'
+    timezone_label: UTC-12
+    estimated: true

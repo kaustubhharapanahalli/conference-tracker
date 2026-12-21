@@ -145,9 +145,13 @@ editions:
   - kind: abstract
     due: '2026-01-21T23:59:59-12:00'
     timezone_label: AoE
+    source_url: http://icdcs2026.icdcs.org/
+    verified: '2026-12-21'
   - kind: paper
     due: '2026-01-21T23:59:59-12:00'
     timezone_label: AoE
+    source_url: http://icdcs2026.icdcs.org/
+    verified: '2026-12-21'
 - year: 2027
   url: https://icdcs2027.icdcs.org/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/icdcs.yml

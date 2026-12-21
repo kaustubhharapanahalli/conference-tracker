@@ -123,9 +123,13 @@ editions:
   - kind: abstract
     due: '2025-09-04T23:59:59-12:00'
     timezone_label: AoE
+    source_url: https://chi2026.acm.org/
+    verified: '2026-12-21'
   - kind: paper
     due: '2025-09-11T23:59:59-12:00'
     timezone_label: AoE
+    source_url: https://chi2026.acm.org/
+    verified: '2026-12-21'
   acceptance:
     submitted: 6730
     accepted: 1705

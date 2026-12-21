@@ -116,9 +116,14 @@ editions:
       basis: rules
 - year: 2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/uai.yml
-  verified: '2026-12-10'
+  verified: '2026-12-21'
   deadlines:
   - kind: paper
-    due: '2027-02-25T23:59:59-12:00'
+    due: '2027-02-26T23:59:59-12:00'
     timezone_label: AoE
-    estimated: true
+  - kind: rebuttal-end
+    due: '2027-05-07T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: notification
+    due: '2027-06-01T23:59:59-12:00'
+    timezone_label: AoE

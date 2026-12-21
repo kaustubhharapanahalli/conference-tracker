@@ -145,6 +145,8 @@ editions:
   - kind: paper
     due: '2025-11-13T23:59:59-12:00'
     timezone_label: AoE
+    source_url: https://2026.rtas.org/
+    verified: '2026-12-21'
 - year: 2027
   url: https://2027.rtas.org/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/rtas.yml

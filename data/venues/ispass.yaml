@@ -167,3 +167,23 @@ editions:
       source_url: https://ispass.org/2027/submission/
       verified: '2026-12-12'
       basis: rules
+- year: 2028
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/ispass.yml
+  verified: '2026-12-21'
+  deadlines:
+  - kind: abstract
+    due: '2027-12-11T23:59:59-12:00'
+    timezone_label: AoE
+    estimated: true
+  - kind: paper
+    due: '2027-12-18T23:59:59-12:00'
+    timezone_label: AoE
+    estimated: true
+  - kind: rebuttal-end
+    due: '2028-02-19T23:59:59-12:00'
+    timezone_label: AoE
+    estimated: true
+  - kind: notification
+    due: '2028-03-08T23:59:59-12:00'
+    timezone_label: AoE
+    estimated: true

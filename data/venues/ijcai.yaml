@@ -154,6 +154,8 @@ editions:
   - kind: paper
     due: '2026-01-19T23:59:59-12:00'
     timezone_label: UTC-12
+    source_url: https://2026.ijcai.org/
+    verified: '2026-12-21'
 - year: 2027
   url: https://2027.ijcai.org/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/ijcai.yml

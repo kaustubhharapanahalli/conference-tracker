@@ -144,6 +144,8 @@ editions:
   - kind: paper
     due: '2025-05-22T23:59:59-12:00'
     timezone_label: AoE
+    source_url: http://2025.rtss.org/
+    verified: '2026-12-21'
 - year: 2026
   url: http://2026.rtss.org/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/MX/rtss.yml

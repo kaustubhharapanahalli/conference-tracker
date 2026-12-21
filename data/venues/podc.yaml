@@ -131,9 +131,13 @@ editions:
   - kind: abstract
     due: '2025-02-04T23:59:59-12:00'
     timezone_label: AoE
+    source_url: https://www.podc.org/podc2025/
+    verified: '2026-12-21'
   - kind: paper
     due: '2025-02-08T23:59:59-12:00'
     timezone_label: AoE
+    source_url: https://www.podc.org/podc2025/
+    verified: '2026-12-21'
 - year: 2026
   url: https://www.podc.org/podc2026/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/podc.yml

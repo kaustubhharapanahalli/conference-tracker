@@ -167,18 +167,26 @@ editions:
     label: TCHES 2026/1
     due: '2025-07-15T23:59:59-12:00'
     timezone_label: AoE
+    source_url: https://ches.iacr.org/2026/
+    verified: '2026-12-21'
   - kind: paper
     label: TCHES 2026/2
     due: '2025-10-15T23:59:59-12:00'
     timezone_label: AoE
+    source_url: https://ches.iacr.org/2026/
+    verified: '2026-12-21'
   - kind: paper
     label: TCHES 2026/3
     due: '2026-01-15T23:59:59-12:00'
     timezone_label: AoE
+    source_url: https://ches.iacr.org/2026/
+    verified: '2026-12-21'
   - kind: paper
     label: TCHES 2026/4
     due: '2026-04-15T23:59:59-12:00'
     timezone_label: AoE
+    source_url: https://ches.iacr.org/2026/
+    verified: '2026-12-21'
 - year: 2027
   url: https://ches.iacr.org/2027/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/ches.yml

@@ -126,6 +126,12 @@ editions:
   - kind: paper
     due: '2027-01-18T23:59:59-12:00'
     timezone_label: AoE
+  - kind: notification
+    due: '2027-03-19T23:59:59-12:00'
+    timezone_label: AoE (assumed)
+    source_url: http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=201335
+    verified: '2026-12-21'
+    basis: wikicfp
   location: Stockholm, Sweden
   submission:
     references_excluded:

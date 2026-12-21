@@ -242,3 +242,47 @@ editions:
       source_url: https://iscaconf.org/isca2027/submit/callforpapers.php
       verified: '2026-12-12'
       basis: rules
+- year: 2028
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/isca.yml
+  verified: '2026-12-21'
+  deadlines:
+  - kind: abstract
+    label: 'Main Track; rebuttal/revision period: February 16-March 8, 2027'
+    due: '2027-11-09T23:59:59-12:00'
+    timezone_label: AoE
+    estimated: true
+  - kind: paper
+    label: 'Main Track; rebuttal/revision period: February 16-March 8, 2027'
+    due: '2027-11-16T23:59:59-12:00'
+    timezone_label: AoE
+    estimated: true
+  - kind: abstract
+    label: 'Industry Track; rebuttal period: February 15-26, 2027'
+    due: '2027-12-06T23:59:59-12:00'
+    timezone_label: AoE
+    estimated: true
+  - kind: paper
+    label: 'Industry Track; rebuttal period: February 15-26, 2027'
+    due: '2027-12-13T23:59:59-12:00'
+    timezone_label: AoE
+    estimated: true
+  - kind: rebuttal-end
+    label: 'Industry Track; rebuttal period: February 15-26, 2027'
+    due: '2028-02-26T23:59:59-12:00'
+    timezone_label: AoE
+    estimated: true
+  - kind: rebuttal-end
+    label: 'Main Track; rebuttal/revision period: February 16-March 8, 2027'
+    due: '2028-03-08T23:59:59-12:00'
+    timezone_label: AoE
+    estimated: true
+  - kind: notification
+    label: 'Main Track; rebuttal/revision period: February 16-March 8, 2027'
+    due: '2028-03-26T23:59:59-12:00'
+    timezone_label: AoE
+    estimated: true
+  - kind: notification
+    label: 'Industry Track; rebuttal period: February 15-26, 2027'
+    due: '2028-03-26T23:59:59-12:00'
+    timezone_label: AoE
+    estimated: true

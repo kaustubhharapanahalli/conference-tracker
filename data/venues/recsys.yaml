@@ -165,16 +165,26 @@ editions:
 - year: 2027
   url: https://recsys.acm.org/recsys27/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/recsys.yml
-  verified: '2026-12-10'
+  verified: '2026-12-21'
   deadlines:
   - kind: abstract
-    due: '2027-04-14T23:59:59-12:00'
+    due: '2027-04-01T23:59:59-12:00'
     timezone_label: AoE
-    estimated: true
+    source_url: https://recsys.acm.org/recsys27/call/
+    verified: '2026-12-21'
   - kind: paper
-    due: '2027-04-21T23:59:59-12:00'
+    due: '2027-04-08T23:59:59-12:00'
     timezone_label: AoE
-    estimated: true
+    source_url: https://recsys.acm.org/recsys27/call/
+    verified: '2026-12-21'
+  - kind: rebuttal-end
+    due: '2027-05-20T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: notification
+    due: '2027-06-24T23:59:59-12:00'
+    timezone_label: AoE
+    source_url: https://recsys.acm.org/recsys27/call/
+    verified: '2026-12-21'
   location: Honolulu, O‘ahu, Hawaii, USA
   submission:
     page_limit:

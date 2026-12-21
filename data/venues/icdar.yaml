@@ -167,22 +167,32 @@ editions:
     label: Conference track
     due: '2027-02-26T23:59:59-12:00'
     timezone_label: AoE
+    source_url: https://icdar2027.org/call-for-papers
+    verified: '2026-12-21'
   - kind: paper
     label: Conference track
     due: '2027-03-05T23:59:59-12:00'
     timezone_label: AoE
+    source_url: https://icdar2027.org/call-for-papers
+    verified: '2026-12-21'
   - kind: rebuttal-end
     label: Conference track
     due: '2027-04-27T23:59:59-12:00'
     timezone_label: AoE
+    source_url: https://icdar2027.org/call-for-papers
+    verified: '2026-12-21'
   - kind: notification
     label: Journal track; initial decision Jan 15, revised submission Apr 1
     due: '2027-05-15T23:59:59-12:00'
     timezone_label: AoE
+    source_url: https://icdar2027.org/call-for-papers
+    verified: '2026-12-21'
   - kind: notification
     label: Conference track
     due: '2027-05-15T23:59:59-12:00'
     timezone_label: AoE
+    source_url: https://icdar2027.org/call-for-papers
+    verified: '2026-12-21'
   location: Kuala Lumpur, Malaysia
   submission:
     page_limit:

@@ -130,9 +130,13 @@ editions:
   - kind: abstract
     due: '2025-04-04T23:59:59-04:00'
     timezone_label: UTC-4
+    source_url: https://microarch.org/micro58/
+    verified: '2026-12-21'
   - kind: paper
     due: '2025-04-11T23:59:59-04:00'
     timezone_label: UTC-4
+    source_url: https://microarch.org/micro58/
+    verified: '2026-12-21'
   acceptance:
     submitted: 597
     accepted: 124

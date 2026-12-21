@@ -114,9 +114,13 @@ editions:
   - kind: abstract
     due: '2026-02-12T23:59:59-12:00'
     timezone_label: AoE
+    source_url: https://soups.page/
+    verified: '2026-12-21'
   - kind: paper
     due: '2026-02-19T23:59:59-12:00'
     timezone_label: AoE
+    source_url: https://soups.page/
+    verified: '2026-12-21'
 - year: 2027
   url: https://www.usenix.org/conference/soups2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/soups.yml

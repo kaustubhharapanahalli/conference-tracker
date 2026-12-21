@@ -84,6 +84,8 @@ editions:
   - kind: paper
     due: '2025-04-23T23:59:59-12:00'
     timezone_label: AoE
+    source_url: https://algo-conference.org/2025/esa/
+    verified: '2026-12-21'
   acceptance:
     submitted: 372
     accepted: 115

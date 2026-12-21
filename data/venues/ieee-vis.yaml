@@ -172,17 +172,14 @@ editions:
       basis: rules
 - year: 2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/vis.yml
-  verified: '2026-12-10'
+  verified: '2026-12-21'
   deadlines:
   - kind: abstract
     due: '2027-03-21T23:59:59-12:00'
     timezone_label: AoE
-    estimated: true
   - kind: paper
     due: '2027-03-31T23:59:59-12:00'
     timezone_label: AoE
-    estimated: true
   - kind: notification
     due: '2027-07-15T23:59:59-12:00'
     timezone_label: AoE
-    estimated: true

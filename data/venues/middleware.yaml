@@ -202,6 +202,11 @@ editions:
     label: Winter cycle
     due: '2027-03-07T23:59:59-12:00'
     timezone_label: AoE
+  - kind: notification
+    due: '2027-03-29T23:59:59-12:00'
+    timezone_label: AoE (assumed)
+    source_url: https://middleware-conf.github.io/2027/call-for-papers/
+    verified: '2026-12-21'
   - kind: abstract
     label: Summer cycle
     due: '2027-05-28T23:59:59-12:00'

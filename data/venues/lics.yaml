@@ -117,9 +117,13 @@ editions:
   - kind: abstract
     due: '2026-01-15T23:59:59-12:00'
     timezone_label: AoE
+    source_url: https://lics.siglog.org/lics26/
+    verified: '2026-12-21'
   - kind: paper
     due: '2026-01-22T23:59:59-12:00'
     timezone_label: AoE
+    source_url: https://lics.siglog.org/lics26/
+    verified: '2026-12-21'
   acceptance:
     submitted: 293
     accepted: 82

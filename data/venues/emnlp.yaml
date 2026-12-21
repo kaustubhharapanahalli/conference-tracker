@@ -166,10 +166,14 @@ editions:
     label: ARR Submission
     due: '2025-05-19T23:59:59-12:00'
     timezone_label: UTC-12
+    source_url: https://2025.emnlp.org/
+    verified: '2026-12-21'
   - kind: paper
     label: Commitment deadline for papers reviewed by ARR
     due: '2025-08-01T23:59:59-12:00'
     timezone_label: UTC-12
+    source_url: https://2025.emnlp.org/
+    verified: '2026-12-21'
   acceptance:
     submitted: 8174
     accepted: 1811

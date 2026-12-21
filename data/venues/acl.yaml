@@ -211,10 +211,14 @@ editions:
     label: ARR January cycle
     due: '2026-01-05T23:59:59-12:00'
     timezone_label: UTC-12
+    source_url: https://2026.aclweb.org/
+    verified: '2026-12-21'
   - kind: paper
     label: ARR commitment; reviewed papers only
     due: '2026-03-14T23:59:59-12:00'
     timezone_label: UTC-12
+    source_url: https://2026.aclweb.org/
+    verified: '2026-12-21'
   acceptance:
     submitted: 12148
     accepted: 2296

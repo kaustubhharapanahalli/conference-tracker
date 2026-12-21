@@ -103,6 +103,8 @@ editions:
   - kind: paper
     due: '2026-02-04T23:59:59-12:00'
     timezone_label: AoE
+    source_url: https://learningtheory.org/colt2026/
+    verified: '2026-12-21'
   acceptance:
     submitted: 657
     accepted: 191

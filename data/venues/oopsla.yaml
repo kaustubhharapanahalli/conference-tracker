@@ -112,10 +112,14 @@ editions:
     label: Round 1
     due: '2025-10-10T23:59:59-12:00'
     timezone_label: UTC-12
+    source_url: https://conf.researchr.org/track/splash-2026/oopsla-2026
+    verified: '2026-12-21'
   - kind: paper
     label: Round 2
     due: '2026-03-17T23:59:59-12:00'
     timezone_label: UTC-12
+    source_url: https://conf.researchr.org/track/splash-2026/oopsla-2026
+    verified: '2026-12-21'
 - year: 2027
   url: https://2027.splashcon.org/track/splashoopsla2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/oopsla.yml

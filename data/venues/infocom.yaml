@@ -173,9 +173,13 @@ editions:
   - kind: abstract
     due: '2025-07-24T23:59:59-12:00'
     timezone_label: AoE
+    source_url: https://infocom2026.ieee-infocom.org/
+    verified: '2026-12-21'
   - kind: paper
     due: '2025-07-31T23:59:59-12:00'
     timezone_label: AoE
+    source_url: https://infocom2026.ieee-infocom.org/
+    verified: '2026-12-21'
   acceptance:
     submitted: 1740
     accepted: 327

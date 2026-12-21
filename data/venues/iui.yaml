@@ -164,9 +164,13 @@ editions:
   - kind: abstract
     due: '2025-10-03T23:59:59-12:00'
     timezone_label: AoE
+    source_url: https://iui.hosting.acm.org/2026/
+    verified: '2026-12-21'
   - kind: paper
     due: '2025-10-10T23:59:59-12:00'
     timezone_label: AoE
+    source_url: https://iui.hosting.acm.org/2026/
+    verified: '2026-12-21'
 - year: 2027
   url: https://iui.hosting.acm.org/2027/
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/HI/iui.yml

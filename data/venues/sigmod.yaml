@@ -357,85 +357,87 @@ editions:
       basis: rules
 - year: 2028
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/sigmod.yml
-  verified: '2026-12-10'
+  verified: '2026-12-21'
   deadlines:
   - kind: abstract
     label: round 1
     due: '2027-01-10T23:59:59-12:00'
     timezone_label: AoE
-    estimated: true
+    source_url: https://2027.sigmod.org/calls_papers_sigmod_research.shtml
+    verified: '2026-12-21'
   - kind: paper
     label: round 1
     due: '2027-01-17T23:59:59-12:00'
     timezone_label: AoE
-    estimated: true
+    source_url: https://2027.sigmod.org/calls_papers_sigmod_research.shtml
+    verified: '2026-12-21'
   - kind: rebuttal-end
     label: round 1
-    due: '2027-03-17T23:59:59-12:00'
+    due: '2027-03-23T23:59:59-12:00'
     timezone_label: AoE
-    estimated: true
   - kind: abstract
     label: round 2
     due: '2027-04-10T23:59:59-12:00'
     timezone_label: AoE
-    estimated: true
+    source_url: https://2027.sigmod.org/calls_papers_sigmod_research.shtml
+    verified: '2026-12-21'
   - kind: paper
     label: round 2
     due: '2027-04-17T23:59:59-12:00'
     timezone_label: AoE
-    estimated: true
+    source_url: https://2027.sigmod.org/calls_papers_sigmod_research.shtml
+    verified: '2026-12-21'
   - kind: notification
     label: round 1
-    due: '2027-06-12T23:59:59-12:00'
+    due: '2027-06-18T23:59:59-12:00'
     timezone_label: AoE
-    estimated: true
+    source_url: https://2027.sigmod.org/calls_papers_sigmod_research.shtml
+    verified: '2026-12-21'
   - kind: rebuttal-end
     label: round 2
-    due: '2027-06-17T23:59:59-12:00'
+    due: '2027-06-25T23:59:59-12:00'
     timezone_label: AoE
-    estimated: true
   - kind: abstract
     label: round 3
     due: '2027-07-10T23:59:59-12:00'
     timezone_label: AoE
-    estimated: true
+    source_url: https://2027.sigmod.org/calls_papers_sigmod_research.shtml
+    verified: '2026-12-21'
   - kind: paper
     label: round 3
     due: '2027-07-17T23:59:59-12:00'
     timezone_label: AoE
-    estimated: true
-  - kind: notification
-    label: round 2
-    due: '2027-09-12T23:59:59-12:00'
-    timezone_label: AoE
-    estimated: true
+    source_url: https://2027.sigmod.org/calls_papers_sigmod_research.shtml
+    verified: '2026-12-21'
   - kind: rebuttal-end
     label: round 3
-    due: '2027-09-17T23:59:59-12:00'
+    due: '2027-09-20T23:59:59-12:00'
     timezone_label: AoE
-    estimated: true
+  - kind: notification
+    label: round 2
+    due: '2027-09-20T23:59:59-12:00'
+    timezone_label: AoE
   - kind: abstract
     label: round 4
     due: '2027-10-10T23:59:59-12:00'
     timezone_label: AoE
-    estimated: true
+    source_url: https://2027.sigmod.org/calls_papers_sigmod_research.shtml
+    verified: '2026-12-21'
   - kind: paper
     label: round 4
     due: '2027-10-17T23:59:59-12:00'
     timezone_label: AoE
-    estimated: true
+    source_url: https://2027.sigmod.org/calls_papers_sigmod_research.shtml
+    verified: '2026-12-21'
   - kind: notification
     label: round 3
-    due: '2027-12-12T23:59:59-12:00'
+    due: '2027-12-16T23:59:59-12:00'
     timezone_label: AoE
-    estimated: true
   - kind: rebuttal-end
     label: round 4
-    due: '2027-12-17T23:59:59-12:00'
+    due: '2027-12-21T23:59:59-12:00'
     timezone_label: AoE
-    estimated: true
   - kind: notification
     label: round 4
-    due: '2028-03-12T23:59:59-12:00'
+    due: '2028-03-17T23:59:59-12:00'
     timezone_label: AoE
-    estimated: true

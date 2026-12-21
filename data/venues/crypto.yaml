@@ -85,6 +85,8 @@ editions:
   - kind: paper
     due: '2025-02-13T23:59:59-12:00'
     timezone_label: UTC-12
+    source_url: https://crypto.iacr.org/2025/
+    verified: '2026-12-21'
   acceptance:
     submitted: 643
     accepted: 156

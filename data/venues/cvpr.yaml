@@ -173,9 +173,13 @@ editions:
   - kind: abstract
     due: '2025-11-07T23:59:59-12:00'
     timezone_label: UTC-12
+    source_url: https://cvpr.thecvf.com/Conferences/2026
+    verified: '2026-12-21'
   - kind: paper
     due: '2025-11-13T23:59:59-12:00'
     timezone_label: UTC-12
+    source_url: https://cvpr.thecvf.com/Conferences/2026
+    verified: '2026-12-21'
   acceptance:
     submitted: 16092
     accepted: 4089

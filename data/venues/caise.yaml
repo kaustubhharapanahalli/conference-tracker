@@ -114,9 +114,13 @@ editions:
   - kind: abstract
     due: '2025-11-21T23:59:59-12:00'
     timezone_label: AoE
+    source_url: https://caise26.polimi.it/
+    verified: '2026-12-21'
   - kind: paper
     due: '2025-11-28T23:59:59-12:00'
     timezone_label: AoE
+    source_url: https://caise26.polimi.it/
+    verified: '2026-12-21'
   acceptance:
     submitted: 331
     accepted: 46

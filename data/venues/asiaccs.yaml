@@ -134,10 +134,14 @@ editions:
     label: Round 1
     due: '2025-08-25T23:59:59-12:00'
     timezone_label: AoE
+    source_url: https://asiaccs2026.cse.iitkgp.ac.in/
+    verified: '2026-12-21'
   - kind: paper
     label: Round 2
     due: '2025-12-12T23:59:59-12:00'
     timezone_label: AoE
+    source_url: https://asiaccs2026.cse.iitkgp.ac.in/
+    verified: '2026-12-21'
 - year: 2027
   url: https://asiaccs2027.cityu.edu.mo/index.html
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/asiaccs.yml
@@ -216,3 +220,37 @@ editions:
       source_url: https://asiaccs2027.cityu.edu.mo/call-for-papers/index.html
       verified: '2026-12-12'
       basis: rules
+- year: 2028
+  source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/asiaccs.yml
+  verified: '2026-12-21'
+  deadlines:
+  - kind: paper
+    label: 1st round Deadline
+    due: '2027-08-21T23:59:59-12:00'
+    timezone_label: AoE
+    estimated: true
+  - kind: rebuttal-end
+    label: 1st round Deadline
+    due: '2027-10-30T23:59:59-12:00'
+    timezone_label: AoE
+    estimated: true
+  - kind: notification
+    label: 1st round Deadline
+    due: '2027-11-13T23:59:59-12:00'
+    timezone_label: AoE
+    estimated: true
+  - kind: paper
+    label: 2nd round Deadline
+    due: '2027-12-11T23:59:59-12:00'
+    timezone_label: AoE
+    estimated: true
+  - kind: rebuttal-end
+    label: 2nd round Deadline
+    due: '2028-03-12T23:59:59-12:00'
+    timezone_label: AoE
+    estimated: true
+  - kind: notification
+    label: 2nd round Deadline
+    due: '2028-03-31T23:59:59-12:00'
+    timezone_label: AoE
+    estimated: true

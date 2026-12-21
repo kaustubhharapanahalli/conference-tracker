@@ -144,10 +144,25 @@ editions:
   location: Munich, Germany
 - year: 2027
   source_url: https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/ase.yml
-  verified: '2026-12-10'
+  verified: '2026-12-21'
   deadlines:
-  - kind: paper
-    label: March 30 updates only
-    due: '2027-03-26T23:59:59-12:00'
+  - kind: abstract
+    label: Early rejection May 19. Initial notification June 10. Major revision due July 8 with final
+      notification July 27.
+    due: '2027-03-04T23:59:59-12:00'
     timezone_label: AoE
-    estimated: true
+  - kind: paper
+    label: Early rejection May 19. Initial notification June 10. Major revision due July 8 with final
+      notification July 27.
+    due: '2027-03-10T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: rebuttal-end
+    label: Early rejection May 19. Initial notification June 10. Major revision due July 8 with final
+      notification July 27.
+    due: '2027-05-24T23:59:59-12:00'
+    timezone_label: AoE
+  - kind: notification
+    label: Early rejection May 19. Initial notification June 10. Major revision due July 8 with final
+      notification July 27.
+    due: '2027-07-27T23:59:59-12:00'
+    timezone_label: AoE

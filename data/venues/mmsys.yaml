@@ -207,6 +207,8 @@ editions:
     label: Round 2
     due: '2025-11-21T23:59:59-12:00'
     timezone_label: AoE
+    source_url: https://2026.acmmmsys.org
+    verified: '2026-12-21'
   acceptance:
     submitted: 94
     accepted: 24
